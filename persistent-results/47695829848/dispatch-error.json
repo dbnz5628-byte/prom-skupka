@@ -1,0 +1,7 @@
+{
+  "status": "failed",
+  "error_type": "ValueError",
+  "error": "Task gallery-js-diagnostic contains invalid inline Python: '(' was never closed (<task:gallery-js-diagnostic>, line 59)",
+  "source_commit": "6eb0a88b65b5659ecefc4d2f8b35b83f306034d3",
+  "run_id": "47695829848"
+}
