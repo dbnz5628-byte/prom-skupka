@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "D:\a\prom-skupka\prom-skupka\cloud-sandbox-output\tasks\prom-skupka-brand-modal-update-retry6\workspace\_cloud_task.py", line 756, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "D:\a\prom-skupka\prom-skupka\cloud-sandbox-output\tasks\prom-skupka-brand-modal-update-retry6\workspace\_cloud_task.py", line 748, in main
+    raise RuntimeError(qa_error or "Browser QA failed; original page was restored.")
+RuntimeError: RuntimeError: Browser reported console errors: Pattern attribute value [0-9()+ -]{7,24} is not a valid regular expression: Uncaught SyntaxError: Failed to execute 'checkValidity' on 'HTMLFormElement': Invalid regular expression: /[0-9()+ -]{7,24}/v: Invalid character in character class
