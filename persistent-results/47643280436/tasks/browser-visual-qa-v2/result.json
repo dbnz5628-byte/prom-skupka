@@ -1,0 +1,22 @@
+{
+  "id": "browser-visual-qa-v2",
+  "name": "Install missing Playwright browser if needed and test desktop/mobile rendering",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 390,
+  "duration_seconds": 20.757,
+  "started_at_utc": "2026-12-06T11:20:47.189142+00:00",
+  "finished_at_utc": "2026-12-06T11:21:07.946502+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\browser-visual-qa-v2\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/browser-visual-qa-v2/workspace",
+  "stdout": "tasks/browser-visual-qa-v2/stdout.log",
+  "stderr": "tasks/browser-visual-qa-v2/stderr.log",
+  "artifacts": [],
+  "error": "Task process exited with code 1."
+}

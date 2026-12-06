@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "3b0fd8771c177b897ad528274747abd1f1cdda17",
+  "run_id": "47643280436",
+  "manifests": [
+    {
+      "path": "inbox/semantic-html-homepage-visual-qa-v2-20261206-1645.json",
+      "name": "Read-only desktop and mobile browser QA of published homepage",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 420,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}

@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "D:\a\prom-skupka\prom-skupka\cloud-sandbox-output\tasks\browser-visual-qa-v2\workspace\_cloud_task.py", line 54, in <module>
+    desktop_report = inspect_page(desktop, "desktop")
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\prom-skupka\prom-skupka\cloud-sandbox-output\tasks\browser-visual-qa-v2\workspace\_cloud_task.py", line 32, in inspect_page
+    raise RuntimeError(label + ": navigation anchors are missing targets.")
+RuntimeError: desktop: navigation anchors are missing targets.
