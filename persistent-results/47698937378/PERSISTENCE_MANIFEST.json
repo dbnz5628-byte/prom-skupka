@@ -1,0 +1,90 @@
+{
+  "status": "published",
+  "execution_status": "failed",
+  "execute_step_outcome": "failure",
+  "repository": "dbnz5628-byte/prom-skupka",
+  "run_id": "47698937378",
+  "run_attempt": 1,
+  "source_commit": "08202aa915ca036e004bfb940f5425aba4cb419d",
+  "results_branch": "sandbox-results/run-47698937378-attempt-1",
+  "published_at_utc": "2026-12-06T20:40:13.775597+00:00",
+  "persisted_file_count": 14,
+  "persisted_bytes": 9077311,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 508,
+      "sha256": "48a32e2f112d44674d25339a8f27c391d0a805b2854eaf111d1a0faa6d521f25"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1914,
+      "sha256": "e234a6a1f1843c024ed7bc4732ce111e7c435845625726ceed77704912560e4c"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1227,
+      "sha256": "26db907cad9e1e121493002f0d64e3d9bf676eaaf8bfc597ce348273a1bcd3b5"
+    },
+    {
+      "path": "tasks/footer-contact-ui-verified/artifacts/footer-drawer-desktop.png",
+      "size_bytes": 454216,
+      "sha256": "496572e5f43f7e5a057955e02914cb6e4e40f3377a0385c68a122a15ecd79313"
+    },
+    {
+      "path": "tasks/footer-contact-ui-verified/artifacts/footer-drawer-mobile.png",
+      "size_bytes": 91015,
+      "sha256": "7923b2372d15dbf18bd1dd40958fa0974cac1f11a886d61720e4c1bb0a4561b8"
+    },
+    {
+      "path": "tasks/footer-contact-ui-verified/artifacts/footer-drawer-tablet.png",
+      "size_bytes": 260110,
+      "sha256": "14c23cd84b21fd9084d1cf0d532d8120b275875c227a23ae56290fa6a71e7149"
+    },
+    {
+      "path": "tasks/footer-contact-ui-verified/artifacts/footer-ui-desktop.png",
+      "size_bytes": 3655378,
+      "sha256": "c25e275b1c15604d1c9a46285d139bc818075a22e48827d5437bf047dfa70cfb"
+    },
+    {
+      "path": "tasks/footer-contact-ui-verified/artifacts/footer-ui-mobile.png",
+      "size_bytes": 2122926,
+      "sha256": "0ac3c879cf9d215074f33d7ba4432b01904dfbe391c855302b94a01f7b5f7836"
+    },
+    {
+      "path": "tasks/footer-contact-ui-verified/artifacts/footer-ui-tablet.png",
+      "size_bytes": 2474091,
+      "sha256": "9deb1fdb711932682bcd38eb6830d644bec43ea46a259280e49832a6951afdc2"
+    },
+    {
+      "path": "tasks/footer-contact-ui-verified/artifacts/live-audit.json",
+      "size_bytes": 379,
+      "sha256": "226b67379f1e0437960e6dd0be4c2f4bb0bc1822796fb1a4f990e00e234726b2"
+    },
+    {
+      "path": "tasks/footer-contact-ui-verified/result.json",
+      "size_bytes": 1387,
+      "sha256": "441c65f8a3d929d416a1eb0d816db9ccccb06dd1fb5d1044fdc457301648cc75"
+    },
+    {
+      "path": "tasks/footer-contact-ui-verified/stderr.log",
+      "size_bytes": 3542,
+      "sha256": "10ad2b3c9c7fbe7b29fa59c34011cd80dffa24134e40d328956007e95acd368b"
+    },
+    {
+      "path": "tasks/footer-contact-ui-verified/stdout.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/footer-contact-ui-verified/workspace/_cloud_task.py",
+      "size_bytes": 10618,
+      "sha256": "7b5f83585ce8a2172fbc3c371c7a37f46fdcd2bc797d111fae2786ef8e8594ed"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47698937378"
+}
