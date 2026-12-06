@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "7d7c52891979795e3d7e54e0ebf673706d93e784",
+  "run_id": "47693036117",
+  "manifests": [
+    {
+      "path": "inbox/service-area-map-20261206-02.json",
+      "name": "Corrected map-inspired Moscow Region service-area block deployment",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 420,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}

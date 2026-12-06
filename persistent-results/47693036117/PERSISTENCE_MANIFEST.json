@@ -1,0 +1,70 @@
+{
+  "status": "published",
+  "execution_status": "failed",
+  "execute_step_outcome": "failure",
+  "repository": "dbnz5628-byte/prom-skupka",
+  "run_id": "47693036117",
+  "run_attempt": 1,
+  "source_commit": "7d7c52891979795e3d7e54e0ebf673706d93e784",
+  "results_branch": "sandbox-results/run-47693036117-attempt-1",
+  "published_at_utc": "2026-12-06T19:42:33.260714+00:00",
+  "persisted_file_count": 10,
+  "persisted_bytes": 179360,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 505,
+      "sha256": "3d3d3a8e91f796dd9fb2e5c4d0578e9aaf32e7ba99df373ca7ff897f19978c98"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1580,
+      "sha256": "5852c8301ac30b2af29a71fe7370f56e30120daa00d36b5f8962d3ae915cbf43"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 938,
+      "sha256": "23f4f156f083a29f4739a58cf04466bc0c70fa03c8b5c1fb5e6859b68f7d852d"
+    },
+    {
+      "path": "tasks/geography-deploy-qa-fixed/artifacts/geography-preflight.json",
+      "size_bytes": 415,
+      "sha256": "9d315691c30b30f55a218e841e1dd1e7c90d230c2f59de3887b054b142c9c54a"
+    },
+    {
+      "path": "tasks/geography-deploy-qa-fixed/artifacts/index-after.html",
+      "size_bytes": 83718,
+      "sha256": "a13929af7001ee1458c643e21a89d95758179ca139175806351c7571729eb2d6"
+    },
+    {
+      "path": "tasks/geography-deploy-qa-fixed/artifacts/index-before.html",
+      "size_bytes": 56914,
+      "sha256": "384ed5f90ac35bff4caa136f599ef06850e1606524c557f2a44961ce556a2bf4"
+    },
+    {
+      "path": "tasks/geography-deploy-qa-fixed/result.json",
+      "size_bytes": 1070,
+      "sha256": "7e666b00f477625d4da5c5d0fa89c96c51bd2af5df805e2643157777e97cb8a5"
+    },
+    {
+      "path": "tasks/geography-deploy-qa-fixed/stderr.log",
+      "size_bytes": 507,
+      "sha256": "629c2a63cc090d5d6fe274ed30bea84dbf12f83e26442ffdbae1210b14ca7c83"
+    },
+    {
+      "path": "tasks/geography-deploy-qa-fixed/stdout.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/geography-deploy-qa-fixed/workspace/_cloud_task.py",
+      "size_bytes": 33713,
+      "sha256": "9e2e042cfdb556a471284dcf981b981068039992e0858b1259a0691f6ab477fe"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47693036117"
+}
