@@ -1,0 +1,43 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-06T19:43:46.013983+00:00",
+  "finished_at_utc": "2026-12-06T19:43:51.181531+00:00",
+  "total_duration_seconds": 5.168,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "geography-readonly-verify",
+      "name": "Read live index hash and browser-check geography block without writes",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 360,
+      "duration_seconds": 5.157,
+      "started_at_utc": "2026-12-06T19:43:46.022074+00:00",
+      "finished_at_utc": "2026-12-06T19:43:51.179517+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\geography-readonly-verify\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/geography-readonly-verify/workspace",
+      "stdout": "tasks/geography-readonly-verify/stdout.log",
+      "stderr": "tasks/geography-readonly-verify/stderr.log",
+      "artifacts": [
+        "tasks/geography-readonly-verify/artifacts/geography-readonly-diagnostic.json",
+        "tasks/geography-readonly-verify/artifacts/index-current.html"
+      ],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

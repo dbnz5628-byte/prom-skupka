@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "3b1360a5a2727706700e5c7d979d417cb639193b",
+  "run_id": "47693176111",
+  "manifests": [
+    {
+      "path": "inbox/service-area-map-20261206-03.json",
+      "name": "Read-only verification of geography deployment and live index integrity",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 360,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}

@@ -1,0 +1,27 @@
+READONLY_SITE_HASH_DIAGNOSTIC
+{
+  "status": "read_only_diagnostic",
+  "handler_version": "2.5.0",
+  "site_files_api_reachable": true,
+  "index_bytes": 83718,
+  "index_raw_sha256": "a13929af7001ee1458c643e21a89d95758179ca139175806351c7571729eb2d6",
+  "index_api_hash_response": {
+    "path": "index.html",
+    "size": 83718,
+    "sha256": "a13929af7001ee1458c643e21a89d95758179ca139175806351c7571729eb2d6"
+  },
+  "index_stat_response": {
+    "path": "index.html",
+    "type": "file",
+    "size": 83718,
+    "modified": 1796586149,
+    "permissions": "644"
+  },
+  "matches_expected_new_sha": true,
+  "matches_expected_old_sha": false,
+  "geography_section_present": true,
+  "geography_city_item_count": 76,
+  "database_configured": false,
+  "database_modified": false,
+  "site_files_modified": false
+}
