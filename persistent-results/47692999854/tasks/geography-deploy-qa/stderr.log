@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "D:\a\prom-skupka\prom-skupka\cloud-sandbox-output\tasks\geography-deploy-qa\workspace\_cloud_task.py", line 464, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "D:\a\prom-skupka\prom-skupka\cloud-sandbox-output\tasks\geography-deploy-qa\workspace\_cloud_task.py", line 337, in main
+    raise RuntimeError("Unexpected city marker template condition.")
+RuntimeError: Unexpected city marker template condition.

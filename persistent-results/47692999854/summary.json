@@ -1,0 +1,43 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-06T19:42:02.725680+00:00",
+  "finished_at_utc": "2026-12-06T19:42:05.110816+00:00",
+  "total_duration_seconds": 2.385,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "geography-deploy-qa",
+      "name": "Guarded geography section deployment and responsive browser QA",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 420,
+      "duration_seconds": 2.374,
+      "started_at_utc": "2026-12-06T19:42:02.734275+00:00",
+      "finished_at_utc": "2026-12-06T19:42:05.110312+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\geography-deploy-qa\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/geography-deploy-qa/workspace",
+      "stdout": "tasks/geography-deploy-qa/stdout.log",
+      "stderr": "tasks/geography-deploy-qa/stderr.log",
+      "artifacts": [
+        "tasks/geography-deploy-qa/artifacts/geography-preflight.json",
+        "tasks/geography-deploy-qa/artifacts/index-before.html"
+      ],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
