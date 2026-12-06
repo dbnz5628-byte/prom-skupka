@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "D:\a\prom-skupka\prom-skupka\cloud-sandbox-output\tasks\prom-skupka-brand-modal-update-retry5\workspace\_cloud_task.py", line 756, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "D:\a\prom-skupka\prom-skupka\cloud-sandbox-output\tasks\prom-skupka-brand-modal-update-retry5\workspace\_cloud_task.py", line 167, in main
+    assert_count(html, old_header_mark, 1, "header placeholder snowflake")
+  File "D:\a\prom-skupka\prom-skupka\cloud-sandbox-output\tasks\prom-skupka-brand-modal-update-retry5\workspace\_cloud_task.py", line 52, in assert_count
+    raise RuntimeError(f"Expected {expected} exact occurrence(s) of {label}; found {actual}.")
+RuntimeError: Expected 1 exact occurrence(s) of header placeholder snowflake; found 0.
