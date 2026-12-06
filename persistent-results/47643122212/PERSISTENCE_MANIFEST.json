@@ -1,0 +1,55 @@
+{
+  "status": "published",
+  "execution_status": "failed",
+  "execute_step_outcome": "failure",
+  "repository": "dbnz5628-byte/prom-skupka",
+  "run_id": "47643122212",
+  "run_attempt": 1,
+  "source_commit": "097f881a9ff5ab49440e30c8afd19e1b32507868",
+  "results_branch": "sandbox-results/run-47643122212-attempt-1",
+  "published_at_utc": "2026-12-06T11:19:08.520763+00:00",
+  "persisted_file_count": 7,
+  "persisted_bytes": 9758,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 519,
+      "sha256": "a59e862ff5b99a0d7b4b0e05be10b1715c4c79137dc02d7981e8ac5c13ddb7c3"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1298,
+      "sha256": "8bc891f7108b70938a2d09be82b28572d9ed861f260581f1ef7ed771d0f0a953"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 691,
+      "sha256": "4b853a54c6158ffd711462ea433508958b02d8e8b37cbc99be9345e286b9e799"
+    },
+    {
+      "path": "tasks/browser-visual-qa/result.json",
+      "size_bytes": 804,
+      "sha256": "caccc4ef4365ad985265018f1339b89d335824339a8f15b33ab9a3912896854d"
+    },
+    {
+      "path": "tasks/browser-visual-qa/stderr.log",
+      "size_bytes": 2514,
+      "sha256": "1e3538d84923b7182fc4b89a614314870211f46677d6df99a73f776c4432a9f7"
+    },
+    {
+      "path": "tasks/browser-visual-qa/stdout.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/browser-visual-qa/workspace/_cloud_task.py",
+      "size_bytes": 3932,
+      "sha256": "0141e06fe65384fd4275ea578a115c25f5abe63a0b63c34e285f2631f4a9aa87"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47643122212"
+}

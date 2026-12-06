@@ -1,0 +1,40 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-06T11:19:06.783029+00:00",
+  "finished_at_utc": "2026-12-06T11:19:07.399690+00:00",
+  "total_duration_seconds": 0.618,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "browser-visual-qa",
+      "name": "Test desktop and mobile rendering, images and navigation links",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 210,
+      "duration_seconds": 0.61,
+      "started_at_utc": "2026-12-06T11:19:06.789257+00:00",
+      "finished_at_utc": "2026-12-06T11:19:07.399690+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\browser-visual-qa\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/browser-visual-qa/workspace",
+      "stdout": "tasks/browser-visual-qa/stdout.log",
+      "stderr": "tasks/browser-visual-qa/stderr.log",
+      "artifacts": [],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
