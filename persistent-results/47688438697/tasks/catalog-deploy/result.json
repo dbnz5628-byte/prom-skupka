@@ -1,0 +1,29 @@
+{
+  "id": "catalog-deploy",
+  "name": "Upload legacy photos update homepage and verify responsive catalog",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 540,
+  "duration_seconds": 39.569,
+  "started_at_utc": "2026-12-06T18:58:10.571931+00:00",
+  "finished_at_utc": "2026-12-06T18:58:50.141863+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\catalog-deploy\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/catalog-deploy/workspace",
+  "stdout": "tasks/catalog-deploy/stdout.log",
+  "stderr": "tasks/catalog-deploy/stderr.log",
+  "artifacts": [
+    "tasks/catalog-deploy/artifacts/catalog-browser-qa.json",
+    "tasks/catalog-deploy/artifacts/catalog-deployment-report.json",
+    "tasks/catalog-deploy/artifacts/catalog-desktop.png",
+    "tasks/catalog-deploy/artifacts/catalog-mobile.png",
+    "tasks/catalog-deploy/artifacts/index-after.html",
+    "tasks/catalog-deploy/artifacts/index-before.html"
+  ],
+  "error": null
+}

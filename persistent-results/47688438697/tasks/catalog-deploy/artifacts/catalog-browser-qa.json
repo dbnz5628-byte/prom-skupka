@@ -1,0 +1,158 @@
+{
+  "status": "needs_review",
+  "viewports": {
+    "desktop": {
+      "httpStatus": 200,
+      "cardCount": 6,
+      "svgIconCount": 12,
+      "moreCount": 6,
+      "offerCount": 6,
+      "columns": 3,
+      "benefitsPaddingTop": 32,
+      "benefitsPaddingBottom": 32,
+      "imageResults": [
+        {
+          "src": "/assets/equipment-01.jpg",
+          "complete": false,
+          "naturalWidth": 500,
+          "naturalHeight": 400
+        },
+        {
+          "src": "/assets/equipment-02.jpg",
+          "complete": false,
+          "naturalWidth": 0,
+          "naturalHeight": 0
+        },
+        {
+          "src": "/assets/equipment-03.jpg",
+          "complete": false,
+          "naturalWidth": 0,
+          "naturalHeight": 0
+        },
+        {
+          "src": "/assets/equipment-04.jpg",
+          "complete": false,
+          "naturalWidth": 0,
+          "naturalHeight": 0
+        },
+        {
+          "src": "/assets/equipment-05.jpg",
+          "complete": false,
+          "naturalWidth": 0,
+          "naturalHeight": 0
+        },
+        {
+          "src": "/assets/equipment-06.jpg",
+          "complete": false,
+          "naturalWidth": 0,
+          "naturalHeight": 0
+        }
+      ],
+      "shinePseudo": "\"\"",
+      "scrollWidth": 1440,
+      "viewportWidth": 1440
+    },
+    "tablet": {
+      "httpStatus": 200,
+      "cardCount": 6,
+      "svgIconCount": 12,
+      "moreCount": 6,
+      "offerCount": 6,
+      "columns": 2,
+      "benefitsPaddingTop": 32,
+      "benefitsPaddingBottom": 32,
+      "imageResults": [
+        {
+          "src": "/assets/equipment-01.jpg",
+          "complete": false,
+          "naturalWidth": 500,
+          "naturalHeight": 400
+        },
+        {
+          "src": "/assets/equipment-02.jpg",
+          "complete": false,
+          "naturalWidth": 0,
+          "naturalHeight": 0
+        },
+        {
+          "src": "/assets/equipment-03.jpg",
+          "complete": false,
+          "naturalWidth": 0,
+          "naturalHeight": 0
+        },
+        {
+          "src": "/assets/equipment-04.jpg",
+          "complete": false,
+          "naturalWidth": 0,
+          "naturalHeight": 0
+        },
+        {
+          "src": "/assets/equipment-05.jpg",
+          "complete": false,
+          "naturalWidth": 0,
+          "naturalHeight": 0
+        },
+        {
+          "src": "/assets/equipment-06.jpg",
+          "complete": false,
+          "naturalWidth": 0,
+          "naturalHeight": 0
+        }
+      ],
+      "shinePseudo": "\"\"",
+      "scrollWidth": 820,
+      "viewportWidth": 820
+    },
+    "mobile": {
+      "httpStatus": 200,
+      "cardCount": 6,
+      "svgIconCount": 12,
+      "moreCount": 6,
+      "offerCount": 6,
+      "columns": 1,
+      "benefitsPaddingTop": 22,
+      "benefitsPaddingBottom": 22,
+      "imageResults": [
+        {
+          "src": "/assets/equipment-01.jpg",
+          "complete": false,
+          "naturalWidth": 500,
+          "naturalHeight": 400
+        },
+        {
+          "src": "/assets/equipment-02.jpg",
+          "complete": false,
+          "naturalWidth": 0,
+          "naturalHeight": 0
+        },
+        {
+          "src": "/assets/equipment-03.jpg",
+          "complete": false,
+          "naturalWidth": 0,
+          "naturalHeight": 0
+        },
+        {
+          "src": "/assets/equipment-04.jpg",
+          "complete": false,
+          "naturalWidth": 0,
+          "naturalHeight": 0
+        },
+        {
+          "src": "/assets/equipment-05.jpg",
+          "complete": false,
+          "naturalWidth": 0,
+          "naturalHeight": 0
+        },
+        {
+          "src": "/assets/equipment-06.jpg",
+          "complete": false,
+          "naturalWidth": 0,
+          "naturalHeight": 0
+        }
+      ],
+      "shinePseudo": "\"\"",
+      "scrollWidth": 390,
+      "viewportWidth": 390
+    }
+  }
+}

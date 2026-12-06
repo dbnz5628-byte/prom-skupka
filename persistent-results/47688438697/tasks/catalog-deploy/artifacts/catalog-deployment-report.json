@@ -1,0 +1,180 @@
+{
+  "status": "published_and_verified",
+  "file": "index.html",
+  "before_sha256": "3c1c210dc52b2580e7123b11c26924815f80823d659a01c168ddab00baa0ccf4",
+  "after_sha256": "7ddcd4150d3d78b9890a8358eb1b89f7c2a2a540a5c5fbe4484404e3014ddc40",
+  "before_bytes": 24530,
+  "after_bytes": 35714,
+  "backup": "private-backups/index.20261206_215838.a4e09aaf.html.bak",
+  "page_upload": {
+    "upload_id": "18e9c45c2f5ee76c4d7c7d1be69f6335",
+    "path": "index.html",
+    "bytes": 35714,
+    "sha256": "7ddcd4150d3d78b9890a8358eb1b89f7c2a2a540a5c5fbe4484404e3014ddc40",
+    "backup": "private-backups/index.20261206_215838.a4e09aaf.html.bak",
+    "committed": true
+  },
+  "images": [
+    {
+      "number": 1,
+      "source_url": "https://promskupka.ru/images/event_1.jpg",
+      "target_path": "assets/equipment-01.jpg",
+      "http_status": 200,
+      "content_type": "image/jpeg",
+      "bytes": 76744,
+      "sha256": "7c86f6ce11d40591b7c14d2fd3e45e62caadbb63b05717d1ff5014ea927554fb"
+    },
+    {
+      "number": 2,
+      "source_url": "https://promskupka.ru/images/event_2.jpg",
+      "target_path": "assets/equipment-02.jpg",
+      "http_status": 200,
+      "content_type": "image/jpeg",
+      "bytes": 73891,
+      "sha256": "43207c298778ad8ac9fb6c4c0a87ac5f8c8a9f5f570d66b5d78115b18709d471"
+    },
+    {
+      "number": 3,
+      "source_url": "https://promskupka.ru/images/event_3.jpg",
+      "target_path": "assets/equipment-03.jpg",
+      "http_status": 200,
+      "content_type": "image/jpeg",
+      "bytes": 70677,
+      "sha256": "299f1d9d8b91a0b2b33add09c82d7fac24c4b945ac0780212df89ad6825e07b9"
+    },
+    {
+      "number": 4,
+      "source_url": "https://promskupka.ru/images/event_4.jpg",
+      "target_path": "assets/equipment-04.jpg",
+      "http_status": 200,
+      "content_type": "image/jpeg",
+      "bytes": 58435,
+      "sha256": "17d913a14c23acad25290abecc5360b8d7f6041ba94ca10d0fae8df17951a2b1"
+    },
+    {
+      "number": 5,
+      "source_url": "https://promskupka.ru/images/event_5.jpg",
+      "target_path": "assets/equipment-05.jpg",
+      "http_status": 200,
+      "content_type": "image/jpeg",
+      "bytes": 89419,
+      "sha256": "55169b9fcd395d74cf366362e9c2377edece5d66a78f5d6cb51a08c7afd386f5"
+    },
+    {
+      "number": 6,
+      "source_url": "https://promskupka.ru/images/event_6.jpg",
+      "target_path": "assets/equipment-06.jpg",
+      "http_status": 200,
+      "content_type": "image/jpeg",
+      "bytes": 54745,
+      "sha256": "980ae64dc428b10859dc6c7a7e38432fe6c6b080609a9963c65cdc2ce949aead"
+    }
+  ],
+  "uploaded_or_reused_images": [
+    {
+      "path": "assets/equipment-01.jpg",
+      "sha256": "7c86f6ce11d40591b7c14d2fd3e45e62caadbb63b05717d1ff5014ea927554fb",
+      "bytes": 76744,
+      "existing": false,
+      "upload": {
+        "upload_id": "c7b30654c5be8a59bd3f3715646d34e3",
+        "path": "assets/equipment-01.jpg",
+        "bytes": 76744,
+        "sha256": "7c86f6ce11d40591b7c14d2fd3e45e62caadbb63b05717d1ff5014ea927554fb",
+        "backup": null,
+        "committed": true
+      }
+    },
+    {
+      "path": "assets/equipment-02.jpg",
+      "sha256": "43207c298778ad8ac9fb6c4c0a87ac5f8c8a9f5f570d66b5d78115b18709d471",
+      "bytes": 73891,
+      "existing": false,
+      "upload": {
+        "upload_id": "7ad968bd98641eb31ea6c9d555feabe9",
+        "path": "assets/equipment-02.jpg",
+        "bytes": 73891,
+        "sha256": "43207c298778ad8ac9fb6c4c0a87ac5f8c8a9f5f570d66b5d78115b18709d471",
+        "backup": null,
+        "committed": true
+      }
+    },
+    {
+      "path": "assets/equipment-03.jpg",
+      "sha256": "299f1d9d8b91a0b2b33add09c82d7fac24c4b945ac0780212df89ad6825e07b9",
+      "bytes": 70677,
+      "existing": false,
+      "upload": {
+        "upload_id": "aeb02612d50c81464e7de7a108797f45",
+        "path": "assets/equipment-03.jpg",
+        "bytes": 70677,
+        "sha256": "299f1d9d8b91a0b2b33add09c82d7fac24c4b945ac0780212df89ad6825e07b9",
+        "backup": null,
+        "committed": true
+      }
+    },
+    {
+      "path": "assets/equipment-04.jpg",
+      "sha256": "17d913a14c23acad25290abecc5360b8d7f6041ba94ca10d0fae8df17951a2b1",
+      "bytes": 58435,
+      "existing": false,
+      "upload": {
+        "upload_id": "11b8f0815980c035216bc7c36530b217",
+        "path": "assets/equipment-04.jpg",
+        "bytes": 58435,
+        "sha256": "17d913a14c23acad25290abecc5360b8d7f6041ba94ca10d0fae8df17951a2b1",
+        "backup": null,
+        "committed": true
+      }
+    },
+    {
+      "path": "assets/equipment-05.jpg",
+      "sha256": "55169b9fcd395d74cf366362e9c2377edece5d66a78f5d6cb51a08c7afd386f5",
+      "bytes": 89419,
+      "existing": false,
+      "upload": {
+        "upload_id": "21720434da6e3be9be5332f6a979bf31",
+        "path": "assets/equipment-05.jpg",
+        "bytes": 89419,
+        "sha256": "55169b9fcd395d74cf366362e9c2377edece5d66a78f5d6cb51a08c7afd386f5",
+        "backup": null,
+        "committed": true
+      }
+    },
+    {
+      "path": "assets/equipment-06.jpg",
+      "sha256": "980ae64dc428b10859dc6c7a7e38432fe6c6b080609a9963c65cdc2ce949aead",
+      "bytes": 54745,
+      "existing": false,
+      "upload": {
+        "upload_id": "1a53ea2f94ca85585362d09b168c20c1",
+        "path": "assets/equipment-06.jpg",
+        "bytes": 54745,
+        "sha256": "980ae64dc428b10859dc6c7a7e38432fe6c6b080609a9963c65cdc2ce949aead",
+        "backup": null,
+        "committed": true
+      }
+    }
+  ],
+  "catalog": {
+    "cards": 6,
+    "titles": [
+      "\u0425\u043e\u043b\u043e\u0434\u0438\u043b\u044c\u043d\u0430\u044f \u043c\u0430\u0448\u0438\u043d\u0430",
+      "\u0425\u043e\u043b\u043e\u0434\u0438\u043b\u044c\u043d\u044b\u0435 \u0443\u0441\u0442\u0430\u043d\u043e\u0432\u043a\u0438",
+      "\u041a\u043e\u043c\u043f\u0440\u0435\u0441\u0441\u043e\u0440\u043d\u044b\u0435 \u0443\u0441\u0442\u0430\u043d\u043e\u0432\u043a\u0438",
+      "\u0425\u043e\u043b\u043e\u0434\u0438\u043b\u044c\u043d\u044b\u0435 \u0430\u0433\u0440\u0435\u0433\u0430\u0442\u044b",
+      "\u0425\u043e\u043b\u043e\u0434\u0438\u043b\u044c\u043d\u044b\u0435 \u0438\u0441\u043f\u0430\u0440\u0438\u0442\u0435\u043b\u0438",
+      "\u041f\u0440\u043e\u043c\u044b\u0448\u043b\u0435\u043d\u043d\u044b\u0435 \u043a\u043e\u043c\u043f\u0440\u0435\u0441\u0441\u043e\u0440\u044b"
+    ],
+    "desktop_columns": 3,
+    "tablet_columns": 2,
+    "mobile_columns": 1,
+    "details_links_to_contacts": true,
+    "offer_buttons_are_mailto": true
+  },
+  "benefits_padding": {
+    "desktop": "32px top and bottom",
+    "mobile": "22px top and bottom"
+  },
+  "database_modified": false
+}
