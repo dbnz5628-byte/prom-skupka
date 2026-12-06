@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Inspect current footer before adding legal document links",
+  "workers": 1,
+  "timeout_seconds": 300,
+  "tasks": [
+    {
+      "id": "legal-footer-inspect-20261207",
+      "name": "Read-only footer and CSS inspection",
+      "code": "\nfrom __future__ import annotations\nimport hashlib, json, os, re, sys\nfrom pathlib import Path\nsys.path.insert(0, os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient\n\napi = SiteFilesApiClient.from_environment()\nraw = api.read_bytes(\"index.html\")\nhtml = raw.decode(\"utf-8-sig\")\nout = Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"])\nout.mkdir(parents=True, exist_ok=True)\n(out / \"index-source.html\").write_bytes(raw)\nneedles = [\n    '<footer class=\"footer site-footer\"',\n    '<div class=\"footer-layout\">',\n    '<div class=\"footer-bottom-line\">',\n    '</footer>',\n]\nmatches = {needle: html.find(needle) for needle in needles}\nif any(pos < 0 for pos in matches.values()):\n    raise RuntimeError(\"The expected footer structure was not found.\")\nfooter_start = matches[needles[0]]\nfooter_end = matches['</footer>'] + len('</footer>')\nfooter = html[footer_start:footer_end]\ncss_positions = {}\nfor selector in (\".footer-layout{\", \".footer-bottom-line{\", \".footer-brand-link{\", \".footer-nav{\", \"@media(max-width:\"):\n    css_positions[selector] = html.find(selector)\nreport = {\n    \"status\": \"success\",\n    \"index_sha256\": hashlib.sha256(raw).hexdigest(),\n    \"index_bytes\": len(raw),\n    \"footer_excerpt\": footer,\n    \"css_excerpt\": html[max(0, css_positions[\".footer-layout{\"]-200):min(len(html), css_positions[\"@media(max-width:\"]+2500)],\n    \"css_positions\": css_positions,\n    \"existing_legal_mentions\": [m.group(0) for m in re.finditer(r\".{0,80}(?:политик|персональн(?:ые|ых)|пользовательск(?:ое|ого) соглаш|cookie|куки|согласие).{0,120}\", footer, flags=re.I)],\n    \"database_modified\": False,\n    \"site_files_modified\": False\n}\n(out / \"site-footer-inspection.json\").write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding=\"utf-8\")\nprint(\"FOOTER_INSPECTION=SUCCESS\")\nprint(json.dumps({k:v for k,v in report.items() if k != \"footer_excerpt\" and k != \"css_excerpt\"}, ensure_ascii=False, indent=2))\n",
+      "timeout_seconds": 180
+    }
+  ]
+}
