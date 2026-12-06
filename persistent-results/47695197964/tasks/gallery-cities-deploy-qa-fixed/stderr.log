@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "D:\a\prom-skupka\prom-skupka\cloud-sandbox-output\tasks\gallery-cities-deploy-qa-fixed\workspace\_cloud_task.py", line 725, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "D:\a\prom-skupka\prom-skupka\cloud-sandbox-output\tasks\gallery-cities-deploy-qa-fixed\workspace\_cloud_task.py", line 575, in main
+    raise RuntimeError(
+RuntimeError: Published index verification failed: expected dfc15d403edc632fbcd24d7d70e91aeb6c66d5dc18ecc063bfc7182c67101018, raw=0fb5e66bf6c8bcbffcc242cd4c3e9f3c830a43da36f2129c36e8d088eb5eee23, api=0fb5e66bf6c8bcbffcc242cd4c3e9f3c830a43da36f2129c36e8d088eb5eee23

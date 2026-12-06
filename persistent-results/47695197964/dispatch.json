@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "811682cf3ea7aee6ef2c1c736e8f314a2c71f16f",
+  "run_id": "47695197964",
+  "manifests": [
+    {
+      "path": "inbox/gallery-cities-update-20261206-02.json",
+      "name": "Corrected gallery and city links deployment using directory-level no-overwrite guard",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1200,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
