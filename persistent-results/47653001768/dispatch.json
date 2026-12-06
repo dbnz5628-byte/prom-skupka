@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "26135ff706cbbeada91e0463ccdc052c632a2f93",
+  "run_id": "47653001768",
+  "manifests": [
+    {
+      "path": "inbox/hero-image-preflight-20261206-1640.json",
+      "name": "Read-only preflight for hero background and Crazyrouter access",
+      "task_count": 2
+    }
+  ],
+  "task_count": 2,
+  "workers_requested": 2,
+  "workers_used": 2,
+  "default_timeout_seconds": 180,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}

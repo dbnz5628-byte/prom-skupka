@@ -1,0 +1,24 @@
+{
+  "id": "site-handler-preflight",
+  "name": "Read-only Site Handler connectivity check",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 120,
+  "duration_seconds": 2.069,
+  "started_at_utc": "2026-12-06T13:06:44.283544+00:00",
+  "finished_at_utc": "2026-12-06T13:06:46.352469+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\prom-skupka\\prom-skupka\\sandbox\\tasks\\site_handler_preflight.py"
+  ],
+  "workspace": "tasks/site-handler-preflight/workspace",
+  "stdout": "tasks/site-handler-preflight/stdout.log",
+  "stderr": "tasks/site-handler-preflight/stderr.log",
+  "artifacts": [
+    "tasks/site-handler-preflight/artifacts/site-handler-preflight.json"
+  ],
+  "error": null
+}

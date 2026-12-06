@@ -1,0 +1,25 @@
+{
+  "id": "hero-source-read-only",
+  "name": "Download source image and inspect live hero markup without changes",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 120,
+  "duration_seconds": 5.805,
+  "started_at_utc": "2026-12-06T13:06:44.283544+00:00",
+  "finished_at_utc": "2026-12-06T13:06:50.088130+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\hero-source-read-only\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/hero-source-read-only/workspace",
+  "stdout": "tasks/hero-source-read-only/stdout.log",
+  "stderr": "tasks/hero-source-read-only/stderr.log",
+  "artifacts": [
+    "tasks/hero-source-read-only/artifacts/event_6-source.jpg",
+    "tasks/hero-source-read-only/artifacts/hero-preflight.json"
+  ],
+  "error": null
+}

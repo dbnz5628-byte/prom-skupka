@@ -1,0 +1,85 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnz5628-byte/prom-skupka",
+  "run_id": "47653001768",
+  "run_attempt": 1,
+  "source_commit": "26135ff706cbbeada91e0463ccdc052c632a2f93",
+  "results_branch": "sandbox-results/run-47653001768-attempt-1",
+  "published_at_utc": "2026-12-06T13:06:51.467722+00:00",
+  "persisted_file_count": 13,
+  "persisted_bytes": 67282,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 508,
+      "sha256": "3c5ea80504f2e2ae1668602245f99c5d6e8ba471b848b4c9c3a952397087ed94"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 2413,
+      "sha256": "ea396e6ed61301f4f141d5469d824d7b590574b0103723c19488883c010ff64d"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1128,
+      "sha256": "27cd686f27f320dda2edf3624f13eaee688dce42da8a5f84361b3eba3180cd81"
+    },
+    {
+      "path": "tasks/hero-source-read-only/artifacts/event_6-source.jpg",
+      "size_bytes": 54745,
+      "sha256": "980ae64dc428b10859dc6c7a7e38432fe6c6b080609a9963c65cdc2ce949aead"
+    },
+    {
+      "path": "tasks/hero-source-read-only/artifacts/hero-preflight.json",
+      "size_bytes": 1206,
+      "sha256": "7d3968d18aff6d56a02918575e4ad99fe455222edcd3cd7a6a706935f0f2253d"
+    },
+    {
+      "path": "tasks/hero-source-read-only/result.json",
+      "size_bytes": 934,
+      "sha256": "5c32bb43b38f347a141d4475685818d837a89b55ce2f3cfcf0303ba1a7a8ecf4"
+    },
+    {
+      "path": "tasks/hero-source-read-only/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/hero-source-read-only/stdout.log",
+      "size_bytes": 185,
+      "sha256": "af04bbfe8c100e7f63122d82a5718aaf745506a7c874b08fc2cf1cd054eac5f5"
+    },
+    {
+      "path": "tasks/hero-source-read-only/workspace/_cloud_task.py",
+      "size_bytes": 4244,
+      "sha256": "17d61284d353898ef289ee50791bfbdd269ad1bb5ca91d9f245020cc94fbf2b9"
+    },
+    {
+      "path": "tasks/site-handler-preflight/artifacts/site-handler-preflight.json",
+      "size_bytes": 532,
+      "sha256": "ea2733627bfc9b4bd2fdf93ec05b07b1ccbdd562391cf32d5eae04fae3f3698c"
+    },
+    {
+      "path": "tasks/site-handler-preflight/result.json",
+      "size_bytes": 821,
+      "sha256": "4193ce8aefefd58797182f8e576e6fb13d2c66ea05d8882b66209d616c9d8859"
+    },
+    {
+      "path": "tasks/site-handler-preflight/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/site-handler-preflight/stdout.log",
+      "size_bytes": 566,
+      "sha256": "7076f00b4f06f639811a0f352219ca2cce4eb0e79316b2ad95a4014efd07f7b1"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47653001768"
+}

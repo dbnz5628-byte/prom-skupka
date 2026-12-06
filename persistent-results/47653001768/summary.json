@@ -1,0 +1,69 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-06T13:06:44.274546+00:00",
+  "finished_at_utc": "2026-12-06T13:06:50.090145+00:00",
+  "total_duration_seconds": 5.815,
+  "task_count": 2,
+  "workers_requested": 2,
+  "max_simultaneous_tasks": 2,
+  "counts": {
+    "success": 2,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "site-handler-preflight",
+      "name": "Read-only Site Handler connectivity check",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 120,
+      "duration_seconds": 2.069,
+      "started_at_utc": "2026-12-06T13:06:44.283544+00:00",
+      "finished_at_utc": "2026-12-06T13:06:46.352469+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\prom-skupka\\prom-skupka\\sandbox\\tasks\\site_handler_preflight.py"
+      ],
+      "workspace": "tasks/site-handler-preflight/workspace",
+      "stdout": "tasks/site-handler-preflight/stdout.log",
+      "stderr": "tasks/site-handler-preflight/stderr.log",
+      "artifacts": [
+        "tasks/site-handler-preflight/artifacts/site-handler-preflight.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    },
+    {
+      "id": "hero-source-read-only",
+      "name": "Download source image and inspect live hero markup without changes",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 120,
+      "duration_seconds": 5.805,
+      "started_at_utc": "2026-12-06T13:06:44.283544+00:00",
+      "finished_at_utc": "2026-12-06T13:06:50.088130+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\hero-source-read-only\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/hero-source-read-only/workspace",
+      "stdout": "tasks/hero-source-read-only/stdout.log",
+      "stderr": "tasks/hero-source-read-only/stderr.log",
+      "artifacts": [
+        "tasks/hero-source-read-only/artifacts/event_6-source.jpg",
+        "tasks/hero-source-read-only/artifacts/hero-preflight.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
