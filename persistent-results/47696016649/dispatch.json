@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "683ad23a7acdb47e69b7d1b5703de9c4c41c1078",
+  "run_id": "47696016649",
+  "manifests": [
+    {
+      "path": "inbox/gallery-js-diagnostic-20261206-02.json",
+      "name": "Corrected read-only gallery lightbox click diagnosis",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 240,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}

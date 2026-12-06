@@ -1,0 +1,73 @@
+{
+  "status": "diagnostic",
+  "viewports": {
+    "desktop": {
+      "httpStatus": 200,
+      "beforeClick": {
+        "galleryExists": true,
+        "slideCount": 18,
+        "slideRect": {
+          "x": 190,
+          "y": 3064.859375,
+          "width": 343.984375,
+          "height": 292.484375
+        },
+        "slideDisplay": "block",
+        "slidePointerEvents": "auto",
+        "modalExists": true,
+        "modalHidden": true,
+        "scriptCount": 1,
+        "scriptLength": 7633,
+        "syntaxError": null,
+        "cityLinks": 76,
+        "cityFont": "13px"
+      },
+      "afterClick": {
+        "captureCount": 0,
+        "modalHidden": true,
+        "modalDisplay": "none",
+        "modalCounter": "01 / 18",
+        "modalImage": null,
+        "activeElementClass": "gallery-slide"
+      },
+      "clickError": null,
+      "pageErrors": [],
+      "consoleErrors": [],
+      "screenshot": "gallery-diagnostic-desktop.png"
+    },
+    "mobile": {
+      "httpStatus": 200,
+      "beforeClick": {
+        "galleryExists": true,
+        "slideCount": 18,
+        "slideRect": {
+          "x": 59,
+          "y": 5308.9375,
+          "width": 272,
+          "height": 238.5
+        },
+        "slideDisplay": "block",
+        "slidePointerEvents": "auto",
+        "modalExists": true,
+        "modalHidden": true,
+        "scriptCount": 1,
+        "scriptLength": 7633,
+        "syntaxError": null,
+        "cityLinks": 76,
+        "cityFont": "13px"
+      },
+      "afterClick": {
+        "captureCount": 0,
+        "modalHidden": true,
+        "modalDisplay": "none",
+        "modalCounter": "01 / 18",
+        "modalImage": null,
+        "activeElementClass": "gallery-slide"
+      },
+      "clickError": null,
+      "pageErrors": [],
+      "consoleErrors": [],
+      "screenshot": "gallery-diagnostic-mobile.png"
+    }
+  }
+}

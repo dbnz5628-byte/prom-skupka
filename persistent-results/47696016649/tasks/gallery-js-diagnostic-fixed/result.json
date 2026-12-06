@@ -1,0 +1,26 @@
+{
+  "id": "gallery-js-diagnostic-fixed",
+  "name": "Diagnose gallery click handler and modal visibility in Chrome",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 240,
+  "duration_seconds": 14.469,
+  "started_at_utc": "2026-12-06T20:12:03.848261+00:00",
+  "finished_at_utc": "2026-12-06T20:12:18.318221+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\gallery-js-diagnostic-fixed\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/gallery-js-diagnostic-fixed/workspace",
+  "stdout": "tasks/gallery-js-diagnostic-fixed/stdout.log",
+  "stderr": "tasks/gallery-js-diagnostic-fixed/stderr.log",
+  "artifacts": [
+    "tasks/gallery-js-diagnostic-fixed/artifacts/gallery-diagnostic-desktop.png",
+    "tasks/gallery-js-diagnostic-fixed/artifacts/gallery-diagnostic-mobile.png",
+    "tasks/gallery-js-diagnostic-fixed/artifacts/gallery-js-diagnostic.json"
+  ],
+  "error": null
+}
