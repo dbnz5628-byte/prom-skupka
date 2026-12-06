@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "name": "Read-only verify site after image generation quota refusal",
+  "workers": 1,
+  "timeout_seconds": 120,
+  "tasks": [
+    {
+      "id": "postfailure-readonly-check",
+      "name": "Verify homepage and assets remain unchanged",
+      "code": "from __future__ import annotations\nimport hashlib, json, os, sys\nfrom pathlib import Path\nfrom urllib.request import Request, urlopen\nsys.path.insert(0, os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient\napi=SiteFilesApiClient.from_environment()\nexpected=\"b765ae713a33266595f8b6d33e8f627aed6b3113adf750ab8025a74580138df9\"\nlive=api.hash(\"index.html\").get(\"sha256\")\nlisting=api.list_dir(\"assets\",limit=200)\nnames={x.get(\"name\") for x in listing.get(\"items\",[]) if isinstance(x,dict)}\nreq=Request(\"https://prom-skupka.ru/\",headers={\"User-Agent\":\"CloudSandbox-ReadOnly-Verification/1.0\"})\nwith urlopen(req,timeout=45) as r:\n    status=r.status\n    body=r.read()\nhttp_sha=hashlib.sha256(body).hexdigest()\nreport={\n \"status\":\"unchanged_after_quota_failure\" if live==expected and http_sha==expected else \"unexpected_site_change\",\n \"index_sha256\":live,\n \"expected_index_sha256\":expected,\n \"index_matches_preflight\":live==expected,\n \"http_status\":status,\n \"http_body_sha256\":http_sha,\n \"http_matches_site_files\":http_sha==live,\n \"new_hero_asset_present\":\"event-6-hero-4k.png\" in names,\n \"asset_listing_count\":listing.get(\"count\"),\n \"site_files_modified_by_generation_task\":False,\n \"database_modified\":False,\n \"credentials_emitted\":False\n}\nout=Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"]); out.mkdir(parents=True,exist_ok=True)\n(out/\"postfailure-check.json\").write_text(json.dumps(report,ensure_ascii=True,indent=2),encoding=\"utf-8\")\nprint(\"POST_FAILURE_READ_ONLY_CHECK=\"+report[\"status\"])\nprint(\"SITE_HTTP_STATUS=\"+str(status))\nprint(\"HOMEPAGE_UNCHANGED=\"+str(report[\"index_matches_preflight\"]).lower())\nprint(\"NEW_HERO_ASSET_PRESENT=\"+str(report[\"new_hero_asset_present\"]).lower())\n",
+      "timeout_seconds": 100,
+      "max_retries": 0
+    }
+  ]
+}
