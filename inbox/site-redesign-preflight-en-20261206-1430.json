@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "name": "Read-only Cloud Sandbox preflight and homepage inspection",
+  "workers": 2,
+  "timeout_seconds": 180,
+  "tasks": [
+    {
+      "id": "site-handler-preflight",
+      "name": "Read-only Site Handler preflight",
+      "script": "sandbox/tasks/site_handler_preflight.py",
+      "timeout_seconds": 120
+    },
+    {
+      "id": "homepage-read-only-inspection",
+      "name": "Read current homepage and inspect document root (read-only)",
+      "code": "from __future__ import annotations\nimport hashlib, json, os, sys\nfrom pathlib import Path\nsys.path.insert(0, os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient\n\napi = SiteFilesApiClient.from_environment()\nroot = api.list_dir(\"\", limit=200)\nstat = api.stat(\"index.html\")\nremote_hash = api.hash(\"index.html\")\nbody = api.read_bytes(\"index.html\")\nlocal_hash = hashlib.sha256(body).hexdigest()\nif local_hash != remote_hash.get(\"sha256\"):\n    raise RuntimeError(\"Live index.html does not match Site Files API SHA-256.\")\nout = Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"])\nout.mkdir(parents=True, exist_ok=True)\n(out / \"existing-index.html\").write_bytes(body)\nreport = {\n    \"site_domain\": \"prom-skupka.ru\",\n    \"document_root_listing\": root,\n    \"index_stat\": stat,\n    \"index_sha256\": local_hash,\n    \"index_bytes\": len(body),\n    \"live_index_read_verified\": True,\n    \"credentials_emitted\": False,\n    \"database_modified\": False,\n    \"site_files_modified\": False\n}\n(out / \"predeployment-inspection.json\").write_text(json.dumps(report, ensure_ascii=True, indent=2), encoding=\"utf-8\")\nprint(\"LIVE_SITE_INSPECTION=SUCCESS\")\nprint(json.dumps({k:v for k,v in report.items() if k != \"document_root_listing\"}, ensure_ascii=True, indent=2))\n",
+      "timeout_seconds": 120
+    }
+  ]
+}
