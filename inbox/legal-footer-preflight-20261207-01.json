@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Read-only Site Handler preflight",
+  "workers": 1,
+  "timeout_seconds": 300,
+  "tasks": [
+    {
+      "id": "legal-footer-preflight-20261207",
+      "name": "Read-only Site Handler connectivity check",
+      "script": "sandbox/tasks/site_handler_preflight.py",
+      "timeout_seconds": 180
+    }
+  ]
+}
