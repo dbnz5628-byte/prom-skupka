@@ -1,0 +1,22 @@
+{
+  "id": "header-menu-contact-legal-footer-update",
+  "name": "Repair mobile three-line SVG menu, desktop phone contact drawer and add footer legal links",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 1200,
+  "duration_seconds": 1.496,
+  "started_at_utc": "2026-12-06T22:16:16.982291+00:00",
+  "finished_at_utc": "2026-12-06T22:16:18.477870+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\header-menu-contact-legal-footer-update\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/header-menu-contact-legal-footer-update/workspace",
+  "stdout": "tasks/header-menu-contact-legal-footer-update/stdout.log",
+  "stderr": "tasks/header-menu-contact-legal-footer-update/stderr.log",
+  "artifacts": [],
+  "error": "Task process exited with code 1."
+}

@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "bbc2dcced9b9243beea89621e63c3b0549c060db",
+  "run_id": "47709007053",
+  "manifests": [
+    {
+      "path": "inbox/header-menu-contact-legal-footer-update-20261207-01.json",
+      "name": "Fix responsive hamburger menu and desktop contact drawer; add legal footer placeholders",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1200,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
