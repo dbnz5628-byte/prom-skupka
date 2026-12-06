@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Read-only audit of PHP preview network resources",
+  "workers": 1,
+  "timeout_seconds": 300,
+  "tasks": [
+    {
+      "id": "php-site-preview-resource-qa-20261207",
+      "name": "Identify missing resources in the PHP preview without changing site files",
+      "timeout_seconds": 240,
+      "code": "from __future__ import annotations\nimport json, os, sys\nfrom pathlib import Path\nfrom urllib.parse import urljoin\nsys.path.insert(0, os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient\nfrom playwright.sync_api import sync_playwright\n\napi = SiteFilesApiClient.from_environment()\nbase_url = \"https://prom-skupka.ru/php-site-preview/\"\nartifacts = Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"])\nartifacts.mkdir(parents=True, exist_ok=True)\nchrome = Path(os.environ.get(\"ProgramFiles\", r\"C:\\Program Files\")) / \"Google\" / \"Chrome\" / \"Application\" / \"chrome.exe\"\nif not chrome.is_file():\n    raise RuntimeError(\"Installed Google Chrome was not found.\")\n\nbad_responses = []\nfailed_requests = []\nconsole_errors = []\nimages = []\nwith sync_playwright() as p:\n    browser = p.chromium.launch(executable_path=str(chrome), headless=True)\n    page = browser.new_page(viewport={\"width\": 1440, \"height\": 1000})\n    page.on(\"response\", lambda response: bad_responses.append({\"status\": response.status, \"url\": response.url}) if response.status >= 400 else None)\n    page.on(\"requestfailed\", lambda request: failed_requests.append({\"url\": request.url, \"failure\": request.failure}))\n    page.on(\"console\", lambda msg: console_errors.append(msg.text) if msg.type == \"error\" else None)\n    page.goto(base_url, wait_until=\"networkidle\", timeout=45000)\n    page.wait_for_timeout(500)\n    images = page.locator(\"img\").evaluate_all(\n        \"(nodes) => nodes.map(img => ({src: img.currentSrc || img.src, complete: img.complete, naturalWidth: img.naturalWidth, alt: img.alt}))\"\n    )\n    browser.close()\n\nreport = {\n    \"status\": \"success\" if not bad_responses and not failed_requests else \"resource_warnings\",\n    \"preview_url\": base_url,\n    \"http_errors\": bad_responses,\n    \"failed_requests\": failed_requests,\n    \"console_errors\": console_errors,\n    \"images\": images,\n    \"database_modified\": False,\n    \"site_files_modified\": False,\n}\n(artifacts / \"php-site-preview-resource-qa.json\").write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding=\"utf-8\")\nprint(\"PHP_SITE_PREVIEW_RESOURCE_QA=\" + report[\"status\"].upper())\nprint(json.dumps(report, ensure_ascii=False, indent=2))\n"
+    }
+  ]
+}
