@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Read-only check of live gallery upload progress",
+  "workers": 1,
+  "timeout_seconds": 120,
+  "tasks": [
+    {
+      "id": "gallery-upload-progress",
+      "name": "Read-only inventory of gallery asset folder and homepage hash",
+      "timeout_seconds": 120,
+      "code": "from __future__ import annotations\nimport hashlib,json,os,sys\nfrom pathlib import Path\nsys.path.insert(0,os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient\n\ndef main():\n  api=SiteFilesApiClient.from_environment()\n  result={\"status\":\"read_only\",\"site_files_modified\":False,\"database_modified\":False}\n  ping=api.ping()\n  result[\"site_files_api_reachable\"]=isinstance(ping,dict)\n  raw=api.read_bytes(\"index.html\")\n  result[\"index_bytes\"]=len(raw)\n  result[\"index_sha256\"]=hashlib.sha256(raw).hexdigest()\n  try:\n    result[\"gallery_directory\"]=api.list_dir(\"assets/equipment-gallery\",limit=100)\n    items=result[\"gallery_directory\"].get(\"items\",[])\n    result[\"gallery_file_count\"]=len(items)\n    result[\"gallery_names\"]=[x.get(\"name\") for x in items if isinstance(x,dict)]\n  except Exception as exc:\n    result[\"gallery_directory_error\"]=str(exc)\n    result[\"gallery_file_count\"]=None\n  try:\n    result[\"first_preview_hash\"]=api.hash(\"assets/equipment-gallery/equipment-01-preview.jpg\")\n  except Exception as exc:\n    result[\"first_preview_error\"]=str(exc)\n  try:\n    result[\"first_full_hash\"]=api.hash(\"assets/equipment-gallery/equipment-01-full.jpg\")\n  except Exception as exc:\n    result[\"first_full_error\"]=str(exc)\n  out=Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"])\n  out.mkdir(parents=True,exist_ok=True)\n  (out/\"gallery-upload-progress.json\").write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding=\"utf-8\")\n  print(json.dumps(result,ensure_ascii=False,indent=2))\n  return 0\nif __name__==\"__main__\": raise SystemExit(main())\n"
+    }
+  ]
+}
