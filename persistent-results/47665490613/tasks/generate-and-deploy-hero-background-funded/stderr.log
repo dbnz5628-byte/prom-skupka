@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "D:\a\prom-skupka\prom-skupka\cloud-sandbox-output\tasks\generate-and-deploy-hero-background-funded\workspace\_cloud_task.py", line 124, in <module>
+    raise RuntimeError("Crazyrouter image generation failed with HTTP " + str(exc.code) + ": " + safe_body) from None
+RuntimeError: Crazyrouter image generation failed with HTTP 408: {"error":{"message":"The upstream provider timed out before completing the response. Please retry later. (request id: 435abd3fa0641fe66c550a8e3ebec576)","type":"rate_limit_error","param":"","code":"provider_timeout"}}

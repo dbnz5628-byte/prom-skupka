@@ -1,0 +1,43 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-06T15:12:47.299642+00:00",
+  "finished_at_utc": "2026-12-06T15:12:53.573149+00:00",
+  "total_duration_seconds": 6.272,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "generate-and-deploy-hero-background-funded",
+      "name": "Generate 3840x2160 PNG at max quality with Crazyrouter and install it as .hero background",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 1440,
+      "duration_seconds": 6.264,
+      "started_at_utc": "2026-12-06T15:12:47.307305+00:00",
+      "finished_at_utc": "2026-12-06T15:12:53.572088+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\generate-and-deploy-hero-background-funded\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/generate-and-deploy-hero-background-funded/workspace",
+      "stdout": "tasks/generate-and-deploy-hero-background-funded/stdout.log",
+      "stderr": "tasks/generate-and-deploy-hero-background-funded/stderr.log",
+      "artifacts": [
+        "tasks/generate-and-deploy-hero-background-funded/artifacts/event_6-source.jpg",
+        "tasks/generate-and-deploy-hero-background-funded/artifacts/old-index.html"
+      ],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
