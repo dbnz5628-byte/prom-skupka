@@ -1,0 +1,65 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnz5628-byte/prom-skupka",
+  "run_id": "47708673694",
+  "run_attempt": 1,
+  "source_commit": "28f2be5dadb1a32e4a0da921587a539bd761f147",
+  "results_branch": "sandbox-results/run-47708673694-attempt-1",
+  "published_at_utc": "2026-12-06T22:13:05.099125+00:00",
+  "persisted_file_count": 9,
+  "persisted_bytes": 183981,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 501,
+      "sha256": "da06b1e0908fa0b974e2205d77646d2399e1f191bdf5b1e985df96138f9ec401"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1472,
+      "sha256": "0d6e9b4656b437c105cf337c0e49ae49ae32ebe7f80d652ceb22058dba494c7b"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 823,
+      "sha256": "4135dc1e5661fd07ecc5e05b308e6f8c17df671a65f9ab9fbed0e78d9d313e7b"
+    },
+    {
+      "path": "tasks/legal-footer-inspect-20261207/artifacts/index-source.html",
+      "size_bytes": 172934,
+      "sha256": "30ad938240addbad245aefdc66cda5c72f672b50ad12b602f0b1669f065c939c"
+    },
+    {
+      "path": "tasks/legal-footer-inspect-20261207/artifacts/site-footer-inspection.json",
+      "size_bytes": 4802,
+      "sha256": "e3b64230bc084ad8ddfdb965ac3f90c55b5151002dd9af61c65d39807d487e00"
+    },
+    {
+      "path": "tasks/legal-footer-inspect-20261207/result.json",
+      "size_bytes": 965,
+      "sha256": "2cbd38cc218a5dc107b2c91e26d69f102b0156d4b9c99b65dc2cc3ba19bbabfe"
+    },
+    {
+      "path": "tasks/legal-footer-inspect-20261207/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/legal-footer-inspect-20261207/stdout.log",
+      "size_bytes": 457,
+      "sha256": "af280a77f7b4303aa715d0098e4527d8618a1f063b58818f955c6bbf91cd7725"
+    },
+    {
+      "path": "tasks/legal-footer-inspect-20261207/workspace/_cloud_task.py",
+      "size_bytes": 2027,
+      "sha256": "2ee359e72fcd81a865c2c7c935f52fc0a36fc7889eb4544d3ddc26166a87b7a9"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47708673694"
+}

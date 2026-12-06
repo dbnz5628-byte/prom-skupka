@@ -1,0 +1,43 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-06T22:13:01.359738+00:00",
+  "finished_at_utc": "2026-12-06T22:13:03.790077+00:00",
+  "total_duration_seconds": 2.429,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "legal-footer-inspect-20261207",
+      "name": "Read-only footer and CSS inspection",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 180,
+      "duration_seconds": 2.39,
+      "started_at_utc": "2026-12-06T22:13:01.399409+00:00",
+      "finished_at_utc": "2026-12-06T22:13:03.788060+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\legal-footer-inspect-20261207\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/legal-footer-inspect-20261207/workspace",
+      "stdout": "tasks/legal-footer-inspect-20261207/stdout.log",
+      "stderr": "tasks/legal-footer-inspect-20261207/stderr.log",
+      "artifacts": [
+        "tasks/legal-footer-inspect-20261207/artifacts/index-source.html",
+        "tasks/legal-footer-inspect-20261207/artifacts/site-footer-inspection.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+FOOTER_INSPECTION=SUCCESS
+{
+  "status": "success",
+  "index_sha256": "30ad938240addbad245aefdc66cda5c72f672b50ad12b602f0b1669f065c939c",
+  "index_bytes": 172934,
+  "css_positions": {
+    ".footer-layout{": 51843,
+    ".footer-bottom-line{": 55606,
+    ".footer-brand-link{": 52018,
+    ".footer-nav{": 13201,
+    "@media(max-width:": 13301
+  },
+  "existing_legal_mentions": [],
+  "database_modified": false,
+  "site_files_modified": false
+}
