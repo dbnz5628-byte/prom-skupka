@@ -1,0 +1,27 @@
+CRAZYROUTER_REQUEST_START model=gpt-image-2.5-flare size=1024x1024 n=1
+CRAZYROUTER_GENERATION=SUCCESS
+{
+  "status": "generated_and_verified",
+  "provider": "Crazyrouter API",
+  "endpoint": "https://api.crazyrouter.com/v1/images/generations",
+  "model": "gpt-image-2.5-flare",
+  "request": {
+    "size": "1024x1024",
+    "n": 1,
+    "format": "PNG"
+  },
+  "output": "prom-skupka-six-logo-concepts.png",
+  "image_retrieval": "base64",
+  "verification": {
+    "format": "PNG",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1267346,
+    "sha256": "08f9538c06c5565868a3ca41b0c4635e16fda2649cc4f6e74226fd07d27e20c7"
+  },
+  "elapsed_seconds": 19.34,
+  "site_modified": false,
+  "database_modified": false,
+  "api_key_logged": false
+}
+TASK_FINISHED

@@ -1,0 +1,25 @@
+{
+  "id": "crazyrouter-six-logo-sheet",
+  "name": "Call Crazyrouter gpt-image-2.5-flare and save verified 1024x1024 PNG in persistent results",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 900,
+  "duration_seconds": 19.408,
+  "started_at_utc": "2026-12-06T20:52:44.011309+00:00",
+  "finished_at_utc": "2026-12-06T20:53:03.420282+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\crazyrouter-six-logo-sheet\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/crazyrouter-six-logo-sheet/workspace",
+  "stdout": "tasks/crazyrouter-six-logo-sheet/stdout.log",
+  "stderr": "tasks/crazyrouter-six-logo-sheet/stderr.log",
+  "artifacts": [
+    "tasks/crazyrouter-six-logo-sheet/artifacts/generation-metadata.json",
+    "tasks/crazyrouter-six-logo-sheet/artifacts/prom-skupka-six-logo-concepts.png"
+  ],
+  "error": null
+}

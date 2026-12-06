@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "5a539779de9f99ea610efa84e3cabd61d7f73e36",
+  "run_id": "47700315393",
+  "manifests": [
+    {
+      "path": "inbox/crazyrouter-six-logo-sheet-20261206-01.json",
+      "name": "Generate one PNG with six distinct Prom-Skupka logo concepts via Crazyrouter",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 900,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}

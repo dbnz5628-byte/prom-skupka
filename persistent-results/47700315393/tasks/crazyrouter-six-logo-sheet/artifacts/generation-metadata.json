@@ -1,0 +1,25 @@
+{
+  "status": "generated_and_verified",
+  "provider": "Crazyrouter API",
+  "endpoint": "https://api.crazyrouter.com/v1/images/generations",
+  "model": "gpt-image-2.5-flare",
+  "request": {
+    "size": "1024x1024",
+    "n": 1,
+    "format": "PNG"
+  },
+  "output": "prom-skupka-six-logo-concepts.png",
+  "image_retrieval": "base64",
+  "verification": {
+    "format": "PNG",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 1267346,
+    "sha256": "08f9538c06c5565868a3ca41b0c4635e16fda2649cc4f6e74226fd07d27e20c7"
+  },
+  "elapsed_seconds": 19.34,
+  "site_modified": false,
+  "database_modified": false,
+  "api_key_logged": false,
+  "prompt": "Create ONE polished square brand-concept presentation sheet containing exactly SIX distinct logo/icon concepts for a Russian industrial refrigeration equipment buy-back company named conceptually “prom-skupka”. This is a grid of six finished icon marks, NOT six scenes and NOT a brand guideline page.\n\nLAYOUT:\n- One clean 1:1 square canvas.\n- A perfectly aligned 3-column by 2-row grid: exactly six equal, independent tiles.\n- Generous, consistent gutters and outer margins; all six icons fully visible, centered, similar visual weight and scale.\n- Each tile has a subtle pale ice-blue / near-white background, restrained soft depth and a very light cool shadow so the icons are easy to compare.\n- No labels, captions, numbers, typography, lettering, words, watermark, mockup devices, paper, business cards or presentation text anywhere.\n- No overlapping or connecting the six designs. Keep each logo inside its own tile.\n\nBRAND LANGUAGE SHARED BY ALL SIX:\n- Sophisticated industrial engineering identity: deep navy #073B70, rich technical blue #087FC3, icy cyan #55C4E8, cool silver / brushed aluminium, and a restrained vivid orange #F28A0A used only as a small signature accent.\n- Premium, precise, memorable, trustworthy, contemporary.\n- Realistic crafted emblem materials: refined anodized metal, enamel, polished steel details, subtle realistic reflections and dimensional highlights, but still clean logo design with strong readable silhouettes.\n- Each mark must feel like a usable professional company logo symbol: simplified, balanced, crisp edges, no tiny unreadable detail, recognizable at small size.\n- Make the six silhouettes and core ideas unmistakably DIFFERENT from one another. Do not reuse the same enclosing shape or the same central motif.\n\nTHE SIX DIFFERENT LOGO CONCEPTS, one per tile, in this exact grid order:\n1. TOP LEFT — GEAR + SNOW CRYSTAL: a bold circular industrial gear whose inner negative space forms a crisp six-point ice crystal; a tiny orange central hub. Strong round silhouette, balanced machined-steel teeth.\n2. TOP CENTER — AXIAL COOLING FAN: a dynamic five-blade refrigeration fan rotor inside a clean circular guard ring, viewed straight-on; deep-blue blades, cyan edge highlights and a small orange central cap. No snowflake and no gear teeth.\n3. TOP RIGHT — INDUSTRIAL COMPRESSOR: a compact, unmistakable vertical hermetic compressor unit with a rounded rectangular steel body, two short pipe connectors and a simple pressure-gauge accent; an orange detail on one connector. Strong upright equipment silhouette, no outer circle.\n4. BOTTOM LEFT — HEAT EXCHANGER / EVAPORATOR: a tidy rectangular finned coil with two gracefully bent refrigerant pipes, silver-blue fins and one orange flow connector. Wide horizontal silhouette, clearly different from the other marks.\n5. BOTTOM CENTER — REFRIGERATED PICKUP / LOGISTICS: a refined shield-free side silhouette of a compact industrial box truck carrying a refrigeration unit; navy cab, icy-blue insulated cargo body, a small orange motion accent. Minimal and instantly readable; no road, landscape or background scene.\n6. BOTTOM RIGHT — COLD AIRFLOW: an original abstract flowing-air symbol built from three elegant curved cyan/navy ribbons circling a small orange droplet/core, suggesting powerful cold-air circulation. Asymmetric fluid silhouette, not a fan, gear, snowflake, truck or compressor.\n\nART DIRECTION:\nThe whole sheet should look like a high-end logo design studio's carefully finished set of six genuinely different industrial refrigeration brand marks. Match the site's navy/blue/ice palette and orange accent, but do not make six minor variations of one snowflake. Crisp and legible, excellent spacing, consistent quality, restrained 3D realism, premium finish. The grid structure must be obvious at a glance and all six different symbols must be fully shown."
+}

@@ -1,0 +1,65 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnz5628-byte/prom-skupka",
+  "run_id": "47700315393",
+  "run_attempt": 1,
+  "source_commit": "5a539779de9f99ea610efa84e3cabd61d7f73e36",
+  "results_branch": "sandbox-results/run-47700315393-attempt-1",
+  "published_at_utc": "2026-12-06T20:53:04.638027+00:00",
+  "persisted_file_count": 9,
+  "persisted_bytes": 1287946,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 526,
+      "sha256": "97e7c24afaa16a0874b45b7d3e19a39126191b7b0b46fd4e5731e6f02e4dea3c"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1522,
+      "sha256": "01128c6b74b3eda3de9923a1cf9b236363f3d01216d9680ae4200ba1aefb4965"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 876,
+      "sha256": "2cb43081c6a0f1d2d8a89db684c93e572135c47f172e5ee722f3dbaf6da109dc"
+    },
+    {
+      "path": "tasks/crazyrouter-six-logo-sheet/artifacts/generation-metadata.json",
+      "size_bytes": 4577,
+      "sha256": "b16ad64f102cc985f7304f77c587ca48a1a58f29cc73a52586a273ba9a3df492"
+    },
+    {
+      "path": "tasks/crazyrouter-six-logo-sheet/artifacts/prom-skupka-six-logo-concepts.png",
+      "size_bytes": 1267346,
+      "sha256": "08f9538c06c5565868a3ca41b0c4635e16fda2649cc4f6e74226fd07d27e20c7"
+    },
+    {
+      "path": "tasks/crazyrouter-six-logo-sheet/result.json",
+      "size_bytes": 1014,
+      "sha256": "5832bd1fbf3903ad550dd31793f160b987f0cbf0fde0bcef585d16d030762eff"
+    },
+    {
+      "path": "tasks/crazyrouter-six-logo-sheet/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/crazyrouter-six-logo-sheet/stdout.log",
+      "size_bytes": 774,
+      "sha256": "9065edbd9c735ba8ea5e6fa4aa89fb88ca00f21ce615c3e4e91752a8abacf264"
+    },
+    {
+      "path": "tasks/crazyrouter-six-logo-sheet/workspace/_cloud_task.py",
+      "size_bytes": 11311,
+      "sha256": "8d288e1450cd0f3a32d7b2dfc06717f4285688814356511a0d2e8d4f111fe96d"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47700315393"
+}
