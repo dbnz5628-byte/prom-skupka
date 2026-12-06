@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Read site root and primary HTML",
+  "workers": 1,
+  "timeout_seconds": 300,
+  "tasks": [
+    {
+      "id": "site-inspect-20261207",
+      "name": "Read-only site root inventory and index source",
+      "code": "\nfrom __future__ import annotations\nimport json, os, sys\nfrom pathlib import Path\nsys.path.insert(0, os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient\n\napi = SiteFilesApiClient.from_environment()\nroot = api.list_dir(\"\", limit=300)\nitems = root.get(\"items\", [])\nout = Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"])\nout.mkdir(parents=True, exist_ok=True)\n(out / \"root-inventory.json\").write_text(json.dumps(root, ensure_ascii=False, indent=2), encoding=\"utf-8\")\ncandidates = []\nfor item in items:\n    if isinstance(item, dict):\n        p = item.get(\"path\") or item.get(\"name\")\n        if isinstance(p, str):\n            candidates.append(p)\nselected = None\nfor name in (\"index.html\", \"index.php\", \"index.htm\"):\n    for path in candidates:\n        if path == name or path.endswith(\"/\" + name):\n            selected = path\n            break\n    if selected:\n        break\nif not selected:\n    raise RuntimeError(\"No index document found in the site root inventory.\")\nraw = api.read_bytes(selected)\n(out / \"site-index-source.html\").write_bytes(raw)\nreport = {\n    \"status\": \"success\",\n    \"root_items_count\": len(items),\n    \"selected_index_path\": selected,\n    \"index_bytes\": len(raw),\n    \"root_has_more\": root.get(\"has_more\"),\n    \"site_files_modified\": False,\n    \"database_modified\": False\n}\n(out / \"site-inspection.json\").write_text(json.dumps(report, indent=2), encoding=\"utf-8\")\nprint(\"SITE_INSPECTION=SUCCESS\")\nprint(json.dumps(report, indent=2))\n",
+      "timeout_seconds": 180
+    }
+  ]
+}
