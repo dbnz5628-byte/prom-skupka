@@ -1,0 +1,130 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnz5628-byte/prom-skupka",
+  "run_id": "47642677795",
+  "run_attempt": 1,
+  "source_commit": "0fbd0add60ba4b171e70d2fd25880082f931ae29",
+  "results_branch": "sandbox-results/run-47642677795-attempt-1",
+  "published_at_utc": "2026-12-06T11:14:33.340221+00:00",
+  "persisted_file_count": 22,
+  "persisted_bytes": 1113903,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 533,
+      "sha256": "4aa455291bd3d7e83027061d49609431fe9acd80a3861bc5576423a5f6d52316"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1998,
+      "sha256": "0ab950146839c57a5fe2e643e11e2424e333cbf16a9dcdf5519a0f75da483b99"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1289,
+      "sha256": "652cb08418235e4a66035b2be10c1e7bba18856a47538296ac1266c7640af517"
+    },
+    {
+      "path": "tasks/deploy-semantic-static-homepage-v2/artifacts/chiller-machines.jpg",
+      "size_bytes": 18975,
+      "sha256": "73ad433b5adbb1ca416986e0c7d4f83bf43d4f6c508b11d4b0f1800ebd3d6358"
+    },
+    {
+      "path": "tasks/deploy-semantic-static-homepage-v2/artifacts/compressor-aggregates.jpg",
+      "size_bytes": 21262,
+      "sha256": "cfef24d07828a6fa6aa7a8fd6298f766a2d2a7d3e6d03d1f83bb3d4551467910"
+    },
+    {
+      "path": "tasks/deploy-semantic-static-homepage-v2/artifacts/hero-industrial.jpg",
+      "size_bytes": 55592,
+      "sha256": "113f0e0eb1619149a783df550e06fc0b4c7699f54f3f53b6ebba200000b581cd"
+    },
+    {
+      "path": "tasks/deploy-semantic-static-homepage-v2/artifacts/homepage-deployment.json",
+      "size_bytes": 3896,
+      "sha256": "aec45fc529ebd00b1929e22062d6085c5d0815ba704d4d560a3ca3a28b7b11cc"
+    },
+    {
+      "path": "tasks/deploy-semantic-static-homepage-v2/artifacts/industrial-condensers.jpg",
+      "size_bytes": 21009,
+      "sha256": "8643469cfb1c63eaefa73dce7990d54aecacd42df817bf2afa2bd0d226c205fc"
+    },
+    {
+      "path": "tasks/deploy-semantic-static-homepage-v2/artifacts/industrial-refrigeration-units.jpg",
+      "size_bytes": 18653,
+      "sha256": "ede1819ee08680555a4571eef70c877373fc0182f04fc4c6ecb58a8856a2c674"
+    },
+    {
+      "path": "tasks/deploy-semantic-static-homepage-v2/artifacts/old-index.html",
+      "size_bytes": 776913,
+      "sha256": "e16601a6adc498dcc99e8bc5cb59cbd543d5c5dfa315520a9c66554751539816"
+    },
+    {
+      "path": "tasks/deploy-semantic-static-homepage-v2/result.json",
+      "size_bytes": 1470,
+      "sha256": "15d8bfe5da59c1fdb2dd13c85468b148bd3082855722fb1acb4a42d6e88dbd69"
+    },
+    {
+      "path": "tasks/deploy-semantic-static-homepage-v2/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/deploy-semantic-static-homepage-v2/stdout.log",
+      "size_bytes": 214,
+      "sha256": "0c8524963107f4473a2409e5d69bd3453fc56d4bfa97bca5e722946f94cf7415"
+    },
+    {
+      "path": "tasks/deploy-semantic-static-homepage-v2/workspace/_cloud_task.py",
+      "size_bytes": 9935,
+      "sha256": "2c7b2a60dca8a6853c9aac07283001fe4a83704a073886d780dc74213d83acb9"
+    },
+    {
+      "path": "tasks/deploy-semantic-static-homepage-v2/workspace/generated-assets/chiller-machines.jpg",
+      "size_bytes": 18975,
+      "sha256": "73ad433b5adbb1ca416986e0c7d4f83bf43d4f6c508b11d4b0f1800ebd3d6358"
+    },
+    {
+      "path": "tasks/deploy-semantic-static-homepage-v2/workspace/generated-assets/compressor-aggregates.jpg",
+      "size_bytes": 21262,
+      "sha256": "cfef24d07828a6fa6aa7a8fd6298f766a2d2a7d3e6d03d1f83bb3d4551467910"
+    },
+    {
+      "path": "tasks/deploy-semantic-static-homepage-v2/workspace/generated-assets/favicon.svg",
+      "size_bytes": 371,
+      "sha256": "97adae7fb5edc7df5e06b21d6f552c1cbb2549dbd528e9a4e65c83a3cae81d3d"
+    },
+    {
+      "path": "tasks/deploy-semantic-static-homepage-v2/workspace/generated-assets/hero-industrial.jpg",
+      "size_bytes": 55592,
+      "sha256": "113f0e0eb1619149a783df550e06fc0b4c7699f54f3f53b6ebba200000b581cd"
+    },
+    {
+      "path": "tasks/deploy-semantic-static-homepage-v2/workspace/generated-assets/index.html",
+      "size_bytes": 23132,
+      "sha256": "b765ae713a33266595f8b6d33e8f627aed6b3113adf750ab8025a74580138df9"
+    },
+    {
+      "path": "tasks/deploy-semantic-static-homepage-v2/workspace/generated-assets/industrial-condensers.jpg",
+      "size_bytes": 21009,
+      "sha256": "8643469cfb1c63eaefa73dce7990d54aecacd42df817bf2afa2bd0d226c205fc"
+    },
+    {
+      "path": "tasks/deploy-semantic-static-homepage-v2/workspace/generated-assets/industrial-refrigeration-units.jpg",
+      "size_bytes": 18653,
+      "sha256": "ede1819ee08680555a4571eef70c877373fc0182f04fc4c6ecb58a8856a2c674"
+    },
+    {
+      "path": "tasks/deploy-semantic-static-homepage-v2/workspace/input/index.html",
+      "size_bytes": 23170,
+      "sha256": "266a1479a07581ee58109e71ff73791deb0195422ce78df0ec28667fc86bcf65"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47642677795"
+}

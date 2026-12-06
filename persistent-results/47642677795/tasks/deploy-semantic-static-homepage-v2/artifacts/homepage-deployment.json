@@ -1,0 +1,116 @@
+{
+  "status": "published_and_http_verified",
+  "site_domain": "prom-skupka.ru",
+  "homepage": {
+    "path": "index.html",
+    "bytes": 23132,
+    "sha256": "b765ae713a33266595f8b6d33e8f627aed6b3113adf750ab8025a74580138df9",
+    "http_status": 200,
+    "http_content_type": "text/html; charset=utf-8",
+    "http_body_matches_uploaded_html": true,
+    "final_url": "https://prom-skupka.ru/"
+  },
+  "photos": {
+    "hero-industrial.jpg": {
+      "bytes": 55592,
+      "sha256": "113f0e0eb1619149a783df550e06fc0b4c7699f54f3f53b6ebba200000b581cd",
+      "width": 544,
+      "height": 270
+    },
+    "chiller-machines.jpg": {
+      "bytes": 18975,
+      "sha256": "73ad433b5adbb1ca416986e0c7d4f83bf43d4f6c508b11d4b0f1800ebd3d6358",
+      "width": 231,
+      "height": 179
+    },
+    "industrial-refrigeration-units.jpg": {
+      "bytes": 18653,
+      "sha256": "ede1819ee08680555a4571eef70c877373fc0182f04fc4c6ecb58a8856a2c674",
+      "width": 230,
+      "height": 179
+    },
+    "compressor-aggregates.jpg": {
+      "bytes": 21262,
+      "sha256": "cfef24d07828a6fa6aa7a8fd6298f766a2d2a7d3e6d03d1f83bb3d4551467910",
+      "width": 230,
+      "height": 179
+    },
+    "industrial-condensers.jpg": {
+      "bytes": 21009,
+      "sha256": "8643469cfb1c63eaefa73dce7990d54aecacd42df817bf2afa2bd0d226c205fc",
+      "width": 231,
+      "height": 179
+    }
+  },
+  "uploaded_assets": {
+    "assets/chiller-machines.jpg": {
+      "sha256": "73ad433b5adbb1ca416986e0c7d4f83bf43d4f6c508b11d4b0f1800ebd3d6358",
+      "bytes": 18975
+    },
+    "assets/compressor-aggregates.jpg": {
+      "sha256": "cfef24d07828a6fa6aa7a8fd6298f766a2d2a7d3e6d03d1f83bb3d4551467910",
+      "bytes": 21262
+    },
+    "assets/hero-industrial.jpg": {
+      "sha256": "113f0e0eb1619149a783df550e06fc0b4c7699f54f3f53b6ebba200000b581cd",
+      "bytes": 55592
+    },
+    "assets/industrial-condensers.jpg": {
+      "sha256": "8643469cfb1c63eaefa73dce7990d54aecacd42df817bf2afa2bd0d226c205fc",
+      "bytes": 21009
+    },
+    "assets/industrial-refrigeration-units.jpg": {
+      "sha256": "ede1819ee08680555a4571eef70c877373fc0182f04fc4c6ecb58a8856a2c674",
+      "bytes": 18653
+    }
+  },
+  "http_asset_checks": {
+    "assets/chiller-machines.jpg": {
+      "status_code": 200,
+      "content_type": "image/jpeg",
+      "sha256": "73ad433b5adbb1ca416986e0c7d4f83bf43d4f6c508b11d4b0f1800ebd3d6358",
+      "bytes": 18975
+    },
+    "assets/compressor-aggregates.jpg": {
+      "status_code": 200,
+      "content_type": "image/jpeg",
+      "sha256": "cfef24d07828a6fa6aa7a8fd6298f766a2d2a7d3e6d03d1f83bb3d4551467910",
+      "bytes": 21262
+    },
+    "assets/hero-industrial.jpg": {
+      "status_code": 200,
+      "content_type": "image/jpeg",
+      "sha256": "113f0e0eb1619149a783df550e06fc0b4c7699f54f3f53b6ebba200000b581cd",
+      "bytes": 55592
+    },
+    "assets/industrial-condensers.jpg": {
+      "status_code": 200,
+      "content_type": "image/jpeg",
+      "sha256": "8643469cfb1c63eaefa73dce7990d54aecacd42df817bf2afa2bd0d226c205fc",
+      "bytes": 21009
+    },
+    "assets/industrial-refrigeration-units.jpg": {
+      "status_code": 200,
+      "content_type": "image/jpeg",
+      "sha256": "ede1819ee08680555a4571eef70c877373fc0182f04fc4c6ecb58a8856a2c674",
+      "bytes": 18653
+    }
+  },
+  "favicon": {
+    "path": "assets/favicon.svg",
+    "sha256": "97adae7fb5edc7df5e06b21d6f552c1cbb2549dbd528e9a4e65c83a3cae81d3d",
+    "http_status": 200
+  },
+  "backup": {
+    "artifact": "old-index.html",
+    "sha256": "e16601a6adc498dcc99e8bc5cb59cbd543d5c5dfa315520a9c66554751539816",
+    "bytes": 776913
+  },
+  "semantic_html": true,
+  "separate_photo_files": true,
+  "inline_image_data_uri": false,
+  "runtime_javascript": false,
+  "database_modified": false,
+  "credentials_emitted": false,
+  "site_files_modified": true
+}

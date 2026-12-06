@@ -1,0 +1,48 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-06T11:14:05.636204+00:00",
+  "finished_at_utc": "2026-12-06T11:14:32.183530+00:00",
+  "total_duration_seconds": 26.548,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "deploy-semantic-static-homepage-v2",
+      "name": "Back up old homepage, create standalone photo assets, upload HTML and verify live site",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 390,
+      "duration_seconds": 26.539,
+      "started_at_utc": "2026-12-06T11:14:05.644381+00:00",
+      "finished_at_utc": "2026-12-06T11:14:32.183530+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\deploy-semantic-static-homepage-v2\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/deploy-semantic-static-homepage-v2/workspace",
+      "stdout": "tasks/deploy-semantic-static-homepage-v2/stdout.log",
+      "stderr": "tasks/deploy-semantic-static-homepage-v2/stderr.log",
+      "artifacts": [
+        "tasks/deploy-semantic-static-homepage-v2/artifacts/chiller-machines.jpg",
+        "tasks/deploy-semantic-static-homepage-v2/artifacts/compressor-aggregates.jpg",
+        "tasks/deploy-semantic-static-homepage-v2/artifacts/hero-industrial.jpg",
+        "tasks/deploy-semantic-static-homepage-v2/artifacts/homepage-deployment.json",
+        "tasks/deploy-semantic-static-homepage-v2/artifacts/industrial-condensers.jpg",
+        "tasks/deploy-semantic-static-homepage-v2/artifacts/industrial-refrigeration-units.jpg",
+        "tasks/deploy-semantic-static-homepage-v2/artifacts/old-index.html"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
