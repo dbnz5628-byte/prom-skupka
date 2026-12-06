@@ -1,0 +1,75 @@
+{
+  "status": "published",
+  "execution_status": "failed",
+  "execute_step_outcome": "failure",
+  "repository": "dbnz5628-byte/prom-skupka",
+  "run_id": "47667515356",
+  "run_attempt": 1,
+  "source_commit": "1e07ca59b153eb3c04f254bce0f5096699332de3",
+  "results_branch": "sandbox-results/run-47667515356-attempt-1",
+  "published_at_utc": "2026-12-06T15:32:39.575113+00:00",
+  "persisted_file_count": 11,
+  "persisted_bytes": 8960,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 488,
+      "sha256": "e12f4dfe8f78016663a2a30f85014c771d3fd93ca26d520db39a079e6494e7e1"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 2196,
+      "sha256": "5a278fcea682732afc4c7e1c283c42edb2b5fd3936b77bbec3e5d9d941c8d1dc"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 944,
+      "sha256": "e1cb44128b9a4a745e0de9871dd610317ba3f41eab350cbbd8f48ab8bac54fc6"
+    },
+    {
+      "path": "tasks/homepage-inventory/result.json",
+      "size_bytes": 779,
+      "sha256": "c4126337b8c88956b169434971a9fff8cf8e55a786aee6e56d4ec66830b953b1"
+    },
+    {
+      "path": "tasks/homepage-inventory/stderr.log",
+      "size_bytes": 269,
+      "sha256": "977ad85da223b45001996629e027afb60201e64392f8dca39385e9f2a43bdb68"
+    },
+    {
+      "path": "tasks/homepage-inventory/stdout.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/homepage-inventory/workspace/_cloud_task.py",
+      "size_bytes": 2414,
+      "sha256": "4068cadbbad03150b2595bea86aa63236431ae38ddb324aa8bf47c91c847ee4e"
+    },
+    {
+      "path": "tasks/site-preflight/artifacts/site-handler-preflight.json",
+      "size_bytes": 532,
+      "sha256": "ea2733627bfc9b4bd2fdf93ec05b07b1ccbdd562391cf32d5eae04fae3f3698c"
+    },
+    {
+      "path": "tasks/site-preflight/result.json",
+      "size_bytes": 772,
+      "sha256": "c3f5c867e2dbb4c1a5da1d3dc7dd09effe37a1f13b38caa00675aed8a5a7c7d9"
+    },
+    {
+      "path": "tasks/site-preflight/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/site-preflight/stdout.log",
+      "size_bytes": 566,
+      "sha256": "7076f00b4f06f639811a0f352219ca2cce4eb0e79316b2ad95a4014efd07f7b1"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47667515356"
+}

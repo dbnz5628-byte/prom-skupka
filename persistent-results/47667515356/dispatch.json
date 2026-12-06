@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "1e07ca59b153eb3c04f254bce0f5096699332de3",
+  "run_id": "47667515356",
+  "manifests": [
+    {
+      "path": "inbox/benefits-modernize-20261206-02.json",
+      "name": "Read-only site preflight and homepage inventory",
+      "task_count": 2
+    }
+  ],
+  "task_count": 2,
+  "workers_requested": 2,
+  "workers_used": 2,
+  "default_timeout_seconds": 300,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
