@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "afc8b0da7e99b19a35e030e0b8e6e57705686cdc",
+  "run_id": "47640058476",
+  "manifests": [
+    {
+      "path": "inbox/homepage-static-deploy-normalized-20261206-1340.json",
+      "name": "Deploy normalized static homepage to prom-skupka.ru",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 180,
+  "repository_input_bytes": 776943,
+  "worker_exit_code": 1,
+  "finished": true
+}

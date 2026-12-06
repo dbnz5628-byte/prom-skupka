@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "D:\a\prom-skupka\prom-skupka\cloud-sandbox-output\tasks\deploy-static-homepage-normalized\workspace\_cloud_task.py", line 111, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "D:\a\prom-skupka\prom-skupka\cloud-sandbox-output\tasks\deploy-static-homepage-normalized\workspace\_cloud_task.py", line 21, in main
+    raise RuntimeError(f"Input SHA-256 mismatch after newline normalization: expected {EXPECTED_SHA256}, got {local_sha}")
+RuntimeError: Input SHA-256 mismatch after newline normalization: expected 9798434b479948ade94b0c7d2d08ec30cd2d62c5efb1c822762fb53e192cafb1, got e16601a6adc498dcc99e8bc5cb59cbd543d5c5dfa315520a9c66554751539816

@@ -1,0 +1,22 @@
+{
+  "id": "deploy-static-homepage-normalized",
+  "name": "Normalize Git checkout line endings, safely create root index.html, and verify HTTPS delivery",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 180,
+  "duration_seconds": 0.118,
+  "started_at_utc": "2026-12-06T10:44:55.892159+00:00",
+  "finished_at_utc": "2026-12-06T10:44:56.010405+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\deploy-static-homepage-normalized\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/deploy-static-homepage-normalized/workspace",
+  "stdout": "tasks/deploy-static-homepage-normalized/stdout.log",
+  "stderr": "tasks/deploy-static-homepage-normalized/stderr.log",
+  "artifacts": [],
+  "error": "Task process exited with code 1."
+}
