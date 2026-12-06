@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "visible_tree_without_config": [
+    {
+      "path": "cloud-agent",
+      "type": "directory",
+      "size": null
+    },
+    {
+      "path": "cloud-agent/updater.php",
+      "type": "file",
+      "size": 53165
+    }
+  ],
+  "entry_count": 2,
+  "site_files_modified": false,
+  "database_modified": false,
+  "credentials_emitted": false
+}

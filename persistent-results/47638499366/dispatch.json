@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "a2063d2939e9c0017a410dd8da64398a4f27f121",
+  "run_id": "47638499366",
+  "manifests": [
+    {
+      "path": "inbox/site-homepage-document-root-discovery-20261206-1327.json",
+      "name": "Read-only document root discovery",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 180,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}
