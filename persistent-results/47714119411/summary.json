@@ -1,0 +1,40 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-06T23:06:38.148779+00:00",
+  "finished_at_utc": "2026-12-06T23:06:39.952704+00:00",
+  "total_duration_seconds": 1.805,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "php-site-scaffold-deploy-20261207-retry1",
+      "name": "Deploy isolated PHP preview with corrected task input paths and verify protected handlers",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 1100,
+      "duration_seconds": 1.794,
+      "started_at_utc": "2026-12-06T23:06:38.156168+00:00",
+      "finished_at_utc": "2026-12-06T23:06:39.952152+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\php-site-scaffold-deploy-20261207-retry1\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/php-site-scaffold-deploy-20261207-retry1/workspace",
+      "stdout": "tasks/php-site-scaffold-deploy-20261207-retry1/stdout.log",
+      "stderr": "tasks/php-site-scaffold-deploy-20261207-retry1/stderr.log",
+      "artifacts": [],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

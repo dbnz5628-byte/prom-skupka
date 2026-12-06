@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "D:\a\prom-skupka\prom-skupka\cloud-sandbox-output\tasks\php-site-scaffold-deploy-20261207-retry1\workspace\_cloud_task.py", line 40, in <module>
+    if api.exists(path):
+       ^^^^^^^^^^^^^^^^
+  File "D:\a\prom-skupka\prom-skupka\sandbox\site_handler.py", line 540, in exists
+    self.stat(path)
+  File "D:\a\prom-skupka\prom-skupka\sandbox\site_handler.py", line 536, in stat
+    return self.call("stat", path=self._path(path))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\prom-skupka\prom-skupka\sandbox\site_handler.py", line 420, in call
+    response = self.transport.post_json({"op": operation, **fields})
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\prom-skupka\prom-skupka\sandbox\site_handler.py", line 211, in post_json
+    raise error_type(
+site_handler.SiteHandlerError: Файловая операция отклонена. Проверьте путь, права доступа и защиту секретных файлов.
