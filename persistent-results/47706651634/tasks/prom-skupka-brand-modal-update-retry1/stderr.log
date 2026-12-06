@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "D:\a\prom-skupka\prom-skupka\cloud-sandbox-output\tasks\prom-skupka-brand-modal-update-retry1\workspace\_cloud_task.py", line 739, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "D:\a\prom-skupka\prom-skupka\cloud-sandbox-output\tasks\prom-skupka-brand-modal-update-retry1\workspace\_cloud_task.py", line 77, in main
+    from PIL import Image
+ModuleNotFoundError: No module named 'PIL'

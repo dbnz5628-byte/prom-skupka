@@ -1,0 +1,40 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-06T21:53:47.977442+00:00",
+  "finished_at_utc": "2026-12-06T21:53:48.108036+00:00",
+  "total_duration_seconds": 0.129,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "prom-skupka-brand-modal-update-retry1",
+      "name": "Deploy brand icon and lead modal; verify on desktop and mobile",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 1200,
+      "duration_seconds": 0.119,
+      "started_at_utc": "2026-12-06T21:53:47.987541+00:00",
+      "finished_at_utc": "2026-12-06T21:53:48.106588+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\prom-skupka-brand-modal-update-retry1\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/prom-skupka-brand-modal-update-retry1/workspace",
+      "stdout": "tasks/prom-skupka-brand-modal-update-retry1/stdout.log",
+      "stderr": "tasks/prom-skupka-brand-modal-update-retry1/stderr.log",
+      "artifacts": [],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
