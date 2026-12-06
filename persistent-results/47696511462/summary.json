@@ -1,0 +1,45 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-06T20:16:02.823232+00:00",
+  "finished_at_utc": "2026-12-06T20:16:28.036231+00:00",
+  "total_duration_seconds": 25.212,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "gallery-final-browser-qa-fixed",
+      "name": "Verify corrected photo click, arrows, dragging, city placeholders and no-shadow gallery in Chrome",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 420,
+      "duration_seconds": 25.202,
+      "started_at_utc": "2026-12-06T20:16:02.831965+00:00",
+      "finished_at_utc": "2026-12-06T20:16:28.034217+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\gallery-final-browser-qa-fixed\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/gallery-final-browser-qa-fixed/workspace",
+      "stdout": "tasks/gallery-final-browser-qa-fixed/stdout.log",
+      "stderr": "tasks/gallery-final-browser-qa-fixed/stderr.log",
+      "artifacts": [
+        "tasks/gallery-final-browser-qa-fixed/artifacts/gallery-final-browser-qa.json",
+        "tasks/gallery-final-browser-qa-fixed/artifacts/gallery-final-desktop.png",
+        "tasks/gallery-final-browser-qa-fixed/artifacts/gallery-final-mobile.png",
+        "tasks/gallery-final-browser-qa-fixed/artifacts/gallery-final-tablet.png"
+      ],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

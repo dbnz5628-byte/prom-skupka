@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "32c34545595bda89b9fd1553c1345835ae64e15a",
+  "run_id": "47696511462",
+  "manifests": [
+    {
+      "path": "inbox/gallery-final-qa-20261206-02.json",
+      "name": "Final responsive browser QA for carousel, lightbox and city placeholders",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 420,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
