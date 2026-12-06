@@ -1,0 +1,85 @@
+{
+  "status": "published",
+  "execution_status": "failed",
+  "execute_step_outcome": "failure",
+  "repository": "dbnz5628-byte/prom-skupka",
+  "run_id": "47706888692",
+  "run_attempt": 1,
+  "source_commit": "07f12026c13f69ea8991213134729ee168def79a",
+  "results_branch": "sandbox-results/run-47706888692-attempt-1",
+  "published_at_utc": "2026-12-06T21:56:14.986823+00:00",
+  "persisted_file_count": 13,
+  "persisted_bytes": 1129429,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 496,
+      "sha256": "2c5258c9d6491feef63c22c96c328a8c8033ab89322cb6c872bde96183e4996a"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1934,
+      "sha256": "dd309e17da9e7d4568bd9ccfd8937a0aa81c12465f26af6e40d10ec5273cafed"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1246,
+      "sha256": "383a105a762fcbb5788ada1b27e334cc4cf7ed41b22642fb0b82985a52463308"
+    },
+    {
+      "path": "tasks/prom-skupka-brand-modal-update-retry3/artifacts/apple-touch-icon.png",
+      "size_bytes": 22566,
+      "sha256": "2d1461681e2a9ede7624b6297a79066dd89d5e201e82c00d9cc1b701481a8b0c"
+    },
+    {
+      "path": "tasks/prom-skupka-brand-modal-update-retry3/artifacts/favicon-32.png",
+      "size_bytes": 1650,
+      "sha256": "d45fe69669b27421142eec2775f9bfd97a789b8040503437e034041f802b18bb"
+    },
+    {
+      "path": "tasks/prom-skupka-brand-modal-update-retry3/artifacts/favicon.ico",
+      "size_bytes": 63909,
+      "sha256": "044a2387ce7a05156744c3b83383aa688d27ebf5ae2035dc7292588cc7564abe"
+    },
+    {
+      "path": "tasks/prom-skupka-brand-modal-update-retry3/artifacts/generation-metadata.json",
+      "size_bytes": 2981,
+      "sha256": "a8bbfe4d14439bef8b7f2774631fdc5cd02850f093f7bd3b0e4c9eca0c1b0061"
+    },
+    {
+      "path": "tasks/prom-skupka-brand-modal-update-retry3/artifacts/index-before-update.html",
+      "size_bytes": 158889,
+      "sha256": "6310d894dfe75adc7860fa7a76114f1b03eef501f7cc858889fbffd7c614a74c"
+    },
+    {
+      "path": "tasks/prom-skupka-brand-modal-update-retry3/artifacts/prom-skupka-logo-transparent.png",
+      "size_bytes": 833299,
+      "sha256": "88c07aa8b9811663bc5fbcb451f2705c45d0dd5b7c86b2df0dfee6e7ee1a8e95"
+    },
+    {
+      "path": "tasks/prom-skupka-brand-modal-update-retry3/result.json",
+      "size_bytes": 1412,
+      "sha256": "9b1dec18b24255bd7f2bfdf476e86c3ba29511c51acb2406cc20874ccf008c85"
+    },
+    {
+      "path": "tasks/prom-skupka-brand-modal-update-retry3/stderr.log",
+      "size_bytes": 1587,
+      "sha256": "73352b83ec0ec670fcbaf344e5f486dd35ec2ed4869234bef316feb8eec72072"
+    },
+    {
+      "path": "tasks/prom-skupka-brand-modal-update-retry3/stdout.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/prom-skupka-brand-modal-update-retry3/workspace/_cloud_task.py",
+      "size_bytes": 39460,
+      "sha256": "6b770fa31b3d539a465ff9080ff99ea962c04bb598b853ab8239268764294b03"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47706888692"
+}
