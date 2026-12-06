@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-06T10:26:02.338039+00:00",
+  "finished_at_utc": "2026-12-06T10:26:07.176632+00:00",
+  "total_duration_seconds": 4.838,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "site-root-inventory",
+      "name": "Inventory root and existing index files without modifying the site",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 180,
+      "duration_seconds": 4.828,
+      "started_at_utc": "2026-12-06T10:26:02.346114+00:00",
+      "finished_at_utc": "2026-12-06T10:26:07.175067+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\site-root-inventory\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/site-root-inventory/workspace",
+      "stdout": "tasks/site-root-inventory/stdout.log",
+      "stderr": "tasks/site-root-inventory/stderr.log",
+      "artifacts": [
+        "tasks/site-root-inventory/artifacts/site-root-inventory.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

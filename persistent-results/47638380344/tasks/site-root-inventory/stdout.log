@@ -1,0 +1,48 @@
+SITE_ROOT_INVENTORY=SUCCESS
+{
+  "status": "success",
+  "root_items": [
+    {
+      "name": "cloud-agent",
+      "path": "cloud-agent",
+      "type": "directory",
+      "size": null
+    },
+    {
+      "name": "config",
+      "path": "config",
+      "type": "directory",
+      "size": null
+    }
+  ],
+  "root_has_more": false,
+  "candidate_index_files": {
+    "index.html": {
+      "exists": false,
+      "error_type": "SiteFileNotFoundError"
+    },
+    "index.htm": {
+      "exists": false,
+      "error_type": "SiteFileNotFoundError"
+    },
+    "index.php": {
+      "exists": false,
+      "error_type": "SiteFileNotFoundError"
+    },
+    "default.html": {
+      "exists": false,
+      "error_type": "SiteFileNotFoundError"
+    },
+    "default.php": {
+      "exists": false,
+      "error_type": "SiteFileNotFoundError"
+    }
+  },
+  "recent_site_backups": {
+    "items": [],
+    "has_more": false
+  },
+  "site_files_modified": false,
+  "database_modified": false,
+  "credentials_emitted": false
+}
