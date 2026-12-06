@@ -1,0 +1,60 @@
+{
+  "status": "generated_and_published_http_verified",
+  "site_domain": "prom-skupka.ru",
+  "source_image": {
+    "url": "https://promskupka.ru/images/event_6.jpg",
+    "bytes": 54745,
+    "sha256": "980ae64dc428b10859dc6c7a7e38432fe6c6b080609a9963c65cdc2ce949aead",
+    "dimensions": [
+      500,
+      400
+    ]
+  },
+  "crazyrouter": {
+    "endpoint": "https://api.crazyrouter.com/v1/images/generations",
+    "model": "gpt-image-2.5-flare",
+    "http_status": 200,
+    "requested_size": "3840x2160",
+    "requested_quality": "max",
+    "output_format": "png",
+    "output_dimensions": [
+      3840,
+      2160
+    ],
+    "output_mode": "RGB",
+    "output_bytes": 11382517,
+    "output_sha256": "0d822307a7034d8830279fe6aad99efa1e5be70bff5b929ce82e9f372c934cdf",
+    "response_content_type": "application/json;charset=utf-8",
+    "image_download_content_type": "image/png",
+    "image_download_final_url": "https://img.octiva.kdns.fr/image25-images/nQpS0vUplpueyfJq4W-BBVQGdgjWVO_r5wY2yrnrJmk"
+  },
+  "published_asset": {
+    "path": "assets/event-6-hero-4k.png",
+    "url": "https://prom-skupka.ru/assets/event-6-hero-4k.png",
+    "http_status": 200,
+    "content_type": "image/png",
+    "bytes": 11382517,
+    "sha256": "0d822307a7034d8830279fe6aad99efa1e5be70bff5b929ce82e9f372c934cdf",
+    "matches_generated_png": true
+  },
+  "homepage": {
+    "path": "index.html",
+    "bytes": 23312,
+    "sha256": "a9cd18560f309ef14bf010561f82e56c5ed733bef51a7418aee2f6650d865a59",
+    "http_status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "final_url": "https://prom-skupka.ru/",
+    "matches_uploaded_html": true,
+    "class_hero_background_updated": true,
+    "left_color_gradient_to_right_photo": true,
+    "old_inline_hero_image_removed": true
+  },
+  "backup": {
+    "artifact": "old-index.html",
+    "bytes": 23132,
+    "sha256": "b765ae713a33266595f8b6d33e8f627aed6b3113adf750ab8025a74580138df9"
+  },
+  "database_modified": false,
+  "credentials_emitted": false,
+  "site_files_modified": true
+}

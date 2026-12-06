@@ -1,0 +1,27 @@
+{
+  "id": "generate-and-deploy-hero-background-408-retry",
+  "name": "Retry Crazyrouter 4K max-quality generation once on upstream timeout and install hero background",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1750,
+  "duration_seconds": 107.63,
+  "started_at_utc": "2026-12-06T15:14:14.978316+00:00",
+  "finished_at_utc": "2026-12-06T15:16:02.609897+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\generate-and-deploy-hero-background-408-retry\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/generate-and-deploy-hero-background-408-retry/workspace",
+  "stdout": "tasks/generate-and-deploy-hero-background-408-retry/stdout.log",
+  "stderr": "tasks/generate-and-deploy-hero-background-408-retry/stderr.log",
+  "artifacts": [
+    "tasks/generate-and-deploy-hero-background-408-retry/artifacts/event-6-hero-4k.png",
+    "tasks/generate-and-deploy-hero-background-408-retry/artifacts/event_6-source.jpg",
+    "tasks/generate-and-deploy-hero-background-408-retry/artifacts/hero-deployment.json",
+    "tasks/generate-and-deploy-hero-background-408-retry/artifacts/old-index.html"
+  ],
+  "error": null
+}
