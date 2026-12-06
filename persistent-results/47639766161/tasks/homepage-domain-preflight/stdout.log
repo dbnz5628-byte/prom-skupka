@@ -1,0 +1,53 @@
+HOMEPAGE_DOMAIN_PREFLIGHT=SUCCESS
+{
+  "status": "success",
+  "site_domain": "prom-skupka.ru",
+  "root_directories": [
+    {
+      "name": "cloud-agent",
+      "path": "cloud-agent",
+      "type": "directory"
+    },
+    {
+      "name": "config",
+      "path": "config",
+      "type": "directory"
+    }
+  ],
+  "root_files": [],
+  "routing_files": {
+    ".htaccess": {
+      "exists": false,
+      "error_type": "SiteFileNotFoundError"
+    },
+    "web.config": {
+      "exists": false,
+      "error_type": "SiteFileNotFoundError"
+    }
+  },
+  "index_candidates": {
+    "index.html": {
+      "exists": false,
+      "error_type": "SiteFileNotFoundError"
+    },
+    "index.htm": {
+      "exists": false,
+      "error_type": "SiteFileNotFoundError"
+    },
+    "index.php": {
+      "exists": false,
+      "error_type": "SiteFileNotFoundError"
+    },
+    "default.html": {
+      "exists": false,
+      "error_type": "SiteFileNotFoundError"
+    },
+    "default.php": {
+      "exists": false,
+      "error_type": "SiteFileNotFoundError"
+    }
+  },
+  "site_files_modified": false,
+  "database_modified": false,
+  "credentials_emitted": false
+}
