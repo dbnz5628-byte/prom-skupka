@@ -1,0 +1,90 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnz5628-byte/prom-skupka",
+  "run_id": "47688229090",
+  "run_attempt": 1,
+  "source_commit": "85559f525b4c8727e592f7df327921dfd241ba95",
+  "results_branch": "sandbox-results/run-47688229090-attempt-1",
+  "published_at_utc": "2026-12-06T18:56:15.892890+00:00",
+  "persisted_file_count": 14,
+  "persisted_bytes": 440059,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 509,
+      "sha256": "2f2b410976a2cea21a1deb8702733b9b9a77b953b2bb91adf3802fdbaefe50ac"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1847,
+      "sha256": "59f22f2cd42d0cfb5efd9a4bd5761b85d1590b0b74e2ab262399f037340727ca"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1152,
+      "sha256": "947787cfac0166841d2c8c880cd45db99d7cc0cccb9d464b80c401be08a951d9"
+    },
+    {
+      "path": "tasks/catalog-source-audit/artifacts/catalog-source-audit.json",
+      "size_bytes": 3959,
+      "sha256": "f5b662ba78ba54b1eafe9e927f3e8d4bfd5c3cd58f27b707c6363cd6da532216"
+    },
+    {
+      "path": "tasks/catalog-source-audit/artifacts/legacy-equipment/equipment-01.jpg",
+      "size_bytes": 76744,
+      "sha256": "7c86f6ce11d40591b7c14d2fd3e45e62caadbb63b05717d1ff5014ea927554fb"
+    },
+    {
+      "path": "tasks/catalog-source-audit/artifacts/legacy-equipment/equipment-02.jpg",
+      "size_bytes": 73891,
+      "sha256": "43207c298778ad8ac9fb6c4c0a87ac5f8c8a9f5f570d66b5d78115b18709d471"
+    },
+    {
+      "path": "tasks/catalog-source-audit/artifacts/legacy-equipment/equipment-03.jpg",
+      "size_bytes": 70677,
+      "sha256": "299f1d9d8b91a0b2b33add09c82d7fac24c4b945ac0780212df89ad6825e07b9"
+    },
+    {
+      "path": "tasks/catalog-source-audit/artifacts/legacy-equipment/equipment-04.jpg",
+      "size_bytes": 58435,
+      "sha256": "17d913a14c23acad25290abecc5360b8d7f6041ba94ca10d0fae8df17951a2b1"
+    },
+    {
+      "path": "tasks/catalog-source-audit/artifacts/legacy-equipment/equipment-05.jpg",
+      "size_bytes": 89419,
+      "sha256": "55169b9fcd395d74cf366362e9c2377edece5d66a78f5d6cb51a08c7afd386f5"
+    },
+    {
+      "path": "tasks/catalog-source-audit/artifacts/legacy-equipment/equipment-06.jpg",
+      "size_bytes": 54745,
+      "sha256": "980ae64dc428b10859dc6c7a7e38432fe6c6b080609a9963c65cdc2ce949aead"
+    },
+    {
+      "path": "tasks/catalog-source-audit/result.json",
+      "size_bytes": 1320,
+      "sha256": "d47eb8b631b8dc1bdeb5fdca5016d681a2d30641ab7515ae661d5dd3e8329905"
+    },
+    {
+      "path": "tasks/catalog-source-audit/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/catalog-source-audit/stdout.log",
+      "size_bytes": 3991,
+      "sha256": "b6e1f75037a97d2d5c53999276e3753a9e531761257f2f94911553857a348149"
+    },
+    {
+      "path": "tasks/catalog-source-audit/workspace/_cloud_task.py",
+      "size_bytes": 3370,
+      "sha256": "5970d3ba590d51093396be85904e30a92172a8272afeb97a363832794fddd09c"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47688229090"
+}

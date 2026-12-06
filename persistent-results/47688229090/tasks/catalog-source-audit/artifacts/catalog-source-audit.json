@@ -1,0 +1,160 @@
+{
+  "status": "success",
+  "handler_version": "2.5.0",
+  "site_files_api_reachable": true,
+  "database_modified": false,
+  "site_files_modified": false,
+  "live_index": {
+    "path": "index.html",
+    "bytes": 24530,
+    "sha256": "3c1c210dc52b2580e7123b11c26924815f80823d659a01c168ddab00baa0ccf4"
+  },
+  "site_entries": [
+    {
+      "path": "assets",
+      "type": "directory",
+      "is_dir": null,
+      "size": null
+    },
+    {
+      "path": "assets/chiller-machines.jpg",
+      "type": "file",
+      "is_dir": null,
+      "size": 18975
+    },
+    {
+      "path": "assets/compressor-aggregates.jpg",
+      "type": "file",
+      "is_dir": null,
+      "size": 21262
+    },
+    {
+      "path": "assets/event-6-hero-4k.png",
+      "type": "file",
+      "is_dir": null,
+      "size": 11382517
+    },
+    {
+      "path": "assets/favicon.svg",
+      "type": "file",
+      "is_dir": null,
+      "size": 371
+    },
+    {
+      "path": "assets/hero-industrial.jpg",
+      "type": "file",
+      "is_dir": null,
+      "size": 55592
+    },
+    {
+      "path": "assets/industrial-condensers.jpg",
+      "type": "file",
+      "is_dir": null,
+      "size": 21009
+    },
+    {
+      "path": "assets/industrial-refrigeration-units.jpg",
+      "type": "file",
+      "is_dir": null,
+      "size": 18653
+    },
+    {
+      "path": "cloud-agent",
+      "type": "directory",
+      "is_dir": null,
+      "size": null
+    },
+    {
+      "path": "cloud-agent/updater.php",
+      "type": "file",
+      "is_dir": null,
+      "size": 53165
+    },
+    {
+      "path": "config",
+      "type": "directory",
+      "is_dir": null,
+      "size": null
+    },
+    {
+      "path": "index.html",
+      "type": "file",
+      "is_dir": null,
+      "size": 24530
+    }
+  ],
+  "legacy_image_downloads": [
+    {
+      "source_url": "https://promskupka.ru/images/event_1.jpg",
+      "saved_as": "equipment-01.jpg",
+      "http_status": 200,
+      "content_type": "image/jpeg",
+      "bytes": 76744,
+      "dimensions": [
+        500,
+        400
+      ],
+      "sha256": "7c86f6ce11d40591b7c14d2fd3e45e62caadbb63b05717d1ff5014ea927554fb"
+    },
+    {
+      "source_url": "https://promskupka.ru/images/event_2.jpg",
+      "saved_as": "equipment-02.jpg",
+      "http_status": 200,
+      "content_type": "image/jpeg",
+      "bytes": 73891,
+      "dimensions": [
+        500,
+        400
+      ],
+      "sha256": "43207c298778ad8ac9fb6c4c0a87ac5f8c8a9f5f570d66b5d78115b18709d471"
+    },
+    {
+      "source_url": "https://promskupka.ru/images/event_3.jpg",
+      "saved_as": "equipment-03.jpg",
+      "http_status": 200,
+      "content_type": "image/jpeg",
+      "bytes": 70677,
+      "dimensions": [
+        500,
+        400
+      ],
+      "sha256": "299f1d9d8b91a0b2b33add09c82d7fac24c4b945ac0780212df89ad6825e07b9"
+    },
+    {
+      "source_url": "https://promskupka.ru/images/event_4.jpg",
+      "saved_as": "equipment-04.jpg",
+      "http_status": 200,
+      "content_type": "image/jpeg",
+      "bytes": 58435,
+      "dimensions": [
+        500,
+        400
+      ],
+      "sha256": "17d913a14c23acad25290abecc5360b8d7f6041ba94ca10d0fae8df17951a2b1"
+    },
+    {
+      "source_url": "https://promskupka.ru/images/event_5.jpg",
+      "saved_as": "equipment-05.jpg",
+      "http_status": 200,
+      "content_type": "image/jpeg",
+      "bytes": 89419,
+      "dimensions": [
+        500,
+        400
+      ],
+      "sha256": "55169b9fcd395d74cf366362e9c2377edece5d66a78f5d6cb51a08c7afd386f5"
+    },
+    {
+      "source_url": "https://promskupka.ru/images/event_6.jpg",
+      "saved_as": "equipment-06.jpg",
+      "http_status": 200,
+      "content_type": "image/jpeg",
+      "bytes": 54745,
+      "dimensions": [
+        500,
+        400
+      ],
+      "sha256": "980ae64dc428b10859dc6c7a7e38432fe6c6b080609a9963c65cdc2ce949aead"
+    }
+  ]
+}

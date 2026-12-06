@@ -1,0 +1,30 @@
+{
+  "id": "catalog-source-audit",
+  "name": "Inventory and fetch legacy equipment images",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 210,
+  "duration_seconds": 9.503,
+  "started_at_utc": "2026-12-06T18:56:05.098603+00:00",
+  "finished_at_utc": "2026-12-06T18:56:14.602848+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\catalog-source-audit\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/catalog-source-audit/workspace",
+  "stdout": "tasks/catalog-source-audit/stdout.log",
+  "stderr": "tasks/catalog-source-audit/stderr.log",
+  "artifacts": [
+    "tasks/catalog-source-audit/artifacts/catalog-source-audit.json",
+    "tasks/catalog-source-audit/artifacts/legacy-equipment/equipment-01.jpg",
+    "tasks/catalog-source-audit/artifacts/legacy-equipment/equipment-02.jpg",
+    "tasks/catalog-source-audit/artifacts/legacy-equipment/equipment-03.jpg",
+    "tasks/catalog-source-audit/artifacts/legacy-equipment/equipment-04.jpg",
+    "tasks/catalog-source-audit/artifacts/legacy-equipment/equipment-05.jpg",
+    "tasks/catalog-source-audit/artifacts/legacy-equipment/equipment-06.jpg"
+  ],
+  "error": null
+}
