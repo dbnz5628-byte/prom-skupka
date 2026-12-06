@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "e3dd878a995e15d91ec9fca71ffaf93e0db98c1c",
+  "run_id": "47713711449",
+  "manifests": [
+    {
+      "path": "inbox/php-site-preflight-20261207-01.json",
+      "name": "Read-only PHP architecture preflight and handler integrity baseline",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 300,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}

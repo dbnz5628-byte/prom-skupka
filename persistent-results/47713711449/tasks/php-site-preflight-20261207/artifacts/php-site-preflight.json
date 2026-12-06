@@ -1,0 +1,111 @@
+{
+  "status": "success",
+  "handler_version": "2.5.0",
+  "site_files_api_reachable": true,
+  "features": {
+    "pagination": true,
+    "recursive_inventory": true,
+    "inventory_snapshots": true,
+    "sha256": true,
+    "resumable_upload": true,
+    "backup_list_restore": true,
+    "zip_create": true,
+    "zip_list_test_extract": true,
+    "database": false,
+    "database_initialize": false,
+    "database_export": false,
+    "database_table_backups": false,
+    "database_write": false,
+    "database_group_restore": false,
+    "database_idempotency": false
+  },
+  "root_entries": [
+    {
+      "name": "assets",
+      "path": "assets",
+      "type": "directory",
+      "size": null
+    },
+    {
+      "name": "cloud-agent",
+      "path": "cloud-agent",
+      "type": "directory",
+      "size": null
+    },
+    {
+      "name": "config",
+      "path": "config",
+      "type": "directory",
+      "size": null
+    },
+    {
+      "name": "favicon-47706996485.ico",
+      "path": "favicon-47706996485.ico",
+      "type": "file",
+      "size": 63909
+    },
+    {
+      "name": "favicon-47707029716.ico",
+      "path": "favicon-47707029716.ico",
+      "type": "file",
+      "size": 63909
+    },
+    {
+      "name": "favicon-47707130167.ico",
+      "path": "favicon-47707130167.ico",
+      "type": "file",
+      "size": 63909
+    },
+    {
+      "name": "favicon-47707262061.ico",
+      "path": "favicon-47707262061.ico",
+      "type": "file",
+      "size": 63909
+    },
+    {
+      "name": "index.html",
+      "path": "index.html",
+      "type": "file",
+      "size": 182418
+    }
+  ],
+  "root_selected_files": {
+    "index.html": {
+      "exists": true,
+      "size": 182418,
+      "sha256": "95fdf1f984e6a83fc219ea65fabd4833a4d97da837d6cd2a1511000ef78802e1",
+      "type": "file"
+    },
+    "index.php": {
+      "exists": false
+    },
+    ".htaccess": {
+      "exists": false
+    }
+  },
+  "protected_handler_fingerprints": {
+    "cloud-agent/handler.php": {
+      "check_error": "SiteHandlerError"
+    },
+    "cloud-agent/handler_security.php": {
+      "check_error": "SiteHandlerError"
+    },
+    "cloud-agent/updater.php": {
+      "exists": true,
+      "size": 53165,
+      "sha256": "d1243b87786200a5650504352db85b53a7480fcca4033d8f1a7a73a87a8b929b"
+    }
+  },
+  "php_preview_target": "php-site-preview/",
+  "protected_paths_will_not_be_written": [
+    "/cloud-agent/",
+    "/config/",
+    "/",
+    "/index.html",
+    "/index.php",
+    "/.htaccess"
+  ],
+  "database_modified": false,
+  "site_files_modified": false,
+  "credentials_emitted": false
+}
