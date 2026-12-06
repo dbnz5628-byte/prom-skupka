@@ -1,1 +1,0 @@
-Temporary technical initialization file. It is removed in the atomic Cloud Sandbox installation commit.
