@@ -1,0 +1,26 @@
+{
+  "status": "success",
+  "bytes": 776943,
+  "chars": 776621,
+  "cr_count": 30,
+  "lf_count": 30,
+  "starts_with_utf8_bom": false,
+  "ends_with_newline": false,
+  "prefix_hex": "3c21646f63747970652068746d6c3e0d0a3c68746d6c206c",
+  "suffix_hex": "2f6d61696e3e0d0a3c2f626f64793e0d0a3c2f68746d6c3e",
+  "has_expected_doctype": true,
+  "has_max_width_1920": true,
+  "has_embedded_jpeg": true,
+  "embedded_image_bytes": 581413,
+  "embedded_image_sha256": "d86ebf1503a23dd73bb4c5ce56e5910c02e84365a0b1943ede0e3b0dddb8d2cc",
+  "hashes": {
+    "raw_sha256": "b675ac2555ef1882b2e4c5904ab9c9f345a07c1d3d99d19081f092a83546b0a9",
+    "lf_normalized_sha256": "e16601a6adc498dcc99e8bc5cb59cbd543d5c5dfa315520a9c66554751539816",
+    "without_bom_sha256": "b675ac2555ef1882b2e4c5904ab9c9f345a07c1d3d99d19081f092a83546b0a9",
+    "lf_normalized_without_bom_sha256": "e16601a6adc498dcc99e8bc5cb59cbd543d5c5dfa315520a9c66554751539816",
+    "lf_normalized_no_trailing_newlines_sha256": "e16601a6adc498dcc99e8bc5cb59cbd543d5c5dfa315520a9c66554751539816"
+  },
+  "site_files_modified": false,
+  "database_modified": false,
+  "credentials_emitted": false
+}

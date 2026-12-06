@@ -1,0 +1,65 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnz5628-byte/prom-skupka",
+  "run_id": "47640155951",
+  "run_attempt": 1,
+  "source_commit": "e0f758acf153a78f05f93640604d57b5d0a38a14",
+  "results_branch": "sandbox-results/run-47640155951-attempt-1",
+  "published_at_utc": "2026-12-06T10:46:00.691980+00:00",
+  "persisted_file_count": 9,
+  "persisted_bytes": 785078,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 506,
+      "sha256": "f8a76ade4d24628b7ad7220cf0092c48b813c2ebe3bc025c191972c8dbcfc017"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1472,
+      "sha256": "b147de364962cf0a47027b4592cf6bdbcf1fde415a2d90db2f0d089ff80f4e1b"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 829,
+      "sha256": "1212ea110aaa758407404c664e2135ae86c90f2cf90aaf5568100c3313abe4aa"
+    },
+    {
+      "path": "tasks/homepage-input-transfer-diagnostic/artifacts/homepage-input-transfer-diagnostic.json",
+      "size_bytes": 1156,
+      "sha256": "5a6547d893f27229c9b28d8fb14118deab2159cdf6d5cb5db7f2acd6e24ab4a3"
+    },
+    {
+      "path": "tasks/homepage-input-transfer-diagnostic/result.json",
+      "size_bytes": 969,
+      "sha256": "aa05a9ef46351def67b0d49778059a25d61841335e25e501b7618dd1be41b87c"
+    },
+    {
+      "path": "tasks/homepage-input-transfer-diagnostic/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/homepage-input-transfer-diagnostic/stdout.log",
+      "size_bytes": 1193,
+      "sha256": "aca4be9c2a016b9e749bf771621456b05ae6676cdc19d26fbd3bb77e319e97f8"
+    },
+    {
+      "path": "tasks/homepage-input-transfer-diagnostic/workspace/_cloud_task.py",
+      "size_bytes": 2010,
+      "sha256": "a246a97800a2540f408c8184c780ff0efa38e5bd440d50a02125e50161d4b503"
+    },
+    {
+      "path": "tasks/homepage-input-transfer-diagnostic/workspace/input/index.html",
+      "size_bytes": 776943,
+      "sha256": "b675ac2555ef1882b2e4c5904ab9c9f345a07c1d3d99d19081f092a83546b0a9"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47640155951"
+}
