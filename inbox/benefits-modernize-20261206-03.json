@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Read live homepage and stylesheet snapshots",
+  "workers": 1,
+  "timeout_seconds": 300,
+  "tasks": [
+    {
+      "id": "homepage-inventory",
+      "name": "Read homepage and CSS snapshots",
+      "code": "from __future__ import annotations\nimport json, os, re, sys\nfrom pathlib import Path\nsys.path.insert(0, os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient\n\napi = SiteFilesApiClient.from_environment()\ncaps = api.capabilities(refresh=True)\nfeatures = caps.get(\"features\", {}) if isinstance(caps, dict) else {}\nentries = api.walk_all(\"\", max_depth=5, max_entries=20000, include_hidden=False)\nnormal = []\nfor item in entries:\n    if isinstance(item, dict):\n        path = item.get(\"path\") or item.get(\"name\")\n        if isinstance(path, str):\n            normal.append({\"path\": path, \"type\": item.get(\"type\"), \"is_dir\": item.get(\"is_dir\"), \"size\": item.get(\"size\")})\npages = [x[\"path\"] for x in normal if x[\"path\"].split(\"/\")[-1].lower() in {\"index.html\",\"index.htm\",\"index.php\",\"index.shtml\",\"default.html\",\"default.php\"}]\nstyles = [x[\"path\"] for x in normal if x[\"path\"].lower().endswith(\".css\") and not any(part in x[\"path\"].lower().split(\"/\") for part in (\"vendor\",\"node_modules\",\"cache\"))]\nchosen = pages[:8] + styles[:24]\nout = Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"])\nout.mkdir(parents=True, exist_ok=True)\nsnapshot_dir = out / \"site-snapshot\"\nsnapshot_dir.mkdir(exist_ok=True)\nsnapshots = []\nfor path in chosen:\n    try:\n        data = api.read_bytes(path)\n        if len(data) > 1024 * 1024:\n            snapshots.append({\"path\": path, \"status\": \"skipped_over_1MiB\", \"size\": len(data)})\n            continue\n        page_text = data.decode(\"utf-8-sig\")\n        safe = re.sub(r\"[^A-Za-z0-9._-]+\", \"_\", path.replace(\"/\", \"__\"))\n        (snapshot_dir / safe).write_text(page_text, encoding=\"utf-8\")\n        snapshots.append({\"path\": path, \"status\": \"read\", \"size\": len(data), \"artifact\": \"site-snapshot/\" + safe})\n    except Exception as exc:\n        snapshots.append({\"path\": path, \"status\": \"read_error\", \"error\": type(exc).__name__ + \": \" + str(exc)[:300]})\nsummary = {\n    \"status\": \"success\",\n    \"features\": sorted(k for k,v in features.items() if v is True) if isinstance(features, dict) else [],\n    \"entry_count\": len(normal),\n    \"root_page_candidates\": pages,\n    \"stylesheet_candidates\": styles,\n    \"snapshots\": snapshots,\n    \"site_modified\": False,\n    \"database_modified\": False,\n}\n(out / \"site-inventory.json\").write_text(json.dumps(summary, ensure_ascii=True, indent=2), encoding=\"utf-8\")\nprint(\"SITE_INVENTORY=SUCCESS\")\nprint(json.dumps(summary, ensure_ascii=True, indent=2))\n",
+      "timeout_seconds": 240
+    }
+  ]
+}
