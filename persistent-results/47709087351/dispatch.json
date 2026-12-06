@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "a814ac69a64265d6b72a59d7b356b060a874a243",
+  "run_id": "47709087351",
+  "manifests": [
+    {
+      "path": "inbox/header-menu-contact-legal-footer-update-20261207-02.json",
+      "name": "Prom-Skupka header, drawer and legal footer update",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1200,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}

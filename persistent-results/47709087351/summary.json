@@ -1,0 +1,40 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-06T22:17:00.360511+00:00",
+  "finished_at_utc": "2026-12-06T22:17:01.715016+00:00",
+  "total_duration_seconds": 1.355,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "header-menu-contact-legal-footer-update-retry1",
+      "name": "Repair mobile three-line SVG menu and desktop phone drawer; add footer legal links",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 1200,
+      "duration_seconds": 1.346,
+      "started_at_utc": "2026-12-06T22:17:00.368566+00:00",
+      "finished_at_utc": "2026-12-06T22:17:01.715016+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\header-menu-contact-legal-footer-update-retry1\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/header-menu-contact-legal-footer-update-retry1/workspace",
+      "stdout": "tasks/header-menu-contact-legal-footer-update-retry1/stdout.log",
+      "stderr": "tasks/header-menu-contact-legal-footer-update-retry1/stderr.log",
+      "artifacts": [],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
