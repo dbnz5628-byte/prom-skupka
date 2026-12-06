@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "preflight": {
+    "handler_version": "see handler-preflight.json",
+    "site_files_modified": false,
+    "database_modified": false
+  },
+  "target_index_sha256": "e3f3823ca8f6bde0bdba66bc4653cd585998dfbbbf2bfbf31965729f9158d2e5",
+  "reference_site_http": 200,
+  "reference_messenger_links": 7,
+  "reference_telephone_links": 4,
+  "target_existing_footer": true
+}

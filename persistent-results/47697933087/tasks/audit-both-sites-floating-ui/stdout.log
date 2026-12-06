@@ -1,0 +1,1994 @@
+READ_ONLY_UI_AUDIT=SUCCESS
+{
+  "preflight": {
+    "handler_version": "2.5.0",
+    "site_files_api_reachable": true,
+    "available_features": [
+      "backup_list_restore",
+      "inventory_snapshots",
+      "pagination",
+      "recursive_inventory",
+      "resumable_upload",
+      "sha256",
+      "zip_create",
+      "zip_list_test_extract"
+    ],
+    "database_configured": false,
+    "database_modified": false,
+    "site_files_modified": false
+  },
+  "target": {
+    "live_index_bytes": 128657,
+    "live_index_sha256": "e3f3823ca8f6bde0bdba66bc4653cd585998dfbbbf2bfbf31965729f9158d2e5",
+    "title_match": [
+      "Выкуп промышленного холодильного оборудования — prom-skupka"
+    ],
+    "nav_links": [
+      {
+        "text": "❄ prom- skupka Выкуп промышленного холодильного оборудования",
+        "href": "#top"
+      },
+      {
+        "text": "Что выкупаем",
+        "href": "#equipment"
+      },
+      {
+        "text": "Как работаем",
+        "href": "#process"
+      },
+      {
+        "text": "Почему мы",
+        "href": "#advantages"
+      },
+      {
+        "text": "Контакты",
+        "href": "#contacts"
+      },
+      {
+        "text": "Что выкупаем",
+        "href": "#equipment"
+      },
+      {
+        "text": "Как работаем",
+        "href": "#process"
+      },
+      {
+        "text": "Почему мы",
+        "href": "#advantages"
+      },
+      {
+        "text": "Контакты",
+        "href": "#contacts"
+      },
+      {
+        "text": "Подробнее",
+        "href": "#contacts"
+      },
+      {
+        "text": "Подробнее",
+        "href": "#contacts"
+      },
+      {
+        "text": "Подробнее",
+        "href": "#contacts"
+      },
+      {
+        "text": "Подробнее",
+        "href": "#contacts"
+      },
+      {
+        "text": "Подробнее",
+        "href": "#contacts"
+      },
+      {
+        "text": "Подробнее",
+        "href": "#contacts"
+      },
+      {
+        "text": "Балашиха",
+        "href": "#geography"
+      },
+      {
+        "text": "Химки",
+        "href": "#geography"
+      },
+      {
+        "text": "Подольск",
+        "href": "#geography"
+      },
+      {
+        "text": "Королёв",
+        "href": "#geography"
+      },
+      {
+        "text": "Люберцы",
+        "href": "#geography"
+      },
+      {
+        "text": "Мытищи",
+        "href": "#geography"
+      },
+      {
+        "text": "Электросталь",
+        "href": "#geography"
+      },
+      {
+        "text": "Коломна",
+        "href": "#geography"
+      },
+      {
+        "text": "Одинцово",
+        "href": "#geography"
+      },
+      {
+        "text": "Железнодорожный",
+        "href": "#geography"
+      },
+      {
+        "text": "Серпухов",
+        "href": "#geography"
+      },
+      {
+        "text": "Красногорск",
+        "href": "#geography"
+      },
+      {
+        "text": "Орехово-Зуево",
+        "href": "#geography"
+      },
+      {
+        "text": "Щёлково",
+        "href": "#geography"
+      },
+      {
+        "text": "Сергиев Посад",
+        "href": "#geography"
+      },
+      {
+        "text": "Жуковский",
+        "href": "#geography"
+      },
+      {
+        "text": "Пушкино",
+        "href": "#geography"
+      },
+      {
+        "text": "Ногинск",
+        "href": "#geography"
+      },
+      {
+        "text": "Домодедово",
+        "href": "#geography"
+      },
+      {
+        "text": "Раменское",
+        "href": "#geography"
+      },
+      {
+        "text": "Долгопрудный",
+        "href": "#geography"
+      },
+      {
+        "text": "Воскресенск",
+        "href": "#geography"
+      },
+      {
+        "text": "Реутов",
+        "href": "#geography"
+      },
+      {
+        "text": "Клин",
+        "href": "#geography"
+      },
+      {
+        "text": "Лобня",
+        "href": "#geography"
+      },
+      {
+        "text": "Дубна",
+        "href": "#geography"
+      },
+      {
+        "text": "Егорьевск",
+        "href": "#geography"
+      },
+      {
+        "text": "Ступино",
+        "href": "#geography"
+      },
+      {
+        "text": "Павловский Посад",
+        "href": "#geography"
+      },
+      {
+        "text": "Наро-Фоминск",
+        "href": "#geography"
+      },
+      {
+        "text": "Дмитров",
+        "href": "#geography"
+      },
+      {
+        "text": "Чехов",
+        "href": "#geography"
+      },
+      {
+        "text": "Ивантеевка",
+        "href": "#geography"
+      },
+      {
+        "text": "Видное",
+        "href": "#geography"
+      },
+      {
+        "text": "Климовск",
+        "href": "#geography"
+      }
+    ],
+    "existing_contact_links": [
+      {
+        "text": "Позвоните нам +7 (915) 292-55-64",
+        "href": "tel:+79152925564",
+        "class": "phone"
+      },
+      {
+        "text": "Заказать звонок",
+        "href": "tel:+79152925564",
+        "class": "btn primary"
+      },
+      {
+        "text": "+7 (915) 292-55-64",
+        "href": "tel:+79152925564",
+        "class": ""
+      },
+      {
+        "text": "Оценить оборудование →",
+        "href": "mailto:zakaz@promskupka.ru?subject=Оценка%20холодильного%20оборудования",
+        "class": "btn primary"
+      },
+      {
+        "text": "☎ Позвонить нам",
+        "href": "tel:+79152925564",
+        "class": "btn blue"
+      },
+      {
+        "text": "Получить предложение",
+        "href": "mailto:zakaz@promskupka.ru?subject=Предложение%20по%20выкупу%20оборудования",
+        "class": "equipment-offer"
+      },
+      {
+        "text": "Получить предложение",
+        "href": "mailto:zakaz@promskupka.ru?subject=Предложение%20по%20выкупу%20оборудования",
+        "class": "equipment-offer"
+      },
+      {
+        "text": "Получить предложение",
+        "href": "mailto:zakaz@promskupka.ru?subject=Предложение%20по%20выкупу%20оборудования",
+        "class": "equipment-offer"
+      },
+      {
+        "text": "Получить предложение",
+        "href": "mailto:zakaz@promskupka.ru?subject=Предложение%20по%20выкупу%20оборудования",
+        "class": "equipment-offer"
+      },
+      {
+        "text": "Получить предложение",
+        "href": "mailto:zakaz@promskupka.ru?subject=Предложение%20по%20выкупу%20оборудования",
+        "class": "equipment-offer"
+      },
+      {
+        "text": "Получить предложение",
+        "href": "mailto:zakaz@promskupka.ru?subject=Предложение%20по%20выкупу%20оборудования",
+        "class": "equipment-offer"
+      },
+      {
+        "text": "Получить предложение",
+        "href": "mailto:zakaz@promskupka.ru?subject=Оценка%20промышленного%20холодильного%20оборудования&body=Здравствуйте!%20Прошу%20оценить%20оборудование.%0A%0AМодель%20и%20описание:%20%0AГород:%20%0AСостояние:%20%0AКонтактный%20телефон:%20",
+        "class": "banner-action"
+      },
+      {
+        "text": "+7 (915) 292-55-64",
+        "href": "tel:+79152925564",
+        "class": "banner-phone"
+      },
+      {
+        "text": "Отправить модель на оценку",
+        "href": "mailto:zakaz@promskupka.ru?subject=Оценка%20модели%20холодильного%20оборудования&body=Здравствуйте!%20Прошу%20оценить%20моё%20оборудование.%0A%0AОбозначение%20модели:%20%0AГород:%20%0AСостояние:%20%0AКонтакт:%20",
+        "class": "nom-action"
+      },
+      {
+        "text": "Оценить оборудование",
+        "href": "mailto:zakaz@promskupka.ru?subject=Оценка%20холодильного%20оборудования%20в%20Московской%20области&body=Здравствуйте!%20Прошу%20оценить%20оборудование.%0AГород:%20%0AМодель:%20%0AСостояние:%20%0AФотографии%20и%20дополнительная%20информация:%20",
+        "class": "area-bottom-button"
+      },
+      {
+        "text": "+7 (915) 292-55-64",
+        "href": "tel:+79152925564",
+        "class": ""
+      },
+      {
+        "text": "zakaz@promskupka.ru",
+        "href": "mailto:zakaz@promskupka.ru",
+        "class": ""
+      },
+      {
+        "text": "+7 (915) 292-55-64",
+        "href": "tel:+79152925564",
+        "class": "big-phone"
+      },
+      {
+        "text": "zakaz@promskupka.ru",
+        "href": "mailto:zakaz@promskupka.ru",
+        "class": "email"
+      },
+      {
+        "text": "Написать нам →",
+        "href": "mailto:zakaz@promskupka.ru?subject=Предложение%20по%20выкупу%20оборудования",
+        "class": "btn primary"
+      }
+    ],
+    "footer_present": true,
+    "footer_excerpt": "<footer class=\"footer\"><div class=\"wrap\"><div class=\"footer-top\"><a class=\"brand\" href=\"#top\\\"><span class=\"mark\" aria-hidden=\"true\">❄</span><span><b>prom-<span>skupka</span></b><small>Выкуп промышленного холодильного оборудования</small></span></a><p class=\"footer-note\">Выкуп промышленного холодильного оборудования, компрессорных агрегатов, испарителей и конденсаторов.</p></div><div class=\"footer-bottom\"><span>© prom-skupka.ru</span><nav class=\"footer-nav\" aria-label=\"Навигация в подвале\"><a href=\"#equipment\">Что выкупаем</a><a href=\"#process\">Как работаем</a><a href=\"#advantages\">Почему мы</a><a href=\"#contacts\">Контакты</a></nav></div></div></footer>",
+    "phone_numbers": [
+      "+7 (915) 292-55-64",
+      "+79152925564",
+      "8 126 36 183 74",
+      "8 39 150 7 110-49 247-12",
+      "8-63 66 40 104 8",
+      "82 19 113 48 65 23 98 7"
+    ],
+    "mail_addresses": [
+      "zakaz@promskupka.ru"
+    ]
+  },
+  "reference": {
+    "source_url": "https://servis-remstroi.ru/",
+    "http_status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "html_bytes": 240978,
+    "title": [
+      "Servis-Remstroi — ремонт и строительство от фундамента до кровли"
+    ],
+    "meta_description": [
+      "Ремонт и строительство деревянных домов: фундамент, отделка, кровля и пристройки."
+    ],
+    "messenger_links": [
+      {
+        "text": "",
+        "href": "https://wa.me/79152925564",
+        "class": "header-social header-social-wa",
+        "title": "",
+        "aria": "Написать в WhatsApp"
+      },
+      {
+        "text": "",
+        "href": "https://max.ru/",
+        "class": "header-social header-social-max",
+        "title": "",
+        "aria": "Открыть MAX"
+      },
+      {
+        "text": "",
+        "href": "https://wa.me/79152925564",
+        "class": "",
+        "title": "",
+        "aria": "Написать в WhatsApp"
+      },
+      {
+        "text": "",
+        "href": "https://max.ru/",
+        "class": "",
+        "title": "",
+        "aria": "Открыть MAX"
+      },
+      {
+        "text": "",
+        "href": "https://wa.me/79152925564",
+        "class": "drawer-social drawer-social-wa",
+        "title": "",
+        "aria": "Открыть WhatsApp"
+      },
+      {
+        "text": "",
+        "href": "https://max.ru/",
+        "class": "drawer-social drawer-social-max",
+        "title": "",
+        "aria": "Открыть MAX"
+      },
+      {
+        "text": "",
+        "href": "https://wa.me/79152925564",
+        "class": "floating-action floating-whatsapp",
+        "title": "",
+        "aria": "Написать в WhatsApp"
+      }
+    ],
+    "telephone_links": [
+      {
+        "text": "↗ 8 (915) 292-55-64",
+        "href": "tel:+79152925564",
+        "class": "phone",
+        "title": "",
+        "aria": ""
+      },
+      {
+        "text": "8 (915) 292-55-64",
+        "href": "tel:+79152925564",
+        "class": "footer-phone",
+        "title": "",
+        "aria": ""
+      },
+      {
+        "text": "8 (915) 292-55-64",
+        "href": "tel:+79152925564",
+        "class": "drawer-phone",
+        "title": "",
+        "aria": ""
+      },
+      {
+        "text": "☎ Позвонить 8 (915) 292-55-64",
+        "href": "tel:+79152925564",
+        "class": "drawer-contact-row",
+        "title": "",
+        "aria": ""
+      }
+    ],
+    "relevant_elements": [
+      {
+        "tag": "div",
+        "class": "header-contact"
+      },
+      {
+        "tag": "button",
+        "class": "header-contact-trigger"
+      },
+      {
+        "tag": "span",
+        "class": "header-phone-symbol"
+      },
+      {
+        "tag": "span",
+        "class": "header-contact-copy"
+      },
+      {
+        "tag": "a",
+        "class": "header-social header-social-wa",
+        "href": "https://wa.me/79152925564",
+        "aria-label": "Написать в WhatsApp"
+      },
+      {
+        "tag": "a",
+        "class": "header-social header-social-max",
+        "href": "https://max.ru/",
+        "aria-label": "Открыть MAX"
+      },
+      {
+        "tag": "section",
+        "id": "services",
+        "class": "services-float wrap"
+      },
+      {
+        "tag": "a",
+        "href": "#contacts"
+      },
+      {
+        "tag": "a",
+        "class": "btn",
+        "href": "#contacts"
+      },
+      {
+        "tag": "article",
+        "class": "review-card review-slide"
+      },
+      {
+        "tag": "article",
+        "class": "review-card review-slide review-service-slide"
+      },
+      {
+        "tag": "article",
+        "class": "review-card review-slide review-service-slide"
+      },
+      {
+        "tag": "article",
+        "class": "review-card review-slide review-service-slide"
+      },
+      {
+        "tag": "article",
+        "class": "review-card review-slide review-service-slide"
+      },
+      {
+        "tag": "article",
+        "class": "review-card review-slide review-service-slide"
+      },
+      {
+        "tag": "article",
+        "class": "review-card review-slide review-service-slide"
+      },
+      {
+        "tag": "div",
+        "id": "contacts",
+        "class": "cta"
+      },
+      {
+        "tag": "a",
+        "class": "phone",
+        "href": "tel:+79152925564"
+      },
+      {
+        "tag": "span",
+        "class": "cta-contact-icon"
+      },
+      {
+        "tag": "span",
+        "class": "cta-contact-icon"
+      },
+      {
+        "tag": "div",
+        "class": "footer-column footer-contact-column"
+      },
+      {
+        "tag": "a",
+        "class": "footer-phone",
+        "href": "tel:+79152925564"
+      },
+      {
+        "tag": "a",
+        "href": "https://wa.me/79152925564",
+        "aria-label": "Написать в WhatsApp"
+      },
+      {
+        "tag": "a",
+        "href": "https://max.ru/",
+        "aria-label": "Открыть MAX"
+      },
+      {
+        "tag": "button",
+        "class": "drawer-backdrop",
+        "aria-label": "Закрыть панель контактов"
+      },
+      {
+        "tag": "aside",
+        "id": "contact-drawer",
+        "class": "contact-drawer",
+        "aria-label": "Контакты Servis-Remstroi"
+      },
+      {
+        "tag": "button",
+        "class": "drawer-close",
+        "aria-label": "Закрыть контакты"
+      },
+      {
+        "tag": "div",
+        "class": "drawer-phone-card"
+      },
+      {
+        "tag": "a",
+        "class": "drawer-phone",
+        "href": "tel:+79152925564"
+      },
+      {
+        "tag": "div",
+        "class": "drawer-contact-list"
+      },
+      {
+        "tag": "a",
+        "class": "drawer-contact-row",
+        "href": "mailto:alex_stroy2015@mail.ru"
+      },
+      {
+        "tag": "a",
+        "class": "drawer-contact-row",
+        "href": "tel:+79152925564"
+      },
+      {
+        "tag": "a",
+        "class": "drawer-social drawer-social-wa",
+        "href": "https://wa.me/79152925564",
+        "aria-label": "Открыть WhatsApp"
+      },
+      {
+        "tag": "a",
+        "class": "drawer-social drawer-social-max",
+        "href": "https://max.ru/",
+        "aria-label": "Открыть MAX"
+      },
+      {
+        "tag": "div",
+        "class": "floating-actions",
+        "aria-label": "Быстрые действия"
+      },
+      {
+        "tag": "button",
+        "class": "floating-action floating-phone",
+        "aria-label": "Открыть контакты"
+      },
+      {
+        "tag": "a",
+        "class": "floating-action floating-whatsapp",
+        "href": "https://wa.me/79152925564",
+        "aria-label": "Написать в WhatsApp"
+      },
+      {
+        "tag": "button",
+        "class": "floating-action floating-top",
+        "title": "Наверх",
+        "aria-label": "Наверх"
+      },
+      {
+        "tag": "script",
+        "id": "site-global-phone-mask"
+      }
+    ],
+    "source_context": [
+      {
+        "pattern": "max\\.ru",
+        "excerpt": "lass=\"header-social header-social-wa\" href=\"https://wa.me/79152925564\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Написать в WhatsApp\"> <img src=\"assets/images/icons/social-whatsapp.svg\" alt=\"\" width=\"34\" height=\"34\"> </a> <a class=\"header-social header-social-max\" href=\"https://max.ru/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Открыть MAX\"> <img src=\"assets/images/icons/social-max.svg\" alt=\"\" width=\"34\" height=\"34\"> </a> <button class=\"round-action\" type=\"button\" data-open-callback>Обратный звонок</button> </div> </div></header> <script src=\"/assets/js/reviews-navigation.js\" defer></script> <main id=\"top\"><section class=\"hero\"><div class=\"wrap\"><div class=\"hero-copy\"><h1>Ремонт деревянных домов</h1><h2>от фундамента<br>до кровли</h2><p class=\"script\">Надёжный дом<br>на долгие годы!</p><button class=\"btn\" type=\"button\" data-open-callback>Получить конс"
+      },
+      {
+        "pattern": "wa\\.me",
+        "excerpt": "rentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg> </span> <span class=\"header-contact-copy\"><strong>8 (915) 292-55-64</strong><small>Москва и Подмосковье</small></span> </button> <a class=\"header-social header-social-wa\" href=\"https://wa.me/79152925564\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Написать в WhatsApp\"> <img src=\"assets/images/icons/social-whatsapp.svg\" alt=\"\" width=\"34\" height=\"34\"> </a> <a class=\"header-social header-social-max\" href=\"https://max.ru/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Открыть MAX\"> <img src=\"assets/images/icons/social-max.svg\" alt=\"\" width=\"34\" height=\"34\"> </a> <button class=\"round-action\" type=\"button\" data-open-callback>Обратный звонок</button> </div> </div></header> <script src=\"/assets/js/reviews-navigation.js"
+      },
+      {
+        "pattern": "whatsapp",
+        "excerpt": " rgba(22,42,10,.23);transition:transform .2s ease,opacity .2s ease,box-shadow .2s ease} .floating-action:hover{transform:translateY(-3px);box-shadow:0 13px 30px rgba(22,42,10,.3)} .floating-action svg{width:23px;height:23px} .floating-phone{background:#2f7417;color:#fff} .floating-whatsapp{background:#fff;border:1px solid #e1eadb} .floating-whatsapp img{width:30px;height:30px;object-fit:contain} .floating-top{width:44px;height:44px;background:#fff;color:#315d1d;border:1px solid #e3eadc;opacity:0;visibility:hidden;transform:translateY(8px);pointer-events:none} .floating-top.is-visible{opacity:1;visibility:visible;transform:translateY(0);pointer-events:auto} body.drawer-open,body.modal-open{overflow:hidden} @media(max-width:1100px){ .header-inner{gap:7px} .header-contact{gap:5px} .header-contact-trigger{gap:6px;padding:6px 8px;border-radi"
+      },
+      {
+        "pattern": "tel:",
+        "excerpt": " <div class=\"cta-trustline\"><span aria-hidden=\"true\">⌂</span> Москва и Московская область <i></i> Работаем с деревянными домами</div> <div class=\"cta-actions\"> <button class=\"btn yellow cta-consult-button\" type=\"button\" data-open-callback>Получить консультацию <span aria-hidden=\"true\">→</span></button> <a class=\"phone\" href=\"tel:+79152925564\"><span class=\"cta-contact-icon\" aria-hidden=\"true\">↗</span><span>8 (915) 292-55-64</span></a> <a class=\"cta-email\" href=\"mailto:alex_stroy2015@mail.ru\"><span class=\"cta-contact-icon\" aria-hidden=\"true\">✉</span><span>alex_stroy2015@mail.ru</span></a> </div> <div class=\"cta-footnote\"><span></span> Обсудим ваш проект лично и без лишних обещаний</div> </div> </section> <div class=\"reviews-modal\" data-reviews-modal hidden aria-hidden=\"true\"> <div class=\"reviews-modal-backdrop\" data-reviews-close></div> <div class=\"reviews-modal-panel\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"reviews-modal-title\"> <button class=\"reviews-modal-close\" type=\"butto"
+      },
+      {
+        "pattern": "phone",
+        "excerpt": ");-webkit-backdrop-filter:blur(20px) saturate(155%)}.brand{width:245px;flex:none}.brand img{width:100%;height:auto}.nav{display:flex;align-items:center;gap:clamp(12px,1.5vw,28px);font-size:15.68px;font-weight:700}.nav a:hover{color:#4c8900}.header-contact{margin-left:auto;display:flex;align-items:center;gap:16px;font-weight:800;white-space:nowrap}.phone small{display:block;font-size:12.32px;font-weight:500;text-align:right}.round-action{border:1px solid #6a9b18;border-radius:28px;padding:12px 18px;font-size:14.56px}.hero{position:relative;min-height:650px;padding-top:112px;background:#dff0d2 url('assets/images/hero/servis-hero-house-hq.png') center 44%/cover no-repeat;isolation:isolate}.hero:before{content:\"\";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#fff9e9f5 0%,#fff9e9d9 23%,#fff9e955 43%,transparent 66%)}.hero-copy{position:relative;isolation:isolate;max-width:590px;padding-top:54px;padding-bottom:235px}.hero h1{margin:0 0 12px;color:#294d0d;font-size:clamp(38px,4.2vw,76px);line-height:1.02;font-weight:800;le"
+      },
+      {
+        "pattern": "contact",
+        "excerpt": "x 38px rgba(35,65,18,.14),inset 0 1px 0 rgba(255,255,255,.82);backdrop-filter:blur(20px) saturate(155%);-webkit-backdrop-filter:blur(20px) saturate(155%)}.brand{width:245px;flex:none}.brand img{width:100%;height:auto}.nav{display:flex;align-items:center;gap:clamp(12px,1.5vw,28px);font-size:15.68px;font-weight:700}.nav a:hover{color:#4c8900}.header-contact{margin-left:auto;display:flex;align-items:center;gap:16px;font-weight:800;white-space:nowrap}.phone small{display:block;font-size:12.32px;font-weight:500;text-align:right}.round-action{border:1px solid #6a9b18;border-radius:28px;padding:12px 18px;font-size:14.56px}.hero{position:relative;min-height:650px;padding-top:112px;background:#dff0d2 url('assets/images/hero/servis-hero-house-hq.png') center 44%/cover no-repeat;isolation:isolate}.hero:before{content:\"\";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#fff9e9f5 0%,#fff9e9d9 23%,#fff9e955 43%,transparent 66%)}.hero-copy{position:relative;isolation:isolate;max-width:590px;padding-top:54px;padding-bottom:235px}.hero h"
+      },
+      {
+        "pattern": "fixed",
+        "excerpt": "rotate(45deg)} .mobile-menu-toggle[aria-expanded=\"true\"] .mobile-menu-lines i:nth-child(2){opacity:0} .mobile-menu-toggle[aria-expanded=\"true\"] .mobile-menu-lines i:last-child{transform:translateY(-6px) rotate(-45deg)} .mega-menu[hidden]{display:none!important} .mega-menu{position:fixed;z-index:18;top:124px;left:50%;transform:translateX(-50%);width:min(1360px,calc(100vw - 52px));max-height:calc(100vh - 148px);overflow:auto;padding:25px;background:rgba(255,250,235,.98);border:1px solid rgba(255,255,255,.96);border-radius:28px;box-shadow:0 24px 70px rgba(25,49,10,.23),inset 0 1px 0 #fff;backdrop-filter:blur(24px) saturate(155%);-webkit-backdrop-filter:blur(24px) saturate(155%);color:#2d321e} .mega-menu-head{display:flex;justify-content:space-between;align-items:flex-end;gap:28px;padding:2px 4px 20px;border-bottom:1px solid rgba(51,85,27,.13);margin-bottom:18px} .mega-eyebrow{display:block;color:#6b9f1a;font-size:11.2px;letter-spacing:.18em;f"
+      },
+      {
+        "pattern": "popup",
+        "excerpt": " </div> </div> <a href=\"/#advantages\">Преимущества</a> <a href=\"/#process\">Этапы</a> <a href=\"/nashi-raboty/\">Наши работы</a> <div class=\"nav-reviews\" data-nav-reviews> <button class=\"nav-reviews-toggle\" type=\"button\" aria-expanded=\"false\" aria-haspopup=\"true\" aria-controls=\"reviews-submenu\"> <span>Отзывы</span><span class=\"nav-reviews-chevron\" aria-hidden=\"true\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" focusable=\"false\" style=\"display:block;flex:none\"><path d=\"m3.5 6 4.5 4 4.5-4\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></span> </button> <div class=\"nav-reviews-menu\" id=\"reviews-submenu\" aria-label=\"Раздел отзывов\"> <a href=\"/otzyvy/\">Отзывы</a> <a href=\"/video-otzyvy/\">Видеоотзывы</a> </div> </div> <a href=\"/kontakty/\">Контакты</a> </nav> "
+      },
+      {
+        "pattern": "slide",
+        "excerpt": "tion:pan-y; cursor:grab; } .review-viewport.is-dragging{cursor:grabbing;user-select:none} .review-viewport:focus-visible{outline:2px solid #8bae3a;outline-offset:4px} .review-track{ display:flex; width:100%; transform:translate3d(0,0,0); transition:transform .48s cubic-bezier(.22,.75,.22,1); will-change:transform; } .review-slide{ position:relative; flex:0 0 100%; min-width:0; display:grid; grid-template-columns:minmax(110px,.32fr) minmax(0,.68fr); align-items:stretch; gap:clamp(16px,2vw,26px); padding:clamp(18px,2.3vw,27px); border:1px solid rgba(140,167,90,.2); border-radius:24px; background:linear-gradient(135deg,#fff 0%,#f8faef 100%); box-shadow:0 12px 32px rgba(45,70,21,.075),inset 0 1px 0 #fff; } .review-person{ display:flex; flex-direction:column; align-items:flex-start; justify-content:center; min-width:0; padding-right:clamp(12px,1.6vw,20px); border-right:1px solid rgba(116,146,67,.18); } .review-avatar-wrap{ position:relative; width:clamp(8"
+      }
+    ],
+    "footer_present": true
+  },
+  "browser": {
+    "status": "success",
+    "sites": {
+      "servis-remstroi": {
+        "viewports": {
+          "desktop": {
+            "http_status": 200,
+            "dom": {
+              "title": "Servis-Remstroi — ремонт и строительство от фундамента до кровли",
+              "bodyWidth": 1440,
+              "viewportWidth": 1440,
+              "headings": [
+                {
+                  "tag": "H1",
+                  "text": "Ремонт деревянных домов",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H2",
+                  "text": "от фундамента до кровли",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Фундаментные работы",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Кровельные работы",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Наружная отделка",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Внутренняя отделка",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Ремонт и реконструкция",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Пристройки и террасы",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H2",
+                  "text": "Надёжность, которая видна в каждом доме",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H2",
+                  "text": "Преобразим ваш деревянный дом!",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H2",
+                  "text": "Как мы работаем?",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H2",
+                  "text": "Примеры работ по направлениям",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Ремонт основания дома",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Замена старого фундамента",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Монтаж кровельного покрытия",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Ремонт стропильной системы",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Замена нижних венцов",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Подъём деревянного дома",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Восстановление фасада",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Защитная покраска древесины",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Наружное утепление",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Установка окон",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Деревянная терраса",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Крыльцо и входная группа",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Дренаж вокруг дома",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Устройство отмостки",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Монтаж деревянного пола",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Внутренняя отделка",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Реконструкция деревянного дома",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Каркасная пристройка",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Пристройка к дому",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Деревянное крыльцо с навесом",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H2",
+                  "text": "Отзывы и работы по разным направлениям",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H2",
+                  "text": "Ваш дом в надёжных руках",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "FOOTER",
+                  "text": "Ремонтируем, обновляем и строим деревянные дома — с вниманием к деталям, уважением к материалу и заботой о будущем вашего дома. МОСКВА И МОСКОВСКАЯ ОБЛАСТЬ НАВИГАЦИЯ Услуги Преимущ",
+                  "cls": "site-footer",
+                  "id": ""
+                }
+              ],
+              "fixed": [
+                {
+                  "tag": "DIV",
+                  "id": "",
+                  "cls": "floating-actions",
+                  "text": "Быстрые действия",
+                  "aria": "Быстрые действия",
+                  "title": null,
+                  "href": null,
+                  "top": 856,
+                  "left": 1364,
+                  "width": 54,
+                  "height": 172,
+                  "right": 22,
+                  "bottom": 22,
+                  "zIndex": "1400",
+                  "background": "rgba(0, 0, 0, 0)",
+                  "children": [
+                    {
+                      "tag": "BUTTON",
+                      "text": "Открыть контакты",
+                      "href": null,
+                      "cls": "floating-action floating-phone button-sheen-position button-sheen-target",
+                      "title": "",
+                      "aria": "Открыть контакты"
+                    },
+                    {
+                      "tag": "A",
+                      "text": "Написать в WhatsApp",
+                      "href": "https://wa.me/79152925564",
+                      "cls": "floating-action floating-whatsapp",
+                      "title": "",
+                      "aria": "Написать в WhatsApp"
+                    },
+                    {
+                      "tag": "BUTTON",
+                      "text": "Наверх",
+                      "href": null,
+                      "cls": "floating-action floating-top button-sheen-position button-sheen-target",
+                      "title": "Наверх",
+                      "aria": "Наверх"
+                    }
+                  ]
+                }
+              ],
+              "links": [
+                {
+                  "tag": "A",
+                  "text": "Контакты",
+                  "href": "/kontakty/",
+                  "cls": "",
+                  "id": "",
+                  "title": null,
+                  "aria": null
+                },
+                {
+                  "tag": "A",
+                  "text": "Написать в WhatsApp",
+                  "href": "https://wa.me/79152925564",
+                  "cls": "header-social header-social-wa",
+                  "id": "",
+                  "title": null,
+                  "aria": "Написать в WhatsApp"
+                },
+                {
+                  "tag": "A",
+                  "text": "Открыть MAX",
+                  "href": "https://max.ru/",
+                  "cls": "header-social header-social-max",
+                  "id": "",
+                  "title": null,
+                  "aria": "Открыть MAX"
+                },
+                {
+                  "tag": "BUTTON",
+                  "text": "Обратный звонок",
+                  "href": null,
+                  "cls": "round-action button-sheen-position button-sheen-target",
+                  "id": "",
+                  "title": null,
+                  "aria": null
+                },
+                {
+                  "tag": "A",
+                  "text": "↗ 8 (915) 292-55-64",
+                  "href": "tel:+79152925564",
+                  "cls": "phone",
+                  "id": "",
+                  "title": null,
+                  "aria": null
+                },
+                {
+                  "tag": "A",
+                  "text": "Контакты",
+                  "href": "/kontakty/",
+                  "cls": "",
+                  "id": "",
+                  "title": null,
+                  "aria": null
+                },
+                {
+                  "tag": "A",
+                  "text": "8 (915) 292-55-64",
+                  "href": "tel:+79152925564",
+                  "cls": "footer-phone",
+                  "id": "",
+                  "title": null,
+                  "aria": null
+                },
+                {
+                  "tag": "A",
+                  "text": "Написать в WhatsApp",
+                  "href": "https://wa.me/79152925564",
+                  "cls": "",
+                  "id": "",
+                  "title": null,
+                  "aria": "Написать в WhatsApp"
+                },
+                {
+                  "tag": "A",
+                  "text": "Открыть MAX",
+                  "href": "https://max.ru/",
+                  "cls": "",
+                  "id": "",
+                  "title": null,
+                  "aria": "Открыть MAX"
+                },
+                {
+                  "tag": "BUTTON",
+                  "text": "Открыть контакты",
+                  "href": null,
+                  "cls": "floating-action floating-phone button-sheen-position button-sheen-target",
+                  "id": "",
+                  "title": null,
+                  "aria": "Открыть контакты"
+                },
+                {
+                  "tag": "A",
+                  "text": "Написать в WhatsApp",
+                  "href": "https://wa.me/79152925564",
+                  "cls": "floating-action floating-whatsapp",
+                  "id": "",
+                  "title": null,
+                  "aria": "Написать в WhatsApp"
+                }
+              ],
+              "footerPresent": true
+            },
+            "page_errors": [],
+            "screenshot": "servis-remstroi-desktop.png",
+            "phone_panel_click_observations": [
+              {
+                "candidate": "Контакты   ",
+                "tag": "A",
+                "before": [
+                  "contact-drawer contact-drawer",
+                  " floating-actions"
+                ],
+                "after": [
+                  {
+                    "id": "contact-drawer",
+                    "cls": "contact-drawer",
+                    "text": "",
+                    "width": 470,
+                    "right": -493
+                  },
+                  {
+                    "id": "",
+                    "cls": "floating-actions",
+                    "text": "",
+                    "width": 54,
+                    "right": 22
+                  }
+                ],
+                "screenshot": "servis-remstroi-phone-panel-open.png"
+              }
+            ]
+          },
+          "mobile": {
+            "http_status": 200,
+            "dom": {
+              "title": "Servis-Remstroi — ремонт и строительство от фундамента до кровли",
+              "bodyWidth": 390,
+              "viewportWidth": 390,
+              "headings": [
+                {
+                  "tag": "H1",
+                  "text": "Ремонт деревянных домов",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H2",
+                  "text": "от фундамента до кровли",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Фундаментные работы",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Кровельные работы",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Наружная отделка",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Внутренняя отделка",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Ремонт и реконструкция",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Пристройки и террасы",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H2",
+                  "text": "Надёжность, которая видна в каждом доме",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H2",
+                  "text": "Преобразим ваш деревянный дом!",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H2",
+                  "text": "Как мы работаем?",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H2",
+                  "text": "Примеры работ по направлениям",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Ремонт основания дома",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Замена старого фундамента",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Монтаж кровельного покрытия",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Ремонт стропильной системы",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Замена нижних венцов",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Подъём деревянного дома",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Восстановление фасада",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Защитная покраска древесины",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Наружное утепление",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Установка окон",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Деревянная терраса",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Крыльцо и входная группа",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Дренаж вокруг дома",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Устройство отмостки",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Монтаж деревянного пола",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Внутренняя отделка",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Реконструкция деревянного дома",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Каркасная пристройка",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Пристройка к дому",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Деревянное крыльцо с навесом",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H2",
+                  "text": "Отзывы и работы по разным направлениям",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H2",
+                  "text": "Ваш дом в надёжных руках",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "FOOTER",
+                  "text": "Ремонтируем, обновляем и строим деревянные дома — с вниманием к деталям, уважением к материалу и заботой о будущем вашего дома. МОСКВА И МОСКОВСКАЯ ОБЛАСТЬ НАВИГАЦИЯ Услуги Преимущ",
+                  "cls": "site-footer",
+                  "id": ""
+                }
+              ],
+              "fixed": [
+                {
+                  "tag": "DIV",
+                  "id": "",
+                  "cls": "floating-actions",
+                  "text": "Быстрые действия",
+                  "aria": "Быстрые действия",
+                  "title": null,
+                  "href": null,
+                  "top": 679,
+                  "left": 330,
+                  "width": 48,
+                  "height": 152,
+                  "right": 12,
+                  "bottom": 13,
+                  "zIndex": "1400",
+                  "background": "rgba(0, 0, 0, 0)",
+                  "children": [
+                    {
+                      "tag": "BUTTON",
+                      "text": "Открыть контакты",
+                      "href": null,
+                      "cls": "floating-action floating-phone button-sheen-position button-sheen-target",
+                      "title": "",
+                      "aria": "Открыть контакты"
+                    },
+                    {
+                      "tag": "A",
+                      "text": "Написать в WhatsApp",
+                      "href": "https://wa.me/79152925564",
+                      "cls": "floating-action floating-whatsapp",
+                      "title": "",
+                      "aria": "Написать в WhatsApp"
+                    },
+                    {
+                      "tag": "BUTTON",
+                      "text": "Наверх",
+                      "href": null,
+                      "cls": "floating-action floating-top button-sheen-position button-sheen-target",
+                      "title": "Наверх",
+                      "aria": "Наверх"
+                    }
+                  ]
+                }
+              ],
+              "links": [
+                {
+                  "tag": "BUTTON",
+                  "text": "Открыть меню",
+                  "href": null,
+                  "cls": "mobile-menu-toggle button-sheen-position button-sheen-target",
+                  "id": "",
+                  "title": null,
+                  "aria": "Открыть меню"
+                },
+                {
+                  "tag": "A",
+                  "text": "↗ 8 (915) 292-55-64",
+                  "href": "tel:+79152925564",
+                  "cls": "phone",
+                  "id": "",
+                  "title": null,
+                  "aria": null
+                },
+                {
+                  "tag": "A",
+                  "text": "Контакты",
+                  "href": "/kontakty/",
+                  "cls": "",
+                  "id": "",
+                  "title": null,
+                  "aria": null
+                },
+                {
+                  "tag": "A",
+                  "text": "8 (915) 292-55-64",
+                  "href": "tel:+79152925564",
+                  "cls": "footer-phone",
+                  "id": "",
+                  "title": null,
+                  "aria": null
+                },
+                {
+                  "tag": "A",
+                  "text": "Написать в WhatsApp",
+                  "href": "https://wa.me/79152925564",
+                  "cls": "",
+                  "id": "",
+                  "title": null,
+                  "aria": "Написать в WhatsApp"
+                },
+                {
+                  "tag": "A",
+                  "text": "Открыть MAX",
+                  "href": "https://max.ru/",
+                  "cls": "",
+                  "id": "",
+                  "title": null,
+                  "aria": "Открыть MAX"
+                },
+                {
+                  "tag": "BUTTON",
+                  "text": "Открыть контакты",
+                  "href": null,
+                  "cls": "floating-action floating-phone button-sheen-position button-sheen-target",
+                  "id": "",
+                  "title": null,
+                  "aria": "Открыть контакты"
+                },
+                {
+                  "tag": "A",
+                  "text": "Написать в WhatsApp",
+                  "href": "https://wa.me/79152925564",
+                  "cls": "floating-action floating-whatsapp",
+                  "id": "",
+                  "title": null,
+                  "aria": "Написать в WhatsApp"
+                }
+              ],
+              "footerPresent": true
+            },
+            "page_errors": [],
+            "screenshot": "servis-remstroi-mobile.png",
+            "phone_panel_click_observations": []
+          }
+        }
+      },
+      "prom-skupka": {
+        "viewports": {
+          "desktop": {
+            "http_status": 200,
+            "dom": {
+              "title": "Выкуп промышленного холодильного оборудования — prom-skupka",
+              "bodyWidth": 1440,
+              "viewportWidth": 1440,
+              "headings": [
+                {
+                  "tag": "H1",
+                  "text": "Купим дорого промышленное холодильное оборудование",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H2",
+                  "text": "Готовы дорого купить промышленное холодильное оборудование",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Холодильная машина",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Холодильные установки",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Компрессорные установки",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Холодильные агрегаты",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Холодильные испарители",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Промышленные компрессоры",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H2",
+                  "text": "Продайте холодильное оборудование выгодно — без хлопот с демонтажем и вывозом",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H2",
+                  "text": "Примеры выкупаемого оборудования",
+                  "cls": "",
+                  "id": "gallery-title"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Номенклатуры и серии",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Серии ФУУ и ФУ",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "ХМ, ХМВ, МВТ и ФМВ",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Серии ТХМВ и ТКФ",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "ХТМФ, ШХТМ и ТХТМ",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Серия МКТ",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Серии ФМ, ФМВ и ФК",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Как разобраться в обозначении?",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Это не повод отказываться от оценки",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H2",
+                  "text": "Работаем в городах Московской области",
+                  "cls": "",
+                  "id": "area-title"
+                },
+                {
+                  "tag": "H3",
+                  "text": "Города, в которых мы работаем",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H2",
+                  "text": "Как мы работаем",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Заявка",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Оценка",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Согласование цены",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Демонтаж и погрузка",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Оплата и вывоз",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H2",
+                  "text": "Покупаем оборудование в разном состоянии",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "От первого обращения до вывоза оборудования",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H2",
+                  "text": "Обсудим выкуп вашего оборудования",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Принимаем предложения по всей России",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "FOOTER",
+                  "text": "❄ prom-skupka Выкуп промышленного холодильного оборудования Выкуп промышленного холодильного оборудования, компрессорных агрегатов, испарителей и конденсаторов. © prom-skupka.ru Чт",
+                  "cls": "footer",
+                  "id": ""
+                }
+              ],
+              "fixed": [],
+              "links": [
+                {
+                  "tag": "A",
+                  "text": "Контакты",
+                  "href": "#contacts",
+                  "cls": "",
+                  "id": "",
+                  "title": null,
+                  "aria": null
+                },
+                {
+                  "tag": "A",
+                  "text": "ПОЗВОНИТЕ НАМ +7 (915) 292-55-64",
+                  "href": "tel:+79152925564",
+                  "cls": "phone",
+                  "id": "",
+                  "title": null,
+                  "aria": null
+                },
+                {
+                  "tag": "A",
+                  "text": "Заказать звонок",
+                  "href": "tel:+79152925564",
+                  "cls": "btn primary",
+                  "id": "",
+                  "title": null,
+                  "aria": null
+                },
+                {
+                  "tag": "A",
+                  "text": "☎ Позвонить нам",
+                  "href": "tel:+79152925564",
+                  "cls": "btn blue",
+                  "id": "",
+                  "title": null,
+                  "aria": null
+                },
+                {
+                  "tag": "A",
+                  "text": "Получить предложение",
+                  "href": "mailto:zakaz@promskupka.ru?subject=Оценка%20промышленного%20холодильного%20оборудования&body=Здравствуйте!%20Прошу%20оценить%20оборудование.%0A%0AМодель%20и%20описание:%20%0AГород:%20%0AСостояние:%20%0AКонтактный%20телефон:%20",
+                  "cls": "banner-action",
+                  "id": "",
+                  "title": null,
+                  "aria": null
+                },
+                {
+                  "tag": "A",
+                  "text": "+7 (915) 292-55-64",
+                  "href": "tel:+79152925564",
+                  "cls": "banner-phone",
+                  "id": "",
+                  "title": null,
+                  "aria": null
+                },
+                {
+                  "tag": "A",
+                  "text": "Отправить модель на оценку",
+                  "href": "mailto:zakaz@promskupka.ru?subject=Оценка%20модели%20холодильного%20оборудования&body=Здравствуйте!%20Прошу%20оценить%20моё%20оборудование.%0A%0AОбозначение%20модели:%20%0AГород:%20%0AСостояние:%20%0AКонтакт:%20",
+                  "cls": "nom-action",
+                  "id": "",
+                  "title": null,
+                  "aria": null
+                },
+                {
+                  "tag": "A",
+                  "text": "+7 (915) 292-55-64",
+                  "href": "tel:+79152925564",
+                  "cls": "",
+                  "id": "",
+                  "title": null,
+                  "aria": null
+                },
+                {
+                  "tag": "A",
+                  "text": "+7 (915) 292-55-64",
+                  "href": "tel:+79152925564",
+                  "cls": "big-phone",
+                  "id": "",
+                  "title": null,
+                  "aria": null
+                },
+                {
+                  "tag": "A",
+                  "text": "Контакты",
+                  "href": "#contacts",
+                  "cls": "",
+                  "id": "",
+                  "title": null,
+                  "aria": null
+                }
+              ],
+              "footerPresent": true
+            },
+            "page_errors": [],
+            "screenshot": "prom-skupka-desktop.png",
+            "phone_panel_click_observations": []
+          },
+          "mobile": {
+            "http_status": 200,
+            "dom": {
+              "title": "Выкуп промышленного холодильного оборудования — prom-skupka",
+              "bodyWidth": 390,
+              "viewportWidth": 390,
+              "headings": [
+                {
+                  "tag": "H1",
+                  "text": "Купим дорого промышленное холодильное оборудование",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H2",
+                  "text": "Готовы дорого купить промышленное холодильное оборудование",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Холодильная машина",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Холодильные установки",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Компрессорные установки",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Холодильные агрегаты",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Холодильные испарители",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Промышленные компрессоры",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H2",
+                  "text": "Продайте холодильное оборудование выгодно — без хлопот с демонтажем и вывозом",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H2",
+                  "text": "Примеры выкупаемого оборудования",
+                  "cls": "",
+                  "id": "gallery-title"
+                },
+                {
+                  "tag": "H2",
+                  "text": "Номенклатуры и серии",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Серии ФУУ и ФУ",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "ХМ, ХМВ, МВТ и ФМВ",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Серии ТХМВ и ТКФ",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "ХТМФ, ШХТМ и ТХТМ",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Серия МКТ",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Серии ФМ, ФМВ и ФК",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Как разобраться в обозначении?",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Это не повод отказываться от оценки",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H2",
+                  "text": "Работаем в городах Московской области",
+                  "cls": "",
+                  "id": "area-title"
+                },
+                {
+                  "tag": "H3",
+                  "text": "Города, в которых мы работаем",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H2",
+                  "text": "Как мы работаем",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Заявка",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Оценка",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Согласование цены",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Демонтаж и погрузка",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Оплата и вывоз",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H2",
+                  "text": "Покупаем оборудование в разном состоянии",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "От первого обращения до вывоза оборудования",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H2",
+                  "text": "Обсудим выкуп вашего оборудования",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "H3",
+                  "text": "Принимаем предложения по всей России",
+                  "cls": "",
+                  "id": ""
+                },
+                {
+                  "tag": "FOOTER",
+                  "text": "❄ prom-skupka Выкуп промышленного холодильного оборудования Выкуп промышленного холодильного оборудования, компрессорных агрегатов, испарителей и конденсаторов. © prom-skupka.ru Чт",
+                  "cls": "footer",
+                  "id": ""
+                }
+              ],
+              "fixed": [],
+              "links": [
+                {
+                  "tag": "A",
+                  "text": "",
+                  "href": "tel:+79152925564",
+                  "cls": "",
+                  "id": "",
+                  "title": null,
+                  "aria": null
+                },
+                {
+                  "tag": "A",
+                  "text": "☎ Позвонить нам",
+                  "href": "tel:+79152925564",
+                  "cls": "btn blue",
+                  "id": "",
+                  "title": null,
+                  "aria": null
+                },
+                {
+                  "tag": "A",
+                  "text": "Получить предложение",
+                  "href": "mailto:zakaz@promskupka.ru?subject=Оценка%20промышленного%20холодильного%20оборудования&body=Здравствуйте!%20Прошу%20оценить%20оборудование.%0A%0AМодель%20и%20описание:%20%0AГород:%20%0AСостояние:%20%0AКонтактный%20телефон:%20",
+                  "cls": "banner-action",
+                  "id": "",
+                  "title": null,
+                  "aria": null
+                },
+                {
+                  "tag": "A",
+                  "text": "+7 (915) 292-55-64",
+                  "href": "tel:+79152925564",
+                  "cls": "banner-phone",
+                  "id": "",
+                  "title": null,
+                  "aria": null
+                },
+                {
+                  "tag": "A",
+                  "text": "Отправить модель на оценку",
+                  "href": "mailto:zakaz@promskupka.ru?subject=Оценка%20модели%20холодильного%20оборудования&body=Здравствуйте!%20Прошу%20оценить%20моё%20оборудование.%0A%0AОбозначение%20модели:%20%0AГород:%20%0AСостояние:%20%0AКонтакт:%20",
+                  "cls": "nom-action",
+                  "id": "",
+                  "title": null,
+                  "aria": null
+                },
+                {
+                  "tag": "A",
+                  "text": "+7 (915) 292-55-64",
+                  "href": "tel:+79152925564",
+                  "cls": "",
+                  "id": "",
+                  "title": null,
+                  "aria": null
+                },
+                {
+                  "tag": "A",
+                  "text": "+7 (915) 292-55-64",
+                  "href": "tel:+79152925564",
+                  "cls": "big-phone",
+                  "id": "",
+                  "title": null,
+                  "aria": null
+                },
+                {
+                  "tag": "A",
+                  "text": "Контакты",
+                  "href": "#contacts",
+                  "cls": "",
+                  "id": "",
+                  "title": null,
+                  "aria": null
+                }
+              ],
+              "footerPresent": true
+            },
+            "page_errors": [],
+            "screenshot": "prom-skupka-mobile.png",
+            "phone_panel_click_observations": []
+          }
+        }
+      }
+    }
+  }
+}

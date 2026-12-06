@@ -1,0 +1,53 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-06T20:29:45.483419+00:00",
+  "finished_at_utc": "2026-12-06T20:30:10.370785+00:00",
+  "total_duration_seconds": 24.887,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "audit-both-sites-floating-ui",
+      "name": "Inspect website nav contacts footer messenger links and floating/right-side panels in Chrome",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 600,
+      "duration_seconds": 24.876,
+      "started_at_utc": "2026-12-06T20:29:45.491459+00:00",
+      "finished_at_utc": "2026-12-06T20:30:10.368689+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\audit-both-sites-floating-ui\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/audit-both-sites-floating-ui/workspace",
+      "stdout": "tasks/audit-both-sites-floating-ui/stdout.log",
+      "stderr": "tasks/audit-both-sites-floating-ui/stderr.log",
+      "artifacts": [
+        "tasks/audit-both-sites-floating-ui/artifacts/audit-summary.json",
+        "tasks/audit-both-sites-floating-ui/artifacts/browser-audit.json",
+        "tasks/audit-both-sites-floating-ui/artifacts/handler-preflight.json",
+        "tasks/audit-both-sites-floating-ui/artifacts/prom-skupka-current-audit.json",
+        "tasks/audit-both-sites-floating-ui/artifacts/prom-skupka-current.html",
+        "tasks/audit-both-sites-floating-ui/artifacts/prom-skupka-desktop.png",
+        "tasks/audit-both-sites-floating-ui/artifacts/prom-skupka-mobile.png",
+        "tasks/audit-both-sites-floating-ui/artifacts/servis-remstroi-desktop.png",
+        "tasks/audit-both-sites-floating-ui/artifacts/servis-remstroi-mobile.png",
+        "tasks/audit-both-sites-floating-ui/artifacts/servis-remstroi-phone-panel-open.png",
+        "tasks/audit-both-sites-floating-ui/artifacts/servis-remstroi-source-audit.json",
+        "tasks/audit-both-sites-floating-ui/artifacts/servis-remstroi-source.html"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

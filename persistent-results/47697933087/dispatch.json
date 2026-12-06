@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "93bbf232fefb48d084764526e7afcca32cca323f",
+  "run_id": "47697933087",
+  "manifests": [
+    {
+      "path": "inbox/audit-floating-contacts-ui-20261206-01.json",
+      "name": "Read-only audit of current Prom-Skupka page and Servis Remstroi floating contacts UI",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 600,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}

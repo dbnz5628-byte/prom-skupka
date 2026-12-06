@@ -1,0 +1,17 @@
+{
+  "handler_version": "2.5.0",
+  "site_files_api_reachable": true,
+  "available_features": [
+    "backup_list_restore",
+    "inventory_snapshots",
+    "pagination",
+    "recursive_inventory",
+    "resumable_upload",
+    "sha256",
+    "zip_create",
+    "zip_list_test_extract"
+  ],
+  "database_configured": false,
+  "database_modified": false,
+  "site_files_modified": false
+}

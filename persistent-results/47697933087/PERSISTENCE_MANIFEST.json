@@ -1,0 +1,115 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnz5628-byte/prom-skupka",
+  "run_id": "47697933087",
+  "run_attempt": 1,
+  "source_commit": "93bbf232fefb48d084764526e7afcca32cca323f",
+  "results_branch": "sandbox-results/run-47697933087-attempt-1",
+  "published_at_utc": "2026-12-06T20:30:11.538708+00:00",
+  "persisted_file_count": 19,
+  "persisted_bytes": 11624297,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 534,
+      "sha256": "de4fe0e330b5801517061acadb5a93fd22576babbd55b4a5955e9329d1674062"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 2367,
+      "sha256": "e04aa76f36f5669d4b8b6b32996b517b8cb5d07fe059e1bacbbb98443c0946c3"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1610,
+      "sha256": "d085c4f3f3f0fd234d690dd6f06942e60a785514a98a70c1427704911fe8b112"
+    },
+    {
+      "path": "tasks/audit-both-sites-floating-ui/artifacts/audit-summary.json",
+      "size_bytes": 402,
+      "sha256": "31cc9aabc17de7fbb66f7e25d2367905f6fe203ffeec2b8ed3515a074b3c8a0c"
+    },
+    {
+      "path": "tasks/audit-both-sites-floating-ui/artifacts/browser-audit.json",
+      "size_bytes": 46346,
+      "sha256": "01de11c809d37d8498463060f756f0b5d0250de3fca35acb525ec1ac86690996"
+    },
+    {
+      "path": "tasks/audit-both-sites-floating-ui/artifacts/handler-preflight.json",
+      "size_bytes": 392,
+      "sha256": "22e7d5f6f20cec550526d3ec0eb965da4f2066926a8e7e707ca36380a77bc94e"
+    },
+    {
+      "path": "tasks/audit-both-sites-floating-ui/artifacts/prom-skupka-current-audit.json",
+      "size_bytes": 9900,
+      "sha256": "6a5ec11592402686f4f111c9671fef4f8c427f91cd4f62d8586376eae4f403d1"
+    },
+    {
+      "path": "tasks/audit-both-sites-floating-ui/artifacts/prom-skupka-current.html",
+      "size_bytes": 128657,
+      "sha256": "e3f3823ca8f6bde0bdba66bc4653cd585998dfbbbf2bfbf31965729f9158d2e5"
+    },
+    {
+      "path": "tasks/audit-both-sites-floating-ui/artifacts/prom-skupka-desktop.png",
+      "size_bytes": 4448609,
+      "sha256": "9b854662dd33f60c87ee940d2074f424075cfcb1b341de6e4d0ca22dc6fbb663"
+    },
+    {
+      "path": "tasks/audit-both-sites-floating-ui/artifacts/prom-skupka-mobile.png",
+      "size_bytes": 70509,
+      "sha256": "7e8de48b76eb6eed5db81eee2c5128da8a0d8e13447703ca9696ee267c0dcdfd"
+    },
+    {
+      "path": "tasks/audit-both-sites-floating-ui/artifacts/servis-remstroi-desktop.png",
+      "size_bytes": 5405671,
+      "sha256": "c7da445124b7ab74f2bfda846600a4131c4ba43799217b6bd599a070f056cceb"
+    },
+    {
+      "path": "tasks/audit-both-sites-floating-ui/artifacts/servis-remstroi-mobile.png",
+      "size_bytes": 438069,
+      "sha256": "6896ddebf61ce83e8b1d40e5e515612b3122a015253329e59a8fe42112d94cab"
+    },
+    {
+      "path": "tasks/audit-both-sites-floating-ui/artifacts/servis-remstroi-phone-panel-open.png",
+      "size_bytes": 713353,
+      "sha256": "9fbdc2fd73d7502a3bf9aa65fc1bf6679140e9ef403335c6026d9d9f085aef97"
+    },
+    {
+      "path": "tasks/audit-both-sites-floating-ui/artifacts/servis-remstroi-source-audit.json",
+      "size_bytes": 16348,
+      "sha256": "fed754485efee49ac0b57c75c7886f6b3873a070798786cef165caeb4b2f7eb7"
+    },
+    {
+      "path": "tasks/audit-both-sites-floating-ui/artifacts/servis-remstroi-source.html",
+      "size_bytes": 249880,
+      "sha256": "1a8c86c1b7d00c7a283ef043b8ad363867330c14080ece029b8f0d0aebae1cf1"
+    },
+    {
+      "path": "tasks/audit-both-sites-floating-ui/result.json",
+      "size_bytes": 1819,
+      "sha256": "ed005124dba4544d3a10bc8e5d274e5ba884c0bd24f328aa2325407bea79d4ca"
+    },
+    {
+      "path": "tasks/audit-both-sites-floating-ui/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/audit-both-sites-floating-ui/stdout.log",
+      "size_bytes": 77060,
+      "sha256": "78ee52ad1f537b6ad4403f3d4082169528d71be19de31778e5ac5606962d3871"
+    },
+    {
+      "path": "tasks/audit-both-sites-floating-ui/workspace/_cloud_task.py",
+      "size_bytes": 12771,
+      "sha256": "22de4d3d105aa6c35b04e98a667f84a0bff1df19e32cf68a9e4db4c646dde5b1"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47697933087"
+}
