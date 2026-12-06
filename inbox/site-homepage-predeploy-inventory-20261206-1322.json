@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Read-only site inventory before static homepage deployment",
+  "workers": 1,
+  "timeout_seconds": 180,
+  "tasks": [
+    {
+      "id": "site-root-inventory",
+      "name": "Inventory root and existing index files without modifying the site",
+      "code": "from __future__ import annotations\nimport json, os, sys\nfrom pathlib import Path\nsys.path.insert(0, os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient\n\napi = SiteFilesApiClient.from_environment()\nroot = api.list_dir(\"\", limit=250)\nitems = root.get(\"items\", [])\nsafe_items = []\nfor item in items:\n    if isinstance(item, dict):\n        safe_items.append({\n            \"name\": item.get(\"name\"),\n            \"path\": item.get(\"path\"),\n            \"type\": item.get(\"type\") or item.get(\"kind\"),\n            \"size\": item.get(\"size\"),\n        })\n\ncandidates = {}\nfor path in [\"index.html\", \"index.htm\", \"index.php\", \"default.html\", \"default.php\"]:\n    try:\n        candidates[path] = api.stat(path)\n    except Exception as exc:\n        candidates[path] = {\"exists\": False, \"error_type\": type(exc).__name__}\n\nbackup_info = None\ntry:\n    b = api.backup_list(limit=10)\n    backup_info = {\n        \"items\": b.get(\"items\", [])[:10],\n        \"has_more\": b.get(\"has_more\"),\n    }\nexcept Exception as exc:\n    backup_info = {\"error_type\": type(exc).__name__, \"message\": str(exc)[:300]}\n\nresult = {\n    \"status\": \"success\",\n    \"root_items\": safe_items,\n    \"root_has_more\": root.get(\"has_more\"),\n    \"candidate_index_files\": candidates,\n    \"recent_site_backups\": backup_info,\n    \"site_files_modified\": False,\n    \"database_modified\": False,\n    \"credentials_emitted\": False,\n}\nout = Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"])\nout.mkdir(parents=True, exist_ok=True)\n(out / \"site-root-inventory.json\").write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding=\"utf-8\")\nprint(\"SITE_ROOT_INVENTORY=SUCCESS\")\nprint(json.dumps(result, ensure_ascii=False, indent=2))\n",
+      "timeout_seconds": 180
+    }
+  ]
+}
