@@ -1,0 +1,28 @@
+{
+  "status": "preflight_success",
+  "site_domain": "prom-skupka.ru",
+  "source_image_url": "https://promskupka.ru/images/event_6.jpg",
+  "source_image_final_url": "https://promskupka.ru/images/event_6.jpg",
+  "source_image_http_status": 200,
+  "source_image_content_type": "image/jpeg",
+  "source_image_bytes": 54745,
+  "source_image_sha256": "980ae64dc428b10859dc6c7a7e38432fe6c6b080609a9963c65cdc2ce949aead",
+  "source_image_dimensions": [
+    500,
+    400
+  ],
+  "live_index_bytes": 23132,
+  "live_index_sha256": "b765ae713a33266595f8b6d33e8f627aed6b3113adf750ab8025a74580138df9",
+  "live_site_http_status": 200,
+  "live_site_final_url": "https://prom-skupka.ru/",
+  "live_site_content_type": "text/html; charset=utf-8",
+  "live_http_body_matches_site_files": true,
+  "hero_css": "padding:48px 0;background:linear-gradient(120deg,#f8fcff,#e8f5fd 60%,#d7effc)",
+  "hero_element_found": true,
+  "asset_directory_count": 6,
+  "new_hero_asset_absent": true,
+  "crazyrouter_api_key_present": true,
+  "site_files_modified": false,
+  "database_modified": false,
+  "credentials_emitted": false
+}

@@ -1,0 +1,26 @@
+{
+  "id": "hero-current-preflight",
+  "name": "Read source image and live hero with no site changes",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 120,
+  "duration_seconds": 5.825,
+  "started_at_utc": "2026-12-06T15:11:42.048564+00:00",
+  "finished_at_utc": "2026-12-06T15:11:47.874735+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\hero-current-preflight\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/hero-current-preflight/workspace",
+  "stdout": "tasks/hero-current-preflight/stdout.log",
+  "stderr": "tasks/hero-current-preflight/stderr.log",
+  "artifacts": [
+    "tasks/hero-current-preflight/artifacts/event_6-source.jpg",
+    "tasks/hero-current-preflight/artifacts/existing-index.html",
+    "tasks/hero-current-preflight/artifacts/hero-preflight.json"
+  ],
+  "error": null
+}
