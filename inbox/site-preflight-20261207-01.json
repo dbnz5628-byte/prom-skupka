@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Проверка соединения с prom-skupka.ru перед изменением сайта",
+  "workers": 1,
+  "timeout_seconds": 300,
+  "tasks": [
+    {
+      "id": "site-handler-preflight-20261207",
+      "name": "Read-only Site Handler preflight",
+      "script": "sandbox/tasks/site_handler_preflight.py",
+      "timeout_seconds": 180
+    }
+  ]
+}
