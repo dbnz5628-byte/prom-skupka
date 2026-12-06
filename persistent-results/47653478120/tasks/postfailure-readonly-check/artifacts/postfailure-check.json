@@ -1,0 +1,14 @@
+{
+  "status": "unchanged_after_quota_failure",
+  "index_sha256": "b765ae713a33266595f8b6d33e8f627aed6b3113adf750ab8025a74580138df9",
+  "expected_index_sha256": "b765ae713a33266595f8b6d33e8f627aed6b3113adf750ab8025a74580138df9",
+  "index_matches_preflight": true,
+  "http_status": 200,
+  "http_body_sha256": "b765ae713a33266595f8b6d33e8f627aed6b3113adf750ab8025a74580138df9",
+  "http_matches_site_files": true,
+  "new_hero_asset_present": false,
+  "asset_listing_count": 6,
+  "site_files_modified_by_generation_task": false,
+  "database_modified": false,
+  "credentials_emitted": false
+}

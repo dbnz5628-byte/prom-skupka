@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "bcbad20602919669cf50213b04e9c86d962352aa",
+  "run_id": "47653478120",
+  "manifests": [
+    {
+      "path": "inbox/hero-image-postfailure-readonly-check-20261206-1730.json",
+      "name": "Read-only verify site after image generation quota refusal",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 180,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}

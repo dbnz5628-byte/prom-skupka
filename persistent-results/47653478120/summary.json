@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-06T13:11:29.692240+00:00",
+  "finished_at_utc": "2026-12-06T13:11:31.523150+00:00",
+  "total_duration_seconds": 1.831,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "postfailure-readonly-check",
+      "name": "Verify homepage and assets remain unchanged",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 100,
+      "duration_seconds": 1.823,
+      "started_at_utc": "2026-12-06T13:11:29.698265+00:00",
+      "finished_at_utc": "2026-12-06T13:11:31.523150+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\postfailure-readonly-check\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/postfailure-readonly-check/workspace",
+      "stdout": "tasks/postfailure-readonly-check/stdout.log",
+      "stderr": "tasks/postfailure-readonly-check/stderr.log",
+      "artifacts": [
+        "tasks/postfailure-readonly-check/artifacts/postfailure-check.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
