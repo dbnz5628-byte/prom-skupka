@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "D:\a\prom-skupka\prom-skupka\cloud-sandbox-output\tasks\gallery-click-fix-deploy\workspace\_cloud_task.py", line 120, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "D:\a\prom-skupka\prom-skupka\cloud-sandbox-output\tasks\gallery-click-fix-deploy\workspace\_cloud_task.py", line 41, in main
+    text = replace_once(
+           ^^^^^^^^^^^^^
+  File "D:\a\prom-skupka\prom-skupka\cloud-sandbox-output\tasks\gallery-click-fix-deploy\workspace\_cloud_task.py", line 12, in replace_once
+    raise RuntimeError(f"Expected exactly one {label} fragment; found {count}.")
+RuntimeError: Expected exactly one main carousel pointer-down state fragment; found 0.
