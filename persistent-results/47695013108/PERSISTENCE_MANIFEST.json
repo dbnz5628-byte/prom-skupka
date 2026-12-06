@@ -1,0 +1,250 @@
+{
+  "status": "published",
+  "execution_status": "failed",
+  "execute_step_outcome": "failure",
+  "repository": "dbnz5628-byte/prom-skupka",
+  "run_id": "47695013108",
+  "run_attempt": 1,
+  "source_commit": "93bc2c3b0802e3f3138b4de072e921da0e21af87",
+  "results_branch": "sandbox-results/run-47695013108-attempt-1",
+  "published_at_utc": "2026-12-06T20:02:44.601516+00:00",
+  "persisted_file_count": 46,
+  "persisted_bytes": 3085077,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 528,
+      "sha256": "bfba97269507fc26b0096625716e24787a80f507d01f108d7f8e3475f9363e7b"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 4886,
+      "sha256": "c7e4456956363e816c8fd60814a97eda76138ed206aca3baeb0375130f594df0"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 3849,
+      "sha256": "654a13859d56d128d3ca24d053735dc39ef6a3fe81d2b48802cc73453f63c409"
+    },
+    {
+      "path": "tasks/gallery-cities-deploy-qa/artifacts/city-links-audit.json",
+      "size_bytes": 185,
+      "sha256": "621736775279948d5b5603a4bcb15a646d09603bc77b2246fc7e96a6f91df9b9"
+    },
+    {
+      "path": "tasks/gallery-cities-deploy-qa/artifacts/gallery-assets/equipment-01-full.jpg",
+      "size_bytes": 92864,
+      "sha256": "06a9445bfa284edcead1a329265c2ffbd74a731f749a3dcef8197932cfe09ec9"
+    },
+    {
+      "path": "tasks/gallery-cities-deploy-qa/artifacts/gallery-assets/equipment-01-preview.jpg",
+      "size_bytes": 26925,
+      "sha256": "0162f6173727eb26d27ca066714299e91cafbb5e30d892328ec739642c908bd2"
+    },
+    {
+      "path": "tasks/gallery-cities-deploy-qa/artifacts/gallery-assets/equipment-02-full.jpg",
+      "size_bytes": 105972,
+      "sha256": "77f322c95dc6a5e3b8acf580e6d141e9a6195ada2bfe8d80b4888ae454c5ab2f"
+    },
+    {
+      "path": "tasks/gallery-cities-deploy-qa/artifacts/gallery-assets/equipment-02-preview.jpg",
+      "size_bytes": 32406,
+      "sha256": "95a2fa5e98b6d46c5d5967cfc24433eb36e2730371e720596029daa2b79d2cae"
+    },
+    {
+      "path": "tasks/gallery-cities-deploy-qa/artifacts/gallery-assets/equipment-03-full.jpg",
+      "size_bytes": 141324,
+      "sha256": "655df777f09d3266c6bce607a0cb6388c8b7bee77fcff89b85cb0af38568a399"
+    },
+    {
+      "path": "tasks/gallery-cities-deploy-qa/artifacts/gallery-assets/equipment-03-preview.jpg",
+      "size_bytes": 36639,
+      "sha256": "d1f739ac2eb107fb22b0710761533386ac585b4f7aa9ca547d5154c3afd4a61e"
+    },
+    {
+      "path": "tasks/gallery-cities-deploy-qa/artifacts/gallery-assets/equipment-04-full.jpg",
+      "size_bytes": 97471,
+      "sha256": "eb84ef986acfce964a53212e21dbd1c126857418ab39ded6c5a5f331f420ba00"
+    },
+    {
+      "path": "tasks/gallery-cities-deploy-qa/artifacts/gallery-assets/equipment-04-preview.jpg",
+      "size_bytes": 27502,
+      "sha256": "709be1f67cb31b01478a2ffcffa24d8d49bc30da295bdd21c8fca498609ce928"
+    },
+    {
+      "path": "tasks/gallery-cities-deploy-qa/artifacts/gallery-assets/equipment-05-full.jpg",
+      "size_bytes": 93698,
+      "sha256": "f769ed61ea3c40fec829ec41dd38eea5c578f67a123da18b2984d13afc3bc93a"
+    },
+    {
+      "path": "tasks/gallery-cities-deploy-qa/artifacts/gallery-assets/equipment-05-preview.jpg",
+      "size_bytes": 28493,
+      "sha256": "3f4544aa0d57b0203efef22a9e0a0cc40e53e8229ffa986ba280497d9ed38918"
+    },
+    {
+      "path": "tasks/gallery-cities-deploy-qa/artifacts/gallery-assets/equipment-06-full.jpg",
+      "size_bytes": 142060,
+      "sha256": "ddc56cb4a93e3971ddf1809c68520e1c469df07abddd612271013867089f469c"
+    },
+    {
+      "path": "tasks/gallery-cities-deploy-qa/artifacts/gallery-assets/equipment-06-preview.jpg",
+      "size_bytes": 34373,
+      "sha256": "90963833bdbb666bbf00343785724d3bafdf7b118dbd386ed03cb673f36ef3ab"
+    },
+    {
+      "path": "tasks/gallery-cities-deploy-qa/artifacts/gallery-assets/equipment-07-full.jpg",
+      "size_bytes": 127543,
+      "sha256": "6cfeea2ddd982e32a8bb14024c3c683ab4fc64591670cb951888042238f9a409"
+    },
+    {
+      "path": "tasks/gallery-cities-deploy-qa/artifacts/gallery-assets/equipment-07-preview.jpg",
+      "size_bytes": 32335,
+      "sha256": "0905aee168f98ac6303bf76d653898c27e430e47d40017154048d2cad8d1cba1"
+    },
+    {
+      "path": "tasks/gallery-cities-deploy-qa/artifacts/gallery-assets/equipment-08-full.jpg",
+      "size_bytes": 121685,
+      "sha256": "7a182d763945c91e7af1aa6213e136b779f3a9e5268e8b3515396a5bbeef067c"
+    },
+    {
+      "path": "tasks/gallery-cities-deploy-qa/artifacts/gallery-assets/equipment-08-preview.jpg",
+      "size_bytes": 31340,
+      "sha256": "34b8bebfab23974d358c58a38b76e97a7b4dd6c100364c608928988c9bdf5092"
+    },
+    {
+      "path": "tasks/gallery-cities-deploy-qa/artifacts/gallery-assets/equipment-09-full.jpg",
+      "size_bytes": 120770,
+      "sha256": "717c1364424acbb23799a0e812911a24852bb8678a64d758a76614f59001432b"
+    },
+    {
+      "path": "tasks/gallery-cities-deploy-qa/artifacts/gallery-assets/equipment-09-preview.jpg",
+      "size_bytes": 32888,
+      "sha256": "aed802e139a241d8c73f4735c28d852d6dd5bd2c477013fca953319633cd1065"
+    },
+    {
+      "path": "tasks/gallery-cities-deploy-qa/artifacts/gallery-assets/equipment-10-full.jpg",
+      "size_bytes": 84936,
+      "sha256": "e8591bded99b1ac95ed05b27ef92e47ed4588181e61f6c39106d20f2c09ad855"
+    },
+    {
+      "path": "tasks/gallery-cities-deploy-qa/artifacts/gallery-assets/equipment-10-preview.jpg",
+      "size_bytes": 27149,
+      "sha256": "0f7e2c729b82caa47b02c72905ce23b95fe6e649749d77c4c349c40eca3a64d7"
+    },
+    {
+      "path": "tasks/gallery-cities-deploy-qa/artifacts/gallery-assets/equipment-11-full.jpg",
+      "size_bytes": 186720,
+      "sha256": "314d45fe0ce250bf3343386241a14430bcf8d30609c2dad2eb336b31bc9ef93b"
+    },
+    {
+      "path": "tasks/gallery-cities-deploy-qa/artifacts/gallery-assets/equipment-11-preview.jpg",
+      "size_bytes": 46052,
+      "sha256": "0ca13ee864247393d81fbe1e79b41cb4f6ecacb069f2f6206a9ab966fed9ba84"
+    },
+    {
+      "path": "tasks/gallery-cities-deploy-qa/artifacts/gallery-assets/equipment-12-full.jpg",
+      "size_bytes": 140806,
+      "sha256": "c6bece2ec0de87f9c2b128bd7d4e2291cf56015fe858987af4f7ed823a5e2dfb"
+    },
+    {
+      "path": "tasks/gallery-cities-deploy-qa/artifacts/gallery-assets/equipment-12-preview.jpg",
+      "size_bytes": 35661,
+      "sha256": "c79c022c6717cd7016d7bfb11829fd8bf9743cf45bde9597bc613a73935dfc6d"
+    },
+    {
+      "path": "tasks/gallery-cities-deploy-qa/artifacts/gallery-assets/equipment-13-full.jpg",
+      "size_bytes": 150656,
+      "sha256": "c368685f459590ecf5eb1d86bf792f3fc54424d30ef5d2de560c550700c08d6f"
+    },
+    {
+      "path": "tasks/gallery-cities-deploy-qa/artifacts/gallery-assets/equipment-13-preview.jpg",
+      "size_bytes": 37221,
+      "sha256": "d7ba30d1fcf6a02b0fa81b68493441f60a29f5342b60e230adc9512e02e54003"
+    },
+    {
+      "path": "tasks/gallery-cities-deploy-qa/artifacts/gallery-assets/equipment-14-full.jpg",
+      "size_bytes": 117279,
+      "sha256": "1d7ef01d87a41d965f90ae429ebc5ccb45485978293e979c47a6f7eb4a0cb46c"
+    },
+    {
+      "path": "tasks/gallery-cities-deploy-qa/artifacts/gallery-assets/equipment-14-preview.jpg",
+      "size_bytes": 33447,
+      "sha256": "6c07f828a1ac612997ac59514265c25ad5511422771efbe3b4a275d36f179f0b"
+    },
+    {
+      "path": "tasks/gallery-cities-deploy-qa/artifacts/gallery-assets/equipment-15-full.jpg",
+      "size_bytes": 106988,
+      "sha256": "4bd4e79b17d69b9dcdb20d2b4c2563bf9394ab2cf3075acbab51c08cee7bd575"
+    },
+    {
+      "path": "tasks/gallery-cities-deploy-qa/artifacts/gallery-assets/equipment-15-preview.jpg",
+      "size_bytes": 31242,
+      "sha256": "c69c1e42fe177c4fb3fbfb84f3cf2158bb1474dfcc3569b012437569e9a87e4d"
+    },
+    {
+      "path": "tasks/gallery-cities-deploy-qa/artifacts/gallery-assets/equipment-16-full.jpg",
+      "size_bytes": 143996,
+      "sha256": "258365f4d7afcd815a2d44a7928bc24fce0ff97ee190a08a012a84cc489d0400"
+    },
+    {
+      "path": "tasks/gallery-cities-deploy-qa/artifacts/gallery-assets/equipment-16-preview.jpg",
+      "size_bytes": 35755,
+      "sha256": "5d65042e8e864197c632ee8b03baac74b5606c792783c9e70d41fc910e38c24b"
+    },
+    {
+      "path": "tasks/gallery-cities-deploy-qa/artifacts/gallery-assets/equipment-17-full.jpg",
+      "size_bytes": 93891,
+      "sha256": "6887f29e3b46cd2344c2f54cc97b43ea933090378e4bbff97d5f28dad1779de8"
+    },
+    {
+      "path": "tasks/gallery-cities-deploy-qa/artifacts/gallery-assets/equipment-17-preview.jpg",
+      "size_bytes": 26171,
+      "sha256": "46511677dc764aefeff16e0521a570ff85a866b2a8a39cce504e4516a802ae90"
+    },
+    {
+      "path": "tasks/gallery-cities-deploy-qa/artifacts/gallery-assets/equipment-18-full.jpg",
+      "size_bytes": 148759,
+      "sha256": "a999503ce5a71a4cbf0c23ff6c3bba0aad1a5cf7d2bb0413ed9fa6ad112d3142"
+    },
+    {
+      "path": "tasks/gallery-cities-deploy-qa/artifacts/gallery-assets/equipment-18-preview.jpg",
+      "size_bytes": 41343,
+      "sha256": "81b08db6a2be44560c5fc9c94f0499001ea27af0385f629d3adcf6486f18f4dd"
+    },
+    {
+      "path": "tasks/gallery-cities-deploy-qa/artifacts/index-after.html",
+      "size_bytes": 129251,
+      "sha256": "0fb5e66bf6c8bcbffcc242cd4c3e9f3c830a43da36f2129c36e8d088eb5eee23"
+    },
+    {
+      "path": "tasks/gallery-cities-deploy-qa/artifacts/index-before.html",
+      "size_bytes": 83718,
+      "sha256": "a13929af7001ee1458c643e21a89d95758179ca139175806351c7571729eb2d6"
+    },
+    {
+      "path": "tasks/gallery-cities-deploy-qa/result.json",
+      "size_bytes": 4231,
+      "sha256": "3236ae3fc6e8f070470c0584e13d41b5464b5647ef4242e83a1c44db77d593f6"
+    },
+    {
+      "path": "tasks/gallery-cities-deploy-qa/stderr.log",
+      "size_bytes": 1255,
+      "sha256": "9487e2da87cbbc7538914cdb1de403c9d4aacb2ed2841c9db7a28f9ca44c3341"
+    },
+    {
+      "path": "tasks/gallery-cities-deploy-qa/stdout.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/gallery-cities-deploy-qa/workspace/_cloud_task.py",
+      "size_bytes": 42814,
+      "sha256": "e5ea1a74c63ef39671c25bfb0fbf38c30beda003b5b94f01d791d19325cbb2e1"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47695013108"
+}

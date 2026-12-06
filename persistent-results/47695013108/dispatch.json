@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "93bc2c3b0802e3f3138b4de072e921da0e21af87",
+  "run_id": "47695013108",
+  "manifests": [
+    {
+      "path": "inbox/gallery-cities-update-20261206-01.json",
+      "name": "Increase Moscow Region city links and add draggable equipment gallery with lightbox",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1200,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
