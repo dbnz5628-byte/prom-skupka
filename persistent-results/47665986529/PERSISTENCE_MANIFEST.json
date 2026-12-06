@@ -1,0 +1,70 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnz5628-byte/prom-skupka",
+  "run_id": "47665986529",
+  "run_attempt": 1,
+  "source_commit": "e8c1de687362b5729869b21c66d847e634990492",
+  "results_branch": "sandbox-results/run-47665986529-attempt-1",
+  "published_at_utc": "2026-12-06T15:17:59.493803+00:00",
+  "persisted_file_count": 10,
+  "persisted_bytes": 1400453,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 498,
+      "sha256": "de9253834bfe808c85e7d2709ce83186d4eac513facf0e6c4748bcc5e0f67a4c"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1478,
+      "sha256": "8c747cabf21324aa7244a9e004898f291b9ef6f8e8f9ebd5f98de267e627c40c"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 832,
+      "sha256": "f7009f998e333694142b82c3777101193c98b774aaa7bc4d7dbe564e4dd99e54"
+    },
+    {
+      "path": "tasks/hero-browser-qa/artifacts/desktop-hero.png",
+      "size_bytes": 1111876,
+      "sha256": "94c13d09ca059ca723e634402c5f2cfcc01e484b6c1c867d5139cd0274808bdc"
+    },
+    {
+      "path": "tasks/hero-browser-qa/artifacts/hero-browser-qa.json",
+      "size_bytes": 2517,
+      "sha256": "1fc349ec47dc9a73ed928fa873169db6b6f52aeab1475ade2069e6a6ee578cbc"
+    },
+    {
+      "path": "tasks/hero-browser-qa/artifacts/mobile-hero.png",
+      "size_bytes": 279395,
+      "sha256": "fedeed87febaac684666151118eec8e1bda7da2475f33c1b801fb2cc1096fcdc"
+    },
+    {
+      "path": "tasks/hero-browser-qa/result.json",
+      "size_bytes": 966,
+      "sha256": "73ab1aac99cb03f0e4c03af44b9066e5e6a763bcd0579173f03340edbeba15e0"
+    },
+    {
+      "path": "tasks/hero-browser-qa/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/hero-browser-qa/stdout.log",
+      "size_bytes": 110,
+      "sha256": "c58e5b12d64e65e4e962f2b32a3dc85d8a79f629c48bc8adfc13c5d40f40871b"
+    },
+    {
+      "path": "tasks/hero-browser-qa/workspace/_cloud_task.py",
+      "size_bytes": 2781,
+      "sha256": "9e388e7dde9c4745ebe3b3863e72fcc80ca4bfc50def763e2a0cda3d7b0ad1e8"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47665986529"
+}

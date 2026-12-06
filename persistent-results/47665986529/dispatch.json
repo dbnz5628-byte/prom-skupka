@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "e8c1de687362b5729869b21c66d847e634990492",
+  "run_id": "47665986529",
+  "manifests": [
+    {
+      "path": "inbox/hero-background-browser-qa-20261206-1900.json",
+      "name": "Read-only browser QA of new 4K hero background",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 240,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}

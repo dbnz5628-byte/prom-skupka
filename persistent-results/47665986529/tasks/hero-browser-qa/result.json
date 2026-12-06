@@ -1,0 +1,26 @@
+{
+  "id": "hero-browser-qa",
+  "name": "Verify 4K background image and color gradient in Chrome at desktop and mobile widths",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 210,
+  "duration_seconds": 14.289,
+  "started_at_utc": "2026-12-06T15:17:43.844761+00:00",
+  "finished_at_utc": "2026-12-06T15:17:58.134202+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\hero-browser-qa\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/hero-browser-qa/workspace",
+  "stdout": "tasks/hero-browser-qa/stdout.log",
+  "stderr": "tasks/hero-browser-qa/stderr.log",
+  "artifacts": [
+    "tasks/hero-browser-qa/artifacts/desktop-hero.png",
+    "tasks/hero-browser-qa/artifacts/hero-browser-qa.json",
+    "tasks/hero-browser-qa/artifacts/mobile-hero.png"
+  ],
+  "error": null
+}

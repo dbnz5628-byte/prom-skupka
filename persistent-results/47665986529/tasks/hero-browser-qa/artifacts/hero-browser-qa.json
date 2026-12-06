@@ -1,0 +1,43 @@
+{
+  "status": "hero_browser_qa_passed",
+  "desktop": {
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    },
+    "http_status": 200,
+    "title": "\u0412\u044b\u043a\u0443\u043f \u043f\u0440\u043e\u043c\u044b\u0448\u043b\u0435\u043d\u043d\u043e\u0433\u043e \u0445\u043e\u043b\u043e\u0434\u0438\u043b\u044c\u043d\u043e\u0433\u043e \u043e\u0431\u043e\u0440\u0443\u0434\u043e\u0432\u0430\u043d\u0438\u044f \u2014 prom-skupka",
+    "hero_h1": "\u041a\u0443\u043f\u0438\u043c \u0434\u043e\u0440\u043e\u0433\u043e \u043f\u0440\u043e\u043c\u044b\u0448\u043b\u0435\u043d\u043d\u043e\u0435 \u0445\u043e\u043b\u043e\u0434\u0438\u043b\u044c\u043d\u043e\u0435 \u043e\u0431\u043e\u0440\u0443\u0434\u043e\u0432\u0430\u043d\u0438\u0435",
+    "hero_background_image_css": "linear-gradient(90deg, rgb(237, 247, 253) 0%, rgba(237, 247, 253, 0.98) 24%, rgba(237, 247, 253, 0.91) 39%, rgba(237, 247, 253, 0.72) 54%, rgba(237, 247, 253, 0.36) 70%, rgba(237, 247, 253, 0.1) 86%, rgba(237, 247, 253, 0) 100%), url(\"https://prom-skupka.ru/assets/event-6-hero-4k.png\")",
+    "asset": {
+      "status": 200,
+      "type": "image/png",
+      "bytes": 11382517,
+      "width": 3840,
+      "height": 2160
+    },
+    "horizontal_overflow": false
+  },
+  "mobile": {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "http_status": 200,
+    "title": "\u0412\u044b\u043a\u0443\u043f \u043f\u0440\u043e\u043c\u044b\u0448\u043b\u0435\u043d\u043d\u043e\u0433\u043e \u0445\u043e\u043b\u043e\u0434\u0438\u043b\u044c\u043d\u043e\u0433\u043e \u043e\u0431\u043e\u0440\u0443\u0434\u043e\u0432\u0430\u043d\u0438\u044f \u2014 prom-skupka",
+    "hero_h1": "\u041a\u0443\u043f\u0438\u043c \u0434\u043e\u0440\u043e\u0433\u043e \u043f\u0440\u043e\u043c\u044b\u0448\u043b\u0435\u043d\u043d\u043e\u0435 \u0445\u043e\u043b\u043e\u0434\u0438\u043b\u044c\u043d\u043e\u0435 \u043e\u0431\u043e\u0440\u0443\u0434\u043e\u0432\u0430\u043d\u0438\u0435",
+    "hero_background_image_css": "linear-gradient(90deg, rgba(237, 247, 253, 0.99) 0%, rgba(237, 247, 253, 0.95) 48%, rgba(237, 247, 253, 0.74) 100%), url(\"https://prom-skupka.ru/assets/event-6-hero-4k.png\")",
+    "asset": {
+      "status": 200,
+      "type": "image/png",
+      "bytes": 11382517,
+      "width": 3840,
+      "height": 2160
+    },
+    "horizontal_overflow": false
+  },
+  "gradient_left_to_photo_right_verified": true,
+  "source_image_embedded_as_screenshot": false,
+  "database_modified": false,
+  "site_files_modified": false
+}
