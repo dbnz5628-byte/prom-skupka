@@ -1,0 +1,43 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-06T19:14:21.304899+00:00",
+  "finished_at_utc": "2026-12-06T19:14:25.395726+00:00",
+  "total_duration_seconds": 4.09,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "cta-nomenclature-audit",
+      "name": "Preflight and read live homepage source",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 210,
+      "duration_seconds": 4.082,
+      "started_at_utc": "2026-12-06T19:14:21.312942+00:00",
+      "finished_at_utc": "2026-12-06T19:14:25.394948+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\cta-nomenclature-audit\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/cta-nomenclature-audit/workspace",
+      "stdout": "tasks/cta-nomenclature-audit/stdout.log",
+      "stderr": "tasks/cta-nomenclature-audit/stderr.log",
+      "artifacts": [
+        "tasks/cta-nomenclature-audit/artifacts/index-snapshot.html",
+        "tasks/cta-nomenclature-audit/artifacts/site-preflight-and-cta-audit.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

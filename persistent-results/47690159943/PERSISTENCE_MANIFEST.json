@@ -1,0 +1,65 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnz5628-byte/prom-skupka",
+  "run_id": "47690159943",
+  "run_attempt": 1,
+  "source_commit": "4fe958a062a44decda03ceca6b09a0cde10059c5",
+  "results_branch": "sandbox-results/run-47690159943-attempt-1",
+  "published_at_utc": "2026-12-06T19:14:26.374323+00:00",
+  "persisted_file_count": 9,
+  "persisted_bytes": 82254,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 515,
+      "sha256": "c135b32047c90a39c2a76e862df14853f3a5fe5b25735a1485f7c022d0452ca4"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1435,
+      "sha256": "c281a4f7ddd645494a4a0ec8254c4fa5833f7f78ac6f10da10bff56f224b1984"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 793,
+      "sha256": "8027dfcebe0accc085efcc7d422449103d7c2b004778ace71466e80cd1d650f8"
+    },
+    {
+      "path": "tasks/cta-nomenclature-audit/artifacts/index-snapshot.html",
+      "size_bytes": 35714,
+      "sha256": "7ddcd4150d3d78b9890a8358eb1b89f7c2a2a540a5c5fbe4484404e3014ddc40"
+    },
+    {
+      "path": "tasks/cta-nomenclature-audit/artifacts/site-preflight-and-cta-audit.json",
+      "size_bytes": 20357,
+      "sha256": "896684c85b2a7eac26cf1b6ba722d82847f4bda64b3bbd465fb6ad2ed502e422"
+    },
+    {
+      "path": "tasks/cta-nomenclature-audit/result.json",
+      "size_bytes": 929,
+      "sha256": "df1d527037f144081b0fd026cac564124e5f0c5ad6b5a6f70b893b3225133702"
+    },
+    {
+      "path": "tasks/cta-nomenclature-audit/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/cta-nomenclature-audit/stdout.log",
+      "size_bytes": 20391,
+      "sha256": "1be8a8c8371edaf85bce30d95a9827c718df92ebd70c408e8ebcd5ffe1deeb82"
+    },
+    {
+      "path": "tasks/cta-nomenclature-audit/workspace/_cloud_task.py",
+      "size_bytes": 2120,
+      "sha256": "18f60f932a6426d6416c63cb990e2cb62d6c7970f2f287cdfecc61349d0843a6"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47690159943"
+}
