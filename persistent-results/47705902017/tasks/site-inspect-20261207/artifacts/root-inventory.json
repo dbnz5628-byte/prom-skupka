@@ -1,0 +1,39 @@
+{
+  "path": "",
+  "items": [
+    {
+      "name": "assets",
+      "path": "assets",
+      "type": "directory",
+      "size": null,
+      "modified": 1796589285
+    },
+    {
+      "name": "cloud-agent",
+      "path": "cloud-agent",
+      "type": "directory",
+      "size": null,
+      "modified": 1796504849
+    },
+    {
+      "name": "config",
+      "path": "config",
+      "type": "directory",
+      "size": null,
+      "modified": 1796551831
+    },
+    {
+      "name": "index.html",
+      "path": "index.html",
+      "type": "file",
+      "size": 158889,
+      "modified": 1796589295
+    }
+  ],
+  "count": 4,
+  "total": 4,
+  "limit": 300,
+  "cursor": 0,
+  "next_cursor": null,
+  "has_more": false
+}

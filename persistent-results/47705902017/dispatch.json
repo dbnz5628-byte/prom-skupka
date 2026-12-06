@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "c2ed5e566ad4f0749bf28a43e26daf1ccc6b231f",
+  "run_id": "47705902017",
+  "manifests": [
+    {
+      "path": "inbox/site-inspect-20261207-01.json",
+      "name": "Read site root and primary HTML",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 300,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}

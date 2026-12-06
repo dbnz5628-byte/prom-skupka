@@ -1,0 +1,26 @@
+{
+  "id": "site-inspect-20261207",
+  "name": "Read-only site root inventory and index source",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 180,
+  "duration_seconds": 2.015,
+  "started_at_utc": "2026-12-06T21:46:20.667637+00:00",
+  "finished_at_utc": "2026-12-06T21:46:22.681692+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\site-inspect-20261207\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/site-inspect-20261207/workspace",
+  "stdout": "tasks/site-inspect-20261207/stdout.log",
+  "stderr": "tasks/site-inspect-20261207/stderr.log",
+  "artifacts": [
+    "tasks/site-inspect-20261207/artifacts/root-inventory.json",
+    "tasks/site-inspect-20261207/artifacts/site-index-source.html",
+    "tasks/site-inspect-20261207/artifacts/site-inspection.json"
+  ],
+  "error": null
+}
