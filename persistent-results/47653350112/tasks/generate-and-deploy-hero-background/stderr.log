@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "D:\a\prom-skupka\prom-skupka\cloud-sandbox-output\tasks\generate-and-deploy-hero-background\workspace\_cloud_task.py", line 124, in <module>
+    raise RuntimeError("Crazyrouter image generation failed with HTTP " + str(exc.code) + ": " + safe_body) from None
+RuntimeError: Crazyrouter image generation failed with HTTP 403: {"error":{"message":"This request's estimated reservation exceeds your current balance. Shorten the context or recharge, then retry. (request id: 796d4e40f7a83676377a44d90b87b810)","type":"new_api_error","param":"","code":"account_quota_insufficient"}}
