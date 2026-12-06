@@ -1,0 +1,320 @@
+{
+  "status": "read_only",
+  "site_files_modified": false,
+  "database_modified": false,
+  "site_files_api_reachable": true,
+  "index_bytes": 129251,
+  "index_sha256": "0fb5e66bf6c8bcbffcc242cd4c3e9f3c830a43da36f2129c36e8d088eb5eee23",
+  "gallery_directory": {
+    "path": "assets/equipment-gallery",
+    "items": [
+      {
+        "name": "equipment-01-full.jpg",
+        "path": "assets/equipment-gallery/equipment-01-full.jpg",
+        "type": "file",
+        "size": 92864,
+        "modified": 1796587470
+      },
+      {
+        "name": "equipment-01-preview.jpg",
+        "path": "assets/equipment-gallery/equipment-01-preview.jpg",
+        "type": "file",
+        "size": 26925,
+        "modified": 1796587473
+      },
+      {
+        "name": "equipment-02-full.jpg",
+        "path": "assets/equipment-gallery/equipment-02-full.jpg",
+        "type": "file",
+        "size": 105972,
+        "modified": 1796587476
+      },
+      {
+        "name": "equipment-02-preview.jpg",
+        "path": "assets/equipment-gallery/equipment-02-preview.jpg",
+        "type": "file",
+        "size": 32406,
+        "modified": 1796587479
+      },
+      {
+        "name": "equipment-03-full.jpg",
+        "path": "assets/equipment-gallery/equipment-03-full.jpg",
+        "type": "file",
+        "size": 141324,
+        "modified": 1796587483
+      },
+      {
+        "name": "equipment-03-preview.jpg",
+        "path": "assets/equipment-gallery/equipment-03-preview.jpg",
+        "type": "file",
+        "size": 36639,
+        "modified": 1796587486
+      },
+      {
+        "name": "equipment-04-full.jpg",
+        "path": "assets/equipment-gallery/equipment-04-full.jpg",
+        "type": "file",
+        "size": 97471,
+        "modified": 1796587489
+      },
+      {
+        "name": "equipment-04-preview.jpg",
+        "path": "assets/equipment-gallery/equipment-04-preview.jpg",
+        "type": "file",
+        "size": 27502,
+        "modified": 1796587492
+      },
+      {
+        "name": "equipment-05-full.jpg",
+        "path": "assets/equipment-gallery/equipment-05-full.jpg",
+        "type": "file",
+        "size": 93698,
+        "modified": 1796587496
+      },
+      {
+        "name": "equipment-05-preview.jpg",
+        "path": "assets/equipment-gallery/equipment-05-preview.jpg",
+        "type": "file",
+        "size": 28493,
+        "modified": 1796587499
+      },
+      {
+        "name": "equipment-06-full.jpg",
+        "path": "assets/equipment-gallery/equipment-06-full.jpg",
+        "type": "file",
+        "size": 142060,
+        "modified": 1796587502
+      },
+      {
+        "name": "equipment-06-preview.jpg",
+        "path": "assets/equipment-gallery/equipment-06-preview.jpg",
+        "type": "file",
+        "size": 34373,
+        "modified": 1796587505
+      },
+      {
+        "name": "equipment-07-full.jpg",
+        "path": "assets/equipment-gallery/equipment-07-full.jpg",
+        "type": "file",
+        "size": 127543,
+        "modified": 1796587509
+      },
+      {
+        "name": "equipment-07-preview.jpg",
+        "path": "assets/equipment-gallery/equipment-07-preview.jpg",
+        "type": "file",
+        "size": 32335,
+        "modified": 1796587512
+      },
+      {
+        "name": "equipment-08-full.jpg",
+        "path": "assets/equipment-gallery/equipment-08-full.jpg",
+        "type": "file",
+        "size": 121685,
+        "modified": 1796587516
+      },
+      {
+        "name": "equipment-08-preview.jpg",
+        "path": "assets/equipment-gallery/equipment-08-preview.jpg",
+        "type": "file",
+        "size": 31340,
+        "modified": 1796587519
+      },
+      {
+        "name": "equipment-09-full.jpg",
+        "path": "assets/equipment-gallery/equipment-09-full.jpg",
+        "type": "file",
+        "size": 120770,
+        "modified": 1796587522
+      },
+      {
+        "name": "equipment-09-preview.jpg",
+        "path": "assets/equipment-gallery/equipment-09-preview.jpg",
+        "type": "file",
+        "size": 32888,
+        "modified": 1796587525
+      },
+      {
+        "name": "equipment-10-full.jpg",
+        "path": "assets/equipment-gallery/equipment-10-full.jpg",
+        "type": "file",
+        "size": 84936,
+        "modified": 1796587529
+      },
+      {
+        "name": "equipment-10-preview.jpg",
+        "path": "assets/equipment-gallery/equipment-10-preview.jpg",
+        "type": "file",
+        "size": 27149,
+        "modified": 1796587532
+      },
+      {
+        "name": "equipment-11-full.jpg",
+        "path": "assets/equipment-gallery/equipment-11-full.jpg",
+        "type": "file",
+        "size": 186720,
+        "modified": 1796587535
+      },
+      {
+        "name": "equipment-11-preview.jpg",
+        "path": "assets/equipment-gallery/equipment-11-preview.jpg",
+        "type": "file",
+        "size": 46052,
+        "modified": 1796587538
+      },
+      {
+        "name": "equipment-12-full.jpg",
+        "path": "assets/equipment-gallery/equipment-12-full.jpg",
+        "type": "file",
+        "size": 140806,
+        "modified": 1796587542
+      },
+      {
+        "name": "equipment-12-preview.jpg",
+        "path": "assets/equipment-gallery/equipment-12-preview.jpg",
+        "type": "file",
+        "size": 35661,
+        "modified": 1796587545
+      },
+      {
+        "name": "equipment-13-full.jpg",
+        "path": "assets/equipment-gallery/equipment-13-full.jpg",
+        "type": "file",
+        "size": 150656,
+        "modified": 1796587548
+      },
+      {
+        "name": "equipment-13-preview.jpg",
+        "path": "assets/equipment-gallery/equipment-13-preview.jpg",
+        "type": "file",
+        "size": 37221,
+        "modified": 1796587552
+      },
+      {
+        "name": "equipment-14-full.jpg",
+        "path": "assets/equipment-gallery/equipment-14-full.jpg",
+        "type": "file",
+        "size": 117279,
+        "modified": 1796587555
+      },
+      {
+        "name": "equipment-14-preview.jpg",
+        "path": "assets/equipment-gallery/equipment-14-preview.jpg",
+        "type": "file",
+        "size": 33447,
+        "modified": 1796587558
+      },
+      {
+        "name": "equipment-15-full.jpg",
+        "path": "assets/equipment-gallery/equipment-15-full.jpg",
+        "type": "file",
+        "size": 106988,
+        "modified": 1796587562
+      },
+      {
+        "name": "equipment-15-preview.jpg",
+        "path": "assets/equipment-gallery/equipment-15-preview.jpg",
+        "type": "file",
+        "size": 31242,
+        "modified": 1796587565
+      },
+      {
+        "name": "equipment-16-full.jpg",
+        "path": "assets/equipment-gallery/equipment-16-full.jpg",
+        "type": "file",
+        "size": 143996,
+        "modified": 1796587568
+      },
+      {
+        "name": "equipment-16-preview.jpg",
+        "path": "assets/equipment-gallery/equipment-16-preview.jpg",
+        "type": "file",
+        "size": 35755,
+        "modified": 1796587571
+      },
+      {
+        "name": "equipment-17-full.jpg",
+        "path": "assets/equipment-gallery/equipment-17-full.jpg",
+        "type": "file",
+        "size": 93891,
+        "modified": 1796587575
+      },
+      {
+        "name": "equipment-17-preview.jpg",
+        "path": "assets/equipment-gallery/equipment-17-preview.jpg",
+        "type": "file",
+        "size": 26171,
+        "modified": 1796587578
+      },
+      {
+        "name": "equipment-18-full.jpg",
+        "path": "assets/equipment-gallery/equipment-18-full.jpg",
+        "type": "file",
+        "size": 148759,
+        "modified": 1796587581
+      },
+      {
+        "name": "equipment-18-preview.jpg",
+        "path": "assets/equipment-gallery/equipment-18-preview.jpg",
+        "type": "file",
+        "size": 41343,
+        "modified": 1796587584
+      }
+    ],
+    "count": 36,
+    "total": 36,
+    "limit": 100,
+    "cursor": 0,
+    "next_cursor": null,
+    "has_more": false
+  },
+  "gallery_file_count": 36,
+  "gallery_names": [
+    "equipment-01-full.jpg",
+    "equipment-01-preview.jpg",
+    "equipment-02-full.jpg",
+    "equipment-02-preview.jpg",
+    "equipment-03-full.jpg",
+    "equipment-03-preview.jpg",
+    "equipment-04-full.jpg",
+    "equipment-04-preview.jpg",
+    "equipment-05-full.jpg",
+    "equipment-05-preview.jpg",
+    "equipment-06-full.jpg",
+    "equipment-06-preview.jpg",
+    "equipment-07-full.jpg",
+    "equipment-07-preview.jpg",
+    "equipment-08-full.jpg",
+    "equipment-08-preview.jpg",
+    "equipment-09-full.jpg",
+    "equipment-09-preview.jpg",
+    "equipment-10-full.jpg",
+    "equipment-10-preview.jpg",
+    "equipment-11-full.jpg",
+    "equipment-11-preview.jpg",
+    "equipment-12-full.jpg",
+    "equipment-12-preview.jpg",
+    "equipment-13-full.jpg",
+    "equipment-13-preview.jpg",
+    "equipment-14-full.jpg",
+    "equipment-14-preview.jpg",
+    "equipment-15-full.jpg",
+    "equipment-15-preview.jpg",
+    "equipment-16-full.jpg",
+    "equipment-16-preview.jpg",
+    "equipment-17-full.jpg",
+    "equipment-17-preview.jpg",
+    "equipment-18-full.jpg",
+    "equipment-18-preview.jpg"
+  ],
+  "first_preview_hash": {
+    "path": "assets/equipment-gallery/equipment-01-preview.jpg",
+    "size": 26925,
+    "sha256": "0162f6173727eb26d27ca066714299e91cafbb5e30d892328ec739642c908bd2"
+  },
+  "first_full_hash": {
+    "path": "assets/equipment-gallery/equipment-01-full.jpg",
+    "size": 92864,
+    "sha256": "06a9445bfa284edcead1a329265c2ffbd74a731f749a3dcef8197932cfe09ec9"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-06T20:06:36.926547+00:00",
+  "finished_at_utc": "2026-12-06T20:06:40.298136+00:00",
+  "total_duration_seconds": 3.371,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "gallery-upload-progress",
+      "name": "Read-only inventory of gallery asset folder and homepage hash",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 120,
+      "duration_seconds": 3.363,
+      "started_at_utc": "2026-12-06T20:06:36.933544+00:00",
+      "finished_at_utc": "2026-12-06T20:06:40.296124+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\gallery-upload-progress\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/gallery-upload-progress/workspace",
+      "stdout": "tasks/gallery-upload-progress/stdout.log",
+      "stderr": "tasks/gallery-upload-progress/stderr.log",
+      "artifacts": [
+        "tasks/gallery-upload-progress/artifacts/gallery-upload-progress.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
