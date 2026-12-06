@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "name": "Inspect homepage input transfer integrity",
+  "workers": 1,
+  "timeout_seconds": 180,
+  "tasks": [
+    {
+      "id": "homepage-input-transfer-diagnostic",
+      "name": "Check transferred HTML bytes and embedded JPEG without modifying site",
+      "code": "from __future__ import annotations\nimport base64, hashlib, json\nfrom pathlib import Path\n\np=Path(\"input/index.html\")\nraw=p.read_bytes()\nlf=raw.replace(b\"\\r\\n\",b\"\\n\").replace(b\"\\r\",b\"\\n\")\nchecks={\n \"raw_sha256\":hashlib.sha256(raw).hexdigest(),\n \"lf_normalized_sha256\":hashlib.sha256(lf).hexdigest(),\n \"without_bom_sha256\":hashlib.sha256(raw.removeprefix(b\"\\xef\\xbb\\xbf\")).hexdigest(),\n \"lf_normalized_without_bom_sha256\":hashlib.sha256(lf.removeprefix(b\"\\xef\\xbb\\xbf\")).hexdigest(),\n \"lf_normalized_no_trailing_newlines_sha256\":hashlib.sha256(lf.rstrip(b\"\\r\\n\")).hexdigest(),\n}\ntext=lf.decode(\"utf-8\")\nmarker=b\"data:image/jpeg;base64,\"\nstart=lf.find(marker)\nimage_ok=False\nimage_bytes=0\nimage_sha=None\nif start>=0:\n    payload=lf[start+len(marker):].split(b'\"',1)[0].strip()\n    try:\n        decoded=base64.b64decode(payload,validate=True)\n        image_ok=decoded.startswith(b\"\\xff\\xd8\\xff\")\n        image_bytes=len(decoded)\n        image_sha=hashlib.sha256(decoded).hexdigest()\n    except Exception:\n        pass\nresult={\n \"status\":\"success\",\n \"bytes\":len(raw),\n \"chars\":len(text),\n \"cr_count\":raw.count(b\"\\r\"),\n \"lf_count\":raw.count(b\"\\n\"),\n \"starts_with_utf8_bom\":raw.startswith(b\"\\xef\\xbb\\xbf\"),\n \"ends_with_newline\":raw.endswith((b\"\\n\",b\"\\r\")),\n \"prefix_hex\":raw[:24].hex(),\n \"suffix_hex\":raw[-24:].hex(),\n \"has_expected_doctype\":b\"<!doctype html>\" in raw[:256].lower(),\n \"has_max_width_1920\":b\"max-width: 1920px\" in lf,\n \"has_embedded_jpeg\":image_ok,\n \"embedded_image_bytes\":image_bytes,\n \"embedded_image_sha256\":image_sha,\n \"hashes\":checks,\n \"site_files_modified\":False,\n \"database_modified\":False,\n \"credentials_emitted\":False,\n}\nout=Path(__import__(\"os\").environ[\"CLOUD_TASK_ARTIFACTS\"])\nout.mkdir(parents=True,exist_ok=True)\n(out/\"homepage-input-transfer-diagnostic.json\").write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding=\"utf-8\")\nprint(\"HOMEPAGE_INPUT_DIAGNOSTIC=SUCCESS\")\nprint(json.dumps(result,ensure_ascii=False,indent=2))\n",
+      "files": {
+        "input/index.html": {
+          "repository_path": "uploads/homepage-static-20261206-1322/index.html"
+        }
+      },
+      "timeout_seconds": 180
+    }
+  ]
+}
