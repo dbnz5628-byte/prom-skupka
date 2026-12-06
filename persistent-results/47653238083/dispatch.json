@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "75e335cd9da7e57566e46e17b26b11701868fe49",
+  "run_id": "47653238083",
+  "manifests": [
+    {
+      "path": "inbox/generate-and-deploy-hero-background-20261206-1710.json",
+      "name": "Generate and install 4K Crazyrouter hero background",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1500,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
