@@ -1,0 +1,7 @@
+{
+  "status": "failed",
+  "error_type": "UnicodeEncodeError",
+  "error": "'charmap' codec can't encode characters in position 215-222: character maps to <undefined>",
+  "source_commit": "8bddb5ee976737b6d2463bba17e0b4038bf4fd7f",
+  "run_id": "47705718202"
+}
