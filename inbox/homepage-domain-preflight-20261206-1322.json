@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Read-only homepage domain and web-root preflight",
+  "workers": 1,
+  "timeout_seconds": 180,
+  "tasks": [
+    {
+      "id": "homepage-domain-preflight",
+      "name": "Verify prom-skupka.ru web root and index routing without modifying site",
+      "code": "from __future__ import annotations\nimport json, os, sys\nfrom pathlib import Path\nsys.path.insert(0, os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient\n\napi = SiteFilesApiClient.from_environment()\nroot = api.list_dir(\"\", limit=500)\nitems = api.walk_all(\"\", limit=500, max_depth=1, max_entries=5000, include_hidden=True)\nroot_files = []\nfor item in items:\n    if not isinstance(item, dict):\n        continue\n    path = item.get(\"path\") or \"\"\n    if not path or \"/\" in path or path in {\"config\", \"cloud-agent\"}:\n        continue\n    typ = item.get(\"type\") or item.get(\"kind\")\n    if typ == \"file\":\n        root_files.append({\"path\": path, \"size\": item.get(\"size\"), \"modified_at\": item.get(\"modified_at\")})\n\nspecial = {}\nfor path in [\".htaccess\", \"web.config\"]:\n    try:\n        data = api.read_bytes(path)\n        # These are routing-only files; limit report output and do not read config/ or application secrets.\n        text = data[:12000].decode(\"utf-8\", errors=\"replace\")\n        special[path] = {\"exists\": True, \"size\": len(data), \"text\": text}\n    except Exception as exc:\n        special[path] = {\"exists\": False, \"error_type\": type(exc).__name__}\n\nindexes = {}\nfor path in [\"index.html\", \"index.htm\", \"index.php\", \"default.html\", \"default.php\"]:\n    try:\n        stat = api.stat(path)\n        indexes[path] = {\"exists\": True, \"size\": stat.get(\"size\"), \"sha256\": stat.get(\"sha256\")}\n    except Exception as exc:\n        indexes[path] = {\"exists\": False, \"error_type\": type(exc).__name__}\n\nresult = {\n    \"status\": \"success\",\n    \"site_domain\": \"prom-skupka.ru\",\n    \"root_directories\": [{\"name\": i.get(\"name\"), \"path\": i.get(\"path\"), \"type\": i.get(\"type\")} for i in root.get(\"items\", []) if isinstance(i, dict)],\n    \"root_files\": root_files,\n    \"routing_files\": special,\n    \"index_candidates\": indexes,\n    \"site_files_modified\": False,\n    \"database_modified\": False,\n    \"credentials_emitted\": False,\n}\nout = Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"])\nout.mkdir(parents=True, exist_ok=True)\n(out / \"homepage-domain-preflight.json\").write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding=\"utf-8\")\nprint(\"HOMEPAGE_DOMAIN_PREFLIGHT=SUCCESS\")\nprint(json.dumps(result, ensure_ascii=False, indent=2))\n",
+      "timeout_seconds": 180
+    }
+  ]
+}
