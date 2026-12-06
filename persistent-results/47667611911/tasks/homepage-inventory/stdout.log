@@ -1,0 +1,29 @@
+SITE_INVENTORY=SUCCESS
+{
+  "status": "success",
+  "features": [
+    "backup_list_restore",
+    "inventory_snapshots",
+    "pagination",
+    "recursive_inventory",
+    "resumable_upload",
+    "sha256",
+    "zip_create",
+    "zip_list_test_extract"
+  ],
+  "entry_count": 12,
+  "root_page_candidates": [
+    "index.html"
+  ],
+  "stylesheet_candidates": [],
+  "snapshots": [
+    {
+      "path": "index.html",
+      "status": "read",
+      "size": 23312,
+      "artifact": "site-snapshot/index.html"
+    }
+  ],
+  "site_modified": false,
+  "database_modified": false
+}
