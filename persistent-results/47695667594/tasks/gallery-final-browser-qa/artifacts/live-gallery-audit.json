@@ -1,0 +1,15 @@
+{
+  "handler_version": "2.5.0",
+  "site_files_api_reachable": true,
+  "index_bytes": 129251,
+  "index_sha256": "0fb5e66bf6c8bcbffcc242cd4c3e9f3c830a43da36f2129c36e8d088eb5eee23",
+  "expected_index_sha256": "0fb5e66bf6c8bcbffcc242cd4c3e9f3c830a43da36f2129c36e8d088eb5eee23",
+  "index_hash_matches": true,
+  "gallery_files_count": 36,
+  "gallery_file_names_match": true,
+  "missing_files": [],
+  "unexpected_files": [],
+  "database_configured": false,
+  "database_modified": false,
+  "site_files_modified": false
+}

@@ -1,0 +1,43 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-06T20:08:11.197371+00:00",
+  "finished_at_utc": "2026-12-06T20:08:30.705777+00:00",
+  "total_duration_seconds": 19.508,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "gallery-final-browser-qa",
+      "name": "Verify live gallery and city link placeholders in Chrome at desktop tablet and mobile widths",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 300,
+      "duration_seconds": 19.498,
+      "started_at_utc": "2026-12-06T20:08:11.205696+00:00",
+      "finished_at_utc": "2026-12-06T20:08:30.705777+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\gallery-final-browser-qa\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/gallery-final-browser-qa/workspace",
+      "stdout": "tasks/gallery-final-browser-qa/stdout.log",
+      "stderr": "tasks/gallery-final-browser-qa/stderr.log",
+      "artifacts": [
+        "tasks/gallery-final-browser-qa/artifacts/gallery-final-desktop.png",
+        "tasks/gallery-final-browser-qa/artifacts/live-gallery-audit.json"
+      ],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
