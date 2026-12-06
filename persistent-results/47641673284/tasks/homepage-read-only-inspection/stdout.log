@@ -1,0 +1,17 @@
+LIVE_SITE_INSPECTION=SUCCESS
+{
+  "site_domain": "prom-skupka.ru",
+  "index_stat": {
+    "path": "index.html",
+    "type": "file",
+    "size": 776913,
+    "modified": 1796554068,
+    "permissions": "644"
+  },
+  "index_sha256": "e16601a6adc498dcc99e8bc5cb59cbd543d5c5dfa315520a9c66554751539816",
+  "index_bytes": 776913,
+  "live_index_read_verified": true,
+  "credentials_emitted": false,
+  "database_modified": false,
+  "site_files_modified": false
+}
