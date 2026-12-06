@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "247682c415ee12d3f4594a77403a7197e500fcb2",
+  "run_id": "47688622987",
+  "manifests": [
+    {
+      "path": "inbox/catalog-visual-qa-20261206-03.json",
+      "name": "Final catalog browser QA after forcing all lazy images to decode",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 300,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}

@@ -1,0 +1,235 @@
+{
+  "status": "passed",
+  "page_sha256": "7ddcd4150d3d78b9890a8358eb1b89f7c2a2a540a5c5fbe4484404e3014ddc40",
+  "database_modified": false,
+  "site_files_modified": false,
+  "verified_assets": [
+    {
+      "path": "assets/equipment-01.jpg",
+      "bytes": 76744,
+      "sha256": "7c86f6ce11d40591b7c14d2fd3e45e62caadbb63b05717d1ff5014ea927554fb",
+      "jpeg_header_verified": true
+    },
+    {
+      "path": "assets/equipment-02.jpg",
+      "bytes": 73891,
+      "sha256": "43207c298778ad8ac9fb6c4c0a87ac5f8c8a9f5f570d66b5d78115b18709d471",
+      "jpeg_header_verified": true
+    },
+    {
+      "path": "assets/equipment-03.jpg",
+      "bytes": 70677,
+      "sha256": "299f1d9d8b91a0b2b33add09c82d7fac24c4b945ac0780212df89ad6825e07b9",
+      "jpeg_header_verified": true
+    },
+    {
+      "path": "assets/equipment-04.jpg",
+      "bytes": 58435,
+      "sha256": "17d913a14c23acad25290abecc5360b8d7f6041ba94ca10d0fae8df17951a2b1",
+      "jpeg_header_verified": true
+    },
+    {
+      "path": "assets/equipment-05.jpg",
+      "bytes": 89419,
+      "sha256": "55169b9fcd395d74cf366362e9c2377edece5d66a78f5d6cb51a08c7afd386f5",
+      "jpeg_header_verified": true
+    },
+    {
+      "path": "assets/equipment-06.jpg",
+      "bytes": 54745,
+      "sha256": "980ae64dc428b10859dc6c7a7e38432fe6c6b080609a9963c65cdc2ce949aead",
+      "jpeg_header_verified": true
+    }
+  ],
+  "viewports": {
+    "desktop": {
+      "httpStatus": 200,
+      "cards": 6,
+      "columns": 3,
+      "benefitsTop": 32,
+      "benefitsBottom": 32,
+      "detailsLinks": 6,
+      "offerButtons": 6,
+      "detailsHrefOk": true,
+      "offerMailtoOk": true,
+      "iconCount": 12,
+      "scrollWidth": 1440,
+      "viewportWidth": 1440,
+      "images": [
+        {
+          "src": "/assets/equipment-01.jpg",
+          "ok": true,
+          "width": 500,
+          "height": 400,
+          "complete": true
+        },
+        {
+          "src": "/assets/equipment-02.jpg",
+          "ok": true,
+          "width": 500,
+          "height": 400,
+          "complete": true
+        },
+        {
+          "src": "/assets/equipment-03.jpg",
+          "ok": true,
+          "width": 500,
+          "height": 400,
+          "complete": true
+        },
+        {
+          "src": "/assets/equipment-04.jpg",
+          "ok": true,
+          "width": 500,
+          "height": 400,
+          "complete": true
+        },
+        {
+          "src": "/assets/equipment-05.jpg",
+          "ok": true,
+          "width": 500,
+          "height": 400,
+          "complete": true
+        },
+        {
+          "src": "/assets/equipment-06.jpg",
+          "ok": true,
+          "width": 500,
+          "height": 400,
+          "complete": true
+        }
+      ],
+      "hoverShine": {
+        "content": "\"\"",
+        "left": "259.469px",
+        "backgroundImage": "linear-gradient(90deg, rgba(0, 0, 0, 0), rgba(255, 255, 255, 0.8), rgba(0, 0, 0, 0))"
+      }
+    },
+    "tablet": {
+      "httpStatus": 200,
+      "cards": 6,
+      "columns": 2,
+      "benefitsTop": 32,
+      "benefitsBottom": 32,
+      "detailsLinks": 6,
+      "offerButtons": 6,
+      "detailsHrefOk": true,
+      "offerMailtoOk": true,
+      "iconCount": 12,
+      "scrollWidth": 820,
+      "viewportWidth": 820,
+      "images": [
+        {
+          "src": "/assets/equipment-01.jpg",
+          "ok": true,
+          "width": 500,
+          "height": 400,
+          "complete": true
+        },
+        {
+          "src": "/assets/equipment-02.jpg",
+          "ok": true,
+          "width": 500,
+          "height": 400,
+          "complete": true
+        },
+        {
+          "src": "/assets/equipment-03.jpg",
+          "ok": true,
+          "width": 500,
+          "height": 400,
+          "complete": true
+        },
+        {
+          "src": "/assets/equipment-04.jpg",
+          "ok": true,
+          "width": 500,
+          "height": 400,
+          "complete": true
+        },
+        {
+          "src": "/assets/equipment-05.jpg",
+          "ok": true,
+          "width": 500,
+          "height": 400,
+          "complete": true
+        },
+        {
+          "src": "/assets/equipment-06.jpg",
+          "ok": true,
+          "width": 500,
+          "height": 400,
+          "complete": true
+        }
+      ],
+      "hoverShine": {
+        "content": "\"\"",
+        "left": "259.469px",
+        "backgroundImage": "linear-gradient(90deg, rgba(0, 0, 0, 0), rgba(255, 255, 255, 0.8), rgba(0, 0, 0, 0))"
+      }
+    },
+    "mobile": {
+      "httpStatus": 200,
+      "cards": 6,
+      "columns": 1,
+      "benefitsTop": 22,
+      "benefitsBottom": 22,
+      "detailsLinks": 6,
+      "offerButtons": 6,
+      "detailsHrefOk": true,
+      "offerMailtoOk": true,
+      "iconCount": 12,
+      "scrollWidth": 390,
+      "viewportWidth": 390,
+      "images": [
+        {
+          "src": "/assets/equipment-01.jpg",
+          "ok": true,
+          "width": 500,
+          "height": 400,
+          "complete": true
+        },
+        {
+          "src": "/assets/equipment-02.jpg",
+          "ok": true,
+          "width": 500,
+          "height": 400,
+          "complete": true
+        },
+        {
+          "src": "/assets/equipment-03.jpg",
+          "ok": true,
+          "width": 500,
+          "height": 400,
+          "complete": true
+        },
+        {
+          "src": "/assets/equipment-04.jpg",
+          "ok": true,
+          "width": 500,
+          "height": 400,
+          "complete": true
+        },
+        {
+          "src": "/assets/equipment-05.jpg",
+          "ok": true,
+          "width": 500,
+          "height": 400,
+          "complete": true
+        },
+        {
+          "src": "/assets/equipment-06.jpg",
+          "ok": true,
+          "width": 500,
+          "height": 400,
+          "complete": true
+        }
+      ],
+      "hoverShine": {
+        "content": "\"\"",
+        "left": "275.156px",
+        "backgroundImage": "linear-gradient(90deg, rgba(0, 0, 0, 0), rgba(255, 255, 255, 0.8), rgba(0, 0, 0, 0))"
+      }
+    }
+  }
+}
