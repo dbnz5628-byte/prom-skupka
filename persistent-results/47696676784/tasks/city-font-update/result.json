@@ -1,0 +1,27 @@
+{
+  "id": "city-font-update",
+  "name": "Guarded city list typography increase while preserving 76 placeholder links",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 240,
+  "duration_seconds": 6.401,
+  "started_at_utc": "2026-12-06T20:17:54.048544+00:00",
+  "finished_at_utc": "2026-12-06T20:18:00.448301+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\city-font-update\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/city-font-update/workspace",
+  "stdout": "tasks/city-font-update/stdout.log",
+  "stderr": "tasks/city-font-update/stderr.log",
+  "artifacts": [
+    "tasks/city-font-update/artifacts/city-font-deployment.json",
+    "tasks/city-font-update/artifacts/index-after.html",
+    "tasks/city-font-update/artifacts/index-before.html",
+    "tasks/city-font-update/artifacts/index-published.html"
+  ],
+  "error": null
+}

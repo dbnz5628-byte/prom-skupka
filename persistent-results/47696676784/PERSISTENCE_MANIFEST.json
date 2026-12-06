@@ -1,0 +1,75 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnz5628-byte/prom-skupka",
+  "run_id": "47696676784",
+  "run_attempt": 1,
+  "source_commit": "53f621dd59d057f9ae13c87b9281bb1b23a9d708",
+  "results_branch": "sandbox-results/run-47696676784-attempt-1",
+  "published_at_utc": "2026-12-06T20:18:01.676947+00:00",
+  "persisted_file_count": 11,
+  "persisted_bytes": 394761,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 502,
+      "sha256": "f21ab4576b01affe88b275bc88338ce32e8367ea32d2cd78a3ec0e7bc7c0bd97"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1547,
+      "sha256": "a96c486aa9f0afad7cb1008fc32da6598006ea3e3cf4ad6edfdc3e397d244a56"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 889,
+      "sha256": "469bcfa89ac5c8365d5ad90fd70d280df48138f71390df587f76760eb8a1e2f4"
+    },
+    {
+      "path": "tasks/city-font-update/artifacts/city-font-deployment.json",
+      "size_bytes": 531,
+      "sha256": "ca56e53055e90c6379e7318c0c2f1481cb3ede09985ba15c4b32c4ca9588f61d"
+    },
+    {
+      "path": "tasks/city-font-update/artifacts/index-after.html",
+      "size_bytes": 128657,
+      "sha256": "e3f3823ca8f6bde0bdba66bc4653cd585998dfbbbf2bfbf31965729f9158d2e5"
+    },
+    {
+      "path": "tasks/city-font-update/artifacts/index-before.html",
+      "size_bytes": 128658,
+      "sha256": "2ef21d23aa1372820be698e41949e83a8ed1a74f5489e2ecd4275832cae0e06a"
+    },
+    {
+      "path": "tasks/city-font-update/artifacts/index-published.html",
+      "size_bytes": 128657,
+      "sha256": "e3f3823ca8f6bde0bdba66bc4653cd585998dfbbbf2bfbf31965729f9158d2e5"
+    },
+    {
+      "path": "tasks/city-font-update/result.json",
+      "size_bytes": 1033,
+      "sha256": "90fc587c78d25dbbe00c9a833ba89fea7801a5abe0deec183a15c622f8ea7ee0"
+    },
+    {
+      "path": "tasks/city-font-update/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/city-font-update/stdout.log",
+      "size_bytes": 559,
+      "sha256": "f1855e795226c90c81829dd1d96ea063850468a442bfc6ae22dc83ec0b9ea75c"
+    },
+    {
+      "path": "tasks/city-font-update/workspace/_cloud_task.py",
+      "size_bytes": 3728,
+      "sha256": "fccc1b3466178aa78c5dd3c8929d7fe6dd6318c7e7c4169f0873e92ea2f33bd3"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47696676784"
+}

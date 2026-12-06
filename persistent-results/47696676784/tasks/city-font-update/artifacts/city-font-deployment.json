@@ -1,0 +1,16 @@
+{
+  "status": "published_and_hash_verified",
+  "before_sha256": "2ef21d23aa1372820be698e41949e83a8ed1a74f5489e2ecd4275832cae0e06a",
+  "after_sha256": "e3f3823ca8f6bde0bdba66bc4653cd585998dfbbbf2bfbf31965729f9158d2e5",
+  "city_font_sizes": {
+    "desktop_px": 15,
+    "tablet_px": 14,
+    "mobile_px": 14,
+    "small_mobile_px": 13
+  },
+  "city_placeholders": 76,
+  "gallery_photos": 18,
+  "upload_committed": true,
+  "backup": "private-backups/index.20261206_231758.d32c8f06.html.bak",
+  "database_modified": false
+}
