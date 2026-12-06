@@ -1,0 +1,103 @@
+{
+  "status": "success",
+  "site": "https://prom-skupka.ru/",
+  "repository": "dbnz5628-byte/prom-skupka",
+  "site_handler_version": "2.5.0",
+  "generated_logo_run_id": "47706179164",
+  "assets_uploaded": [
+    {
+      "path": "assets/prom-skupka-logo-47706179164-47707262061.png",
+      "bytes": 833299,
+      "sha256": "88c07aa8b9811663bc5fbcb451f2705c45d0dd5b7c86b2df0dfee6e7ee1a8e95"
+    },
+    {
+      "path": "favicon-47707262061.ico",
+      "bytes": 63909,
+      "sha256": "044a2387ce7a05156744c3b83383aa688d27ebf5ae2035dc7292588cc7564abe"
+    },
+    {
+      "path": "assets/favicon-32-47707262061.png",
+      "bytes": 1650,
+      "sha256": "d45fe69669b27421142eec2775f9bfd97a789b8040503437e034041f802b18bb"
+    },
+    {
+      "path": "assets/apple-touch-icon-47707262061.png",
+      "bytes": 22566,
+      "sha256": "2d1461681e2a9ede7624b6297a79066dd89d5e201e82c00d9cc1b701481a8b0c"
+    }
+  ],
+  "index_before_sha256": "6310d894dfe75adc7860fa7a76114f1b03eef501f7cc858889fbffd7c614a74c",
+  "index_after_sha256": "30ad938240addbad245aefdc66cda5c72f672b50ad12b602f0b1669f065c939c",
+  "verified_backup_path": "Cloud Sandbox persistent task artifact: index-before-update.html",
+  "verified_backup_sha256": "6310d894dfe75adc7860fa7a76114f1b03eef501f7cc858889fbffd7c614a74c",
+  "header_wordmark": "PROM-SKUPKA",
+  "footer_wordmark": "PROM-SKUPKA",
+  "modal": {
+    "required_fields": [
+      "name",
+      "phone",
+      "personal-data-consent"
+    ],
+    "submit_action": "mailto:zakaz@promskupka.ru",
+    "submit_note": "Opens the visitor's default mail application; no server or database lead storage is configured.",
+    "cta_selector_groups": [
+      "a.btn",
+      ".equipment-offer",
+      ".banner-action",
+      ".nom-action",
+      ".area-bottom-button",
+      ".footer-offer-card > a",
+      ".drawer-main-cta",
+      "[data-open-contacts]"
+    ],
+    "excluded": [
+      ".equipment-more",
+      "navigation links and mobile menu summary",
+      "gallery/lightbox controls",
+      "WhatsApp and MAX links",
+      "floating back-to-top button"
+    ],
+    "close_button": "inline SVG",
+    "submit_button_effect": "continuous shine plus hover lift/glow"
+  },
+  "browser_qa": {
+    "status": "passed",
+    "desktop": {
+      "viewport": "1440x1000",
+      "http_status": 200,
+      "header_logo_loaded": true,
+      "footer_logo_loaded": true,
+      "header_wordmark": "PROM-SKUPKA",
+      "footer_wordmark": "PROM-SKUPKA",
+      "cta_selectors_checked": [
+        "primary CTA",
+        "phone CTA",
+        "equipment offer",
+        "banner CTA",
+        "nomenclature CTA",
+        "area CTA",
+        "footer offer CTA",
+        "contact CTA"
+      ],
+      "form_empty_invalid": true,
+      "form_filled_valid": true,
+      "button_shimmer": "lead-modal-shine",
+      "details_link_excluded": true,
+      "gallery_lightbox_preserved": true,
+      "horizontal_overflow": false
+    },
+    "mobile": {
+      "viewport": "390x844",
+      "mobile_menu_opens": true,
+      "contact_cta_opens_modal": true,
+      "menu_closes_after_contact": true,
+      "modal_close_works": true,
+      "horizontal_overflow": false
+    },
+    "javascript_errors": [],
+    "console_errors": []
+  },
+  "site_files_modified": true,
+  "database_modified": false,
+  "api_key_logged": false
+}

@@ -1,0 +1,105 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnz5628-byte/prom-skupka",
+  "run_id": "47707262061",
+  "run_attempt": 1,
+  "source_commit": "166ef1d93b193ac42c82d95532f35a951db0bac7",
+  "results_branch": "sandbox-results/run-47707262061-attempt-1",
+  "published_at_utc": "2026-12-06T22:00:39.337966+00:00",
+  "persisted_file_count": 17,
+  "persisted_bytes": 1906403,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 497,
+      "sha256": "8460aba7b2c94ed8ec26209b705ccc06b9c08de7d27f302bbb11e310e406b536"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 2248,
+      "sha256": "2c6e8da153d0ac0068e387d6291a9eafd0296e4785b7dc79366d63d237882db7"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1503,
+      "sha256": "556004a38ec7a71f26ad803ffea4ae6e3d4db70a72f6f826e82452880a8bb65d"
+    },
+    {
+      "path": "tasks/prom-skupka-brand-modal-update-retry7/artifacts/apple-touch-icon.png",
+      "size_bytes": 22566,
+      "sha256": "2d1461681e2a9ede7624b6297a79066dd89d5e201e82c00d9cc1b701481a8b0c"
+    },
+    {
+      "path": "tasks/prom-skupka-brand-modal-update-retry7/artifacts/favicon-32.png",
+      "size_bytes": 1650,
+      "sha256": "d45fe69669b27421142eec2775f9bfd97a789b8040503437e034041f802b18bb"
+    },
+    {
+      "path": "tasks/prom-skupka-brand-modal-update-retry7/artifacts/favicon.ico",
+      "size_bytes": 63909,
+      "sha256": "044a2387ce7a05156744c3b83383aa688d27ebf5ae2035dc7292588cc7564abe"
+    },
+    {
+      "path": "tasks/prom-skupka-brand-modal-update-retry7/artifacts/generation-metadata.json",
+      "size_bytes": 2981,
+      "sha256": "a8bbfe4d14439bef8b7f2774631fdc5cd02850f093f7bd3b0e4c9eca0c1b0061"
+    },
+    {
+      "path": "tasks/prom-skupka-brand-modal-update-retry7/artifacts/index-before-update.html",
+      "size_bytes": 158889,
+      "sha256": "6310d894dfe75adc7860fa7a76114f1b03eef501f7cc858889fbffd7c614a74c"
+    },
+    {
+      "path": "tasks/prom-skupka-brand-modal-update-retry7/artifacts/index.html",
+      "size_bytes": 172934,
+      "sha256": "30ad938240addbad245aefdc66cda5c72f672b50ad12b602f0b1669f065c939c"
+    },
+    {
+      "path": "tasks/prom-skupka-brand-modal-update-retry7/artifacts/modal-desktop-qa.png",
+      "size_bytes": 430894,
+      "sha256": "b98ba39ab92de6d039ea72b5188d20b8789838da7092670cf8ba4b2ae2833b65"
+    },
+    {
+      "path": "tasks/prom-skupka-brand-modal-update-retry7/artifacts/modal-mobile-qa.png",
+      "size_bytes": 167030,
+      "sha256": "28ff9ddbe22f3995458c16c519859a675a4c70b26ef5f89003563283137e2d65"
+    },
+    {
+      "path": "tasks/prom-skupka-brand-modal-update-retry7/artifacts/prom-skupka-logo-transparent.png",
+      "size_bytes": 833299,
+      "sha256": "88c07aa8b9811663bc5fbcb451f2705c45d0dd5b7c86b2df0dfee6e7ee1a8e95"
+    },
+    {
+      "path": "tasks/prom-skupka-brand-modal-update-retry7/artifacts/site-change-report.json",
+      "size_bytes": 3380,
+      "sha256": "2d6a4d2b270f3ba5453a5541ab230f29a9606b0f92f66c1e48349cddf7d374c3"
+    },
+    {
+      "path": "tasks/prom-skupka-brand-modal-update-retry7/result.json",
+      "size_bytes": 1708,
+      "sha256": "8803d1f5c1c95e238281bd9e03f8a176ed309ebbf619de37fd63f3269a82f793"
+    },
+    {
+      "path": "tasks/prom-skupka-brand-modal-update-retry7/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/prom-skupka-brand-modal-update-retry7/stdout.log",
+      "size_bytes": 3433,
+      "sha256": "ceb3b97b3de20813286eb7c886b7b9d72d76f91bef4a050a1b9373e91fc12d6b"
+    },
+    {
+      "path": "tasks/prom-skupka-brand-modal-update-retry7/workspace/_cloud_task.py",
+      "size_bytes": 39482,
+      "sha256": "8ca5c1c6c430ad7639c830c8b8121fa396ed9e04fab50f8f5c195d1eb733abc4"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47707262061"
+}

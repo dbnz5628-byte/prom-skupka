@@ -1,0 +1,33 @@
+{
+  "id": "prom-skupka-brand-modal-update-retry7",
+  "name": "Deploy brand icon and lead modal; verify on desktop and mobile",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1200,
+  "duration_seconds": 32.951,
+  "started_at_utc": "2026-12-06T22:00:05.082192+00:00",
+  "finished_at_utc": "2026-12-06T22:00:38.034514+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\prom-skupka-brand-modal-update-retry7\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/prom-skupka-brand-modal-update-retry7/workspace",
+  "stdout": "tasks/prom-skupka-brand-modal-update-retry7/stdout.log",
+  "stderr": "tasks/prom-skupka-brand-modal-update-retry7/stderr.log",
+  "artifacts": [
+    "tasks/prom-skupka-brand-modal-update-retry7/artifacts/apple-touch-icon.png",
+    "tasks/prom-skupka-brand-modal-update-retry7/artifacts/favicon-32.png",
+    "tasks/prom-skupka-brand-modal-update-retry7/artifacts/favicon.ico",
+    "tasks/prom-skupka-brand-modal-update-retry7/artifacts/generation-metadata.json",
+    "tasks/prom-skupka-brand-modal-update-retry7/artifacts/index-before-update.html",
+    "tasks/prom-skupka-brand-modal-update-retry7/artifacts/index.html",
+    "tasks/prom-skupka-brand-modal-update-retry7/artifacts/modal-desktop-qa.png",
+    "tasks/prom-skupka-brand-modal-update-retry7/artifacts/modal-mobile-qa.png",
+    "tasks/prom-skupka-brand-modal-update-retry7/artifacts/prom-skupka-logo-transparent.png",
+    "tasks/prom-skupka-brand-modal-update-retry7/artifacts/site-change-report.json"
+  ],
+  "error": null
+}
