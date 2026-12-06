@@ -1,0 +1,27 @@
+{
+  "id": "geography-final-browser-qa",
+  "name": "Verify published service area in Google Chrome on desktop tablet and mobile",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 300,
+  "duration_seconds": 18.41,
+  "started_at_utc": "2026-12-06T19:44:59.037423+00:00",
+  "finished_at_utc": "2026-12-06T19:45:17.448624+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\geography-final-browser-qa\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/geography-final-browser-qa/workspace",
+  "stdout": "tasks/geography-final-browser-qa/stdout.log",
+  "stderr": "tasks/geography-final-browser-qa/stderr.log",
+  "artifacts": [
+    "tasks/geography-final-browser-qa/artifacts/geography-final-browser-qa.json",
+    "tasks/geography-final-browser-qa/artifacts/geography-final-desktop.png",
+    "tasks/geography-final-browser-qa/artifacts/geography-final-mobile.png",
+    "tasks/geography-final-browser-qa/artifacts/geography-final-tablet.png"
+  ],
+  "error": null
+}
