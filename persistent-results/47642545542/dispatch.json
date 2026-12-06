@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "ad695a5bf1a11951dff78992bb50ed2bf5b29787",
+  "run_id": "47642545542",
+  "manifests": [
+    {
+      "path": "inbox/semantic-html-homepage-deploy-20261206-1605.json",
+      "name": "Deploy semantic responsive HTML homepage and separate photo assets",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 420,
+  "repository_input_bytes": 23170,
+  "worker_exit_code": 1,
+  "finished": true
+}
