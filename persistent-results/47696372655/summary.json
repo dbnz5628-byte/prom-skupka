@@ -1,0 +1,45 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-06T20:14:51.198913+00:00",
+  "finished_at_utc": "2026-12-06T20:15:01.861972+00:00",
+  "total_duration_seconds": 10.663,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "gallery-click-fix-deploy-fixed",
+      "name": "Deploy deferred pointer capture fix using normalized current index source",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 240,
+      "duration_seconds": 10.653,
+      "started_at_utc": "2026-12-06T20:14:51.206706+00:00",
+      "finished_at_utc": "2026-12-06T20:15:01.859955+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\gallery-click-fix-deploy-fixed\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/gallery-click-fix-deploy-fixed/workspace",
+      "stdout": "tasks/gallery-click-fix-deploy-fixed/stdout.log",
+      "stderr": "tasks/gallery-click-fix-deploy-fixed/stderr.log",
+      "artifacts": [
+        "tasks/gallery-click-fix-deploy-fixed/artifacts/gallery-click-fix-deployment.json",
+        "tasks/gallery-click-fix-deploy-fixed/artifacts/index-after.html",
+        "tasks/gallery-click-fix-deploy-fixed/artifacts/index-before.html",
+        "tasks/gallery-click-fix-deploy-fixed/artifacts/index-published.html"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

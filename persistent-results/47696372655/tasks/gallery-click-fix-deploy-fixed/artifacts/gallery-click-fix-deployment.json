@@ -1,0 +1,15 @@
+{
+  "status": "published_and_hash_verified",
+  "file": "index.html",
+  "before_sha256": "0fb5e66bf6c8bcbffcc242cd4c3e9f3c830a43da36f2129c36e8d088eb5eee23",
+  "after_sha256": "2ef21d23aa1372820be698e41949e83a8ed1a74f5489e2ecd4275832cae0e06a",
+  "after_bytes": 128658,
+  "backup": "private-backups/index.20261206_231459.41bcfac5.html.bak",
+  "upload_committed": true,
+  "changes": [
+    "Main slider pointer capture is deferred until a horizontal drag begins",
+    "Ordinary clicks on photo slides are no longer retargeted away from the slide button",
+    "City placeholder click prevention is bound at document level"
+  ],
+  "database_modified": false
+}
