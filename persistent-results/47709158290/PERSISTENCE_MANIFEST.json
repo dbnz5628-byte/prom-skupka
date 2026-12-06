@@ -1,0 +1,25 @@
+{
+  "status": "published",
+  "execution_status": "failed",
+  "execute_step_outcome": "failure",
+  "repository": "dbnz5628-byte/prom-skupka",
+  "run_id": "47709158290",
+  "run_attempt": 1,
+  "source_commit": "675f8063dbfdfe67a895c817b4a27386f7ea7809",
+  "results_branch": "sandbox-results/run-47709158290-attempt-1",
+  "published_at_utc": "2026-12-06T22:17:40.229878+00:00",
+  "persisted_file_count": 1,
+  "persisted_bytes": 369,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch-error.json",
+      "size_bytes": 369,
+      "sha256": "6eebc74087ffad4f284bbe63963fab9db8085ea696776c5f4db3142308727698"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47709158290"
+}

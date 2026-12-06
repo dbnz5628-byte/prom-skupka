@@ -1,0 +1,7 @@
+{
+  "status": "failed",
+  "error_type": "ValueError",
+  "error": "Task header-menu-contact-legal-footer-update-retry2 contains invalid inline Python: unexpected character after line continuation character (<task:header-menu-contact-legal-footer-update-retry2>, line 346)",
+  "source_commit": "675f8063dbfdfe67a895c817b4a27386f7ea7809",
+  "run_id": "47709158290"
+}
