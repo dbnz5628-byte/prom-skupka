@@ -1,0 +1,11 @@
+{
+  "handler_version": "2.5.0",
+  "site_files_api_reachable": true,
+  "index_size": 83718,
+  "index_sha256": "a13929af7001ee1458c643e21a89d95758179ca139175806351c7571729eb2d6",
+  "expected_index_sha256": "a13929af7001ee1458c643e21a89d95758179ca139175806351c7571729eb2d6",
+  "index_hash_matches_expected": true,
+  "database_configured": false,
+  "database_modified": false,
+  "site_files_modified": false
+}

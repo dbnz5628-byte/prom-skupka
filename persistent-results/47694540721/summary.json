@@ -1,0 +1,45 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-06T19:57:21.834659+00:00",
+  "finished_at_utc": "2026-12-06T19:57:26.151808+00:00",
+  "total_duration_seconds": 4.317,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "audit-legacy-example-gallery",
+      "name": "Read-only site preflight and download image candidates from legacy equipment examples section",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 300,
+      "duration_seconds": 4.31,
+      "started_at_utc": "2026-12-06T19:57:21.840705+00:00",
+      "finished_at_utc": "2026-12-06T19:57:26.151808+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\audit-legacy-example-gallery\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/audit-legacy-example-gallery/workspace",
+      "stdout": "tasks/audit-legacy-example-gallery/stdout.log",
+      "stderr": "tasks/audit-legacy-example-gallery/stderr.log",
+      "artifacts": [
+        "tasks/audit-legacy-example-gallery/artifacts/current-index.html",
+        "tasks/audit-legacy-example-gallery/artifacts/legacy-gallery-audit.json",
+        "tasks/audit-legacy-example-gallery/artifacts/legacy-source-page.html",
+        "tasks/audit-legacy-example-gallery/artifacts/site-preflight.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
