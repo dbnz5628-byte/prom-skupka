@@ -1,0 +1,65 @@
+{
+  "status": "published",
+  "execution_status": "failed",
+  "execute_step_outcome": "failure",
+  "repository": "dbnz5628-byte/prom-skupka",
+  "run_id": "47714247356",
+  "run_attempt": 1,
+  "source_commit": "e5ab33f601bf078ec9508198629073fdecd9e44a",
+  "results_branch": "sandbox-results/run-47714247356-attempt-1",
+  "published_at_utc": "2026-12-06T23:09:11.823448+00:00",
+  "persisted_file_count": 9,
+  "persisted_bytes": 71309,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 510,
+      "sha256": "e07b9044111826436f6783819403d155e0350936bbb7a8f529caf934c50c336a"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1425,
+      "sha256": "5352e3be941863ac0b17be9b82ed5e39c6ef7137e9f290c32b70c838125033ae"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 794,
+      "sha256": "c938756c287cce99e3824e311bfdf0ca526e0dfdef2251bc4485603cb36899ca"
+    },
+    {
+      "path": "tasks/php-site-scaffold-deploy-20261207-retry2/result.json",
+      "size_bytes": 930,
+      "sha256": "3618ddc6ebaf3c9da1e862aabbcd1bb1e249bdeb9bef5beb4cc0bbfd2c181a7d"
+    },
+    {
+      "path": "tasks/php-site-scaffold-deploy-20261207-retry2/stderr.log",
+      "size_bytes": 2537,
+      "sha256": "e5667e003c7a326c9f3a38348f992359af3fb33586a3c3026af2727a74084406"
+    },
+    {
+      "path": "tasks/php-site-scaffold-deploy-20261207-retry2/stdout.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/php-site-scaffold-deploy-20261207-retry2/workspace/_cloud_task.py",
+      "size_bytes": 10331,
+      "sha256": "b6230e492478963a6207e558c3231b053fb84a39752a5d3a90a9410db345ff38"
+    },
+    {
+      "path": "tasks/php-site-scaffold-deploy-20261207-retry2/workspace/input/site-directories.json",
+      "size_bytes": 496,
+      "sha256": "cea26576e54a73c35e77190512ddd606d5832967217abf43328efc183ee19bc9"
+    },
+    {
+      "path": "tasks/php-site-scaffold-deploy-20261207-retry2/workspace/input/site-files.json",
+      "size_bytes": 54286,
+      "sha256": "063f7efce0915f770e7d557e80c72f6a344988e615ddea808b44dc128caa6934"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47714247356"
+}

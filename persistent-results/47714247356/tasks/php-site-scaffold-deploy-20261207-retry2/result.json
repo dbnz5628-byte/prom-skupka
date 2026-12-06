@@ -1,0 +1,22 @@
+{
+  "id": "php-site-scaffold-deploy-20261207-retry2",
+  "name": "Deploy isolated PHP preview using root listing and create-only uploads",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 1100,
+  "duration_seconds": 93.835,
+  "started_at_utc": "2026-12-06T23:07:36.941342+00:00",
+  "finished_at_utc": "2026-12-06T23:09:10.779159+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\php-site-scaffold-deploy-20261207-retry2\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/php-site-scaffold-deploy-20261207-retry2/workspace",
+  "stdout": "tasks/php-site-scaffold-deploy-20261207-retry2/stdout.log",
+  "stderr": "tasks/php-site-scaffold-deploy-20261207-retry2/stderr.log",
+  "artifacts": [],
+  "error": "Task process exited with code 1."
+}
