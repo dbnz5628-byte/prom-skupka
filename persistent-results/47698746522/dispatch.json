@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "b037ac4890e73f9d50be5fe39489c1a0b5ce6023",
+  "run_id": "47698746522",
+  "manifests": [
+    {
+      "path": "inbox/footer-contact-final-qa-20261206-01.json",
+      "name": "Read-only final verification of modern footer and contact UI",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 480,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
