@@ -1,0 +1,65 @@
+{
+  "status": "success",
+  "site": "https://prom-skupka.ru/",
+  "repository": "dbnz5628-byte/prom-skupka",
+  "site_handler_version": "2.5.0",
+  "index_before_sha256": "30ad938240addbad245aefdc66cda5c72f672b50ad12b602f0b1669f065c939c",
+  "index_after_sha256": "95fdf1f984e6a83fc219ea65fabd4833a4d97da837d6cd2a1511000ef78802e1",
+  "verified_rollback_artifact": "index-before-update.html",
+  "rollback_sha256": "30ad938240addbad245aefdc66cda5c72f672b50ad12b602f0b1669f065c939c",
+  "changes": [
+    "Desktop header shows the phone number only; WhatsApp/MAX shortcuts removed from header",
+    "Desktop header phone opens the right-side contact drawer",
+    "Mobile header uses a visible three-stroke inline SVG burger icon",
+    "Mobile phone button uses a separate inline SVG phone icon and opens the same contact drawer",
+    "Contact drawer uses inline SVG phone/email/close icons and existing WhatsApp/MAX SVG assets",
+    "Legal placeholder links added to the footer",
+    "Existing lead modal, menu navigation, and gallery interactions preserved"
+  ],
+  "legal_placeholder_links": [
+    {
+      "label": "Политика обработки персональных данных",
+      "href": "/privacy-policy/"
+    },
+    {
+      "label": "Согласие на обработку персональных данных",
+      "href": "/personal-data-consent/"
+    },
+    {
+      "label": "Сведения о владельце сайта",
+      "href": "/site-owner-info/"
+    }
+  ],
+  "placeholder_pages_created": false,
+  "database_modified": false,
+  "site_files_modified": true,
+  "browser_qa": {
+    "status": "passed",
+    "desktop": {
+      "viewport": "1440x1000",
+      "http_status": 200,
+      "header_phone_number_visible": true,
+      "header_phone_icon_hidden": true,
+      "header_social_icons_removed": true,
+      "header_phone_opens_right_drawer": true,
+      "drawer_has_phone_email_whatsapp_max_svg_icons": true,
+      "drawer_close_svg_works": true,
+      "lead_request_modal_still_works": true,
+      "legal_footer_links_visible": 3,
+      "horizontal_overflow": false
+    },
+    "mobile": {
+      "viewport": "390x844",
+      "three_line_svg_visible": true,
+      "mobile_menu_opens_and_closes": true,
+      "aria_expanded_updates": true,
+      "compact_phone_icon_visible": true,
+      "phone_opens_right_drawer": true,
+      "legal_footer_links_visible": 3,
+      "legal_links_fit_container": true,
+      "horizontal_overflow": false
+    },
+    "javascript_errors": [],
+    "console_errors": []
+  }
+}
