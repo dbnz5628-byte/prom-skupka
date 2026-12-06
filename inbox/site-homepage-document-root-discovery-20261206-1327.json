@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Read-only document root discovery",
+  "workers": 1,
+  "timeout_seconds": 180,
+  "tasks": [
+    {
+      "id": "document-root-discovery",
+      "name": "Find likely web root and existing public files without reading configuration",
+      "code": "from __future__ import annotations\nimport json, os, sys\nfrom pathlib import Path\nsys.path.insert(0, os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient\n\napi = SiteFilesApiClient.from_environment()\nitems = api.walk_all(\"\", limit=250, max_depth=5, max_entries=10000, include_hidden=False)\nvisible = []\nfor item in items:\n    if not isinstance(item, dict):\n        continue\n    path = item.get(\"path\") or \"\"\n    if path == \"config\" or path.startswith(\"config/\"):\n        continue\n    visible.append({\n        \"path\": path,\n        \"type\": item.get(\"type\") or item.get(\"kind\"),\n        \"size\": item.get(\"size\"),\n    })\nresult = {\"status\":\"success\",\"visible_tree_without_config\":visible,\"entry_count\":len(visible),\"site_files_modified\":False,\"database_modified\":False,\"credentials_emitted\":False}\nout = Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"])\nout.mkdir(parents=True, exist_ok=True)\n(out/\"document-root-discovery.json\").write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding=\"utf-8\")\nprint(\"DOCUMENT_ROOT_DISCOVERY=SUCCESS\")\nprint(json.dumps(result,ensure_ascii=False,indent=2))\n",
+      "timeout_seconds": 180
+    }
+  ]
+}
