@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Read live homepage and preflight before CTA and nomenclature redesign",
+  "workers": 1,
+  "timeout_seconds": 240,
+  "tasks": [
+    {
+      "id": "cta-nomenclature-audit",
+      "name": "Preflight and read live homepage source",
+      "code": "from __future__ import annotations\nimport hashlib, json, os, re, sys\nfrom pathlib import Path\nsys.path.insert(0, os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient\n\napi = SiteFilesApiClient.from_environment()\nhandler = api.handler_capabilities()\nping = api.ping()\ncaps = api.capabilities(refresh=True)\nfeatures = caps.get(\"features\", {}) if isinstance(caps, dict) else {}\npage = api.read_bytes(\"index.html\")\nhtml = page.decode(\"utf-8-sig\")\ndef extract(pattern, label):\n    match = re.search(pattern, html, flags=re.I|re.S)\n    return match.group(0) if match else None\nresult = {\n    \"status\":\"success\",\n    \"handler_version\":((handler.get(\"capabilities\") or {}).get(\"handler\") or {}).get(\"version\"),\n    \"site_files_api_reachable\":isinstance(ping,dict),\n    \"database_configured\":features.get(\"database\") is True,\n    \"features\":sorted(k for k,v in features.items() if v is True),\n    \"index\":{\n        \"bytes\":len(page),\n        \"sha256\":hashlib.sha256(page).hexdigest(),\n        \"has_cta_banner\":'class=\"banner\"' in html,\n        \"has_equipment_catalog\":'id=\"equipment\"' in html,\n        \"has_nomenclature_section\":'id=\"nomenclature\"' in html,\n        \"banner_markup\":extract(r'<section class=\"banner\">.*?</section>',\"banner\"),\n        \"equipment_end_to_before_process\":extract(r'<section class=\"section white\" id=\"equipment\">.*?</section>\\s*<section class=\"banner\">.*?</section>\\s*(?:<section[^>]*id=\"nomenclature\".*?</section>\\s*)?<section class=\"section process\"', \"equipment-banner-process\"),\n        \"banner_css\":extract(r'\\.banner\\{.*?\\}\\.banner-inner\\{.*?\\}\\.banner h2\\{.*?\\}\\.banner p\\{.*?\\}\\.banner \\.btn\\{.*?\\}',\"banner-css\")\n    },\n    \"database_modified\":False,\n    \"site_files_modified\":False\n}\nout=Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"])\nout.mkdir(parents=True,exist_ok=True)\n(out/\"site-preflight-and-cta-audit.json\").write_text(json.dumps(result,ensure_ascii=True,indent=2),encoding=\"utf-8\")\n(out/\"index-snapshot.html\").write_bytes(page)\nprint(\"CTA_NOMENCLATURE_AUDIT=SUCCESS\")\nprint(json.dumps(result,ensure_ascii=True,indent=2))\n",
+      "timeout_seconds": 210
+    }
+  ]
+}
