@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "desktop": {
+    "count": 4,
+    "svgCount": 4,
+    "gapPx": 20,
+    "columns": "283px 283px 283px 283px",
+    "scrollWidth": 1440,
+    "viewportWidth": 1440
+  },
+  "mobile": {
+    "count": 4,
+    "svgCount": 4,
+    "gapPx": 16,
+    "columns": "173px 173px",
+    "scrollWidth": 390,
+    "viewportWidth": 390
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnz5628-byte/prom-skupka",
+  "run_id": "47667860374",
+  "run_attempt": 1,
+  "source_commit": "446253920d1f5a158f6caed86075f8de6b423534",
+  "results_branch": "sandbox-results/run-47667860374-attempt-1",
+  "published_at_utc": "2026-12-06T15:36:07.215252+00:00",
+  "persisted_file_count": 13,
+  "persisted_bytes": 253264,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 477,
+      "sha256": "601f8fa788e8f8171c860ecaa84f2415ceb0ee2e068e8a36a717b2959446f39a"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1657,
+      "sha256": "d6c1f65a495d83b0113204a45014c242042bb0a6a13f28d1506739e654621da6"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 978,
+      "sha256": "e4a355921fff5422083338a6644ec4b930d5df195ab5c5e17c34c8b72d196e51"
+    },
+    {
+      "path": "tasks/benefits-deploy/artifacts/benefits-browser-qa.json",
+      "size_bytes": 357,
+      "sha256": "17f67961b44d9f8f36a7411468d506cbe3b57626160ebcbea8e348d211c9c8ba"
+    },
+    {
+      "path": "tasks/benefits-deploy/artifacts/benefits-deployment-report.json",
+      "size_bytes": 1034,
+      "sha256": "84b7673d7e64a4d8996006c9bdc880d8b6fb93b51c874c4467239d92df251402"
+    },
+    {
+      "path": "tasks/benefits-deploy/artifacts/benefits-desktop.png",
+      "size_bytes": 116290,
+      "sha256": "f7374ac9092f2f9de67cb7aad82e96ee861db44e4cca7e33ec897d04ae8f2c0d"
+    },
+    {
+      "path": "tasks/benefits-deploy/artifacts/benefits-mobile.png",
+      "size_bytes": 70952,
+      "sha256": "308e9f89095843a9f61606e40fc66b367c31103de2b39407dd39ea3afaf141c1"
+    },
+    {
+      "path": "tasks/benefits-deploy/artifacts/index-after.html",
+      "size_bytes": 24530,
+      "sha256": "3c1c210dc52b2580e7123b11c26924815f80823d659a01c168ddab00baa0ccf4"
+    },
+    {
+      "path": "tasks/benefits-deploy/artifacts/index-before.html",
+      "size_bytes": 23312,
+      "sha256": "a9cd18560f309ef14bf010561f82e56c5ed733bef51a7418aee2f6650d865a59"
+    },
+    {
+      "path": "tasks/benefits-deploy/result.json",
+      "size_bytes": 1133,
+      "sha256": "64be94313b9da4b674bb4bc0d7624d9fe3f174ec9f630761662fe753d2d2269f"
+    },
+    {
+      "path": "tasks/benefits-deploy/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/benefits-deploy/stdout.log",
+      "size_bytes": 1452,
+      "sha256": "a605f1b85455dd6eee8ccacab676930c1cbffd348e7734e74ec62c5c3843c299"
+    },
+    {
+      "path": "tasks/benefits-deploy/workspace/_cloud_task.py",
+      "size_bytes": 11092,
+      "sha256": "d27836278309ea2120dd0a36e553dbeefcb50cebbb7e4c9829e071fa7f46f8cb"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47667860374"
+}

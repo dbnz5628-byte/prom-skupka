@@ -1,0 +1,32 @@
+{
+  "status": "published_and_verified",
+  "file": "index.html",
+  "before_sha256": "a9cd18560f309ef14bf010561f82e56c5ed733bef51a7418aee2f6650d865a59",
+  "after_sha256": "3c1c210dc52b2580e7123b11c26924815f80823d659a01c168ddab00baa0ccf4",
+  "before_bytes": 23312,
+  "after_bytes": 24530,
+  "write_result": {
+    "upload_id": "7989b7a196be61f382ab53c282f68fd8",
+    "path": "index.html",
+    "bytes": 24530,
+    "sha256": "3c1c210dc52b2580e7123b11c26924815f80823d659a01c168ddab00baa0ccf4",
+    "backup": "private-backups/index.20261206_183556.84a431cf.html.bak",
+    "committed": true
+  },
+  "after_hash_response": {
+    "path": "index.html",
+    "size": 24530,
+    "sha256": "3c1c210dc52b2580e7123b11c26924815f80823d659a01c168ddab00baa0ccf4"
+  },
+  "markup": {
+    "benefits_section_count": 1,
+    "inline_svg_count": 4,
+    "old_symbol_icons_removed": true
+  },
+  "css": {
+    "separate_card_grid": true,
+    "desktop_top_spacing": true,
+    "mobile_two_columns": true
+  },
+  "database_modified": false
+}
