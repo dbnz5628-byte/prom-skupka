@@ -1,0 +1,27 @@
+{
+  "status": "uploaded_and_http_verified",
+  "site_domain": "prom-skupka.ru",
+  "site_file": "index.html",
+  "source_bytes_after_normalization": 776913,
+  "html_sha256": "e16601a6adc498dcc99e8bc5cb59cbd543d5c5dfa315520a9c66554751539816",
+  "embedded_image_bytes": 581413,
+  "embedded_image_sha256": "d86ebf1503a23dd73bb4c5ce56e5910c02e84365a0b1943ede0e3b0dddb8d2cc",
+  "upload_committed": true,
+  "remote_bytes": null,
+  "remote_sha256": "e16601a6adc498dcc99e8bc5cb59cbd543d5c5dfa315520a9c66554751539816",
+  "http_verification": {
+    "checked": true,
+    "status_code": 200,
+    "final_url": "https://prom-skupka.ru/",
+    "content_type": "text/html; charset=utf-8",
+    "body_sha256": "e16601a6adc498dcc99e8bc5cb59cbd543d5c5dfa315520a9c66554751539816",
+    "body_matches_uploaded_file": true,
+    "final_host_is_requested_domain": true,
+    "error": null
+  },
+  "site_files_modified": true,
+  "database_modified": false,
+  "credentials_emitted": false,
+  "backup_created": false,
+  "backup_reason": "index.html did not exist before deployment; this is a new root homepage file."
+}

@@ -1,0 +1,65 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnz5628-byte/prom-skupka",
+  "run_id": "47640278922",
+  "run_attempt": 1,
+  "source_commit": "df6b2b6cc6c6770129c03705189e26aabe961b14",
+  "results_branch": "sandbox-results/run-47640278922-attempt-1",
+  "published_at_utc": "2026-12-06T10:47:52.568784+00:00",
+  "persisted_file_count": 9,
+  "persisted_bytes": 788745,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 505,
+      "sha256": "5b8b02f5364c6cf54b540e77f8bf8c9f396555daedb2016e500f18f420edef70"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1448,
+      "sha256": "d0382f6e1ac90d4ba0e9aa150dbac41dd38991ec36f6e9bad969ae03b429950e"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 811,
+      "sha256": "50a0ba312a58dc77776b86e2f2d2aab30853d06163ab2bc834600e77c4fdadb4"
+    },
+    {
+      "path": "tasks/deploy-static-homepage-final/artifacts/homepage-deployment.json",
+      "size_bytes": 1109,
+      "sha256": "7166c7a8a3a5593a944d8575073320fe6ecfd1be907c27c0f74318a422b28a4e"
+    },
+    {
+      "path": "tasks/deploy-static-homepage-final/result.json",
+      "size_bytes": 944,
+      "sha256": "ff82f4bc126fd036e47099e00383eb7143a5f565be82b330e9d35c9f37586246"
+    },
+    {
+      "path": "tasks/deploy-static-homepage-final/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/deploy-static-homepage-final/stdout.log",
+      "size_bytes": 1248,
+      "sha256": "0a3258da1a4d45883d9c643488bf7e0e6e8b6e6ed143b43024fed45d68142ebb"
+    },
+    {
+      "path": "tasks/deploy-static-homepage-final/workspace/_cloud_task.py",
+      "size_bytes": 5737,
+      "sha256": "ab27d25337024407313998567847630923fad18e2903cb88a600f92a5e29a063"
+    },
+    {
+      "path": "tasks/deploy-static-homepage-final/workspace/input/index.html",
+      "size_bytes": 776943,
+      "sha256": "b675ac2555ef1882b2e4c5904ab9c9f345a07c1d3d99d19081f092a83546b0a9"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47640278922"
+}
