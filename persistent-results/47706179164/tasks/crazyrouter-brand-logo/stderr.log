@@ -1,0 +1,4 @@
+D:\a\prom-skupka\prom-skupka\cloud-sandbox-output\tasks\crazyrouter-brand-logo\workspace\_cloud_task.py:130: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  transparent_pixels = sum(1 for value in alpha.getdata() if value == 0)
+D:\a\prom-skupka\prom-skupka\cloud-sandbox-output\tasks\crazyrouter-brand-logo\workspace\_cloud_task.py:131: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  partial_pixels = sum(1 for value in alpha.getdata() if 0 < value < 255)

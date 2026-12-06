@@ -1,0 +1,29 @@
+{
+  "id": "crazyrouter-brand-logo",
+  "name": "Generate transparent logo with Crazyrouter and produce matching favicons",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 900,
+  "duration_seconds": 29.059,
+  "started_at_utc": "2026-12-06T21:49:06.559449+00:00",
+  "finished_at_utc": "2026-12-06T21:49:35.619009+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\crazyrouter-brand-logo\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/crazyrouter-brand-logo/workspace",
+  "stdout": "tasks/crazyrouter-brand-logo/stdout.log",
+  "stderr": "tasks/crazyrouter-brand-logo/stderr.log",
+  "artifacts": [
+    "tasks/crazyrouter-brand-logo/artifacts/apple-touch-icon.png",
+    "tasks/crazyrouter-brand-logo/artifacts/crazyrouter-response.png",
+    "tasks/crazyrouter-brand-logo/artifacts/favicon-32.png",
+    "tasks/crazyrouter-brand-logo/artifacts/favicon.ico",
+    "tasks/crazyrouter-brand-logo/artifacts/generation-metadata.json",
+    "tasks/crazyrouter-brand-logo/artifacts/prom-skupka-logo-transparent.png"
+  ],
+  "error": null
+}

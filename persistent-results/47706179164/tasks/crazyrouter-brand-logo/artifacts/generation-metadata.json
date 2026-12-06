@@ -1,0 +1,56 @@
+{
+  "status": "generated_and_verified",
+  "provider": "Crazyrouter API",
+  "endpoint": "https://api.crazyrouter.com/v1/images/generations",
+  "model": "gpt-image-2.5-flare",
+  "request": {
+    "size": "1024x1024",
+    "n": 1,
+    "output_format": "png",
+    "background": "transparent"
+  },
+  "outputs": {
+    "logo": {
+      "file": "prom-skupka-logo-transparent.png",
+      "bytes": 833299,
+      "sha256": "88c07aa8b9811663bc5fbcb451f2705c45d0dd5b7c86b2df0dfee6e7ee1a8e95"
+    },
+    "favicon_ico": {
+      "file": "favicon.ico",
+      "bytes": 63909,
+      "sha256": "044a2387ce7a05156744c3b83383aa688d27ebf5ae2035dc7292588cc7564abe"
+    },
+    "favicon_32": {
+      "file": "favicon-32.png",
+      "bytes": 1650,
+      "sha256": "d45fe69669b27421142eec2775f9bfd97a789b8040503437e034041f802b18bb"
+    },
+    "apple_touch_icon": {
+      "file": "apple-touch-icon.png",
+      "bytes": 22566,
+      "sha256": "2d1461681e2a9ede7624b6297a79066dd89d5e201e82c00d9cc1b701481a8b0c"
+    },
+    "logo_dimensions": [
+      1024,
+      1024
+    ],
+    "logo_alpha_extrema": [
+      0,
+      254
+    ],
+    "transparent_pixels": 801163,
+    "partial_alpha_pixels": 247413,
+    "visible_bounds": [
+      0,
+      25,
+      1018,
+      1006
+    ],
+    "background_transparency_verified": true
+  },
+  "elapsed_seconds": 28.95,
+  "site_modified": false,
+  "database_modified": false,
+  "api_key_logged": false,
+  "prompt": "Create one premium standalone ICON-ONLY corporate logo mark, inspired by the selected sixth concept from the Prom-Skupka logo concept sheet: an elegant abstract symbol of cold airflow.\n\nThe symbol consists of exactly three beautifully sculpted, sweeping curved ribbons or aerodynamic bands, flowing around a small vivid orange central droplet/core. The ribbons suggest the circulation of cold air through industrial refrigeration equipment. Make the silhouette compact, balanced, memorable and recognizable even at 24 pixels.\n\nBrand palette: deep industrial navy #073B70, technical blue #087FC3, icy cyan #55C4E8, polished cool silver highlights, and one restrained orange #F28A0A core. Sophisticated realistic 3D dimensionality with refined anodized-metal / enamel finish, crisp edges, gentle highlights, restrained reflections, clean controlled gradients. It should feel like a modern high-end industrial engineering brand, not a generic app icon.\n\nIMPORTANT OUTPUT REQUIREMENTS:\n- one single centered logo symbol only, no wordmark, no lettering, no typography, no initials, no numbers.\n- genuinely transparent background / alpha transparency, not white, not off-white, not checkerboard, not a colored canvas.\n- no backdrop, no tile, no circle or rounded-square app-icon container, no shadow cast onto a background, no mockup, no watermark.\n- leave generous transparent clear space around the symbol.\n- the mark itself must be cohesive and legible, with a strong silhouette and no fragile micro-details.\n- square 1:1 composition, fully inside the canvas."
+}

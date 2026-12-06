@@ -1,0 +1,85 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnz5628-byte/prom-skupka",
+  "run_id": "47706179164",
+  "run_attempt": 1,
+  "source_commit": "a855fa9917f294c4469485804af401950dea80e1",
+  "results_branch": "sandbox-results/run-47706179164-attempt-1",
+  "published_at_utc": "2026-12-06T21:49:36.892438+00:00",
+  "persisted_file_count": 13,
+  "persisted_bytes": 1890416,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 495,
+      "sha256": "65dec9071576591be579c0df47eb0f4ec3d21b53ec13e609c790f39697bc7193"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1751,
+      "sha256": "1227a8f12ec5ba588aeacfd29ccd02ee4b59936453469a44d25ec5581c81b7b9"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1065,
+      "sha256": "76b901f0171ccd58b0574a9481d849f405945337651ef9d45be93b2e662ff06b"
+    },
+    {
+      "path": "tasks/crazyrouter-brand-logo/artifacts/apple-touch-icon.png",
+      "size_bytes": 22566,
+      "sha256": "2d1461681e2a9ede7624b6297a79066dd89d5e201e82c00d9cc1b701481a8b0c"
+    },
+    {
+      "path": "tasks/crazyrouter-brand-logo/artifacts/crazyrouter-response.png",
+      "size_bytes": 946911,
+      "sha256": "7d740c6249e987c369f6ac99b99c7be379e6d1331f36fdd98d648a99c2df82f1"
+    },
+    {
+      "path": "tasks/crazyrouter-brand-logo/artifacts/favicon-32.png",
+      "size_bytes": 1650,
+      "sha256": "d45fe69669b27421142eec2775f9bfd97a789b8040503437e034041f802b18bb"
+    },
+    {
+      "path": "tasks/crazyrouter-brand-logo/artifacts/favicon.ico",
+      "size_bytes": 63909,
+      "sha256": "044a2387ce7a05156744c3b83383aa688d27ebf5ae2035dc7292588cc7564abe"
+    },
+    {
+      "path": "tasks/crazyrouter-brand-logo/artifacts/generation-metadata.json",
+      "size_bytes": 3036,
+      "sha256": "0d1a17779122fd29086e0d1a375ade935c3a3d95fa413ec4ea18a25e6bd5a4e7"
+    },
+    {
+      "path": "tasks/crazyrouter-brand-logo/artifacts/prom-skupka-logo-transparent.png",
+      "size_bytes": 833299,
+      "sha256": "88c07aa8b9811663bc5fbcb451f2705c45d0dd5b7c86b2df0dfee6e7ee1a8e95"
+    },
+    {
+      "path": "tasks/crazyrouter-brand-logo/result.json",
+      "size_bytes": 1228,
+      "sha256": "96d6a55360412d397edea6d16811a7e2b948821c1ef0a6dcd5e6c0945b89f95d"
+    },
+    {
+      "path": "tasks/crazyrouter-brand-logo/stderr.log",
+      "size_bytes": 635,
+      "sha256": "a7717dfbc1c91cf867d293c6b4d105e000a6ea546dbec18d42209fe0658911c2"
+    },
+    {
+      "path": "tasks/crazyrouter-brand-logo/stdout.log",
+      "size_bytes": 1598,
+      "sha256": "ab7a8120560a2b7152c02b05da90d67a4094c87b7813789805df015fd717f89f"
+    },
+    {
+      "path": "tasks/crazyrouter-brand-logo/workspace/_cloud_task.py",
+      "size_bytes": 12273,
+      "sha256": "e53905000995611f638a7ede9a67d2d7570ff5ea235fa764f8e969fc1f8632ed"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47706179164"
+}
