@@ -1,0 +1,31 @@
+{
+  "id": "footer-contact-ui-final-checked",
+  "name": "Final responsive check of footer drawer and floating buttons with subpixel layout tolerance",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 480,
+  "duration_seconds": 24.35,
+  "started_at_utc": "2026-12-06T20:42:49.947837+00:00",
+  "finished_at_utc": "2026-12-06T20:43:14.299952+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\footer-contact-ui-final-checked\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/footer-contact-ui-final-checked/workspace",
+  "stdout": "tasks/footer-contact-ui-final-checked/stdout.log",
+  "stderr": "tasks/footer-contact-ui-final-checked/stderr.log",
+  "artifacts": [
+    "tasks/footer-contact-ui-final-checked/artifacts/footer-contact-ui-browser-qa.json",
+    "tasks/footer-contact-ui-final-checked/artifacts/footer-drawer-desktop.png",
+    "tasks/footer-contact-ui-final-checked/artifacts/footer-drawer-mobile.png",
+    "tasks/footer-contact-ui-final-checked/artifacts/footer-drawer-tablet.png",
+    "tasks/footer-contact-ui-final-checked/artifacts/footer-ui-desktop.png",
+    "tasks/footer-contact-ui-final-checked/artifacts/footer-ui-mobile.png",
+    "tasks/footer-contact-ui-final-checked/artifacts/footer-ui-tablet.png",
+    "tasks/footer-contact-ui-final-checked/artifacts/live-audit.json"
+  ],
+  "error": null
+}

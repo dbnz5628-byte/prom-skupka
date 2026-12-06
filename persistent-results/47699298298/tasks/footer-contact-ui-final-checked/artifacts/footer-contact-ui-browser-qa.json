@@ -1,0 +1,465 @@
+{
+  "status": "passed",
+  "viewports": {
+    "desktop": {
+      "httpStatus": 200,
+      "layout": {
+        "footerLinks": [
+          "#equipment",
+          "#equipment-gallery",
+          "#nomenclature",
+          "#geography",
+          "#process",
+          "#advantages",
+          "#contacts"
+        ],
+        "footerTargets": [
+          {
+            "href": "#equipment",
+            "exists": true
+          },
+          {
+            "href": "#equipment-gallery",
+            "exists": true
+          },
+          {
+            "href": "#nomenclature",
+            "exists": true
+          },
+          {
+            "href": "#geography",
+            "exists": true
+          },
+          {
+            "href": "#process",
+            "exists": true
+          },
+          {
+            "href": "#advantages",
+            "exists": true
+          },
+          {
+            "href": "#contacts",
+            "exists": true
+          }
+        ],
+        "headerNav": "flex",
+        "mobileMenu": "none",
+        "mobileMenuPosition": "static",
+        "summaryWidth": 0,
+        "floating": {
+          "right": 22,
+          "bottom": 22,
+          "count": 4,
+          "items": [
+            {
+              "cls": "floating-action floating-phone",
+              "visible": true,
+              "href": null
+            },
+            {
+              "cls": "floating-action floating-whatsapp",
+              "visible": true,
+              "href": "https://wa.me/79152925564"
+            },
+            {
+              "cls": "floating-action floating-max",
+              "visible": true,
+              "href": "https://max.ru/"
+            },
+            {
+              "cls": "floating-action floating-top",
+              "visible": true,
+              "href": null
+            }
+          ]
+        },
+        "phoneTriggerCount": 1,
+        "footerPhone": "tel:+79152925564",
+        "footerEmail": "mailto:zakaz@promskupka.ru",
+        "overflow": false,
+        "viewport": 1440,
+        "scrollWidth": 1440
+      },
+      "iconLoads": [
+        {
+          "src": "/assets/contact-ui/whatsapp.svg",
+          "complete": true,
+          "naturalWidth": 150,
+          "naturalHeight": 150
+        },
+        {
+          "src": "/assets/contact-ui/max.svg",
+          "complete": true,
+          "naturalWidth": 100,
+          "naturalHeight": 100
+        },
+        {
+          "src": "/assets/contact-ui/whatsapp.svg",
+          "complete": true,
+          "naturalWidth": 150,
+          "naturalHeight": 150
+        },
+        {
+          "src": "/assets/contact-ui/max.svg",
+          "complete": true,
+          "naturalWidth": 100,
+          "naturalHeight": 100
+        },
+        {
+          "src": "/assets/contact-ui/whatsapp.svg",
+          "complete": true,
+          "naturalWidth": 150,
+          "naturalHeight": 150
+        },
+        {
+          "src": "/assets/contact-ui/max.svg",
+          "complete": true,
+          "naturalWidth": 100,
+          "naturalHeight": 100
+        },
+        {
+          "src": "/assets/contact-ui/whatsapp.svg",
+          "complete": true,
+          "naturalWidth": 150,
+          "naturalHeight": 150
+        },
+        {
+          "src": "/assets/contact-ui/max.svg",
+          "complete": true,
+          "naturalWidth": 100,
+          "naturalHeight": 100
+        }
+      ],
+      "headerDown": "header is-scrolled is-hidden",
+      "headerUp": "header is-scrolled",
+      "drawer": {
+        "aria": "false",
+        "right": -0.0,
+        "width": 460,
+        "phone": "tel:+79152925564",
+        "email": "mailto:zakaz@promskupka.ru",
+        "links": [
+          "https://wa.me/79152925564",
+          "https://max.ru/"
+        ]
+      },
+      "mobileMenu": null,
+      "topButtonVisible": true,
+      "pageErrors": [],
+      "consoleErrors": [],
+      "failedRequests": [],
+      "issues": []
+    },
+    "tablet": {
+      "httpStatus": 200,
+      "layout": {
+        "footerLinks": [
+          "#equipment",
+          "#equipment-gallery",
+          "#nomenclature",
+          "#geography",
+          "#process",
+          "#advantages",
+          "#contacts"
+        ],
+        "footerTargets": [
+          {
+            "href": "#equipment",
+            "exists": true
+          },
+          {
+            "href": "#equipment-gallery",
+            "exists": true
+          },
+          {
+            "href": "#nomenclature",
+            "exists": true
+          },
+          {
+            "href": "#geography",
+            "exists": true
+          },
+          {
+            "href": "#process",
+            "exists": true
+          },
+          {
+            "href": "#advantages",
+            "exists": true
+          },
+          {
+            "href": "#contacts",
+            "exists": true
+          }
+        ],
+        "headerNav": "none",
+        "mobileMenu": "block",
+        "mobileMenuPosition": "relative",
+        "summaryWidth": 42,
+        "floating": {
+          "right": 22,
+          "bottom": 22,
+          "count": 4,
+          "items": [
+            {
+              "cls": "floating-action floating-phone",
+              "visible": true,
+              "href": null
+            },
+            {
+              "cls": "floating-action floating-whatsapp",
+              "visible": true,
+              "href": "https://wa.me/79152925564"
+            },
+            {
+              "cls": "floating-action floating-max",
+              "visible": true,
+              "href": "https://max.ru/"
+            },
+            {
+              "cls": "floating-action floating-top",
+              "visible": true,
+              "href": null
+            }
+          ]
+        },
+        "phoneTriggerCount": 1,
+        "footerPhone": "tel:+79152925564",
+        "footerEmail": "mailto:zakaz@promskupka.ru",
+        "overflow": false,
+        "viewport": 900,
+        "scrollWidth": 900
+      },
+      "iconLoads": [
+        {
+          "src": "/assets/contact-ui/whatsapp.svg",
+          "complete": true,
+          "naturalWidth": 150,
+          "naturalHeight": 150
+        },
+        {
+          "src": "/assets/contact-ui/max.svg",
+          "complete": true,
+          "naturalWidth": 100,
+          "naturalHeight": 100
+        },
+        {
+          "src": "/assets/contact-ui/whatsapp.svg",
+          "complete": true,
+          "naturalWidth": 150,
+          "naturalHeight": 150
+        },
+        {
+          "src": "/assets/contact-ui/max.svg",
+          "complete": true,
+          "naturalWidth": 100,
+          "naturalHeight": 100
+        },
+        {
+          "src": "/assets/contact-ui/whatsapp.svg",
+          "complete": true,
+          "naturalWidth": 150,
+          "naturalHeight": 150
+        },
+        {
+          "src": "/assets/contact-ui/max.svg",
+          "complete": true,
+          "naturalWidth": 100,
+          "naturalHeight": 100
+        },
+        {
+          "src": "/assets/contact-ui/whatsapp.svg",
+          "complete": true,
+          "naturalWidth": 150,
+          "naturalHeight": 150
+        },
+        {
+          "src": "/assets/contact-ui/max.svg",
+          "complete": true,
+          "naturalWidth": 100,
+          "naturalHeight": 100
+        }
+      ],
+      "headerDown": "header is-scrolled is-hidden",
+      "headerUp": "header is-scrolled",
+      "drawer": {
+        "aria": "false",
+        "right": -1,
+        "width": 460,
+        "phone": "tel:+79152925564",
+        "email": "mailto:zakaz@promskupka.ru",
+        "links": [
+          "https://wa.me/79152925564",
+          "https://max.ru/"
+        ]
+      },
+      "mobileMenu": {
+        "open": true,
+        "links": 7,
+        "display": "grid",
+        "insideViewport": true
+      },
+      "topButtonVisible": true,
+      "pageErrors": [],
+      "consoleErrors": [],
+      "failedRequests": [],
+      "issues": []
+    },
+    "mobile": {
+      "httpStatus": 200,
+      "layout": {
+        "footerLinks": [
+          "#equipment",
+          "#equipment-gallery",
+          "#nomenclature",
+          "#geography",
+          "#process",
+          "#advantages",
+          "#contacts"
+        ],
+        "footerTargets": [
+          {
+            "href": "#equipment",
+            "exists": true
+          },
+          {
+            "href": "#equipment-gallery",
+            "exists": true
+          },
+          {
+            "href": "#nomenclature",
+            "exists": true
+          },
+          {
+            "href": "#geography",
+            "exists": true
+          },
+          {
+            "href": "#process",
+            "exists": true
+          },
+          {
+            "href": "#advantages",
+            "exists": true
+          },
+          {
+            "href": "#contacts",
+            "exists": true
+          }
+        ],
+        "headerNav": "none",
+        "mobileMenu": "block",
+        "mobileMenuPosition": "relative",
+        "summaryWidth": 42,
+        "floating": {
+          "right": 12,
+          "bottom": 13,
+          "count": 4,
+          "items": [
+            {
+              "cls": "floating-action floating-phone",
+              "visible": true,
+              "href": null
+            },
+            {
+              "cls": "floating-action floating-whatsapp",
+              "visible": true,
+              "href": "https://wa.me/79152925564"
+            },
+            {
+              "cls": "floating-action floating-max",
+              "visible": true,
+              "href": "https://max.ru/"
+            },
+            {
+              "cls": "floating-action floating-top",
+              "visible": true,
+              "href": null
+            }
+          ]
+        },
+        "phoneTriggerCount": 1,
+        "footerPhone": "tel:+79152925564",
+        "footerEmail": "mailto:zakaz@promskupka.ru",
+        "overflow": false,
+        "viewport": 390,
+        "scrollWidth": 390
+      },
+      "iconLoads": [
+        {
+          "src": "/assets/contact-ui/whatsapp.svg",
+          "complete": true,
+          "naturalWidth": 150,
+          "naturalHeight": 150
+        },
+        {
+          "src": "/assets/contact-ui/max.svg",
+          "complete": true,
+          "naturalWidth": 100,
+          "naturalHeight": 100
+        },
+        {
+          "src": "/assets/contact-ui/whatsapp.svg",
+          "complete": true,
+          "naturalWidth": 150,
+          "naturalHeight": 150
+        },
+        {
+          "src": "/assets/contact-ui/max.svg",
+          "complete": true,
+          "naturalWidth": 100,
+          "naturalHeight": 100
+        },
+        {
+          "src": "/assets/contact-ui/whatsapp.svg",
+          "complete": true,
+          "naturalWidth": 150,
+          "naturalHeight": 150
+        },
+        {
+          "src": "/assets/contact-ui/max.svg",
+          "complete": true,
+          "naturalWidth": 100,
+          "naturalHeight": 100
+        },
+        {
+          "src": "/assets/contact-ui/whatsapp.svg",
+          "complete": true,
+          "naturalWidth": 150,
+          "naturalHeight": 150
+        },
+        {
+          "src": "/assets/contact-ui/max.svg",
+          "complete": true,
+          "naturalWidth": 100,
+          "naturalHeight": 100
+        }
+      ],
+      "headerDown": "header is-scrolled is-hidden",
+      "headerUp": "header is-scrolled",
+      "drawer": {
+        "aria": "false",
+        "right": -1,
+        "width": 390,
+        "phone": "tel:+79152925564",
+        "email": "mailto:zakaz@promskupka.ru",
+        "links": [
+          "https://wa.me/79152925564",
+          "https://max.ru/"
+        ]
+      },
+      "mobileMenu": {
+        "open": true,
+        "links": 7,
+        "display": "grid",
+        "insideViewport": true
+      },
+      "topButtonVisible": true,
+      "pageErrors": [],
+      "consoleErrors": [],
+      "failedRequests": [],
+      "issues": []
+    }
+  }
+}
