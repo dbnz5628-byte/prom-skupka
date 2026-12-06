@@ -1,0 +1,95 @@
+{
+  "status": "published",
+  "execution_status": "failed",
+  "execute_step_outcome": "failure",
+  "repository": "dbnz5628-byte/prom-skupka",
+  "run_id": "47699160436",
+  "run_attempt": 1,
+  "source_commit": "0a224fbbec69e8c261d25cb8028ea9a66b1e044c",
+  "results_branch": "sandbox-results/run-47699160436-attempt-1",
+  "published_at_utc": "2026-12-06T20:42:03.328761+00:00",
+  "persisted_file_count": 15,
+  "persisted_bytes": 8996672,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 521,
+      "sha256": "edac8a7744ac4c67aaf7eb64ea5a68730e5c5ba148a5504c65db173f51ff2c94"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 2108,
+      "sha256": "57c94eeb40951f74eb4ed014d864858c885dba1671a88bec7509f272aa2b74e2"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1404,
+      "sha256": "b357d088c6c9ce035fdeebafc1348a11b61218a56e88657a6911cba671964d5e"
+    },
+    {
+      "path": "tasks/footer-contact-ui-final-verified/artifacts/footer-contact-ui-browser-qa.json",
+      "size_bytes": 12428,
+      "sha256": "e2b9e05dc6afb5150da3db7e951178b82d72bf79d1f681aaf5640ecc0c32a9cc"
+    },
+    {
+      "path": "tasks/footer-contact-ui-final-verified/artifacts/footer-drawer-desktop.png",
+      "size_bytes": 454216,
+      "sha256": "496572e5f43f7e5a057955e02914cb6e4e40f3377a0385c68a122a15ecd79313"
+    },
+    {
+      "path": "tasks/footer-contact-ui-final-verified/artifacts/footer-drawer-mobile.png",
+      "size_bytes": 91015,
+      "sha256": "7923b2372d15dbf18bd1dd40958fa0974cac1f11a886d61720e4c1bb0a4561b8"
+    },
+    {
+      "path": "tasks/footer-contact-ui-final-verified/artifacts/footer-drawer-tablet.png",
+      "size_bytes": 260110,
+      "sha256": "14c23cd84b21fd9084d1cf0d532d8120b275875c227a23ae56290fa6a71e7149"
+    },
+    {
+      "path": "tasks/footer-contact-ui-final-verified/artifacts/footer-ui-desktop.png",
+      "size_bytes": 3655378,
+      "sha256": "c25e275b1c15604d1c9a46285d139bc818075a22e48827d5437bf047dfa70cfb"
+    },
+    {
+      "path": "tasks/footer-contact-ui-final-verified/artifacts/footer-ui-mobile.png",
+      "size_bytes": 2019588,
+      "sha256": "19669ca9b6983d3beb81838dfb1c3cff5beff8eb55c3c05e055121ee5930e78e"
+    },
+    {
+      "path": "tasks/footer-contact-ui-final-verified/artifacts/footer-ui-tablet.png",
+      "size_bytes": 2474091,
+      "sha256": "9deb1fdb711932682bcd38eb6830d644bec43ea46a259280e49832a6951afdc2"
+    },
+    {
+      "path": "tasks/footer-contact-ui-final-verified/artifacts/live-audit.json",
+      "size_bytes": 379,
+      "sha256": "226b67379f1e0437960e6dd0be4c2f4bb0bc1822796fb1a4f990e00e234726b2"
+    },
+    {
+      "path": "tasks/footer-contact-ui-final-verified/result.json",
+      "size_bytes": 1577,
+      "sha256": "1ea95b9b6aee80fc8b031477740d6e100c97bcebea444c18a50636272e60828b"
+    },
+    {
+      "path": "tasks/footer-contact-ui-final-verified/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/footer-contact-ui-final-verified/stdout.log",
+      "size_bytes": 12471,
+      "sha256": "61aba2683d4fb15d8a2f42531ee3d934e1fd45f743793c63967980453fe57b14"
+    },
+    {
+      "path": "tasks/footer-contact-ui-final-verified/workspace/_cloud_task.py",
+      "size_bytes": 11386,
+      "sha256": "e89b875bbfc63084f93b908ae523db2007f1a088d6c703e095dba07e705c294f"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47699160436"
+}

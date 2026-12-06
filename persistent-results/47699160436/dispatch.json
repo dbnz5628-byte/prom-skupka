@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "0a224fbbec69e8c261d25cb8028ea9a66b1e044c",
+  "run_id": "47699160436",
+  "manifests": [
+    {
+      "path": "inbox/footer-contact-final-qa-20261206-03.json",
+      "name": "Final responsive verification using realistic outside-drawer click handling",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 480,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}

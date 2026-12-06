@@ -1,0 +1,31 @@
+{
+  "id": "footer-contact-ui-final-verified",
+  "name": "Verify target footer, smart header, right contact drawer and floating messengers on desktop tablet and mobile",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 480,
+  "duration_seconds": 27.458,
+  "started_at_utc": "2026-12-06T20:41:34.493455+00:00",
+  "finished_at_utc": "2026-12-06T20:42:01.953251+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\footer-contact-ui-final-verified\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/footer-contact-ui-final-verified/workspace",
+  "stdout": "tasks/footer-contact-ui-final-verified/stdout.log",
+  "stderr": "tasks/footer-contact-ui-final-verified/stderr.log",
+  "artifacts": [
+    "tasks/footer-contact-ui-final-verified/artifacts/footer-contact-ui-browser-qa.json",
+    "tasks/footer-contact-ui-final-verified/artifacts/footer-drawer-desktop.png",
+    "tasks/footer-contact-ui-final-verified/artifacts/footer-drawer-mobile.png",
+    "tasks/footer-contact-ui-final-verified/artifacts/footer-drawer-tablet.png",
+    "tasks/footer-contact-ui-final-verified/artifacts/footer-ui-desktop.png",
+    "tasks/footer-contact-ui-final-verified/artifacts/footer-ui-mobile.png",
+    "tasks/footer-contact-ui-final-verified/artifacts/footer-ui-tablet.png",
+    "tasks/footer-contact-ui-final-verified/artifacts/live-audit.json"
+  ],
+  "error": "Task process exited with code 1."
+}
