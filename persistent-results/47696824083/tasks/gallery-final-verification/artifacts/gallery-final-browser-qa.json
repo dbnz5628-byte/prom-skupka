@@ -1,0 +1,127 @@
+{
+  "status": "passed",
+  "live_index_sha256": "e3f3823ca8f6bde0bdba66bc4653cd585998dfbbbf2bfbf31965729f9158d2e5",
+  "gallery_asset_count": 36,
+  "viewports": {
+    "desktop": {
+      "httpStatus": 200,
+      "layout": {
+        "galleryPhotos": 18,
+        "loadedPreviews": 18,
+        "cityCount": 76,
+        "uniqueCities": 76,
+        "cityFontSizes": [
+          "15px"
+        ],
+        "cityLinksDisabled": true,
+        "galleryBeforeNomenclature": true,
+        "nomenclatureBeforeGeography": true,
+        "shadows": [
+          "none",
+          "none",
+          "none",
+          "none"
+        ],
+        "viewportWidth": 1440,
+        "scrollWidth": 1440,
+        "horizontalOverflow": false
+      },
+      "previewLoads": 18,
+      "lightbox": {
+        "initial": "01 / 18",
+        "arrow": "02 / 18",
+        "drag": "03 / 18",
+        "original": "/assets/equipment-gallery/equipment-01-full.jpg",
+        "loaded": true
+      },
+      "mainCarousel": {
+        "arrow": "02 / 18",
+        "drag": "03 / 18"
+      },
+      "pageErrors": [],
+      "consoleErrors": [],
+      "issues": [],
+      "screenshot": "gallery-final-desktop.png"
+    },
+    "tablet": {
+      "httpStatus": 200,
+      "layout": {
+        "galleryPhotos": 18,
+        "loadedPreviews": 18,
+        "cityCount": 76,
+        "uniqueCities": 76,
+        "cityFontSizes": [
+          "14px"
+        ],
+        "cityLinksDisabled": true,
+        "galleryBeforeNomenclature": true,
+        "nomenclatureBeforeGeography": true,
+        "shadows": [
+          "none",
+          "none",
+          "none",
+          "none"
+        ],
+        "viewportWidth": 768,
+        "scrollWidth": 768,
+        "horizontalOverflow": false
+      },
+      "previewLoads": 18,
+      "lightbox": {
+        "initial": "01 / 18",
+        "arrow": "02 / 18",
+        "drag": "03 / 18",
+        "original": "/assets/equipment-gallery/equipment-01-full.jpg",
+        "loaded": true
+      },
+      "mainCarousel": {
+        "arrow": "02 / 18",
+        "drag": "03 / 18"
+      },
+      "pageErrors": [],
+      "consoleErrors": [],
+      "issues": [],
+      "screenshot": "gallery-final-tablet.png"
+    },
+    "mobile": {
+      "httpStatus": 200,
+      "layout": {
+        "galleryPhotos": 18,
+        "loadedPreviews": 18,
+        "cityCount": 76,
+        "uniqueCities": 76,
+        "cityFontSizes": [
+          "14px"
+        ],
+        "cityLinksDisabled": true,
+        "galleryBeforeNomenclature": true,
+        "nomenclatureBeforeGeography": true,
+        "shadows": [
+          "none",
+          "none",
+          "none",
+          "none"
+        ],
+        "viewportWidth": 390,
+        "scrollWidth": 390,
+        "horizontalOverflow": false
+      },
+      "previewLoads": 18,
+      "lightbox": {
+        "initial": "01 / 18",
+        "arrow": "02 / 18",
+        "drag": "03 / 18",
+        "original": "/assets/equipment-gallery/equipment-01-full.jpg",
+        "loaded": true
+      },
+      "mainCarousel": {
+        "arrow": "02 / 18",
+        "drag": "03 / 18"
+      },
+      "pageErrors": [],
+      "consoleErrors": [],
+      "issues": [],
+      "screenshot": "gallery-final-mobile.png"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "live_index_sha256": "e3f3823ca8f6bde0bdba66bc4653cd585998dfbbbf2bfbf31965729f9158d2e5",
+  "expected_index_sha256": "e3f3823ca8f6bde0bdba66bc4653cd585998dfbbbf2bfbf31965729f9158d2e5",
+  "index_hash_matches": true,
+  "gallery_file_count": 36,
+  "gallery_assets_match": true,
+  "missing_assets": [],
+  "unexpected_assets": [],
+  "database_modified": false
+}

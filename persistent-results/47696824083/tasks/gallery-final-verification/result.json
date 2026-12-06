@@ -1,0 +1,28 @@
+{
+  "id": "gallery-final-verification",
+  "name": "Verify all carousel, modal, city links and typography behavior on desktop tablet and mobile",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 420,
+  "duration_seconds": 23.412,
+  "started_at_utc": "2026-12-06T20:18:55.407912+00:00",
+  "finished_at_utc": "2026-12-06T20:19:18.821379+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\gallery-final-verification\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/gallery-final-verification/workspace",
+  "stdout": "tasks/gallery-final-verification/stdout.log",
+  "stderr": "tasks/gallery-final-verification/stderr.log",
+  "artifacts": [
+    "tasks/gallery-final-verification/artifacts/gallery-final-browser-qa.json",
+    "tasks/gallery-final-verification/artifacts/gallery-final-desktop.png",
+    "tasks/gallery-final-verification/artifacts/gallery-final-mobile.png",
+    "tasks/gallery-final-verification/artifacts/gallery-final-tablet.png",
+    "tasks/gallery-final-verification/artifacts/live-site-audit.json"
+  ],
+  "error": null
+}
