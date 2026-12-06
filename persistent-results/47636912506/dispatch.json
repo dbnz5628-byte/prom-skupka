@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "d3b60e9b9af31c1097cc4dc0a3abed2936270741",
+  "run_id": "47636912506",
+  "manifests": [
+    {
+      "path": "inbox/setup-validation-47636912506.json",
+      "name": "Cloud Sandbox setup end-to-end probe",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 180,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}
