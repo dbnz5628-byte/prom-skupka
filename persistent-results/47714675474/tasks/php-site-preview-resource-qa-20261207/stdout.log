@@ -1,0 +1,20 @@
+PHP_SITE_PREVIEW_RESOURCE_QA=SUCCESS
+{
+  "status": "success",
+  "preview_url": "https://prom-skupka.ru/php-site-preview/",
+  "http_errors": [],
+  "failed_requests": [],
+  "console_errors": [
+    "Failed to load resource: the server responded with a status of 404 ()"
+  ],
+  "images": [
+    {
+      "src": "https://prom-skupka.ru/assets/prom-skupka-logo-47706179164-47707262061.png",
+      "complete": true,
+      "naturalWidth": 1024,
+      "alt": ""
+    }
+  ],
+  "database_modified": false,
+  "site_files_modified": false
+}

@@ -1,0 +1,24 @@
+{
+  "id": "php-site-preview-resource-qa-20261207",
+  "name": "Identify missing resources in the PHP preview without changing site files",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 240,
+  "duration_seconds": 15.732,
+  "started_at_utc": "2026-12-06T23:11:54.951925+00:00",
+  "finished_at_utc": "2026-12-06T23:12:10.685697+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\php-site-preview-resource-qa-20261207\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/php-site-preview-resource-qa-20261207/workspace",
+  "stdout": "tasks/php-site-preview-resource-qa-20261207/stdout.log",
+  "stderr": "tasks/php-site-preview-resource-qa-20261207/stderr.log",
+  "artifacts": [
+    "tasks/php-site-preview-resource-qa-20261207/artifacts/php-site-preview-resource-qa.json"
+  ],
+  "error": null
+}
