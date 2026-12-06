@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "D:\a\prom-skupka\prom-skupka\cloud-sandbox-output\tasks\deploy-static-homepage\workspace\_cloud_task.py", line 102, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "D:\a\prom-skupka\prom-skupka\cloud-sandbox-output\tasks\deploy-static-homepage\workspace\_cloud_task.py", line 17, in main
+    raise RuntimeError(f"Input SHA-256 mismatch: expected {EXPECTED_SHA256}, got {local_sha}")
+RuntimeError: Input SHA-256 mismatch: expected ca790adfaa50e82117baae38b7ec249e41dc9e444715760fb6e51613f1476dcf, got b675ac2555ef1882b2e4c5904ab9c9f345a07c1d3d99d19081f092a83546b0a9
