@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "38fa5f9d73283c7a99961903692c331047dadf30",
+  "run_id": "47706588467",
+  "manifests": [
+    {
+      "path": "inbox/site-brand-modal-update-20261207-01.json",
+      "name": "Deploy Prom-Skupka logo, uppercase wordmark and lead request modal",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1200,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}

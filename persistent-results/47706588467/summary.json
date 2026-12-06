@@ -1,0 +1,40 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-06T21:53:04.628660+00:00",
+  "finished_at_utc": "2026-12-06T21:53:04.717221+00:00",
+  "total_duration_seconds": 0.089,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "prom-skupka-brand-modal-update",
+      "name": "Update header/footer identity and deploy responsive lead request modal with browser QA",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 1200,
+      "duration_seconds": 0.08,
+      "started_at_utc": "2026-12-06T21:53:04.636739+00:00",
+      "finished_at_utc": "2026-12-06T21:53:04.717221+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\prom-skupka-brand-modal-update\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/prom-skupka-brand-modal-update/workspace",
+      "stdout": "tasks/prom-skupka-brand-modal-update/stdout.log",
+      "stderr": "tasks/prom-skupka-brand-modal-update/stderr.log",
+      "artifacts": [],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
