@@ -1,0 +1,90 @@
+{
+  "status": "published",
+  "execution_status": "failed",
+  "execute_step_outcome": "failure",
+  "repository": "dbnz5628-byte/prom-skupka",
+  "run_id": "47698453770",
+  "run_attempt": 1,
+  "source_commit": "0056f09de40f4a693f590fabcb2b90cd069f3080",
+  "results_branch": "sandbox-results/run-47698453770-attempt-1",
+  "published_at_utc": "2026-12-06T20:35:08.090940+00:00",
+  "persisted_file_count": 14,
+  "persisted_bytes": 3758615,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 523,
+      "sha256": "c027b158ed6af0072277608935d467529bad04a311a52bd4d68340139880efe4"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1977,
+      "sha256": "d8d9e326a9df16bdb618e1d987ed899c0ddac0a8776d06b845ffd80040e41430"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1284,
+      "sha256": "3f5e4ed4d3b5c2dfe33a9165930540a493450ae4152078c48e4f33ae06f2f3ee"
+    },
+    {
+      "path": "tasks/footer-smart-contacts-deploy-qa/artifacts/footer-contact-desktop.png",
+      "size_bytes": 3176132,
+      "sha256": "1997ed5cfac342744015b3ce908bc981af23769a173da5ce18de125a7b15bbda"
+    },
+    {
+      "path": "tasks/footer-smart-contacts-deploy-qa/artifacts/footer-contact-ui-deployment.json",
+      "size_bytes": 1565,
+      "sha256": "ac785f7644519628cc0ead8d5cc7678007ab179ab811f3e841bb3279a3d9aa3a"
+    },
+    {
+      "path": "tasks/footer-smart-contacts-deploy-qa/artifacts/index-after.html",
+      "size_bytes": 158889,
+      "sha256": "6310d894dfe75adc7860fa7a76114f1b03eef501f7cc858889fbffd7c614a74c"
+    },
+    {
+      "path": "tasks/footer-smart-contacts-deploy-qa/artifacts/index-before.html",
+      "size_bytes": 128657,
+      "sha256": "e3f3823ca8f6bde0bdba66bc4653cd585998dfbbbf2bfbf31965729f9158d2e5"
+    },
+    {
+      "path": "tasks/footer-smart-contacts-deploy-qa/artifacts/index-published.html",
+      "size_bytes": 158889,
+      "sha256": "6310d894dfe75adc7860fa7a76114f1b03eef501f7cc858889fbffd7c614a74c"
+    },
+    {
+      "path": "tasks/footer-smart-contacts-deploy-qa/artifacts/max.svg",
+      "size_bytes": 73787,
+      "sha256": "f3336151ae8a34c652a152102e821b075d2c94a5062d035246f69330bbcf0efb"
+    },
+    {
+      "path": "tasks/footer-smart-contacts-deploy-qa/artifacts/whatsapp.svg",
+      "size_bytes": 1181,
+      "sha256": "55ea1984bfc4a1dc3348f625323f1b9229b94c5f3e2d3f712e8e500eff996c9b"
+    },
+    {
+      "path": "tasks/footer-smart-contacts-deploy-qa/result.json",
+      "size_bytes": 1451,
+      "sha256": "4b1c7247b17da47ad1157a9b14c1a9499b06c90b41cba8eb9aa3f6974b83c499"
+    },
+    {
+      "path": "tasks/footer-smart-contacts-deploy-qa/stderr.log",
+      "size_bytes": 2449,
+      "sha256": "e078f1abee8033372de95da260e9dad0b0ea356cf9fcbd579a49eb714f47bf1c"
+    },
+    {
+      "path": "tasks/footer-smart-contacts-deploy-qa/stdout.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/footer-smart-contacts-deploy-qa/workspace/_cloud_task.py",
+      "size_bytes": 51831,
+      "sha256": "8428507a53b619b61803694fb2b09a69977e2a5dd4be075ce902f19cf03d74fe"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47698453770"
+}

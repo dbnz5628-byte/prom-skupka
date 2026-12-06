@@ -1,0 +1,30 @@
+{
+  "id": "footer-smart-contacts-deploy-qa",
+  "name": "Deploy modern site footer and reference-inspired smart floating contact UI with responsive Chrome tests",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 1200,
+  "duration_seconds": 26.943,
+  "started_at_utc": "2026-12-06T20:34:39.930675+00:00",
+  "finished_at_utc": "2026-12-06T20:35:06.874625+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\footer-smart-contacts-deploy-qa\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/footer-smart-contacts-deploy-qa/workspace",
+  "stdout": "tasks/footer-smart-contacts-deploy-qa/stdout.log",
+  "stderr": "tasks/footer-smart-contacts-deploy-qa/stderr.log",
+  "artifacts": [
+    "tasks/footer-smart-contacts-deploy-qa/artifacts/footer-contact-desktop.png",
+    "tasks/footer-smart-contacts-deploy-qa/artifacts/footer-contact-ui-deployment.json",
+    "tasks/footer-smart-contacts-deploy-qa/artifacts/index-after.html",
+    "tasks/footer-smart-contacts-deploy-qa/artifacts/index-before.html",
+    "tasks/footer-smart-contacts-deploy-qa/artifacts/index-published.html",
+    "tasks/footer-smart-contacts-deploy-qa/artifacts/max.svg",
+    "tasks/footer-smart-contacts-deploy-qa/artifacts/whatsapp.svg"
+  ],
+  "error": "Task process exited with code 1."
+}

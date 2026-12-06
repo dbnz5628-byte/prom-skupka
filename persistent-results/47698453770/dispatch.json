@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "0056f09de40f4a693f590fabcb2b90cd069f3080",
+  "run_id": "47698453770",
+  "manifests": [
+    {
+      "path": "inbox/footer-smart-contacts-20261206-01.json",
+      "name": "Modern Prom-Skupka footer, smart sticky menu, WhatsApp and MAX contacts drawer",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1200,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
