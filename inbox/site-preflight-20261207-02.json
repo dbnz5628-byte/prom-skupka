@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Site Handler preflight",
+  "workers": 1,
+  "timeout_seconds": 300,
+  "tasks": [
+    {
+      "id": "site-handler-preflight-20261207-retry1",
+      "name": "Read-only Site Handler connectivity check",
+      "script": "sandbox/tasks/site_handler_preflight.py",
+      "timeout_seconds": 180
+    }
+  ]
+}
