@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "ba4d94fcf624ebece169e5cbdae524c561ea69e1",
+  "run_id": "47714041682",
+  "manifests": [
+    {
+      "path": "inbox/php-site-scaffold-deploy-20261207-01.json",
+      "name": "Create isolated multi-page PHP preview with shared components",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1200,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
