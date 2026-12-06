@@ -1,0 +1,85 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnz5628-byte/prom-skupka",
+  "run_id": "47690413342",
+  "run_attempt": 1,
+  "source_commit": "d8500068ef90012716326e675c75384c26b76cc6",
+  "results_branch": "sandbox-results/run-47690413342-attempt-1",
+  "published_at_utc": "2026-12-06T19:17:15.149581+00:00",
+  "persisted_file_count": 13,
+  "persisted_bytes": 6349732,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 492,
+      "sha256": "547aa6a30f77ab317bf64af31e59f32cd6947163a5c254ced76f26076e2099c6"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1780,
+      "sha256": "1fb3f071955c57ab3f17c9d71d8a67c1adf4f901649cfdf3b8c92b76028e97b6"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1093,
+      "sha256": "6a5ce18ac00f9b32158cd589e767283f20b1b037ea4c0bf3fdbdb877856f1c90"
+    },
+    {
+      "path": "tasks/cta-nomenclature-deploy/artifacts/cta-nomenclature-browser-qa.json",
+      "size_bytes": 4780,
+      "sha256": "c95f551051667358883dad17f282b739203db49c31d40a2b49776c7b37c19cc1"
+    },
+    {
+      "path": "tasks/cta-nomenclature-deploy/artifacts/cta-nomenclature-deployment-report.json",
+      "size_bytes": 1587,
+      "sha256": "bba482e48c07e35d1bda97fe292ccb7b72ffa7aa74eaf6ac0f1a2b50df258111"
+    },
+    {
+      "path": "tasks/cta-nomenclature-deploy/artifacts/cta-nomenclature-desktop.png",
+      "size_bytes": 3884125,
+      "sha256": "a423c19907a97052d1c76062edd0310213cc63bd0e0229edc5c06dda648065e5"
+    },
+    {
+      "path": "tasks/cta-nomenclature-deploy/artifacts/cta-nomenclature-mobile.png",
+      "size_bytes": 2324369,
+      "sha256": "9c79583185bc887d70e8abdcf1e41e0a4364749464e00bc0a6fe204cb29dbbdb"
+    },
+    {
+      "path": "tasks/cta-nomenclature-deploy/artifacts/index-after.html",
+      "size_bytes": 56914,
+      "sha256": "384ed5f90ac35bff4caa136f599ef06850e1606524c557f2a44961ce556a2bf4"
+    },
+    {
+      "path": "tasks/cta-nomenclature-deploy/artifacts/index-before.html",
+      "size_bytes": 35714,
+      "sha256": "7ddcd4150d3d78b9890a8358eb1b89f7c2a2a540a5c5fbe4484404e3014ddc40"
+    },
+    {
+      "path": "tasks/cta-nomenclature-deploy/result.json",
+      "size_bytes": 1256,
+      "sha256": "183576f27a2830300d05fa97e6acd38c1852b5990aaae8f7a8f495a3dbf8d068"
+    },
+    {
+      "path": "tasks/cta-nomenclature-deploy/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/cta-nomenclature-deploy/stdout.log",
+      "size_bytes": 6444,
+      "sha256": "af3e6b23396f339a37ebc85fa7503a3dbc4443ab2346586bd38514e26b8e3b4f"
+    },
+    {
+      "path": "tasks/cta-nomenclature-deploy/workspace/_cloud_task.py",
+      "size_bytes": 31178,
+      "sha256": "f0fa495bc9f263651ac6952a708bbc2ab4b79acc059cb6bd77fdea94a7faa94f"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47690413342"
+}

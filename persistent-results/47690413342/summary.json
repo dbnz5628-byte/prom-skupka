@@ -1,0 +1,47 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-06T19:16:51.175623+00:00",
+  "finished_at_utc": "2026-12-06T19:17:13.989506+00:00",
+  "total_duration_seconds": 22.813,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "cta-nomenclature-deploy",
+      "name": "Redesign CTA and add nomenclature block with browser QA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 390,
+      "duration_seconds": 22.804,
+      "started_at_utc": "2026-12-06T19:16:51.183275+00:00",
+      "finished_at_utc": "2026-12-06T19:17:13.989506+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\cta-nomenclature-deploy\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/cta-nomenclature-deploy/workspace",
+      "stdout": "tasks/cta-nomenclature-deploy/stdout.log",
+      "stderr": "tasks/cta-nomenclature-deploy/stderr.log",
+      "artifacts": [
+        "tasks/cta-nomenclature-deploy/artifacts/cta-nomenclature-browser-qa.json",
+        "tasks/cta-nomenclature-deploy/artifacts/cta-nomenclature-deployment-report.json",
+        "tasks/cta-nomenclature-deploy/artifacts/cta-nomenclature-desktop.png",
+        "tasks/cta-nomenclature-deploy/artifacts/cta-nomenclature-mobile.png",
+        "tasks/cta-nomenclature-deploy/artifacts/index-after.html",
+        "tasks/cta-nomenclature-deploy/artifacts/index-before.html"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
