@@ -1,0 +1,49 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-06T21:57:12.813433+00:00",
+  "finished_at_utc": "2026-12-06T21:57:41.656740+00:00",
+  "total_duration_seconds": 28.844,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "prom-skupka-brand-modal-update-retry4",
+      "name": "Deploy brand icon and lead modal; verify on desktop and mobile",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 1200,
+      "duration_seconds": 28.833,
+      "started_at_utc": "2026-12-06T21:57:12.823259+00:00",
+      "finished_at_utc": "2026-12-06T21:57:41.656740+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\prom-skupka-brand-modal-update-retry4\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/prom-skupka-brand-modal-update-retry4/workspace",
+      "stdout": "tasks/prom-skupka-brand-modal-update-retry4/stdout.log",
+      "stderr": "tasks/prom-skupka-brand-modal-update-retry4/stderr.log",
+      "artifacts": [
+        "tasks/prom-skupka-brand-modal-update-retry4/artifacts/apple-touch-icon.png",
+        "tasks/prom-skupka-brand-modal-update-retry4/artifacts/favicon-32.png",
+        "tasks/prom-skupka-brand-modal-update-retry4/artifacts/favicon.ico",
+        "tasks/prom-skupka-brand-modal-update-retry4/artifacts/generation-metadata.json",
+        "tasks/prom-skupka-brand-modal-update-retry4/artifacts/index-before-update.html",
+        "tasks/prom-skupka-brand-modal-update-retry4/artifacts/index.html",
+        "tasks/prom-skupka-brand-modal-update-retry4/artifacts/prom-skupka-logo-transparent.png",
+        "tasks/prom-skupka-brand-modal-update-retry4/artifacts/site-change-report.json"
+      ],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
