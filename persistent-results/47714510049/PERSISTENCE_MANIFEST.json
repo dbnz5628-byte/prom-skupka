@@ -1,0 +1,65 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnz5628-byte/prom-skupka",
+  "run_id": "47714510049",
+  "run_attempt": 1,
+  "source_commit": "d9621564bf2eb83a353be359fb11b67565341303",
+  "results_branch": "sandbox-results/run-47714510049-attempt-1",
+  "published_at_utc": "2026-12-06T23:10:48.146688+00:00",
+  "persisted_file_count": 9,
+  "persisted_bytes": 20340,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 508,
+      "sha256": "b2f02cb8689323a63c00bb224424519d6ce93f2cca16a125a6297b2b5ee58c36"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1544,
+      "sha256": "2d283c48269e92278d377198aa98e56718a95ce1c67b5e4bece059a10541cd34"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 893,
+      "sha256": "873f47b6c1e9f29fd7944fc649002ade793c3c92358ac00358d181a5447a3513"
+    },
+    {
+      "path": "tasks/php-site-preview-audit-20261207/artifacts/php-site-preview-audit-summary.md",
+      "size_bytes": 321,
+      "sha256": "ecef0b1ff760eb9062e88fd222d862c003eab176f02c0841d1f8f930ac4da35a"
+    },
+    {
+      "path": "tasks/php-site-preview-audit-20261207/artifacts/php-site-preview-audit.json",
+      "size_bytes": 3105,
+      "sha256": "2852de6f5e9434b8361abd76a2706a7a418a9ae0a8b564e7964c79c0e4f56cc2"
+    },
+    {
+      "path": "tasks/php-site-preview-audit-20261207/result.json",
+      "size_bytes": 1036,
+      "sha256": "0afe56442f7db74f7696c13a4af2de548e8a854c2ee3775cdb1934e907600bd6"
+    },
+    {
+      "path": "tasks/php-site-preview-audit-20261207/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/php-site-preview-audit-20261207/stdout.log",
+      "size_bytes": 3139,
+      "sha256": "2a234a8a16cdc286e4a6fb85260b795aade8fcabb49f3be18f345ff44972d315"
+    },
+    {
+      "path": "tasks/php-site-preview-audit-20261207/workspace/_cloud_task.py",
+      "size_bytes": 9794,
+      "sha256": "b74bd1a9fde5b759e874deaad3c6c3d29fdaa0a3e3dd60eae37c8866e76675be"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47714510049"
+}

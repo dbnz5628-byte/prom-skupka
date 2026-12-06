@@ -1,0 +1,25 @@
+{
+  "id": "php-site-preview-audit-20261207",
+  "name": "Audit preview files, shared templates, all page routes and protected paths",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 850,
+  "duration_seconds": 27.986,
+  "started_at_utc": "2026-12-06T23:10:18.909530+00:00",
+  "finished_at_utc": "2026-12-06T23:10:46.895621+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\php-site-preview-audit-20261207\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/php-site-preview-audit-20261207/workspace",
+  "stdout": "tasks/php-site-preview-audit-20261207/stdout.log",
+  "stderr": "tasks/php-site-preview-audit-20261207/stderr.log",
+  "artifacts": [
+    "tasks/php-site-preview-audit-20261207/artifacts/php-site-preview-audit-summary.md",
+    "tasks/php-site-preview-audit-20261207/artifacts/php-site-preview-audit.json"
+  ],
+  "error": null
+}
