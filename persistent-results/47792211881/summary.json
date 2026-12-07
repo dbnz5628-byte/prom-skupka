@@ -1,0 +1,40 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-07T09:40:02.298465+00:00",
+  "finished_at_utc": "2026-12-07T09:42:03.084809+00:00",
+  "total_duration_seconds": 120.786,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "deploy-site-expansion-20261207-r6",
+      "name": "Deploy global phone mask, gallery, enhanced pricing/services and six equipment pages with phone mask tests and safe rollback",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 840,
+      "duration_seconds": 120.775,
+      "started_at_utc": "2026-12-07T09:40:02.307020+00:00",
+      "finished_at_utc": "2026-12-07T09:42:03.082800+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\deploy-site-expansion-20261207-r6\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/deploy-site-expansion-20261207-r6/workspace",
+      "stdout": "tasks/deploy-site-expansion-20261207-r6/stdout.log",
+      "stderr": "tasks/deploy-site-expansion-20261207-r6/stderr.log",
+      "artifacts": [],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

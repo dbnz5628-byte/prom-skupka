@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "e1616c4c3147d0d4ab2a3d0c5d63e4a43cae9b3b",
+  "run_id": "47792211881",
+  "manifests": [
+    {
+      "path": "inbox/site-expansion-retry-r6-20261207.json",
+      "name": "Deploy site expansion with corrected Russian phone regex and visible modal phone test",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 900,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
