@@ -1,0 +1,24 @@
+{
+  "id": "read-mailer-source-20261207",
+  "name": "Read existing shared send-mail.php without changing it",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 120,
+  "duration_seconds": 0.901,
+  "started_at_utc": "2026-12-07T08:54:28.208136+00:00",
+  "finished_at_utc": "2026-12-07T08:54:29.109428+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\read-mailer-source-20261207\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/read-mailer-source-20261207/workspace",
+  "stdout": "tasks/read-mailer-source-20261207/stdout.log",
+  "stderr": "tasks/read-mailer-source-20261207/stderr.log",
+  "artifacts": [
+    "tasks/read-mailer-source-20261207/artifacts/send-mail-source.txt"
+  ],
+  "error": null
+}

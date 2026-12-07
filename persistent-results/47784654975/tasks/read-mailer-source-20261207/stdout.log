@@ -1,0 +1,305 @@
+<?php
+declare(strict_types=1);
+
+require_once __DIR__ . '/app/bootstrap.php';
+
+header('X-Content-Type-Options: nosniff');
+header('Referrer-Policy: same-origin');
+header('Cache-Control: no-store, private');
+
+const PROM_MAIL_TO = 'alex_stroy2015@mail.ru';
+const PROM_MAIL_BCC = '5954399@mail.ru';
+const PROM_CANONICAL_DOMAIN = 'prom-skupka.ru';
+const PROM_MAX_ATTACHMENTS = 5;
+const PROM_MAX_TOTAL_UPLOAD = 8388608;
+
+function prom_redirect(string $path, string $error = ''): never
+{
+    if (!preg_match('#^/[A-Za-z0-9/_-]*$#', $path) || str_contains($path, '..')) {
+        $path = '/contacts/';
+    }
+    $location = $path;
+    if ($error !== '') {
+        $location .= (str_contains($location, '?') ? '&' : '?') . 'form_error=' . rawurlencode($error);
+        $location .= $path === '/contacts/' ? '#contact-form' : '#site-quote-modal';
+    }
+    header('Location: ' . $location, true, 303);
+    exit;
+}
+
+function prom_clean_text(mixed $value, int $maxLength): string
+{
+    if (!is_string($value)) {
+        return '';
+    }
+    $value = str_replace(["\r", "\0"], '', strip_tags($value));
+    $value = trim($value);
+    if (function_exists('mb_substr')) {
+        return mb_substr($value, 0, $maxLength, 'UTF-8');
+    }
+    return substr($value, 0, $maxLength * 4);
+}
+
+function prom_text_length(string $value): int
+{
+    if (function_exists('mb_strlen')) {
+        return mb_strlen($value, 'UTF-8');
+    }
+    if (preg_match_all('/./us', $value, $matches) !== false) {
+        return count($matches[0]);
+    }
+    return strlen($value);
+}
+
+function prom_email_header(string $value): string
+{
+    return '=?UTF-8?B?' . base64_encode($value) . '?=';
+}
+
+function prom_html(string $value): string
+{
+    return htmlspecialchars($value, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
+}
+
+if (($_SERVER['REQUEST_METHOD'] ?? 'GET') === 'GET' && ($_GET['health'] ?? '') === '1') {
+    header('Content-Type: application/json; charset=UTF-8');
+    echo json_encode([
+        'status' => 'ok',
+        'mail_available' => function_exists('mail'),
+        'sender_domain' => PROM_CANONICAL_DOMAIN,
+        'database_used' => false,
+    ], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
+    exit;
+}
+
+if (($_SERVER['REQUEST_METHOD'] ?? '') !== 'POST') {
+    header('Allow: POST');
+    http_response_code(405);
+    exit('Method Not Allowed');
+}
+
+// Accept submissions only from this site's own origin when the browser supplies Origin/Referer.
+$allowedHosts = [PROM_CANONICAL_DOMAIN, 'www.' . PROM_CANONICAL_DOMAIN];
+$origin = (string) ($_SERVER['HTTP_ORIGIN'] ?? '');
+$referer = (string) ($_SERVER['HTTP_REFERER'] ?? '');
+$checkUrl = $origin !== '' ? $origin : $referer;
+if ($checkUrl !== '') {
+    $requestHost = strtolower((string) parse_url($checkUrl, PHP_URL_HOST));
+    if (!in_array($requestHost, $allowedHosts, true)) {
+        http_response_code(403);
+        exit('Forbidden');
+    }
+}
+
+$returnPath = prom_clean_text($_POST['source_page'] ?? '/contacts/', 260);
+if (!preg_match('#^/[A-Za-z0-9/_-]*$#', $returnPath) || str_contains($returnPath, '..')) {
+    $returnPath = '/contacts/';
+}
+
+// Silent honeypot response: avoid notifying automated form fillers.
+if (trim((string) ($_POST['company_website'] ?? '')) !== '') {
+    prom_redirect('/thank-you/');
+}
+
+if (!function_exists('mail')) {
+    prom_redirect($returnPath, 'delivery');
+}
+
+$name = prom_clean_text($_POST['name'] ?? '', 80);
+$phone = prom_clean_text($_POST['phone'] ?? '', 24);
+$email = trim((string) ($_POST['email'] ?? ''));
+$city = prom_clean_text($_POST['city'] ?? '', 120);
+$model = prom_clean_text($_POST['model'] ?? '', 180);
+$condition = prom_clean_text($_POST['condition'] ?? '', 100);
+$message = prom_clean_text($_POST['message'] ?? '', 5000);
+$formType = prom_clean_text($_POST['form_type'] ?? 'equipment_quote', 40);
+$consent = (string) ($_POST['consent'] ?? '');
+
+if (!in_array($formType, ['contact', 'equipment_quote', 'callback'], true)) {
+    $formType = 'equipment_quote';
+}
+$phoneDigits = preg_replace('/\D+/', '', $phone) ?? '';
+if (prom_text_length($name) < 2 || prom_text_length($name) > 80 ||
+    strlen($phoneDigits) < 7 || strlen($phoneDigits) > 15 || $consent !== 'yes') {
+    prom_redirect($returnPath, 'validation');
+}
+if ($email !== '' && (strlen($email) > 180 || filter_var($email, FILTER_VALIDATE_EMAIL) === false)) {
+    prom_redirect($returnPath, 'validation');
+}
+
+$attachments = [];
+$totalUploadBytes = 0;
+if (isset($_FILES['attachments']) && is_array($_FILES['attachments']['name'] ?? null)) {
+    $fileCount = count($_FILES['attachments']['name']);
+    if ($fileCount > PROM_MAX_ATTACHMENTS) {
+        prom_redirect($returnPath, 'attachment');
+    }
+    $allowedTypes = [
+        'jpg' => 'image/jpeg',
+        'jpeg' => 'image/jpeg',
+        'png' => 'image/png',
+        'webp' => 'image/webp',
+        'pdf' => 'application/pdf',
+    ];
+    $finfo = class_exists('finfo') ? new finfo(FILEINFO_MIME_TYPE) : null;
+    if ($finfo === null && $fileCount > 0) {
+        prom_redirect($returnPath, 'attachment');
+    }
+    for ($i = 0; $i < $fileCount; $i++) {
+        $error = (int) ($_FILES['attachments']['error'][$i] ?? UPLOAD_ERR_NO_FILE);
+        if ($error === UPLOAD_ERR_NO_FILE) {
+            continue;
+        }
+        if ($error !== UPLOAD_ERR_OK) {
+            prom_redirect($returnPath, 'attachment');
+        }
+        $tmp = (string) ($_FILES['attachments']['tmp_name'][$i] ?? '');
+        $originalName = basename((string) ($_FILES['attachments']['name'][$i] ?? 'file'));
+        $size = (int) ($_FILES['attachments']['size'][$i] ?? 0);
+        $extension = strtolower(pathinfo($originalName, PATHINFO_EXTENSION));
+        if ($tmp === '' || !is_uploaded_file($tmp) || $size < 1 ||
+            !isset($allowedTypes[$extension]) || $size > PROM_MAX_TOTAL_UPLOAD) {
+            prom_redirect($returnPath, 'attachment');
+        }
+        $mime = $finfo->file($tmp);
+        if (!is_string($mime) || $mime !== $allowedTypes[$extension]) {
+            prom_redirect($returnPath, 'attachment');
+        }
+        $totalUploadBytes += $size;
+        if ($totalUploadBytes > PROM_MAX_TOTAL_UPLOAD) {
+            prom_redirect($returnPath, 'attachment');
+        }
+        $contents = file_get_contents($tmp);
+        if (!is_string($contents) || strlen($contents) !== $size) {
+            prom_redirect($returnPath, 'attachment');
+        }
+        $safeName = preg_replace('/[^A-Za-z0-9._-]+/', '_', $originalName) ?: ('attachment.' . $extension);
+        $attachments[] = ['name' => $safeName, 'mime' => $mime, 'content' => $contents];
+    }
+}
+
+$subjectText = $formType === 'contact'
+    ? 'Заявка со страницы контактов'
+    : ($formType === 'callback' ? 'Запрос на обратный звонок' : 'Заявка на оценку оборудования');
+$subject = prom_email_header($subjectText . ' — PROM-SKUPKA');
+
+$fields = [
+    'Тип заявки' => $subjectText,
+    'Имя' => $name,
+    'Телефон' => $phone,
+    'Электронная почта' => $email !== '' ? $email : 'Не указана',
+    'Город' => $city !== '' ? $city : 'Не указан',
+    'Модель / оборудование' => $model !== '' ? $model : 'Не указано',
+    'Состояние' => $condition !== '' ? $condition : 'Не указано',
+    'Дополнительная информация' => $message !== '' ? $message : 'Не указана',
+    'Страница отправки' => $returnPath,
+    'Согласие на обработку персональных данных' => 'Получено',
+];
+
+$plain = "Новая заявка с сайта PROM-SKUPKA\r\n\r\n";
+foreach ($fields as $label => $value) {
+    $plain .= $label . ":\r\n" . $value . "\r\n\r\n";
+}
+if ($attachments) {
+    $plain .= "Вложения:\r\n";
+    foreach ($attachments as $file) {
+        $plain .= "- " . $file['name'] . "\r\n";
+    }
+}
+
+$rows = '';
+foreach ($fields as $label => $value) {
+    $rows .= '<tr>'
+        . '<td style="padding:11px 14px;border-bottom:1px solid #e4eef5;color:#58738a;font-size:13px;width:34%;vertical-align:top;">' . prom_html($label) . '</td>'
+        . '<td style="padding:11px 14px;border-bottom:1px solid #e4eef5;color:#123b60;font-size:14px;white-space:pre-wrap;vertical-align:top;">' . nl2br(prom_html($value)) . '</td>'
+        . '</tr>';
+}
+$fileList = '';
+if ($attachments) {
+    $fileNames = array_map(static fn(array $f): string => prom_html($f['name']), $attachments);
+    $fileList = '<p style="margin:18px 0 0;color:#58738a;font-size:12px;">Прикреплённые файлы: ' . implode(', ', $fileNames) . '</p>';
+}
+$html = '<!doctype html><html lang="ru"><head><meta charset="UTF-8"></head>'
+    . '<body style="margin:0;padding:24px;background:#edf7fd;font-family:Arial,Helvetica,sans-serif;color:#123b60;">'
+    . '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:680px;margin:0 auto;border-collapse:separate;border-spacing:0;">'
+    . '<tr><td style="padding:25px 30px;background:#073b70;border-radius:18px 18px 0 0;">'
+    . '<div style="font-size:20px;line-height:1.2;font-weight:800;letter-spacing:.4px;color:#fff;">PROM-SKUPKA</div>'
+    . '<div style="margin-top:6px;font-size:10px;letter-spacing:1.5px;font-weight:700;color:#b9e5f7;">ПРОМЫШЛЕННОЕ ХОЛОДИЛЬНОЕ ОБОРУДОВАНИЕ</div>'
+    . '</td></tr>'
+    . '<tr><td style="padding:30px;background:#fff;border-left:1px solid #cfe5f3;border-right:1px solid #cfe5f3;">'
+    . '<div style="display:inline-block;padding:6px 11px;border-radius:20px;background:#fff2df;color:#b96705;font-size:10px;font-weight:800;letter-spacing:1px;">НОВАЯ ЗАЯВКА</div>'
+    . '<h1 style="margin:15px 0 8px;color:#052d56;font-size:25px;line-height:1.2;">' . prom_html($subjectText) . '</h1>'
+    . '<p style="margin:0 0 20px;color:#58738a;font-size:13px;line-height:1.6;">Данные, отправленные через форму сайта prom-skupka.ru.</p>'
+    . '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border-collapse:collapse;border:1px solid #e4eef5;">'
+    . $rows . '</table>' . $fileList
+    . '</td></tr>'
+    . '<tr><td style="padding:18px 30px;background:#f5fafe;border:1px solid #cfe5f3;border-top:0;border-radius:0 0 18px 18px;color:#7290a5;font-size:11px;line-height:1.6;">'
+    . 'PROM-SKUPKA · <a href="https://prom-skupka.ru/" style="color:#087fc3;text-decoration:none;">prom-skupka.ru</a><br>'
+    . 'Это автоматическое уведомление о заявке с сайта.'
+    . '</td></tr></table></body></html>';
+
+$sender = 'admin@' . PROM_CANONICAL_DOMAIN;
+$replyTo = $email !== '' ? $email : PROM_MAIL_TO;
+$boundaryMixed = '=_PROM_' . bin2hex(random_bytes(16));
+$boundaryAlt = '=_ALT_' . bin2hex(random_bytes(16));
+
+$mimeBody = '--' . $boundaryMixed . "\r\n";
+$mimeBody .= 'Content-Type: multipart/alternative; boundary="' . $boundaryAlt . '"' . "\r\n\r\n";
+$mimeBody .= '--' . $boundaryAlt . "\r\n";
+$mimeBody .= "Content-Type: text/plain; charset=UTF-8\r\n";
+$mimeBody .= "Content-Transfer-Encoding: base64\r\n\r\n";
+$mimeBody .= chunk_split(base64_encode($plain)) . "\r\n";
+$mimeBody .= '--' . $boundaryAlt . "\r\n";
+$mimeBody .= "Content-Type: text/html; charset=UTF-8\r\n";
+$mimeBody .= "Content-Transfer-Encoding: base64\r\n\r\n";
+$mimeBody .= chunk_split(base64_encode($html)) . "\r\n";
+$mimeBody .= '--' . $boundaryAlt . "--\r\n";
+foreach ($attachments as $file) {
+    $mimeBody .= '--' . $boundaryMixed . "\r\n";
+    $mimeBody .= 'Content-Type: ' . $file['mime'] . '; name="' . $file['name'] . '"' . "\r\n";
+    $mimeBody .= "Content-Transfer-Encoding: base64\r\n";
+    $mimeBody .= 'Content-Disposition: attachment; filename="' . $file['name'] . '"' . "\r\n\r\n";
+    $mimeBody .= chunk_split(base64_encode($file['content'])) . "\r\n";
+}
+$mimeBody .= '--' . $boundaryMixed . "--\r\n";
+
+$headers = [
+    'From: ' . prom_email_header('PROM-SKUPKA') . ' <' . $sender . '>',
+    'Reply-To: ' . $replyTo,
+    'Bcc: ' . PROM_MAIL_BCC,
+    'MIME-Version: 1.0',
+    'Content-Type: multipart/mixed; boundary="' . $boundaryMixed . '"',
+    'X-Mailer: PROM-SKUPKA PHP Mailer',
+];
+
+$ip = (string) ($_SERVER['REMOTE_ADDR'] ?? 'unknown');
+$ratePath = rtrim(sys_get_temp_dir(), DIRECTORY_SEPARATOR) . DIRECTORY_SEPARATOR
+    . 'prom-skupka-mail-' . hash('sha256', $ip . '|prom-skupka.ru|rate-v1') . '.txt';
+$rateHandle = @fopen($ratePath, 'c+');
+if ($rateHandle !== false) {
+    @flock($rateHandle, LOCK_EX);
+    rewind($rateHandle);
+    $lastSent = (int) trim((string) stream_get_contents($rateHandle));
+    if ($lastSent > 0 && (time() - $lastSent) < 30) {
+        @flock($rateHandle, LOCK_UN);
+        fclose($rateHandle);
+        prom_redirect($returnPath, 'rate');
+    }
+}
+
+$sent = @mail(PROM_MAIL_TO, $subject, $mimeBody, implode("\r\n", $headers), '-f' . $sender);
+if ($rateHandle !== false) {
+    if ($sent) {
+        ftruncate($rateHandle, 0);
+        rewind($rateHandle);
+        fwrite($rateHandle, (string) time());
+        fflush($rateHandle);
+    }
+    @flock($rateHandle, LOCK_UN);
+    fclose($rateHandle);
+}
+if (!$sent) {
+    prom_redirect($returnPath, 'delivery');
+}
+prom_redirect('/thank-you/');
+
