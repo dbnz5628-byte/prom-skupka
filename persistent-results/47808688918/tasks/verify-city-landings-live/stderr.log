@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "D:\a\prom-skupka\prom-skupka\cloud-sandbox-output\tasks\verify-city-landings-live\workspace\_cloud_task.py", line 214, in <module>
+    raise RuntimeError("City page live verification has one or more failed checks.")
+RuntimeError: City page live verification has one or more failed checks.

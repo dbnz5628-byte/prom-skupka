@@ -1,0 +1,65 @@
+{
+  "status": "published",
+  "execution_status": "failed",
+  "execute_step_outcome": "failure",
+  "repository": "dbnz5628-byte/prom-skupka",
+  "run_id": "47808688918",
+  "run_attempt": 1,
+  "source_commit": "229dbe91ea84a6a1c6d6508b080c91ff38d0ecf3",
+  "results_branch": "sandbox-results/run-47808688918-attempt-1",
+  "published_at_utc": "2026-12-07T11:18:59.175862+00:00",
+  "persisted_file_count": 9,
+  "persisted_bytes": 190124,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 521,
+      "sha256": "8a6914ad1388d1b3221a80bdc85a70ea9b12092218dc5bdb4fe93138f668accf"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1530,
+      "sha256": "1666880ddb9e20e6fc64f864ef619d8bbb974a1e0fa2c50538c7916e234abd31"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 899,
+      "sha256": "7540e9dd2f6fc595788192704c348e7417a2377d29b0529ec366ba745059b203"
+    },
+    {
+      "path": "tasks/verify-city-landings-live/artifacts/all-city-pages-live-verification.json",
+      "size_bytes": 150995,
+      "sha256": "2f6d6128a3577561b43f810028d93a1c3326ddd883f92949ffdcfa91986255e5"
+    },
+    {
+      "path": "tasks/verify-city-landings-live/artifacts/city-page-verification-summary.json",
+      "size_bytes": 10840,
+      "sha256": "0d7c5dfbaa1e2ab415658826fa875044209e65550d9fc9b39edb42470aa8407a"
+    },
+    {
+      "path": "tasks/verify-city-landings-live/result.json",
+      "size_bytes": 1023,
+      "sha256": "ece3126409d363a14ee97eba1e4336c56525cc4ad129216f9a18c5b5ba900389"
+    },
+    {
+      "path": "tasks/verify-city-landings-live/stderr.log",
+      "size_bytes": 336,
+      "sha256": "10d21c03ecf76723ab9f1161776656d2e88ef66521da301638069d29bb6a87f4"
+    },
+    {
+      "path": "tasks/verify-city-landings-live/stdout.log",
+      "size_bytes": 10842,
+      "sha256": "8863ba778261aa3f96a1183eb87ffea0c1f4872cf288f7a8dd770bcfb1d51b2f"
+    },
+    {
+      "path": "tasks/verify-city-landings-live/workspace/_cloud_task.py",
+      "size_bytes": 13138,
+      "sha256": "34e541d038cbe917022396647113886298e29d0fe1c04561b539401285b18828"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47808688918"
+}

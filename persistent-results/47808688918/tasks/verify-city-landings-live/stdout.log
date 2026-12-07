@@ -1,0 +1,517 @@
+{
+  "total": 75,
+  "http_200_count": 75,
+  "pages_with_all_checks": 33,
+  "failed_page_count": 42,
+  "metadata_uniqueness": {
+    "unique_titles": true,
+    "unique_descriptions": true,
+    "title_count": 75,
+    "description_count": 75
+  },
+  "elektrostal_checks": {
+    "http_200": true,
+    "custom_title": true,
+    "cta_absent": true,
+    "single_h1": true,
+    "city_directory_76_links": true,
+    "not_generic_template": true
+  },
+  "browser": {
+    "available": true,
+    "error": null,
+    "checks": [
+      {
+        "slug": "balashiha",
+        "width": 390,
+        "documentWidth": 390,
+        "h1Count": 1,
+        "equipmentCards": 6,
+        "galleryCards": 8,
+        "faqItems": 4,
+        "cityLinks": 76,
+        "relatedLinks": 6,
+        "submitHeight": 46,
+        "formCity": "Балашиха",
+        "ctaCount": 0,
+        "noOverflow": true
+      },
+      {
+        "slug": "balashiha",
+        "width": 1440,
+        "documentWidth": 1440,
+        "h1Count": 1,
+        "equipmentCards": 6,
+        "galleryCards": 8,
+        "faqItems": 4,
+        "cityLinks": 76,
+        "relatedLinks": 6,
+        "submitHeight": 46,
+        "formCity": "Балашиха",
+        "ctaCount": 0,
+        "noOverflow": true
+      },
+      {
+        "slug": "podolsk",
+        "width": 390,
+        "documentWidth": 390,
+        "h1Count": 1,
+        "equipmentCards": 6,
+        "galleryCards": 8,
+        "faqItems": 4,
+        "cityLinks": 76,
+        "relatedLinks": 6,
+        "submitHeight": 46,
+        "formCity": "Подольск",
+        "ctaCount": 0,
+        "noOverflow": true
+      },
+      {
+        "slug": "podolsk",
+        "width": 1440,
+        "documentWidth": 1440,
+        "h1Count": 1,
+        "equipmentCards": 6,
+        "galleryCards": 8,
+        "faqItems": 4,
+        "cityLinks": 76,
+        "relatedLinks": 6,
+        "submitHeight": 46,
+        "formCity": "Подольск",
+        "ctaCount": 0,
+        "noOverflow": true
+      },
+      {
+        "slug": "troitsk",
+        "width": 390,
+        "documentWidth": 390,
+        "h1Count": 1,
+        "equipmentCards": 6,
+        "galleryCards": 8,
+        "faqItems": 4,
+        "cityLinks": 76,
+        "relatedLinks": 6,
+        "submitHeight": 46,
+        "formCity": "Троицк",
+        "ctaCount": 0,
+        "noOverflow": true
+      },
+      {
+        "slug": "troitsk",
+        "width": 1440,
+        "documentWidth": 1440,
+        "h1Count": 1,
+        "equipmentCards": 6,
+        "galleryCards": 8,
+        "faqItems": 4,
+        "cityLinks": 76,
+        "relatedLinks": 6,
+        "submitHeight": 46,
+        "formCity": "Троицк",
+        "ctaCount": 0,
+        "noOverflow": true
+      },
+      {
+        "slug": "zheleznodorozhnyy",
+        "width": 390,
+        "documentWidth": 390,
+        "h1Count": 1,
+        "equipmentCards": 6,
+        "galleryCards": 8,
+        "faqItems": 4,
+        "cityLinks": 76,
+        "relatedLinks": 6,
+        "submitHeight": 46,
+        "formCity": "Железнодорожный",
+        "ctaCount": 0,
+        "noOverflow": true
+      },
+      {
+        "slug": "zheleznodorozhnyy",
+        "width": 1440,
+        "documentWidth": 1440,
+        "h1Count": 1,
+        "equipmentCards": 6,
+        "galleryCards": 8,
+        "faqItems": 4,
+        "cityLinks": 76,
+        "relatedLinks": 6,
+        "submitHeight": 46,
+        "formCity": "Железнодорожный",
+        "ctaCount": 0,
+        "noOverflow": true
+      },
+      {
+        "slug": "yahroma",
+        "width": 390,
+        "documentWidth": 390,
+        "h1Count": 1,
+        "equipmentCards": 6,
+        "galleryCards": 8,
+        "faqItems": 4,
+        "cityLinks": 76,
+        "relatedLinks": 6,
+        "submitHeight": 46,
+        "formCity": "Яхрома",
+        "ctaCount": 0,
+        "noOverflow": true
+      },
+      {
+        "slug": "yahroma",
+        "width": 1440,
+        "documentWidth": 1440,
+        "h1Count": 1,
+        "equipmentCards": 6,
+        "galleryCards": 8,
+        "faqItems": 4,
+        "cityLinks": 76,
+        "relatedLinks": 6,
+        "submitHeight": 46,
+        "formCity": "Яхрома",
+        "ctaCount": 0,
+        "noOverflow": true
+      }
+    ]
+  },
+  "failed_pages": [
+    {
+      "slug": "balashiha",
+      "status": 200,
+      "failed_checks": [
+        "h1_city_specific"
+      ],
+      "error": null
+    },
+    {
+      "slug": "himki",
+      "status": 200,
+      "failed_checks": [
+        "h1_city_specific"
+      ],
+      "error": null
+    },
+    {
+      "slug": "lyubertsy",
+      "status": 200,
+      "failed_checks": [
+        "h1_city_specific"
+      ],
+      "error": null
+    },
+    {
+      "slug": "mytishchi",
+      "status": 200,
+      "failed_checks": [
+        "h1_city_specific"
+      ],
+      "error": null
+    },
+    {
+      "slug": "kolomna",
+      "status": 200,
+      "failed_checks": [
+        "h1_city_specific"
+      ],
+      "error": null
+    },
+    {
+      "slug": "odintsovo",
+      "status": 200,
+      "failed_checks": [
+        "h1_city_specific"
+      ],
+      "error": null
+    },
+    {
+      "slug": "orehovo-zuevo",
+      "status": 200,
+      "failed_checks": [
+        "h1_city_specific"
+      ],
+      "error": null
+    },
+    {
+      "slug": "shchelkovo",
+      "status": 200,
+      "failed_checks": [
+        "h1_city_specific"
+      ],
+      "error": null
+    },
+    {
+      "slug": "sergiev-posad",
+      "status": 200,
+      "failed_checks": [
+        "h1_city_specific"
+      ],
+      "error": null
+    },
+    {
+      "slug": "zhukovskiy",
+      "status": 200,
+      "failed_checks": [
+        "h1_city_specific"
+      ],
+      "error": null
+    },
+    {
+      "slug": "pushkino",
+      "status": 200,
+      "failed_checks": [
+        "h1_city_specific"
+      ],
+      "error": null
+    },
+    {
+      "slug": "domodedovo",
+      "status": 200,
+      "failed_checks": [
+        "h1_city_specific"
+      ],
+      "error": null
+    },
+    {
+      "slug": "ramenskoe",
+      "status": 200,
+      "failed_checks": [
+        "h1_city_specific"
+      ],
+      "error": null
+    },
+    {
+      "slug": "dolgoprudnyy",
+      "status": 200,
+      "failed_checks": [
+        "h1_city_specific"
+      ],
+      "error": null
+    },
+    {
+      "slug": "lobnya",
+      "status": 200,
+      "failed_checks": [
+        "h1_city_specific"
+      ],
+      "error": null
+    },
+    {
+      "slug": "dubna",
+      "status": 200,
+      "failed_checks": [
+        "h1_city_specific"
+      ],
+      "error": null
+    },
+    {
+      "slug": "stupino",
+      "status": 200,
+      "failed_checks": [
+        "h1_city_specific"
+      ],
+      "error": null
+    },
+    {
+      "slug": "pavlovskiy-posad",
+      "status": 200,
+      "failed_checks": [
+        "h1_city_specific"
+      ],
+      "error": null
+    },
+    {
+      "slug": "ivanteevka",
+      "status": 200,
+      "failed_checks": [
+        "h1_city_specific"
+      ],
+      "error": null
+    },
+    {
+      "slug": "vidnoe",
+      "status": 200,
+      "failed_checks": [
+        "h1_city_specific"
+      ],
+      "error": null
+    },
+    {
+      "slug": "dzerzhinskiy",
+      "status": 200,
+      "failed_checks": [
+        "h1_city_specific"
+      ],
+      "error": null
+    },
+    {
+      "slug": "kashira",
+      "status": 200,
+      "failed_checks": [
+        "h1_city_specific"
+      ],
+      "error": null
+    },
+    {
+      "slug": "kotelniki",
+      "status": 200,
+      "failed_checks": [
+        "h1_city_specific"
+      ],
+      "error": null
+    },
+    {
+      "slug": "istra",
+      "status": 200,
+      "failed_checks": [
+        "h1_city_specific"
+      ],
+      "error": null
+    },
+    {
+      "slug": "shcherbinka",
+      "status": 200,
+      "failed_checks": [
+        "h1_city_specific"
+      ],
+      "error": null
+    },
+    {
+      "slug": "shatura",
+      "status": 200,
+      "failed_checks": [
+        "h1_city_specific"
+      ],
+      "error": null
+    },
+    {
+      "slug": "likino-dulevo",
+      "status": 200,
+      "failed_checks": [
+        "h1_city_specific"
+      ],
+      "error": null
+    },
+    {
+      "slug": "luhovitsy",
+      "status": 200,
+      "failed_checks": [
+        "h1_city_specific"
+      ],
+      "error": null
+    },
+    {
+      "slug": "ozery",
+      "status": 200,
+      "failed_checks": [
+        "h1_city_specific"
+      ],
+      "error": null
+    },
+    {
+      "slug": "losino-petrovskiy",
+      "status": 200,
+      "failed_checks": [
+        "h1_city_specific"
+      ],
+      "error": null
+    },
+    {
+      "slug": "kubinka",
+      "status": 200,
+      "failed_checks": [
+        "h1_city_specific"
+      ],
+      "error": null
+    },
+    {
+      "slug": "staraya-kupavna",
+      "status": 200,
+      "failed_checks": [
+        "h1_city_specific"
+      ],
+      "error": null
+    },
+    {
+      "slug": "kurovskoe",
+      "status": 200,
+      "failed_checks": [
+        "h1_city_specific"
+      ],
+      "error": null
+    },
+    {
+      "slug": "hotkovo",
+      "status": 200,
+      "failed_checks": [
+        "h1_city_specific"
+      ],
+      "error": null
+    },
+    {
+      "slug": "bronnitsy",
+      "status": 200,
+      "failed_checks": [
+        "h1_city_specific"
+      ],
+      "error": null
+    },
+    {
+      "slug": "chernogolovka",
+      "status": 200,
+      "failed_checks": [
+        "h1_city_specific"
+      ],
+      "error": null
+    },
+    {
+      "slug": "roshal",
+      "status": 200,
+      "failed_checks": [
+        "h1_city_specific"
+      ],
+      "error": null
+    },
+    {
+      "slug": "elektrougli",
+      "status": 200,
+      "failed_checks": [
+        "h1_city_specific"
+      ],
+      "error": null
+    },
+    {
+      "slug": "aprelevka",
+      "status": 200,
+      "failed_checks": [
+        "h1_city_specific"
+      ],
+      "error": null
+    },
+    {
+      "slug": "moskovskiy",
+      "status": 200,
+      "failed_checks": [
+        "h1_city_specific"
+      ],
+      "error": null
+    },
+    {
+      "slug": "ruza",
+      "status": 200,
+      "failed_checks": [
+        "h1_city_specific"
+      ],
+      "error": null
+    },
+    {
+      "slug": "yahroma",
+      "status": 200,
+      "failed_checks": [
+        "h1_city_specific"
+      ],
+      "error": null
+    }
+  ],
+  "all_urls_http_200": true,
+  "all_city_checks_pass": false,
+  "database_modified": false
+}

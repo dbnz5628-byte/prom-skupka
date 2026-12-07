@@ -1,0 +1,25 @@
+{
+  "id": "verify-city-landings-live",
+  "name": "HTTP and SEO validation for every city plus responsive Edge QA",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 850,
+  "duration_seconds": 32.991,
+  "started_at_utc": "2026-12-07T11:18:24.626992+00:00",
+  "finished_at_utc": "2026-12-07T11:18:57.619773+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\verify-city-landings-live\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/verify-city-landings-live/workspace",
+  "stdout": "tasks/verify-city-landings-live/stdout.log",
+  "stderr": "tasks/verify-city-landings-live/stderr.log",
+  "artifacts": [
+    "tasks/verify-city-landings-live/artifacts/all-city-pages-live-verification.json",
+    "tasks/verify-city-landings-live/artifacts/city-page-verification-summary.json"
+  ],
+  "error": "Task process exited with code 1."
+}
