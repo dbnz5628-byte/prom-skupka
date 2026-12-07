@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "D:\a\prom-skupka\prom-skupka\cloud-sandbox-output\tasks\deploy-site-expansion-20261207-r4\workspace\_cloud_task.py", line 53, in <module>
+    originals = {path: api.read_bytes(path) for path in EXISTING_TO_EDIT}
+                       ^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\prom-skupka\prom-skupka\sandbox\site_handler.py", line 560, in read_bytes
+    result = self.read_chunk(path, offset=offset, limit=MAX_FILE_CHUNK_BYTES)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\prom-skupka\prom-skupka\sandbox\site_handler.py", line 554, in read_chunk
+    return self.call("read", path=path, offset=offset, limit=limit)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\prom-skupka\prom-skupka\sandbox\site_handler.py", line 420, in call
+    response = self.transport.post_json({"op": operation, **fields})
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\prom-skupka\prom-skupka\sandbox\site_handler.py", line 211, in post_json
+    raise error_type(
+site_handler.SiteFileNotFoundError: Запрошенный файл или путь не найден.

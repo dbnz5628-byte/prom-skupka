@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "14a597f4b3861a3ec4943cb2c6564700319b2619",
+  "run_id": "47791178089",
+  "manifests": [
+    {
+      "path": "inbox/site-expansion-retry-r4-20261207.json",
+      "name": "Retry site expansion with lazy-loaded gallery image verification corrected",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 900,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}

@@ -1,0 +1,22 @@
+{
+  "id": "deploy-site-expansion-20261207-r4",
+  "name": "Deploy website expansion after correcting gallery lazy-load validation",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 840,
+  "duration_seconds": 3.56,
+  "started_at_utc": "2026-12-07T09:33:54.334106+00:00",
+  "finished_at_utc": "2026-12-07T09:33:57.895634+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\deploy-site-expansion-20261207-r4\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/deploy-site-expansion-20261207-r4/workspace",
+  "stdout": "tasks/deploy-site-expansion-20261207-r4/stdout.log",
+  "stderr": "tasks/deploy-site-expansion-20261207-r4/stderr.log",
+  "artifacts": [],
+  "error": "Task process exited with code 1."
+}
