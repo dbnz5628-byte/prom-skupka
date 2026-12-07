@@ -1,0 +1,24 @@
+{
+  "id": "inspect-site-files-api",
+  "name": "Inspect Site Files API public methods without accessing secrets",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 90,
+  "duration_seconds": 0.093,
+  "started_at_utc": "2026-12-07T09:57:31.216757+00:00",
+  "finished_at_utc": "2026-12-07T09:57:31.309886+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\inspect-site-files-api\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/inspect-site-files-api/workspace",
+  "stdout": "tasks/inspect-site-files-api/stdout.log",
+  "stderr": "tasks/inspect-site-files-api/stderr.log",
+  "artifacts": [
+    "tasks/inspect-site-files-api/artifacts/site-files-api-methods.json"
+  ],
+  "error": null
+}
