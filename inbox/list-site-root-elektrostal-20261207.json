@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Read-only site root inventory for Elektrostal page",
+  "workers": 1,
+  "timeout_seconds": 120,
+  "tasks": [
+    {
+      "id": "list-site-root",
+      "name": "List site document root without changing files",
+      "code": "from __future__ import annotations\nimport json, os, sys\nfrom pathlib import Path\nsys.path.insert(0, os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient\napi = SiteFilesApiClient.from_environment()\nresult = api.list_dir(\"\", limit=200, cursor=0)\nout = Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"])\nout.mkdir(parents=True, exist_ok=True)\n(out / \"site-root-listing.json\").write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding=\"utf-8\")\nprint(json.dumps(result, ensure_ascii=False, indent=2)[:25000])\nprint(\"TASK_FINISHED\")\n",
+      "timeout_seconds": 90
+    }
+  ]
+}
