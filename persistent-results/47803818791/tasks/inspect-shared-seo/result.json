@@ -1,0 +1,26 @@
+{
+  "id": "inspect-shared-seo",
+  "name": "Read shared head, sitemap, root listing and candidate OG image",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 150,
+  "duration_seconds": 2.948,
+  "started_at_utc": "2026-12-07T10:49:02.582447+00:00",
+  "finished_at_utc": "2026-12-07T10:49:05.531130+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\inspect-shared-seo\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/inspect-shared-seo/workspace",
+  "stdout": "tasks/inspect-shared-seo/stdout.log",
+  "stderr": "tasks/inspect-shared-seo/stderr.log",
+  "artifacts": [
+    "tasks/inspect-shared-seo/artifacts/global-header.php.txt",
+    "tasks/inspect-shared-seo/artifacts/global-seo-inspection.json",
+    "tasks/inspect-shared-seo/artifacts/sitemap-before.xml"
+  ],
+  "error": null
+}

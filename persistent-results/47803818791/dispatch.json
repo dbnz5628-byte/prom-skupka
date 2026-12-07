@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "9b3f79e06cb1773f4931255fb8054b841223fbe1",
+  "run_id": "47803818791",
+  "manifests": [
+    {
+      "path": "inbox/inspect-global-head-robots-og-image-20261207.json",
+      "name": "Inspect shared head and robots/sitemap support for a page-scoped SEO update",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 180,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}

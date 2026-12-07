@@ -1,0 +1,879 @@
+{
+  "header_size": 3359,
+  "header_seo_lines": [
+    {
+      "line": 8,
+      "text": "$pageDescription = isset($pageDescription) ? (string) $pageDescription : $siteConfig['tagline'];"
+    },
+    {
+      "line": 14,
+      "text": "<meta charset=\"utf-8\">"
+    },
+    {
+      "line": 15,
+      "text": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">"
+    },
+    {
+      "line": 16,
+      "text": "<meta name=\"robots\" content=\"index,follow\">"
+    },
+    {
+      "line": 17,
+      "text": "<meta name=\"description\" content=\"<?= h($pageDescription) ?>\">"
+    },
+    {
+      "line": 20,
+      "text": "<?php if (!empty($canonicalUrl)): ?>"
+    },
+    {
+      "line": 21,
+      "text": "<link rel=\"canonical\" href=\"<?= h($canonicalUrl) ?>\">"
+    }
+  ],
+  "header_start": "<?php\nif (!defined('PROM_PREVIEW_BOOTSTRAPPED')) {\n    http_response_code(404);\n    exit;\n}\nglobal $siteConfig;\n$pageTitle = isset($pageTitle) ? (string) $pageTitle : $siteConfig['site_name'];\n$pageDescription = isset($pageDescription) ? (string) $pageDescription : $siteConfig['tagline'];\n$activePage = isset($activePage) ? (string) $activePage : '';\n?>\n<!doctype html>\n<html lang=\"ru\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <meta name=\"robots\" content=\"index,follow\">\n  <meta name=\"description\" content=\"<?= h($pageDescription) ?>\">\n  <?php $documentTitle = isset($fullPageTitle) ? (string) $fullPageTitle : ($pageTitle . ' — ' . $siteConfig['site_name']); ?>\n  <title><?= h($documentTitle) ?></title>\n<?php if (!empty($canonicalUrl)): ?>\n  <link rel=\"canonical\" href=\"<?= h($canonicalUrl) ?>\">\n<?php endif; ?>\n  <link rel=\"stylesheet\" href=\"<?= h(preview_url('assets/css/site.css')) ?>\">\n  <link rel=\"stylesheet\" href=\"<?= h(preview_url('assets/css/components.css')) ?>\">\n  <link rel=\"stylesheet\" href=\"<?= h(preview_url('assets/css/responsive.css')) ?>\">\n  <link rel=\"stylesheet\" href=\"<?= h(preview_url('assets/css/site-expansion.css')) ?>\">\n<?php if (!empty($extraStylesheet)): ?>\n  <link rel=\"stylesheet\" href=\"<?= h(preview_url((string) $extraStylesheet)) ?>\">\n  <?php endif; ?>\n</head>\n<body>\n<a class=\"skip-link\" href=\"#main\">Перейти к содержимому</a>\n<header class=\"site-header\">\n  <div class=\"container header-row\">\n    <a class=\"brand\" href=\"<?= h(preview_url()) ?>\" aria-label=\"PROM-SKUPKA — главная\">\n      <?php if (!empty($siteConfig['logo_url'])): ?>\n        <img src=\"<?= h($siteConfig['logo_url']) ?>\" alt=\"\" width=\"44\" height=\"44\">\n      <?php else: ?>\n        <span class=\"brand-monogram\" aria-hidden=\"true\">PS</span>\n      <?php endif; ?>\n      <span class=\"brand-copy\"><strong>PROM-SKUPKA</strong><small>ПРОМЫШЛЕННЫЙ ХОЛОД</small></span>\n    </a>\n    <nav class=\"desktop-nav\" aria-label=\"Основная навигация\">\n      <?php foreach (preview_navigation() as $item): ?>\n        <a class=\"<?= $activePage === $item['key'] ? 'is-active' : '' ?>\" href=\"<?= h(preview_url($item['path'])) ?>\"><?= h($item['label']) ?></a>\n      <?php endforeach; ?>\n    </nav>\n    <div class=\"header-actions\">\n      <a class=\"header-phone\" href=\"tel:<?= h($siteConfig['phone_link']) ?>\"><?= h($siteConfig['phone_display']) ?></a>\n      <button class=\"button button-primary header-contact\" type=\"button\" data-open-contact>Связаться</button>\n      <button class=\"menu-toggle\" type=\"button\" aria-expanded=\"false\" aria-controls=\"mobile-nav\" data-menu-toggle>\n        <span class=\"sr-only\">Открыть меню</span><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 6h16M4 12h16M4 18h16\"/></svg>\n      </button>\n    </div>\n  </div>\n  <nav class=\"mobile-nav container\" id=\"mobile-nav\" aria-label=\"Мобильная навигация\" hidden>\n    <?php foreach (preview_navigation() as $item): ?>\n      <a class=\"<?= $activePage === $item['key'] ? 'is-active' : '' ?>\" href=\"<?= h(preview_url($item['path'])) ?>\"><?= h($item['label']) ?></a>\n    <?php endforeach; ?>\n    <button class=\"button button-primary\" type=\"button\" data-open-contact>Связаться с нами</button>\n  </nav>\n</header>\n<main id=\"main\">",
+  "root_listing": {
+    "path": "",
+    "items": [
+      {
+        "name": ".htaccess",
+        "path": ".htaccess",
+        "type": "file",
+        "size": 42,
+        "modified": 1796625398
+      },
+      {
+        "name": "about",
+        "path": "about",
+        "type": "directory",
+        "size": null,
+        "modified": 1796623428
+      },
+      {
+        "name": "app",
+        "path": "app",
+        "type": "directory",
+        "size": null,
+        "modified": 1796623433
+      },
+      {
+        "name": "aprelevka",
+        "path": "aprelevka",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628847
+      },
+      {
+        "name": "assets",
+        "path": "assets",
+        "type": "directory",
+        "size": null,
+        "modified": 1796623419
+      },
+      {
+        "name": "balashiha",
+        "path": "balashiha",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628640
+      },
+      {
+        "name": "bronnitsy",
+        "path": "bronnitsy",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628832
+      },
+      {
+        "name": "chehov",
+        "path": "chehov",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628735
+      },
+      {
+        "name": "chernogolovka",
+        "path": "chernogolovka",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628835
+      },
+      {
+        "name": "cloud-agent",
+        "path": "cloud-agent",
+        "type": "directory",
+        "size": null,
+        "modified": 1796504849
+      },
+      {
+        "name": "config",
+        "path": "config",
+        "type": "directory",
+        "size": null,
+        "modified": 1796551831
+      },
+      {
+        "name": "contacts",
+        "path": "contacts",
+        "type": "directory",
+        "size": null,
+        "modified": 1796623462
+      },
+      {
+        "name": "dedovsk",
+        "path": "dedovsk",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628798
+      },
+      {
+        "name": "dmitrov",
+        "path": "dmitrov",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628732
+      },
+      {
+        "name": "dolgoprudnyy",
+        "path": "dolgoprudnyy",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628701
+      },
+      {
+        "name": "domodedovo",
+        "path": "domodedovo",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628695
+      },
+      {
+        "name": "dubna",
+        "path": "dubna",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628716
+      },
+      {
+        "name": "dzerzhinskiy",
+        "path": "dzerzhinskiy",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628757
+      },
+      {
+        "name": "egorevsk",
+        "path": "egorevsk",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628719
+      },
+      {
+        "name": "elektrogorsk",
+        "path": "elektrogorsk",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628816
+      },
+      {
+        "name": "elektrostal",
+        "path": "elektrostal",
+        "type": "directory",
+        "size": null,
+        "modified": 1796638311
+      },
+      {
+        "name": "elektrougli",
+        "path": "elektrougli",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628844
+      },
+      {
+        "name": "equipment",
+        "path": "equipment",
+        "type": "directory",
+        "size": null,
+        "modified": 1796636609
+      },
+      {
+        "name": "favicon-47706996485.ico",
+        "path": "favicon-47706996485.ico",
+        "type": "file",
+        "size": 63909,
+        "modified": 1796594241
+      },
+      {
+        "name": "favicon-47707029716.ico",
+        "path": "favicon-47707029716.ico",
+        "type": "file",
+        "size": 63909,
+        "modified": 1796594263
+      },
+      {
+        "name": "favicon-47707130167.ico",
+        "path": "favicon-47707130167.ico",
+        "type": "file",
+        "size": 63909,
+        "modified": 1796594320
+      },
+      {
+        "name": "favicon-47707262061.ico",
+        "path": "favicon-47707262061.ico",
+        "type": "file",
+        "size": 63909,
+        "modified": 1796594411
+      },
+      {
+        "name": "favicon.ico",
+        "path": "favicon.ico",
+        "type": "file",
+        "size": 63909,
+        "modified": 1796623801
+      },
+      {
+        "name": "fryazino",
+        "path": "fryazino",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628748
+      },
+      {
+        "name": "gallery",
+        "path": "gallery",
+        "type": "directory",
+        "size": null,
+        "modified": 1796623477
+      },
+      {
+        "name": "geography",
+        "path": "geography",
+        "type": "directory",
+        "size": null,
+        "modified": 1796623479
+      },
+      {
+        "name": "golitsyno",
+        "path": "golitsyno",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628853
+      },
+      {
+        "name": "himki",
+        "path": "himki",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628643
+      },
+      {
+        "name": "hotkovo",
+        "path": "hotkovo",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628829
+      },
+      {
+        "name": "index.html",
+        "path": "index.html",
+        "type": "file",
+        "size": 179436,
+        "modified": 1796636613
+      },
+      {
+        "name": "index.php",
+        "path": "index.php",
+        "type": "file",
+        "size": 771,
+        "modified": 1796625396
+      },
+      {
+        "name": "istra",
+        "path": "istra",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628776
+      },
+      {
+        "name": "ivanteevka",
+        "path": "ivanteevka",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628738
+      },
+      {
+        "name": "kashira",
+        "path": "kashira",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628763
+      },
+      {
+        "name": "klimovsk",
+        "path": "klimovsk",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628745
+      },
+      {
+        "name": "klin",
+        "path": "klin",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628710
+      },
+      {
+        "name": "kolomna",
+        "path": "kolomna",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628661
+      },
+      {
+        "name": "korolev",
+        "path": "korolev",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628649
+      },
+      {
+        "name": "kotelniki",
+        "path": "kotelniki",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628773
+      },
+      {
+        "name": "krasnoarmeysk",
+        "path": "krasnoarmeysk",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628801
+      },
+      {
+        "name": "krasnogorsk",
+        "path": "krasnogorsk",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628674
+      },
+      {
+        "name": "krasnozavodsk",
+        "path": "krasnozavodsk",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628869
+      },
+      {
+        "name": "krasnoznamensk",
+        "path": "krasnoznamensk",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628769
+      },
+      {
+        "name": "kubinka",
+        "path": "kubinka",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628820
+      },
+      {
+        "name": "kurovskoe",
+        "path": "kurovskoe",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628826
+      },
+      {
+        "name": "likino-dulevo",
+        "path": "likino-dulevo",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628792
+      },
+      {
+        "name": "lobnya",
+        "path": "lobnya",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628713
+      },
+      {
+        "name": "losino-petrovskiy",
+        "path": "losino-petrovskiy",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628810
+      },
+      {
+        "name": "luhovitsy",
+        "path": "luhovitsy",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628795
+      },
+      {
+        "name": "lytkarino",
+        "path": "lytkarino",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628751
+      },
+      {
+        "name": "lyubertsy",
+        "path": "lyubertsy",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628652
+      },
+      {
+        "name": "moskovskiy",
+        "path": "moskovskiy",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628850
+      },
+      {
+        "name": "mozhaysk",
+        "path": "mozhaysk",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628789
+      },
+      {
+        "name": "mytishchi",
+        "path": "mytishchi",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628655
+      },
+      {
+        "name": "naro-fominsk",
+        "path": "naro-fominsk",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628729
+      },
+      {
+        "name": "noginsk",
+        "path": "noginsk",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628692
+      },
+      {
+        "name": "odintsovo",
+        "path": "odintsovo",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628664
+      },
+      {
+        "name": "orehovo-zuevo",
+        "path": "orehovo-zuevo",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628677
+      },
+      {
+        "name": "ozery",
+        "path": "ozery",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628804
+      },
+      {
+        "name": "pavlovskiy-posad",
+        "path": "pavlovskiy-posad",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628726
+      },
+      {
+        "name": "peresvet",
+        "path": "peresvet",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628860
+      },
+      {
+        "name": "personal-data-consent",
+        "path": "personal-data-consent",
+        "type": "directory",
+        "size": null,
+        "modified": 1796623482
+      },
+      {
+        "name": "php-site-preview",
+        "path": "php-site-preview",
+        "type": "directory",
+        "size": null,
+        "modified": 1796625576
+      },
+      {
+        "name": "podolsk",
+        "path": "podolsk",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628646
+      },
+      {
+        "name": "prices",
+        "path": "prices",
+        "type": "directory",
+        "size": null,
+        "modified": 1796623484
+      },
+      {
+        "name": "privacy-policy",
+        "path": "privacy-policy",
+        "type": "directory",
+        "size": null,
+        "modified": 1796623487
+      },
+      {
+        "name": "protvino",
+        "path": "protvino",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628766
+      },
+      {
+        "name": "pushchino",
+        "path": "pushchino",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628841
+      },
+      {
+        "name": "pushkino",
+        "path": "pushkino",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628689
+      },
+      {
+        "name": "ramenskoe",
+        "path": "ramenskoe",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628698
+      },
+      {
+        "name": "reutov",
+        "path": "reutov",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628707
+      },
+      {
+        "name": "roshal",
+        "path": "roshal",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628838
+      },
+      {
+        "name": "ruza",
+        "path": "ruza",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628863
+      },
+      {
+        "name": "send-mail.php",
+        "path": "send-mail.php",
+        "type": "file",
+        "size": 13223,
+        "modified": 1796632032
+      },
+      {
+        "name": "sergiev-posad",
+        "path": "sergiev-posad",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628683
+      },
+      {
+        "name": "serpuhov",
+        "path": "serpuhov",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628671
+      },
+      {
+        "name": "services",
+        "path": "services",
+        "type": "directory",
+        "size": null,
+        "modified": 1796623489
+      },
+      {
+        "name": "shatura",
+        "path": "shatura",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628786
+      },
+      {
+        "name": "shchelkovo",
+        "path": "shchelkovo",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628680
+      },
+      {
+        "name": "shcherbinka",
+        "path": "shcherbinka",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628779
+      },
+      {
+        "name": "site-owner-info",
+        "path": "site-owner-info",
+        "type": "directory",
+        "size": null,
+        "modified": 1796623492
+      },
+      {
+        "name": "sitemap.xml",
+        "path": "sitemap.xml",
+        "type": "file",
+        "size": 9746,
+        "modified": 1796636614
+      },
+      {
+        "name": "solnechnogorsk",
+        "path": "solnechnogorsk",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628754
+      },
+      {
+        "name": "staraya-kupavna",
+        "path": "staraya-kupavna",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628823
+      },
+      {
+        "name": "storage",
+        "path": "storage",
+        "type": "directory",
+        "size": null,
+        "modified": 1796623494
+      },
+      {
+        "name": "stupino",
+        "path": "stupino",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628723
+      },
+      {
+        "name": "taldom",
+        "path": "taldom",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628866
+      },
+      {
+        "name": "thank-you",
+        "path": "thank-you",
+        "type": "directory",
+        "size": null,
+        "modified": 1796632040
+      },
+      {
+        "name": "troitsk",
+        "path": "troitsk",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628760
+      },
+      {
+        "name": "uploads",
+        "path": "uploads",
+        "type": "directory",
+        "size": null,
+        "modified": 1796623497
+      },
+      {
+        "name": "vidnoe",
+        "path": "vidnoe",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628742
+      },
+      {
+        "name": "volokolamsk",
+        "path": "volokolamsk",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628813
+      },
+      {
+        "name": "voskresensk",
+        "path": "voskresensk",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628704
+      },
+      {
+        "name": "yahroma",
+        "path": "yahroma",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628872
+      },
+      {
+        "name": "yubileynyy",
+        "path": "yubileynyy",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628782
+      },
+      {
+        "name": "zaraysk",
+        "path": "zaraysk",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628807
+      },
+      {
+        "name": "zheleznodorozhnyy",
+        "path": "zheleznodorozhnyy",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628667
+      },
+      {
+        "name": "zhukovskiy",
+        "path": "zhukovskiy",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628686
+      },
+      {
+        "name": "zvenigorod",
+        "path": "zvenigorod",
+        "type": "directory",
+        "size": null,
+        "modified": 1796628856
+      }
+    ],
+    "count": 104,
+    "total": 104,
+    "limit": 250,
+    "cursor": 0,
+    "next_cursor": null,
+    "has_more": false
+  },
+  "robots_file_in_root": false,
+  "sitemap_elektrostal_entry": [
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<loc>https://prom-skupka.ru/elektrostal/</loc>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>",
+    "<lastmod>2026-12-07</lastmod>"
+  ],
+  "sitemap_size": 9746,
+  "og_image": {
+    "path": "assets/equipment-gallery/equipment-01-full.jpg",
+    "bytes": 92864,
+    "sha256": "06a9445bfa284edcead1a329265c2ffbd74a731f749a3dcef8197932cfe09ec9",
+    "inspect_error": "ModuleNotFoundError"
+  }
+}
