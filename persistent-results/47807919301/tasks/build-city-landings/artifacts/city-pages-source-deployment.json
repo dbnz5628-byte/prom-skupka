@@ -1,0 +1,25 @@
+{
+  "status": "source_written",
+  "city_count": 75,
+  "template_path": "app/views/city-page.php",
+  "data_path": "app/config/city-seo-content.json",
+  "css_path": "assets/css/city-landing.css",
+  "sitemap_updated": false,
+  "sitemap_lastmod": "2026-12-07",
+  "backup": {
+    "path": "storage/backups/city-pages-expansion-20261207/city-page.php",
+    "sha256": "5994a21a95ab7aca7e1e9ff13beff9973ff2121384d1f01e9dfcec784defd1eb"
+  },
+  "source_sha256": {
+    "template": "c23b7affcb42805a47c37c07d91b8e0657782da2e55e0d3e9be1f4cba6dc89ac",
+    "content": "ef17c723b535a40a78788f79ee627beb4c3c55a412554a2d4935cd4b298fff3a",
+    "css": "970d1bfce74fdccb0129ef7b9f481cbed7990919a97215b9bc1ee6968cd0493b"
+  },
+  "unique_counts": {
+    "titles": 75,
+    "descriptions": 75,
+    "leads": 75,
+    "faq_question_sets": 67
+  },
+  "database_modified": false
+}

@@ -1,0 +1,27 @@
+{
+  "id": "build-city-landings",
+  "name": "Create 75 city SEO profiles and shared landing page renderer, preserve Elektrostal",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 570,
+  "duration_seconds": 13.71,
+  "started_at_utc": "2026-12-07T11:13:51.301317+00:00",
+  "finished_at_utc": "2026-12-07T11:14:05.012550+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\build-city-landings\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/build-city-landings/workspace",
+  "stdout": "tasks/build-city-landings/stdout.log",
+  "stderr": "tasks/build-city-landings/stderr.log",
+  "artifacts": [
+    "tasks/build-city-landings/artifacts/city-landing.css",
+    "tasks/build-city-landings/artifacts/city-page.php",
+    "tasks/build-city-landings/artifacts/city-pages-source-deployment.json",
+    "tasks/build-city-landings/artifacts/city-seo-content.json"
+  ],
+  "error": null
+}

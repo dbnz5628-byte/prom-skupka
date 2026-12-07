@@ -1,0 +1,75 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnz5628-byte/prom-skupka",
+  "run_id": "47807919301",
+  "run_attempt": 1,
+  "source_commit": "81db7d9049cbf6137b0b54cb69148dd06cc25b3e",
+  "results_branch": "sandbox-results/run-47807919301-attempt-1",
+  "published_at_utc": "2026-12-07T11:14:06.309143+00:00",
+  "persisted_file_count": 11,
+  "persisted_bytes": 659714,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 527,
+      "sha256": "e3c3d8bc95c649a91336e24f5f2e1e3028e3c5febfa779dc2df4135d10b9e333"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1588,
+      "sha256": "d207f98ac50ca798d2093cfb4a0dd3b61b93689be4be57d6d8a8c82dfc57c4b4"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 927,
+      "sha256": "776d8bc78115438c0a8d2d298f330c8a8f867e3729d1f167c20082479574448c"
+    },
+    {
+      "path": "tasks/build-city-landings/artifacts/city-landing.css",
+      "size_bytes": 14504,
+      "sha256": "970d1bfce74fdccb0129ef7b9f481cbed7990919a97215b9bc1ee6968cd0493b"
+    },
+    {
+      "path": "tasks/build-city-landings/artifacts/city-page.php",
+      "size_bytes": 29332,
+      "sha256": "c23b7affcb42805a47c37c07d91b8e0657782da2e55e0d3e9be1f4cba6dc89ac"
+    },
+    {
+      "path": "tasks/build-city-landings/artifacts/city-pages-source-deployment.json",
+      "size_bytes": 870,
+      "sha256": "d2c5cb68756e3a13e2a8c8798179508878814b771f089033fb8cdb4f8ee26cf5"
+    },
+    {
+      "path": "tasks/build-city-landings/artifacts/city-seo-content.json",
+      "size_bytes": 504803,
+      "sha256": "45e4de7b657e77753dd48f1167e44127d185ed78d028e18bef447f9c010a44e0"
+    },
+    {
+      "path": "tasks/build-city-landings/result.json",
+      "size_bytes": 1072,
+      "sha256": "d81f033c64bbd00646e7be2590778dd96115f5bd6040446e7933964cf8dbccd7"
+    },
+    {
+      "path": "tasks/build-city-landings/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/build-city-landings/stdout.log",
+      "size_bytes": 872,
+      "sha256": "d3c27fb9ac5bbe3177dd0ddcc627552e92f0c45d890f971611e3061bff57d9d5"
+    },
+    {
+      "path": "tasks/build-city-landings/workspace/_cloud_task.py",
+      "size_bytes": 105219,
+      "sha256": "a7507c8bde0ba5aef0facf40da54cbfaeeee6d6ae9a1e09e6fe0a0f00e151542"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47807919301"
+}
