@@ -1,0 +1,47 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-07T06:58:24.699155+00:00",
+  "finished_at_utc": "2026-12-07T06:59:21.175213+00:00",
+  "total_duration_seconds": 56.477,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "page-hero-css-rebaseline-20261207",
+      "name": "Verify current site.css checksum, current route hero backgrounds and any city directories without modifying the site",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 300,
+      "duration_seconds": 56.468,
+      "started_at_utc": "2026-12-07T06:58:24.706721+00:00",
+      "finished_at_utc": "2026-12-07T06:59:21.173202+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\page-hero-css-rebaseline-20261207\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/page-hero-css-rebaseline-20261207/workspace",
+      "stdout": "tasks/page-hero-css-rebaseline-20261207/stdout.log",
+      "stderr": "tasks/page-hero-css-rebaseline-20261207/stderr.log",
+      "artifacts": [
+        "tasks/page-hero-css-rebaseline-20261207/artifacts/app__views__content-page.php.txt",
+        "tasks/page-hero-css-rebaseline-20261207/artifacts/app__views__header.php.txt",
+        "tasks/page-hero-css-rebaseline-20261207/artifacts/app__views__homepage-legacy-content.php.txt",
+        "tasks/page-hero-css-rebaseline-20261207/artifacts/app__views__homepage-legacy-scripts.php.txt",
+        "tasks/page-hero-css-rebaseline-20261207/artifacts/assets__css__site.css.txt",
+        "tasks/page-hero-css-rebaseline-20261207/artifacts/css-rebaseline-after-checksum-drift.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

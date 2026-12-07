@@ -1,0 +1,85 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnz5628-byte/prom-skupka",
+  "run_id": "47767961669",
+  "run_attempt": 1,
+  "source_commit": "e37fff8d7302f52e442b81a0700d2293709b3c9e",
+  "results_branch": "sandbox-results/run-47767961669-attempt-1",
+  "published_at_utc": "2026-12-07T06:59:22.317894+00:00",
+  "persisted_file_count": 13,
+  "persisted_bytes": 121353,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 506,
+      "sha256": "54f9a7fdd97960901c1b7685f12581ae76193a886f206ba9ebc62b11ff78b609"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 2001,
+      "sha256": "772957bbe667976ad5cb4b971a9e06f69ae7ec40083ee16b1d7169c6d5b77c13"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1304,
+      "sha256": "b7295a11a9c5dc80b7a9fdc87c953b1d9787f4d839683025f027924c57e10593"
+    },
+    {
+      "path": "tasks/page-hero-css-rebaseline-20261207/artifacts/app__views__content-page.php.txt",
+      "size_bytes": 2801,
+      "sha256": "ad188cc95050fb3893f75bde5e2d79f6915ccbdb69df01a9df62b68a62713c27"
+    },
+    {
+      "path": "tasks/page-hero-css-rebaseline-20261207/artifacts/app__views__header.php.txt",
+      "size_bytes": 3162,
+      "sha256": "374b421658c0e19e6f695684bd968332aa0f22e9dbee8e8c146d61558a09d633"
+    },
+    {
+      "path": "tasks/page-hero-css-rebaseline-20261207/artifacts/app__views__homepage-legacy-content.php.txt",
+      "size_bytes": 76230,
+      "sha256": "dd09e0d371437d5e4fdf1d3f069f781749e25e8d0e3feb349c660783ef9b4676"
+    },
+    {
+      "path": "tasks/page-hero-css-rebaseline-20261207/artifacts/app__views__homepage-legacy-scripts.php.txt",
+      "size_bytes": 12279,
+      "sha256": "36a103c84d000b2a2a05853eb69db9dc7d424398663a973a7d63f63b62e39bda"
+    },
+    {
+      "path": "tasks/page-hero-css-rebaseline-20261207/artifacts/assets__css__site.css.txt",
+      "size_bytes": 8104,
+      "sha256": "78466935debdfd9b6da02e600286d867e0389616af230842dd9ce364d62c86f1"
+    },
+    {
+      "path": "tasks/page-hero-css-rebaseline-20261207/artifacts/css-rebaseline-after-checksum-drift.json",
+      "size_bytes": 4856,
+      "sha256": "01b12fa839f1dd1d0ff41109f222bddfcf4990ea37091a3af6b65e81c398e876"
+    },
+    {
+      "path": "tasks/page-hero-css-rebaseline-20261207/result.json",
+      "size_bytes": 1477,
+      "sha256": "7f4ff44523ce127ed77dcfdc0ea757d0e8e3a77175875a5c9ba72164c6767c16"
+    },
+    {
+      "path": "tasks/page-hero-css-rebaseline-20261207/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/page-hero-css-rebaseline-20261207/stdout.log",
+      "size_bytes": 4882,
+      "sha256": "1bd52be275e99c08d3fbaa9fa63cb6cba4ab1cd4c28261f67df3e9b04bcc87ce"
+    },
+    {
+      "path": "tasks/page-hero-css-rebaseline-20261207/workspace/_cloud_task.py",
+      "size_bytes": 3751,
+      "sha256": "4aff8a2d2c35bd806d401f6a832ffd6620e5d0edf62c763139d8aefaec1c2767"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47767961669"
+}

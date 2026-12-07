@@ -1,0 +1,350 @@
+<div id="legacy-home-content"><div id="legacy-home-main">
+
+
+<section class="hero"><div class="wrap hero-grid"><div><p class="kicker">Промышленное оборудование · Выкуп по России</p><h1>Купим <em>дорого</em> промышленное холодильное оборудование</h1><p class="lead">Покупаем новое, бывшее в употреблении и неисправное оборудование. Организуем оценку, демонтаж, погрузку и вывоз.</p><ul class="checks"><li><span class="tick">✓</span> Новое, б/у и неисправное оборудование</li><li><span class="tick">✓</span> Работаем по всей России</li><li><span class="tick">✓</span> Согласуем стоимость заранее</li><li><span class="tick">✓</span> Помогаем с демонтажем и вывозом</li></ul><div class="actions"><a class="btn primary" href="mailto:zakaz@promskupka.ru?subject=Оценка%20холодильного%20оборудования">Оценить оборудование →</a><a class="btn blue" href="tel:+79152925564">☎ Позвонить нам</a></div><p class="note">Для предварительной оценки отправьте фотографии и краткое описание оборудования.</p></div></div></section>
+
+<section class="benefits" aria-label="Преимущества покупки и вывоза"><div class="wrap benefit-grid">
+
+<div class="benefit"><span class="bi" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3.25" y="5.25" width="17.5" height="13.5" rx="2.5"></rect><path d="M7 9h.01M17 15h.01M12 8.2v7.6m2.1-5.8c0-1.1-.9-1.8-2.1-1.8s-2.1.7-2.1 1.8.9 1.5 2.1 1.5 2.1.4 2.1 1.5-.9 1.8-2.1 1.8-2.1-.7-2.1-1.8"></path></svg></span><span><b>Выгодная цена</b><small>Оценка по состоянию</small></span></div>
+
+<div class="benefit"><span class="bi" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M14.7 6.3a5 5 0 0 0-6.5 6.5L3.5 17.5a2 2 0 1 0 2.8 2.8l4.7-4.7a5 5 0 0 0 6.5-6.5l-3 3-2.5-2.5z"></path></svg></span><span><b>Демонтаж</b><small>Помощь с разборкой</small></span></div>
+
+<div class="benefit"><span class="bi" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3 7.5h11.5v9H3z"></path><path d="M14.5 10h3.2l3.3 3.2v3.3h-6.5z"></path><circle cx="7" cy="18" r="1.7"></circle><circle cx="17.5" cy="18" r="1.7"></circle></svg></span><span><b>Самовывоз</b><small>По всей России</small></span></div>
+
+<div class="benefit"><span class="bi" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="9"></circle><path d="m8 12.2 2.5 2.5 5.5-5.5"></path></svg></span><span><b>Оплата</b><small>После согласования</small></span></div>
+
+</div></section>
+
+<section class="section white" id="equipment"><div class="wrap"><div class="heading"><p class="kicker">Выкуп промышленного оборудования по России</p><h2>Готовы дорого купить промышленное холодильное оборудование</h2><p>Выкупаем холодильные машины, установки и агрегаты в рабочем и неисправном состоянии. Осмотр в день обращения, демонтаж и самовывоз за наш счёт — работаем в любом городе России.</p></div><div class="equipment-grid"><article class="equipment-card"><div class="equipment-photo"><img src="/assets/equipment-01.jpg" alt="Промышленная холодильная машина — фотография со старого сайта" width="500" height="400" loading="lazy" decoding="async"><span class="equipment-number">01</span></div><div class="equipment-card-body"><h3>Холодильная машина</h3><p>Промышленные холодильные машины в рабочем и неисправном состоянии.</p><ul class="equipment-points"><li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2.5 12s3.4-6 9.5-6 9.5 6 9.5 6-3.4 6-9.5 6-9.5-6-9.5-6z"></path><circle cx="12" cy="12" r="2.6"></circle></svg>Осмотр в день обращения</li><li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 7h11v10H3z"></path><path d="M14 10h3.2l3.3 3.2V17H14z"></path><circle cx="7" cy="18" r="1.6"></circle><circle cx="17.5" cy="18" r="1.6"></circle></svg>Демонтаж и самовывоз за наш счёт</li></ul><div class="equipment-actions"><a class="equipment-more" href="#contacts"><span>Подробнее</span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5h16M4 12h10M4 19h7"></path></svg></a><a class="equipment-offer" href="mailto:zakaz@promskupka.ru?subject=Предложение%20по%20выкупу%20оборудования"><span>Получить предложение</span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></a></div></div></article><article class="equipment-card"><div class="equipment-photo"><img src="/assets/equipment-02.jpg" alt="Промышленная холодильная установка — фотография со старого сайта" width="500" height="400" loading="lazy" decoding="async"><span class="equipment-number">02</span></div><div class="equipment-card-body"><h3>Холодильные установки</h3><p>Комплектные холодильные установки и системы промышленного охлаждения.</p><ul class="equipment-points"><li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2.5 12s3.4-6 9.5-6 9.5 6 9.5 6-3.4 6-9.5 6-9.5-6-9.5-6z"></path><circle cx="12" cy="12" r="2.6"></circle></svg>Осмотр в день обращения</li><li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 7h11v10H3z"></path><path d="M14 10h3.2l3.3 3.2V17H14z"></path><circle cx="7" cy="18" r="1.6"></circle><circle cx="17.5" cy="18" r="1.6"></circle></svg>Демонтаж и самовывоз за наш счёт</li></ul><div class="equipment-actions"><a class="equipment-more" href="#contacts"><span>Подробнее</span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5h16M4 12h10M4 19h7"></path></svg></a><a class="equipment-offer" href="mailto:zakaz@promskupka.ru?subject=Предложение%20по%20выкупу%20оборудования"><span>Получить предложение</span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></a></div></div></article><article class="equipment-card"><div class="equipment-photo"><img src="/assets/equipment-03.jpg" alt="Компрессорная холодильная установка — фотография со старого сайта" width="500" height="400" loading="lazy" decoding="async"><span class="equipment-number">03</span></div><div class="equipment-card-body"><h3>Компрессорные установки</h3><p>Компрессорные станции, блоки и оборудование холодильных контуров.</p><ul class="equipment-points"><li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2.5 12s3.4-6 9.5-6 9.5 6 9.5 6-3.4 6-9.5 6-9.5-6-9.5-6z"></path><circle cx="12" cy="12" r="2.6"></circle></svg>Осмотр в день обращения</li><li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 7h11v10H3z"></path><path d="M14 10h3.2l3.3 3.2V17H14z"></path><circle cx="7" cy="18" r="1.6"></circle><circle cx="17.5" cy="18" r="1.6"></circle></svg>Демонтаж и самовывоз за наш счёт</li></ul><div class="equipment-actions"><a class="equipment-more" href="#contacts"><span>Подробнее</span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5h16M4 12h10M4 19h7"></path></svg></a><a class="equipment-offer" href="mailto:zakaz@promskupka.ru?subject=Предложение%20по%20выкупу%20оборудования"><span>Получить предложение</span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></a></div></div></article><article class="equipment-card"><div class="equipment-photo"><img src="/assets/equipment-04.jpg" alt="Холодильный агрегат — фотография со старого сайта" width="500" height="400" loading="lazy" decoding="async"><span class="equipment-number">04</span></div><div class="equipment-card-body"><h3>Холодильные агрегаты</h3><p>Холодильные агрегаты различной мощности и комплектации.</p><ul class="equipment-points"><li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2.5 12s3.4-6 9.5-6 9.5 6 9.5 6-3.4 6-9.5 6-9.5-6-9.5-6z"></path><circle cx="12" cy="12" r="2.6"></circle></svg>Осмотр в день обращения</li><li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 7h11v10H3z"></path><path d="M14 10h3.2l3.3 3.2V17H14z"></path><circle cx="7" cy="18" r="1.6"></circle><circle cx="17.5" cy="18" r="1.6"></circle></svg>Демонтаж и самовывоз за наш счёт</li></ul><div class="equipment-actions"><a class="equipment-more" href="#contacts"><span>Подробнее</span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5h16M4 12h10M4 19h7"></path></svg></a><a class="equipment-offer" href="mailto:zakaz@promskupka.ru?subject=Предложение%20по%20выкупу%20оборудования"><span>Получить предложение</span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></a></div></div></article><article class="equipment-card"><div class="equipment-photo"><img src="/assets/equipment-05.jpg" alt="Промышленный холодильный испаритель — фотография со старого сайта" width="500" height="400" loading="lazy" decoding="async"><span class="equipment-number">05</span></div><div class="equipment-card-body"><h3>Холодильные испарители</h3><p>Промышленные испарители и теплообменное оборудование.</p><ul class="equipment-points"><li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2.5 12s3.4-6 9.5-6 9.5 6 9.5 6-3.4 6-9.5 6-9.5-6-9.5-6z"></path><circle cx="12" cy="12" r="2.6"></circle></svg>Осмотр в день обращения</li><li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 7h11v10H3z"></path><path d="M14 10h3.2l3.3 3.2V17H14z"></path><circle cx="7" cy="18" r="1.6"></circle><circle cx="17.5" cy="18" r="1.6"></circle></svg>Демонтаж и самовывоз за наш счёт</li></ul><div class="equipment-actions"><a class="equipment-more" href="#contacts"><span>Подробнее</span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5h16M4 12h10M4 19h7"></path></svg></a><a class="equipment-offer" href="mailto:zakaz@promskupka.ru?subject=Предложение%20по%20выкупу%20оборудования"><span>Получить предложение</span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></a></div></div></article><article class="equipment-card"><div class="equipment-photo"><img src="/assets/equipment-06.jpg" alt="Промышленный компрессор — фотография со старого сайта" width="500" height="400" loading="lazy" decoding="async"><span class="equipment-number">06</span></div><div class="equipment-card-body"><h3>Промышленные компрессоры</h3><p>Промышленные компрессоры для холодильных систем и установок.</p><ul class="equipment-points"><li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2.5 12s3.4-6 9.5-6 9.5 6 9.5 6-3.4 6-9.5 6-9.5-6-9.5-6z"></path><circle cx="12" cy="12" r="2.6"></circle></svg>Осмотр в день обращения</li><li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 7h11v10H3z"></path><path d="M14 10h3.2l3.3 3.2V17H14z"></path><circle cx="7" cy="18" r="1.6"></circle><circle cx="17.5" cy="18" r="1.6"></circle></svg>Демонтаж и самовывоз за наш счёт</li></ul><div class="equipment-actions"><a class="equipment-more" href="#contacts"><span>Подробнее</span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5h16M4 12h10M4 19h7"></path></svg></a><a class="equipment-offer" href="mailto:zakaz@promskupka.ru?subject=Предложение%20по%20выкупу%20оборудования"><span>Получить предложение</span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></a></div></div></article></div></div></section>
+
+<section class="banner" aria-label="Предложение о выкупе промышленного оборудования">
+
+<div class="wrap banner-inner">
+
+  <div class="banner-copy">
+
+    <p class="banner-kicker"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.8v18.4M4 7.4l16 9.2M4 16.6l16-9.2M7.4 4l9.2 16M16.6 4l-9.2 16"></path></svg>Выкуп промышленного оборудования по всей России</p>
+
+    <h2>Продайте холодильное оборудование <span>выгодно — без хлопот с демонтажем и вывозом</span></h2>
+
+    <p class="banner-lead">Оценим вашу технику, согласуем стоимость и организуем весь процесс: от демонтажа и погрузки до самовывоза. Вам не придётся искать бригаду, транспорт и самостоятельно разбирать оборудование.</p>
+
+    <div class="banner-points">
+
+      <span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 12.5 4.2 4.2L19 7"></path></svg>Оценка по фото или при осмотре</span>
+
+      <span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 7h11v10H3z"></path><path d="M14 10h3.2l3.3 3.2V17H14z"></path><circle cx="7" cy="18" r="1.5"></circle><circle cx="17.5" cy="18" r="1.5"></circle></svg>Демонтаж, погрузка и вывоз</span>
+
+      <span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"></circle><path d="m8 12.2 2.5 2.5 5.5-5.5"></path></svg>Условия согласуем заранее</span>
+
+    </div>
+
+  </div>
+
+  <div class="banner-offer">
+
+    <div class="banner-offer-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="5" width="18" height="14" rx="3"></rect><path d="M7 9h.01M17 15h.01M12 8v8m2-6c0-1.1-.9-1.8-2-1.8S10 9.1 10 10s.9 1.5 2 1.5 2 .4 2 1.5-.9 1.8-2 1.8-2-.7-2-1.8"></path></svg></div>
+
+    <p class="banner-offer-label">Начните с простой заявки</p>
+
+    <p class="banner-offer-copy">Пришлите название модели или фотографии оборудования — обсудим состояние и подготовим предложение по выкупу.</p>
+
+    <a class="banner-action" href="mailto:zakaz@promskupka.ru?subject=Оценка%20промышленного%20холодильного%20оборудования&amp;body=Здравствуйте!%20Прошу%20оценить%20оборудование.%0A%0AМодель%20и%20описание:%20%0AГород:%20%0AСостояние:%20%0AКонтактный%20телефон:%20">
+
+      <span>Получить предложение</span>
+
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15"></path><path d="m13 6 6 6-6 6"></path></svg>
+
+    </a>
+
+    <a class="banner-phone" href="tel:+79152925564"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3.5h3l1.5 4-2 1.5a15 15 0 0 0 5.5 5.5l1.5-2 4 1.5v3c0 1.1-.9 2-2 2C10 19 5 14 5 5.5c0-1.1.9-2 2-2z"></path></svg>+7 (915) 292-55-64</a>
+
+    <span class="banner-offer-note">Обсудим вашу модель и дальнейшие действия</span>
+
+  </div>
+
+</div>
+
+</section>
+<section class="equipment-gallery-section" id="equipment-gallery" aria-labelledby="gallery-title">
+  <div class="wrap">
+    <div class="gallery-heading">
+      <p class="gallery-kicker">Фотографии с объектов</p>
+      <h2 id="gallery-title">Примеры выкупаемого оборудования</h2>
+      <p>Реальные фотографии из галереи прежнего сайта. Листайте ленту, чтобы посмотреть примеры, и нажмите на изображение для просмотра в полном размере.</p>
+    </div>
+    <div class="gallery-carousel">
+      <button class="gallery-arrow gallery-prev" type="button" aria-label="Предыдущие фотографии" disabled="">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"></path></svg>
+      </button>
+      <div class="gallery-viewport" tabindex="0" role="region" aria-label="Карусель примеров выкупаемого оборудования">
+        <div class="gallery-track" aria-label="Фотографии 1–3 из 18" style="transform: translate3d(0px, 0px, 0px);">
+<button class="gallery-slide" type="button" data-gallery-index="0" data-full-src="/assets/equipment-gallery/equipment-01-full.jpg" aria-label="Открыть фотографию оборудования 01 в увеличенном виде"><span class="gallery-image-frame"><img src="/assets/equipment-gallery/equipment-01-preview.jpg" alt="Пример выкупаемого промышленного оборудования, фотография 01" width="640" height="480" loading="eager" decoding="async" draggable="false"></span><span class="gallery-slide-label">ПРИМЕР РАБОТЫ <span>01 / 18</span></span></button>
+<button class="gallery-slide" type="button" data-gallery-index="1" data-full-src="/assets/equipment-gallery/equipment-02-full.jpg" aria-label="Открыть фотографию оборудования 02 в увеличенном виде"><span class="gallery-image-frame"><img src="/assets/equipment-gallery/equipment-02-preview.jpg" alt="Пример выкупаемого промышленного оборудования, фотография 02" width="640" height="480" loading="eager" decoding="async" draggable="false"></span><span class="gallery-slide-label">ПРИМЕР РАБОТЫ <span>02 / 18</span></span></button>
+<button class="gallery-slide" type="button" data-gallery-index="2" data-full-src="/assets/equipment-gallery/equipment-03-full.jpg" aria-label="Открыть фотографию оборудования 03 в увеличенном виде"><span class="gallery-image-frame"><img src="/assets/equipment-gallery/equipment-03-preview.jpg" alt="Пример выкупаемого промышленного оборудования, фотография 03" width="640" height="480" loading="eager" decoding="async" draggable="false"></span><span class="gallery-slide-label">ПРИМЕР РАБОТЫ <span>03 / 18</span></span></button>
+<button class="gallery-slide" type="button" data-gallery-index="3" data-full-src="/assets/equipment-gallery/equipment-04-full.jpg" aria-label="Открыть фотографию оборудования 04 в увеличенном виде"><span class="gallery-image-frame"><img src="/assets/equipment-gallery/equipment-04-preview.jpg" alt="Пример выкупаемого промышленного оборудования, фотография 04" width="640" height="480" loading="lazy" decoding="async" draggable="false"></span><span class="gallery-slide-label">ПРИМЕР РАБОТЫ <span>04 / 18</span></span></button>
+<button class="gallery-slide" type="button" data-gallery-index="4" data-full-src="/assets/equipment-gallery/equipment-05-full.jpg" aria-label="Открыть фотографию оборудования 05 в увеличенном виде"><span class="gallery-image-frame"><img src="/assets/equipment-gallery/equipment-05-preview.jpg" alt="Пример выкупаемого промышленного оборудования, фотография 05" width="640" height="480" loading="lazy" decoding="async" draggable="false"></span><span class="gallery-slide-label">ПРИМЕР РАБОТЫ <span>05 / 18</span></span></button>
+<button class="gallery-slide" type="button" data-gallery-index="5" data-full-src="/assets/equipment-gallery/equipment-06-full.jpg" aria-label="Открыть фотографию оборудования 06 в увеличенном виде"><span class="gallery-image-frame"><img src="/assets/equipment-gallery/equipment-06-preview.jpg" alt="Пример выкупаемого промышленного оборудования, фотография 06" width="640" height="480" loading="lazy" decoding="async" draggable="false"></span><span class="gallery-slide-label">ПРИМЕР РАБОТЫ <span>06 / 18</span></span></button>
+<button class="gallery-slide" type="button" data-gallery-index="6" data-full-src="/assets/equipment-gallery/equipment-07-full.jpg" aria-label="Открыть фотографию оборудования 07 в увеличенном виде"><span class="gallery-image-frame"><img src="/assets/equipment-gallery/equipment-07-preview.jpg" alt="Пример выкупаемого промышленного оборудования, фотография 07" width="640" height="480" loading="lazy" decoding="async" draggable="false"></span><span class="gallery-slide-label">ПРИМЕР РАБОТЫ <span>07 / 18</span></span></button>
+<button class="gallery-slide" type="button" data-gallery-index="7" data-full-src="/assets/equipment-gallery/equipment-08-full.jpg" aria-label="Открыть фотографию оборудования 08 в увеличенном виде"><span class="gallery-image-frame"><img src="/assets/equipment-gallery/equipment-08-preview.jpg" alt="Пример выкупаемого промышленного оборудования, фотография 08" width="640" height="480" loading="lazy" decoding="async" draggable="false"></span><span class="gallery-slide-label">ПРИМЕР РАБОТЫ <span>08 / 18</span></span></button>
+<button class="gallery-slide" type="button" data-gallery-index="8" data-full-src="/assets/equipment-gallery/equipment-09-full.jpg" aria-label="Открыть фотографию оборудования 09 в увеличенном виде"><span class="gallery-image-frame"><img src="/assets/equipment-gallery/equipment-09-preview.jpg" alt="Пример выкупаемого промышленного оборудования, фотография 09" width="640" height="480" loading="lazy" decoding="async" draggable="false"></span><span class="gallery-slide-label">ПРИМЕР РАБОТЫ <span>09 / 18</span></span></button>
+<button class="gallery-slide" type="button" data-gallery-index="9" data-full-src="/assets/equipment-gallery/equipment-10-full.jpg" aria-label="Открыть фотографию оборудования 10 в увеличенном виде"><span class="gallery-image-frame"><img src="/assets/equipment-gallery/equipment-10-preview.jpg" alt="Пример выкупаемого промышленного оборудования, фотография 10" width="640" height="480" loading="lazy" decoding="async" draggable="false"></span><span class="gallery-slide-label">ПРИМЕР РАБОТЫ <span>10 / 18</span></span></button>
+<button class="gallery-slide" type="button" data-gallery-index="10" data-full-src="/assets/equipment-gallery/equipment-11-full.jpg" aria-label="Открыть фотографию оборудования 11 в увеличенном виде"><span class="gallery-image-frame"><img src="/assets/equipment-gallery/equipment-11-preview.jpg" alt="Пример выкупаемого промышленного оборудования, фотография 11" width="640" height="480" loading="lazy" decoding="async" draggable="false"></span><span class="gallery-slide-label">ПРИМЕР РАБОТЫ <span>11 / 18</span></span></button>
+<button class="gallery-slide" type="button" data-gallery-index="11" data-full-src="/assets/equipment-gallery/equipment-12-full.jpg" aria-label="Открыть фотографию оборудования 12 в увеличенном виде"><span class="gallery-image-frame"><img src="/assets/equipment-gallery/equipment-12-preview.jpg" alt="Пример выкупаемого промышленного оборудования, фотография 12" width="640" height="480" loading="lazy" decoding="async" draggable="false"></span><span class="gallery-slide-label">ПРИМЕР РАБОТЫ <span>12 / 18</span></span></button>
+<button class="gallery-slide" type="button" data-gallery-index="12" data-full-src="/assets/equipment-gallery/equipment-13-full.jpg" aria-label="Открыть фотографию оборудования 13 в увеличенном виде"><span class="gallery-image-frame"><img src="/assets/equipment-gallery/equipment-13-preview.jpg" alt="Пример выкупаемого промышленного оборудования, фотография 13" width="640" height="480" loading="lazy" decoding="async" draggable="false"></span><span class="gallery-slide-label">ПРИМЕР РАБОТЫ <span>13 / 18</span></span></button>
+<button class="gallery-slide" type="button" data-gallery-index="13" data-full-src="/assets/equipment-gallery/equipment-14-full.jpg" aria-label="Открыть фотографию оборудования 14 в увеличенном виде"><span class="gallery-image-frame"><img src="/assets/equipment-gallery/equipment-14-preview.jpg" alt="Пример выкупаемого промышленного оборудования, фотография 14" width="640" height="480" loading="lazy" decoding="async" draggable="false"></span><span class="gallery-slide-label">ПРИМЕР РАБОТЫ <span>14 / 18</span></span></button>
+<button class="gallery-slide" type="button" data-gallery-index="14" data-full-src="/assets/equipment-gallery/equipment-15-full.jpg" aria-label="Открыть фотографию оборудования 15 в увеличенном виде"><span class="gallery-image-frame"><img src="/assets/equipment-gallery/equipment-15-preview.jpg" alt="Пример выкупаемого промышленного оборудования, фотография 15" width="640" height="480" loading="lazy" decoding="async" draggable="false"></span><span class="gallery-slide-label">ПРИМЕР РАБОТЫ <span>15 / 18</span></span></button>
+<button class="gallery-slide" type="button" data-gallery-index="15" data-full-src="/assets/equipment-gallery/equipment-16-full.jpg" aria-label="Открыть фотографию оборудования 16 в увеличенном виде"><span class="gallery-image-frame"><img src="/assets/equipment-gallery/equipment-16-preview.jpg" alt="Пример выкупаемого промышленного оборудования, фотография 16" width="640" height="480" loading="lazy" decoding="async" draggable="false"></span><span class="gallery-slide-label">ПРИМЕР РАБОТЫ <span>16 / 18</span></span></button>
+<button class="gallery-slide" type="button" data-gallery-index="16" data-full-src="/assets/equipment-gallery/equipment-17-full.jpg" aria-label="Открыть фотографию оборудования 17 в увеличенном виде"><span class="gallery-image-frame"><img src="/assets/equipment-gallery/equipment-17-preview.jpg" alt="Пример выкупаемого промышленного оборудования, фотография 17" width="640" height="480" loading="lazy" decoding="async" draggable="false"></span><span class="gallery-slide-label">ПРИМЕР РАБОТЫ <span>17 / 18</span></span></button>
+<button class="gallery-slide" type="button" data-gallery-index="17" data-full-src="/assets/equipment-gallery/equipment-18-full.jpg" aria-label="Открыть фотографию оборудования 18 в увеличенном виде"><span class="gallery-image-frame"><img src="/assets/equipment-gallery/equipment-18-preview.jpg" alt="Пример выкупаемого промышленного оборудования, фотография 18" width="640" height="480" loading="lazy" decoding="async" draggable="false"></span><span class="gallery-slide-label">ПРИМЕР РАБОТЫ <span>18 / 18</span></span></button>
+        </div>
+      </div>
+      <button class="gallery-arrow gallery-next" type="button" aria-label="Следующие фотографии">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+      </button>
+    </div>
+    <div class="gallery-footer" aria-live="polite">
+      <span class="gallery-counter gallery-current">01 / 18</span>
+      <span class="gallery-progress"><span class="gallery-progress-fill" style="width: 16.6667%;"></span></span>
+    </div>
+  </div>
+</section>
+<div class="gallery-lightbox" id="gallery-lightbox" hidden="" role="dialog" aria-modal="true" aria-label="Увеличенный просмотр фотографий оборудования">
+  <button class="gallery-lightbox-close" type="button" aria-label="Закрыть просмотр">×</button>
+  <div class="gallery-lightbox-inner">
+    <div class="gallery-lightbox-top"><span>ПРИМЕРЫ ВЫКУПАЕМОГО ОБОРУДОВАНИЯ</span><small>ПЕРЕЛИСТЫВАЙТЕ СТРЕЛКАМИ ИЛИ ПЕРЕТЯГИВАНИЕМ</small></div>
+    <div class="gallery-lightbox-stage">
+      <button class="gallery-lightbox-nav gallery-lightbox-prev" type="button" aria-label="Предыдущая фотография">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"></path></svg>
+      </button>
+      <img class="gallery-lightbox-image" alt="" draggable="false">
+      <button class="gallery-lightbox-nav gallery-lightbox-next" type="button" aria-label="Следующая фотография">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+      </button>
+    </div>
+    <div class="gallery-lightbox-bottom gallery-lightbox-counter" aria-live="polite">01 / 18</div>
+  </div>
+</div>
+
+<section class="nomenclature-section" id="nomenclature"><div class="wrap"><div class="nom-heading"><p class="nom-kicker"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5h16M4 12h16M4 19h10"></path><circle cx="18" cy="19" r="2"></circle></svg>Заводские обозначения и модели</p><h2>Номенклатуры и серии</h2><p>Ниже собраны маркировки, которые были указаны на старом сайте. Сверьте обозначение с табличкой на корпусе — так мы быстрее определим модель и подготовим предложение по выкупу.</p></div><div class="nom-grid"><article class="nom-card"><div class="nom-card-top"><span class="nom-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6 5.6 18.4"></path><circle cx="12" cy="12" r="4.2"></circle></svg></span><span class="nom-index">СЕРИЯ 01</span></div><h3>Серии ФУУ и ФУ</h3><p>Обозначения моделей и исполнений из группы ФУУ / ФУ.</p><div class="nom-codes"><span class="nom-code">ФУУ-40</span><span class="nom-code">ФУУ-80</span><span class="nom-code">ФУУ-200</span><span class="nom-code">ФУУ-350</span><span class="nom-code">ФУУ-400</span><span class="nom-code">ХМ-ФУУ80</span><span class="nom-code">ФУ 175</span></div></article><article class="nom-card"><div class="nom-card-top"><span class="nom-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="4" width="16" height="16" rx="3"></rect><path d="M8 8h8v8H8zM2 12h2m16 0h2M12 2v2m0 16v2"></path></svg></span><span class="nom-index">СЕРИЯ 02</span></div><h3>ХМ, ХМВ, МВТ и ФМВ</h3><p>Маркировки холодильных машин и близких серий из исходного перечня.</p><div class="nom-codes"><span class="nom-code">ХМ-22ФУ200</span><span class="nom-code">ХМ-22ФУУ400</span><span class="nom-code">ХМВ36</span><span class="nom-code">МВТ18</span><span class="nom-code">ФМВ18</span></div></article><article class="nom-card"><div class="nom-card-top"><span class="nom-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"></path><circle cx="8" cy="7" r="1.5"></circle><circle cx="16" cy="12" r="1.5"></circle><circle cx="10" cy="17" r="1.5"></circle></svg></span><span class="nom-index">СЕРИЯ 03</span></div><h3>Серии ТХМВ и ТКФ</h3><p>В перечне встречаются несколько типоразмеров и исполнений этих серий.</p><div class="nom-codes"><span class="nom-code">10ТХМВ-2000</span><span class="nom-code">30ТХМВ-4000</span><span class="nom-code">ТХМВ-2000</span><span class="nom-code">ТХМВ-4000</span><span class="nom-code">10ТХМВ-8000</span><span class="nom-code">ТКФ-2000</span></div></article><article class="nom-card"><div class="nom-card-top"><span class="nom-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v18M4.2 7.5l15.6 9M4.2 16.5l15.6-9"></path><circle cx="12" cy="12" r="3"></circle></svg></span><span class="nom-index">СЕРИЯ 04</span></div><h3>ХТМФ, ШХТМ и ТХТМ</h3><p>Группа обозначений, приведённая на старом сайте для холодильного оборудования.</p><div class="nom-codes"><span class="nom-code">ХТМФ</span><span class="nom-code">ХТМФ-125-1000</span><span class="nom-code">ХТМФ-235М-2000</span><span class="nom-code">ХТМФ-248-4000</span><span class="nom-code">ХТМФ-348-4000</span><span class="nom-code">ШХТМ-1300</span><span class="nom-code">ТХТМ-2000</span></div></article><article class="nom-card"><div class="nom-card-top"><span class="nom-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"></circle><circle cx="12" cy="12" r="3.2"></circle><path d="M12 2v3M12 19v3M2 12h3m14 0h3"></path></svg></span><span class="nom-index">СЕРИЯ 05</span></div><h3>Серия МКТ</h3><p>Оставили оба варианта записи индексов — с дефисом и без него, как в исходном списке.</p><div class="nom-codes"><span class="nom-code">МКТ40</span><span class="nom-code">МКТ80</span><span class="nom-code">МКТ110</span><span class="nom-code">МКТ220</span><span class="nom-code">МКТ14</span><span class="nom-code">МКТ20</span><span class="nom-code">МКТ28</span><span class="nom-code">МКТ-40</span><span class="nom-code">МКТ-80</span><span class="nom-code">МКТ-110</span><span class="nom-code">МКТ-220</span><span class="nom-code">МКТ-280</span><span class="nom-code">МКТ-350</span></div></article><article class="nom-card"><div class="nom-card-top"><span class="nom-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 19V5h16v14zM8 15V9m4 6V7m4 8v-4"></path><path d="M2 22h20"></path></svg></span><span class="nom-index">СЕРИЯ 06</span></div><h3>Серии ФМ, ФМВ и ФК</h3><p>Включены основные обозначения из номенклатурного списка старого сайта.</p><div class="nom-codes"><span class="nom-code">ФМ14</span><span class="nom-code">ФМВ25</span><span class="nom-code">ФМ22</span><span class="nom-code">ФМ45</span><span class="nom-code">ФМ90</span><span class="nom-code">ФК22</span><span class="nom-code">ФК45</span><span class="nom-code">ФК90</span></div></article></div><div class="nom-explainer"><span class="nom-explainer-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3h7l5 5v13H7z"></path><path d="M14 3v5h5M10 13h6m-6 4h6"></path><path d="m3 8 1.5 1.5L7 7"></path></svg></span><div><h3>Как разобраться в обозначении?</h3><p>Буквенная часть помогает определить семейство или серию, а цифры и дополнительные индексы уточняют конкретную модель и исполнение. Система маркировки у разных линеек отличается, поэтому точные характеристики мы сверяем по заводской табличке и фотографиям оборудования.</p></div></div><div class="nom-bottom-cta"><div class="nom-bottom-copy"><span class="nom-bottom-label">Не нашли свою модель?</span><h3>Это не повод отказываться от оценки</h3><p>Пришлите фото шильдика или всего агрегата. Рассмотрим и другие серии, модификации и промышленное холодильное оборудование.</p></div><a class="nom-action" href="mailto:zakaz@promskupka.ru?subject=Оценка%20модели%20холодильного%20оборудования&amp;body=Здравствуйте!%20Прошу%20оценить%20моё%20оборудование.%0A%0AОбозначение%20модели:%20%0AГород:%20%0AСостояние:%20%0AКонтакт:%20"><span>Отправить модель на оценку</span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15"></path><path d="m13 6 6 6-6 6"></path></svg></a></div></div></section>
+
+
+
+<section class="service-area" id="geography" aria-labelledby="area-title">
+
+  <div class="area-background-grid" aria-hidden="true"></div>
+
+  <div class="wrap area-wrap">
+
+    <div class="area-top">
+
+      <div class="area-intro">
+
+        <p class="area-kicker"><span class="area-kicker-dot"></span> География выездов · Московская область</p>
+
+        <h2 id="area-title">Работаем в городах Московской области</h2>
+
+        <p class="area-lead">Выезжаем для осмотра и оценки промышленного холодильного оборудования. Принимаем заявки по всем городам ниже — предварительную оценку можно начать по фотографиям и маркировке.</p>
+
+        <div class="area-facts">
+
+          <div class="area-fact area-fact-main"><strong>76</strong><span>городов в перечне</span></div>
+
+          <div class="area-fact"><span class="area-fact-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"></path><circle cx="12" cy="10" r="2.5"></circle></svg></span><span>Выезд<br>на объект</span></div>
+
+          <div class="area-fact"><span class="area-fact-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4z"></path><path d="m7 15 3-3 2 2 3-4 2 2"></path><circle cx="9" cy="9" r="1"></circle></svg></span><span>Оценка<br>по фото</span></div>
+
+        </div>
+
+      </div>
+
+      <div class="area-map-visual" aria-label="Схематичная карта маршрутов выезда по Московской области">
+
+        <div class="area-map-topline"><span>СХЕМА ВЫЕЗДОВ</span><span class="area-map-region"><i></i> МОСКОВСКАЯ ОБЛАСТЬ</span></div>
+
+        <svg class="area-map-svg" viewBox="0 0 560 310" role="img" aria-hidden="true">
+
+          <defs>
+
+            <pattern id="area-map-dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1" fill="#9bd8f5" opacity=".27"></circle></pattern>
+
+            <linearGradient id="area-route" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#60d5f4"></stop><stop offset="1" stop-color="#ffb448"></stop></linearGradient>
+
+            <filter id="area-glow"><feGaussianBlur stdDeviation="4" result="blur"></feGaussianBlur><feMerge><feMergeNode in="blur"></feMergeNode><feMergeNode in="SourceGraphic"></feMergeNode></feMerge></filter>
+
+          </defs>
+
+          <rect x="0" y="0" width="560" height="310" rx="18" fill="url(#area-map-dots)"></rect>
+
+          <g fill="none" stroke="#75b9de" stroke-width="1.2" opacity=".22">
+
+            <path d="M-20 92C63 28 126 36 183 74s98 39 150 7 110-49 247-12"></path>
+
+            <path d="M-12 139c67-36 128-34 180 2s96 53 157 27 131-61 248-24"></path>
+
+            <path d="M-18 205c71-54 140-53 207-7s101 57 164 30 125-40 224-8"></path>
+
+            <path d="M45 328c44-76 91-107 149-97s103 61 164 36 93-71 167-83"></path>
+
+            <path d="M100-20c-5 72 24 112 83 145s85 77 82 206"></path>
+
+            <path d="M320-16c-29 69-16 121 34 157s66 87 57 191"></path>
+
+          </g>
+
+          <g fill="none" stroke="url(#area-route)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" filter="url(#area-glow)" opacity=".92">
+
+            <path d="M64 226C102 199 119 165 166 157s73 31 117 11 67-70 118-63 66 40 104 8"></path>
+
+            <path d="M91 68c36 36 56 52 102 53s72 47 110 75 82 19 113 48 65 23 98 7"></path>
+
+            <path d="M170 273c35-45 67-55 106-39s65 6 90-26 52-45 105-43"></path>
+
+          </g>
+
+          <g fill="#0c4770" stroke="#79d8f2" stroke-width="2">
+
+            <circle cx="64" cy="226" r="7"></circle><circle cx="166" cy="157" r="6"></circle>
+
+            <circle cx="283" cy="168" r="7"></circle><circle cx="401" cy="105" r="7"></circle>
+
+            <circle cx="505" cy="113" r="6"></circle><circle cx="91" cy="68" r="6"></circle>
+
+            <circle cx="303" cy="196" r="6"></circle><circle cx="416" cy="244" r="7"></circle>
+
+            <circle cx="170" cy="273" r="5"></circle><circle cx="471" cy="165" r="5"></circle>
+
+          </g>
+
+          <g fill="#fff" opacity=".9">
+
+            <circle cx="64" cy="226" r="2.2"></circle><circle cx="166" cy="157" r="2"></circle>
+
+            <circle cx="283" cy="168" r="2.2"></circle><circle cx="401" cy="105" r="2.2"></circle>
+
+            <circle cx="505" cy="113" r="2"></circle><circle cx="91" cy="68" r="2"></circle>
+
+            <circle cx="303" cy="196" r="2"></circle><circle cx="416" cy="244" r="2.2"></circle>
+
+            <circle cx="170" cy="273" r="1.8"></circle><circle cx="471" cy="165" r="1.8"></circle>
+
+          </g>
+
+          <g fill="none" stroke="#ffb448" stroke-width="1.5" opacity=".82">
+
+            <circle cx="283" cy="168" r="17"></circle><circle cx="401" cy="105" r="17"></circle><circle cx="64" cy="226" r="15"></circle>
+
+          </g>
+
+        </svg>
+
+        <div class="area-map-legend"><span><i class="area-legend-route"></i> Маршруты выезда</span><span><i class="area-legend-point"></i> Города региона</span></div>
+
+      </div>
+
+    </div>
+
+
+
+    <div class="area-service-grid" aria-label="Услуги при работе в городах Московской области">
+
+      <article class="area-service-card">
+
+        <span class="area-service-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"></path><circle cx="12" cy="10" r="2.5"></circle></svg></span>
+
+        <span><strong>Выезд и осмотр</strong><small>Согласуем выезд на объект и осмотр оборудования.</small></span>
+
+      </article>
+
+      <article class="area-service-card">
+
+        <span class="area-service-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4z"></path><path d="m7 15 3-3 2 2 3-4 2 2"></path><circle cx="9" cy="9" r="1"></circle></svg></span>
+
+        <span><strong>Предварительная оценка</strong><small>Уточним модель и состояние по фото и заводской табличке.</small></span>
+
+      </article>
+
+      <article class="area-service-card">
+
+        <span class="area-service-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h11v10H3z"></path><path d="M14 10h3.5l3.5 3.5V17h-7z"></path><circle cx="7" cy="18" r="1.6"></circle><circle cx="18" cy="18" r="1.6"></circle></svg></span>
+
+        <span><strong>Демонтаж и вывоз</strong><small>Обсудим порядок работ, погрузку и логистику заранее.</small></span>
+
+      </article>
+
+    </div>
+
+
+
+    <div class="area-cities-panel">
+
+      <div class="area-cities-heading">
+
+        <div><p class="area-cities-kicker">ОХВАТ РЕГИОНА</p><h3>Города, в которых мы работаем</h3></div>
+
+        <p>Найдите свой город в списке и отправьте заявку на оценку оборудования.</p>
+
+      </div>
+
+      <div class="area-city-groups">
+
+        <article class="area-city-group"><div class="area-city-group-head"><div><span class="area-group-number">01</span><h4>Крупные города</h4></div><span class="area-city-count">19 городов</span></div><ul class="area-city-list"><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Балашиха" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Балашиха</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Химки" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Химки</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Подольск" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Подольск</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Королёв" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Королёв</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Люберцы" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Люберцы</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Мытищи" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Мытищи</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Электросталь" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Электросталь</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Коломна" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Коломна</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Одинцово" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Одинцово</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Железнодорожный" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Железнодорожный</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Серпухов" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Серпухов</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Красногорск" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Красногорск</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Орехово-Зуево" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Орехово-Зуево</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Щёлково" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Щёлково</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Сергиев Посад" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Сергиев Посад</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Жуковский" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Жуковский</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Пушкино" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Пушкино</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Ногинск" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Ногинск</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Домодедово" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Домодедово</a></li></ul></article><article class="area-city-group"><div class="area-city-group-head"><div><span class="area-group-number">02</span><h4>Средние города</h4></div><span class="area-city-count">19 городов</span></div><ul class="area-city-list"><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Раменское" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Раменское</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Долгопрудный" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Долгопрудный</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Воскресенск" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Воскресенск</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Реутов" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Реутов</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Клин" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Клин</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Лобня" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Лобня</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Дубна" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Дубна</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Егорьевск" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Егорьевск</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Ступино" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Ступино</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Павловский Посад" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Павловский Посад</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Наро-Фоминск" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Наро-Фоминск</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Дмитров" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Дмитров</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Чехов" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Чехов</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Ивантеевка" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Ивантеевка</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Видное" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Видное</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Климовск" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Климовск</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Фрязино" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Фрязино</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Лыткарино" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Лыткарино</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Солнечногорск" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Солнечногорск</a></li></ul></article><article class="area-city-group area-city-group-wide"><div class="area-city-group-head"><div><span class="area-group-number">03</span><h4>Малые города</h4></div><span class="area-city-count">38 городов</span></div><ul class="area-city-list area-city-list-wide"><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Дзержинский" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Дзержинский</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Троицк" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Троицк</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Кашира" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Кашира</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Протвино" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Протвино</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Краснознаменск" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Краснознаменск</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Котельники" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Котельники</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Истра" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Истра</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Щербинка" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Щербинка</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Юбилейный" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Юбилейный</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Шатура" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Шатура</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Можайск" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Можайск</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Ликино-Дулёво" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Ликино-Дулёво</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Луховицы" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Луховицы</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Дедовск" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Дедовск</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Красноармейск" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Красноармейск</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Озёры" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Озёры</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Зарайск" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Зарайск</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Лосино-Петровский" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Лосино-Петровский</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Волоколамск" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Волоколамск</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Электрогорск" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Электрогорск</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Кубинка" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Кубинка</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Старая Купавна" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Старая Купавна</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Куровское" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Куровское</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Хотьково" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Хотьково</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Бронницы" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Бронницы</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Черноголовка" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Черноголовка</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Рошаль" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Рошаль</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Пущино" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Пущино</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Электроугли" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Электроугли</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Апрелевка" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Апрелевка</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Московский" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Московский</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Голицыно" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Голицыно</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Звенигород" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Звенигород</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Пересвет" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Пересвет</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Руза" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Руза</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Талдом" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Талдом</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Краснозаводск" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Краснозаводск</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" href="#geography" data-city="Яхрома" aria-disabled="true" title="Ссылка на страницу города будет добавлена позже">Яхрома</a></li></ul></article>
+
+      </div>
+
+      <div class="area-bottom-cta">
+
+        <div class="area-bottom-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4z"></path><path d="m4 7 8 6 8-6"></path></svg></div>
+
+        <div class="area-bottom-copy"><span>ЕСТЬ ОБОРУДОВАНИЕ В ОДНОМ ИЗ ЭТИХ ГОРОДОВ?</span><h4>Отправьте город и фотографии — начнём с оценки</h4><p>Уточним модель, состояние и согласуем дальнейшие действия и выезд.</p></div>
+
+        <a class="area-bottom-button" href="mailto:zakaz@promskupka.ru?subject=Оценка%20холодильного%20оборудования%20в%20Московской%20области&amp;body=Здравствуйте!%20Прошу%20оценить%20оборудование.%0AГород:%20%0AМодель:%20%0AСостояние:%20%0AФотографии%20и%20дополнительная%20информация:%20">Оценить оборудование<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15"></path><path d="m13 6 6 6-6 6"></path></svg></a>
+
+      </div>
+
+      <p class="area-footnote">Выезд, осмотр, условия демонтажа и вывоза согласуем индивидуально до начала работ.</p>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+
+<section class="section process" id="process"><div class="wrap"><div class="heading"><p class="kicker">Понятная последовательность</p><h2>Как мы работаем</h2><p>Обсуждаем оборудование и условия заранее, затем согласуем порядок вывоза.</p></div><div class="steps"><article class="step"><span class="num">1</span><h3>Заявка</h3><p>Вы присылаете описание и фотографии.</p></article><article class="step"><span class="num">2</span><h3>Оценка</h3><p>Уточняем модель, состояние и комплектность.</p></article><article class="step"><span class="num">3</span><h3>Согласование цены</h3><p>Обсуждаем стоимость и условия сделки.</p></article><article class="step"><span class="num">4</span><h3>Демонтаж и погрузка</h3><p>Согласуем порядок работ и вывоза.</p></article><article class="step"><span class="num">5</span><h3>Оплата и вывоз</h3><p>Завершаем сделку на согласованных условиях.</p></article></div></div></section>
+
+<section class="section white" id="advantages"><div class="wrap why-grid"><div class="why-copy"><p class="kicker">Сотрудничество без лишних сложностей</p><h2>Покупаем оборудование в разном состоянии</h2><p>Можно предложить как действующую систему, так и оборудование, которое требует ремонта или больше не используется на объекте. Для начала достаточно отправить фотографии и известные характеристики.</p><ul class="why-list"><li><span class="tick">✓</span> Новое и бывшее в эксплуатации</li><li><span class="tick">✓</span> Неисправные агрегаты</li><li><span class="tick">✓</span> Отдельные узлы и комплектные системы</li><li><span class="tick">✓</span> Организация демонтажа и вывоза</li></ul></div><aside class="why-visual"><strong>01—05</strong><h3>От первого обращения до вывоза оборудования</h3><p>Порядок работ, стоимость и логистику согласуем до начала демонтажа.</p></aside></div></section>
+
+<section class="section contacts" id="contacts"><div class="wrap contact-grid"><div class="contact-copy"><p class="kicker">Свяжитесь с нами</p><h2>Обсудим выкуп вашего оборудования</h2><p>Позвоните или отправьте описание и фотографии оборудования по электронной почте. Это поможет быстрее перейти к предварительной оценке.</p><div class="contact-pairs"><div class="contact-pair"><i>☎</i><span><small>Телефон</small><a href="tel:+79152925564">+7 (915) 292-55-64</a></span></div><div class="contact-pair"><i>✉</i><span><small>Электронная почта</small><a href="mailto:zakaz@promskupka.ru">zakaz@promskupka.ru</a></span></div></div></div><div class="contact-panel"><div><h3>Принимаем предложения по всей России</h3><p>Сообщите тип оборудования, город и его состояние. Ответим и согласуем дальнейшие действия.</p><a class="big-phone" href="tel:+79152925564">+7 (915) 292-55-64</a><a class="email" href="mailto:zakaz@promskupka.ru">zakaz@promskupka.ru</a></div><div class="hours">График связи: ежедневно, 09:00–20:00</div><a class="btn primary" href="mailto:zakaz@promskupka.ru?subject=Предложение%20по%20выкупу%20оборудования">Написать нам →</a></div></div></section>
+
+
+</div>
+<div class="lead-modal-overlay" id="lead-modal-overlay" hidden="" aria-hidden="true">
+  <section class="lead-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="lead-modal-title" aria-describedby="lead-modal-description">
+    <button class="lead-modal-close" type="button" aria-label="Закрыть форму">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+    </button>
+    <div class="lead-modal-brand">
+      <img src="/assets/prom-skupka-logo-47706179164-47707262061.png" alt="" width="48" height="48">
+      <span><strong class="lead-modal-eyebrow">ЗАЯВКА НА ВЫКУП</strong><small>PROM-SKUPKA · ПРОМЫШЛЕННОЕ ХОЛОДИЛЬНОЕ ОБОРУДОВАНИЕ</small></span>
+    </div>
+    <h2 id="lead-modal-title">Узнайте стоимость вашего оборудования</h2>
+    <p class="lead-modal-intro" id="lead-modal-description">Оставьте контакты — обсудим оценку, демонтаж и вывоз. Наш специалист свяжется с вами и уточнит детали.</p>
+    <form class="lead-modal-form" id="lead-modal-form">
+      <label class="lead-modal-field" for="lead-modal-name">Ваше имя
+        <input id="lead-modal-name" name="name" type="text" placeholder="Как к вам обращаться" autocomplete="name" minlength="2" maxlength="80" required="">
+      </label>
+      <label class="lead-modal-field" for="lead-modal-phone">Номер телефона
+        <input id="lead-modal-phone" name="phone" type="tel" placeholder="+7 (___) ___-__-__" autocomplete="tel" inputmode="tel" minlength="7" maxlength="24" required="">
+      </label>
+      <label class="lead-modal-consent" for="lead-modal-consent">
+        <input id="lead-modal-consent" name="consent" type="checkbox" value="yes" required="">
+        <span>Я соглашаюсь на обработку персональных данных и обратный звонок.</span>
+      </label>
+      <button class="lead-modal-submit" type="submit"><span>Получить предложение</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"></path></svg></button>
+    </form>
+    <p class="lead-modal-note">После нажатия откроется почтовое приложение с подготовленной заявкой для zakaz@promskupka.ru.</p>
+  </section>
+</div>
+</div>

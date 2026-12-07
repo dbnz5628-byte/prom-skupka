@@ -1,0 +1,306 @@
+<script>
+
+
+(function(){
+  'use strict';
+  var root=document.getElementById('equipment-gallery');
+  if(!root)return;
+  var viewport=root.querySelector('.gallery-viewport');
+  var track=root.querySelector('.gallery-track');
+  var slides=Array.prototype.slice.call(root.querySelectorAll('.gallery-slide'));
+  var prev=root.querySelector('.gallery-prev');
+  var next=root.querySelector('.gallery-next');
+  var counter=root.querySelector('.gallery-current');
+  var progress=root.querySelector('.gallery-progress-fill');
+  var current=0;
+  var visible=1;
+  var suppressClickUntil=0;
+
+  var modal=document.getElementById('gallery-lightbox');
+  var modalImage=modal.querySelector('.gallery-lightbox-image');
+  var modalCounter=modal.querySelector('.gallery-lightbox-counter');
+  var modalClose=modal.querySelector('.gallery-lightbox-close');
+  var modalPrev=modal.querySelector('.gallery-lightbox-prev');
+  var modalNext=modal.querySelector('.gallery-lightbox-next');
+  var modalStage=modal.querySelector('.gallery-lightbox-stage');
+  var modalIndex=0;
+  var returnFocus=null;
+  var previousOverflow='';
+
+  function visibleCount(){
+    if(window.matchMedia('(max-width: 620px)').matches)return 1;
+    if(window.matchMedia('(max-width: 900px)').matches)return 2;
+    return 3;
+  }
+  function gapSize(){
+    var value=parseFloat(window.getComputedStyle(track).columnGap||window.getComputedStyle(track).gap);
+    return Number.isFinite(value)?value:14;
+  }
+  function stepSize(){
+    var first=slides[0];
+    return first?first.getBoundingClientRect().width+gapSize():0;
+  }
+  function maxIndex(){return Math.max(0,slides.length-visible);}
+  function render(animate){
+    visible=visibleCount();
+    current=Math.max(0,Math.min(current,maxIndex()));
+    track.style.transition=animate===false?'none':'';
+    track.style.transform='translate3d('+(-current*stepSize())+'px,0,0)';
+    if(animate===false){
+      void track.offsetWidth;
+      track.style.transition='';
+    }
+    prev.disabled=current<=0;
+    next.disabled=current>=maxIndex();
+    counter.textContent=String(current+1).padStart(2,'0')+' / '+String(slides.length).padStart(2,'0');
+    progress.style.width=(Math.min(100,((current+visible)/slides.length)*100))+'%';
+    track.setAttribute('aria-label','Фотографии '+(current+1)+'–'+Math.min(slides.length,current+visible)+' из '+slides.length);
+  }
+  prev.addEventListener('click',function(){current--;render(true);});
+  next.addEventListener('click',function(){current++;render(true);});
+
+  slides.forEach(function(slide){
+    slide.addEventListener('click',function(event){
+      if(Date.now()<suppressClickUntil){event.preventDefault();event.stopPropagation();return;}
+      openModal(parseInt(slide.getAttribute('data-gallery-index'),10)||0);
+    });
+  });
+
+  var pointer=null,startX=0,startY=0,baseX=0,dragMoved=false,pointerCaptured=false;
+  viewport.addEventListener('pointerdown',function(event){
+    if(event.pointerType==='mouse'&&event.button!==0)return;
+pointer=event.pointerId;startX=event.clientX;startY=event.clientY;
+    baseX=-current*stepSize();dragMoved=false;pointerCaptured=false;
+    track.style.transition='none';
+    viewport.classList.add('is-dragging');
+  });
+  viewport.addEventListener('pointermove',function(event){
+    if(pointer!==event.pointerId)return;
+    var dx=event.clientX-startX,dy=event.clientY-startY;
+    if(Math.abs(dx)>6&&Math.abs(dx)>Math.abs(dy)){
+      dragMoved=true;
+      if(!pointerCaptured){try{viewport.setPointerCapture(event.pointerId);pointerCaptured=true;}catch(ignore){}}
+      event.preventDefault();
+      track.style.transform='translate3d('+(baseX+dx)+'px,0,0)';
+    }
+  });
+  function finishMainDrag(event){
+    if(pointer!==event.pointerId)return;
+    var dx=event.clientX-startX,dy=event.clientY-startY;
+    if(dragMoved&&Math.abs(dx)>Math.abs(dy)){
+      var threshold=Math.max(42,stepSize()*0.16);
+      if(dx < -threshold)current++;
+      else if(dx > threshold)current--;
+      suppressClickUntil=Date.now()+350;
+    }
+    pointer=null;pointerCaptured=false;
+    viewport.classList.remove('is-dragging');
+    render(true);
+  }
+  viewport.addEventListener('pointerup',finishMainDrag);
+  viewport.addEventListener('pointercancel',finishMainDrag);
+
+  function modalRender(direction){
+    var slide=slides[modalIndex];
+    if(direction){
+      modalImage.style.transition='none';
+      modalImage.style.transform='translateX('+(direction>0?28:-28)+'px)';
+    }else{
+      modalImage.style.transition='';
+      modalImage.style.transform='translateX(0)';
+    }
+    modalImage.src=slide.getAttribute('data-full-src');
+    modalImage.alt=slide.querySelector('img').alt;
+    modalCounter.textContent=String(modalIndex+1).padStart(2,'0')+' / '+String(slides.length).padStart(2,'0');
+    if(direction){
+      window.requestAnimationFrame(function(){
+        modalImage.style.transition='transform .28s ease,opacity .28s ease';
+        modalImage.style.transform='translateX(0)';
+      });
+    }
+  }
+  function openModal(index){
+    modalIndex=Math.max(0,Math.min(slides.length-1,index));
+    returnFocus=document.activeElement;
+    previousOverflow=document.body.style.overflow;
+    document.body.style.overflow='hidden';
+    modal.hidden=false;
+    modalRender(0);
+    modalClose.focus();
+  }
+  function closeModal(){
+    modal.hidden=true;
+    document.body.style.overflow=previousOverflow;
+    modalImage.removeAttribute('src');
+    if(returnFocus&&typeof returnFocus.focus==='function')returnFocus.focus();
+  }
+  function modalMove(direction){
+    modalIndex=(modalIndex+direction+slides.length)%slides.length;
+    modalRender(direction);
+  }
+  modalClose.addEventListener('click',closeModal);
+  modalPrev.addEventListener('click',function(){modalMove(-1);});
+  modalNext.addEventListener('click',function(){modalMove(1);});
+  modal.addEventListener('click',function(event){if(event.target===modal)closeModal();});
+  document.addEventListener('keydown',function(event){
+    if(modal.hidden)return;
+    if(event.key==='Escape'){event.preventDefault();closeModal();}
+    else if(event.key==='ArrowLeft'){event.preventDefault();modalMove(-1);}
+    else if(event.key==='ArrowRight'){event.preventDefault();modalMove(1);}
+  });
+
+  var modalPointer=null,modalStartX=0,modalStartY=0,modalMoved=false;
+  modalStage.addEventListener('pointerdown',function(event){
+    if(event.target.closest('button'))return;
+    if(event.pointerType==='mouse'&&event.button!==0)return;
+    modalPointer=event.pointerId;modalStartX=event.clientX;modalStartY=event.clientY;modalMoved=false;
+    try{modalStage.setPointerCapture(event.pointerId);}catch(ignore){}
+  });
+  modalStage.addEventListener('pointermove',function(event){
+    if(modalPointer!==event.pointerId)return;
+    var dx=event.clientX-modalStartX,dy=event.clientY-modalStartY;
+    if(Math.abs(dx)>7&&Math.abs(dx)>Math.abs(dy)){
+      modalMoved=true;
+      event.preventDefault();
+      modalImage.style.transition='none';
+      modalImage.style.transform='translateX('+dx+'px)';
+    }
+  });
+  function finishModalDrag(event){
+    if(modalPointer!==event.pointerId)return;
+    var dx=event.clientX-modalStartX,dy=event.clientY-modalStartY;
+    if(modalMoved&&Math.abs(dx)>Math.abs(dy)&&Math.abs(dx)>55){
+      modalMove(dx<0?1:-1);
+    }else{
+      modalImage.style.transition='transform .28s ease';
+      modalImage.style.transform='translateX(0)';
+    }
+    modalPointer=null;
+  }
+  modalStage.addEventListener('pointerup',finishModalDrag);
+  modalStage.addEventListener('pointercancel',finishModalDrag);
+
+  document.querySelectorAll('.area-city-link').forEach(function(link){
+    link.addEventListener('click',function(event){event.preventDefault();});
+  });
+  window.addEventListener('resize',function(){render(false);});
+  render(false);
+})();
+
+
+</script>
+<script>
+
+(function(){
+  'use strict';
+  var overlay=document.getElementById('lead-modal-overlay');
+  if(!overlay)return;
+  var dialog=overlay.querySelector('.lead-modal-dialog');
+  var form=document.getElementById('lead-modal-form');
+  var closeButton=overlay.querySelector('.lead-modal-close');
+  var previousFocus=null;
+  var previousOverflow='';
+  var isClosing=false;
+
+  function openLeadModal(trigger){
+    if(!overlay.hidden||isClosing)return;
+    previousFocus=trigger||document.activeElement;
+    previousOverflow=document.body.style.overflow;
+    var mobileMenu=document.querySelector('.mobile');
+    if(mobileMenu&&mobileMenu.open)mobileMenu.open=false;
+    overlay.hidden=false;
+    overlay.setAttribute('aria-hidden','false');
+    document.body.style.overflow='hidden';
+    document.body.classList.add('lead-modal-open');
+    window.requestAnimationFrame(function(){
+      overlay.classList.add('is-open');
+      var nameField=overlay.querySelector('input[name="name"]');
+      if(nameField)nameField.focus();
+    });
+  }
+
+  function closeLeadModal(){
+    if(overlay.hidden||isClosing)return;
+    isClosing=true;
+    overlay.classList.remove('is-open');
+    overlay.setAttribute('aria-hidden','true');
+    document.body.classList.remove('lead-modal-open');
+    document.body.style.overflow=previousOverflow;
+    window.setTimeout(function(){
+      overlay.hidden=true;
+      isClosing=false;
+      if(previousFocus&&typeof previousFocus.focus==='function'&&previousFocus.isConnected){
+        previousFocus.focus();
+      }
+    },240);
+  }
+
+  // Convert all lead/contact actions into the same accessible request dialog.
+  // Detail links, menu controls, gallery controls, social links and utility buttons remain untouched.
+  document.addEventListener('click',function(event){
+    var trigger=event.target&&event.target.closest
+      ?event.target.closest('a.btn,.equipment-offer,.banner-action,.nom-action,.area-bottom-button,.footer-offer-card > a,.drawer-main-cta,[data-open-contacts]:not(.header-contact-trigger)')
+      :null;
+    if(!trigger||trigger.closest('.equipment-more'))return;
+    event.preventDefault();
+    event.stopImmediatePropagation();
+    openLeadModal(trigger);
+  },true);
+
+  closeButton.addEventListener('click',closeLeadModal);
+  overlay.addEventListener('click',function(event){
+    if(event.target===overlay)closeLeadModal();
+  });
+
+  document.addEventListener('keydown',function(event){
+    if(overlay.hidden||!overlay.classList.contains('is-open'))return;
+    if(event.key==='Escape'){
+      event.preventDefault();
+      closeLeadModal();
+      return;
+    }
+    if(event.key==='Tab'){
+      var nodes=Array.prototype.slice.call(dialog.querySelectorAll(
+        'a[href],button:not([disabled]),input:not([disabled]),[tabindex]:not([tabindex="-1"])'
+      )).filter(function(node){
+        return !node.hidden&&(node.offsetWidth||node.offsetHeight||node.getClientRects().length);
+      });
+      if(!nodes.length)return;
+      var first=nodes[0],last=nodes[nodes.length-1];
+      if(event.shiftKey&&document.activeElement===first){
+        event.preventDefault();last.focus();
+      }else if(!event.shiftKey&&document.activeElement===last){
+        event.preventDefault();first.focus();
+      }
+    }
+  });
+
+  form.addEventListener('submit',function(event){
+    event.preventDefault();
+    if(!form.reportValidity())return;
+    var fields=new FormData(form);
+    var name=String(fields.get('name')||'').trim();
+    var phone=String(fields.get('phone')||'').trim();
+    var phoneField=document.getElementById('lead-modal-phone');
+    var phoneDigits=phone.replace(/\D/g,'');
+    if(phoneDigits.length<7||phoneDigits.length>15){
+      phoneField.setCustomValidity('Введите корректный номер телефона.');
+      phoneField.reportValidity();
+      return;
+    }
+    phoneField.setCustomValidity('');
+    var body=[
+      'Здравствуйте! Прошу связаться со мной по вопросу выкупа промышленного холодильного оборудования.',
+      '',
+      'Имя: '+name,
+      'Телефон: '+phone,
+      'Согласие на обработку персональных данных: да'
+    ].join('\n');
+    var url='mailto:zakaz@promskupka.ru?subject='+
+      encodeURIComponent('Заявка на выкуп оборудования с сайта PROM-SKUPKA')+
+      '&body='+encodeURIComponent(body);
+    window.location.href=url;
+  });
+})();
+
+</script>
