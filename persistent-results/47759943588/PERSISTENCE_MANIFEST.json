@@ -1,0 +1,55 @@
+{
+  "status": "published",
+  "execution_status": "failed",
+  "execute_step_outcome": "failure",
+  "repository": "dbnz5628-byte/prom-skupka",
+  "run_id": "47759943588",
+  "run_attempt": 1,
+  "source_commit": "170dc47dcb310b89ed1e4ca1239456584b498864",
+  "results_branch": "sandbox-results/run-47759943588-attempt-1",
+  "published_at_utc": "2026-12-07T05:56:44.965552+00:00",
+  "persisted_file_count": 7,
+  "persisted_bytes": 12754,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 497,
+      "sha256": "180dda3d50f2d02b0498f12ecc5323955b8c1843093a7ddf091f4875b9880402"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1367,
+      "sha256": "cba8e2f9ef79bf9b699380adc12dd5902c91c4c01104b5846cff99d0e4fae652"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 745,
+      "sha256": "7fa37943534ef5d3cdc469ac06b6efd6b5ba7a42b1f67ecd3101607b75f8cf30"
+    },
+    {
+      "path": "tasks/inspect-servis-remstroi-20261207/result.json",
+      "size_bytes": 873,
+      "sha256": "7b22fe25cac65d322b15943d4d71949b1be8a0d4c13ea85c3449d49d4fa37410"
+    },
+    {
+      "path": "tasks/inspect-servis-remstroi-20261207/stderr.log",
+      "size_bytes": 251,
+      "sha256": "eb922ba15abbe67fad5bf5b03923b809910afeefa3b2bca99b4ed3ccb183f08f"
+    },
+    {
+      "path": "tasks/inspect-servis-remstroi-20261207/stdout.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/inspect-servis-remstroi-20261207/workspace/_cloud_task.py",
+      "size_bytes": 9021,
+      "sha256": "49685532d266dd8728bc8565a4702efade39fa7a7070e97e7ecbe486d362a9b8"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47759943588"
+}
