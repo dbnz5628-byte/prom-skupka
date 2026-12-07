@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Read-only verify original .htaccess backup after recovery",
+  "workers": 1,
+  "timeout_seconds": 180,
+  "tasks": [
+    {
+      "id": "verify-original-htaccess-backup-20261207-01",
+      "name": "Verify backup created before canonical redirect change and compare renamed .htaccess0",
+      "code": "from __future__ import annotations\nimport json, os, hashlib\nfrom pathlib import Path\nimport sys\nsys.path.insert(0, os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient\napi=SiteFilesApiClient.from_environment()\nbackup=\"storage/backups/seo-technical-files-20261207/root-htaccess-before-canonical-redirects.bak\"\nrenamed=\".htaccess0\"\nresult={\"backup_path\":backup,\"backup_exists\":api.exists(backup),\"renamed_file_exists\":api.exists(renamed)}\nif result[\"backup_exists\"]:\n    b=api.read_bytes(backup)\n    result[\"backup_size\"]=len(b)\n    result[\"backup_sha256\"]=hashlib.sha256(b).hexdigest()\n    result[\"backup_content_utf8\"]=b.decode(\"utf-8-sig\",errors=\"replace\")[:8000]\nif result[\"renamed_file_exists\"]:\n    c=api.read_bytes(renamed)\n    result[\"renamed_size\"]=len(c)\n    result[\"renamed_sha256\"]=hashlib.sha256(c).hexdigest()\n    result[\"renamed_matches_backup\"]=result.get(\"backup_sha256\")==result[\"renamed_sha256\"]\nresult[\"database_modified\"]=False\nresult[\"site_files_modified\"]=False\nout=Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"]); out.mkdir(parents=True,exist_ok=True)\n(out/\"original-htaccess-backup-check.json\").write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding=\"utf-8\")\nprint(json.dumps(result,ensure_ascii=False,indent=2))\n",
+      "timeout_seconds": 120
+    }
+  ]
+}
