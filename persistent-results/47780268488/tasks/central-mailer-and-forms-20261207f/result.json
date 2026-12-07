@@ -1,0 +1,24 @@
+{
+  "id": "central-mailer-and-forms-20261207f",
+  "name": "Deploy global PHP mail endpoint, contacts form, thank-you page and modal CTAs using actual live source checks after write",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 96.797,
+  "started_at_utc": "2026-12-07T08:26:17.414139+00:00",
+  "finished_at_utc": "2026-12-07T08:27:54.211372+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\central-mailer-and-forms-20261207f\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/central-mailer-and-forms-20261207f/workspace",
+  "stdout": "tasks/central-mailer-and-forms-20261207f/stdout.log",
+  "stderr": "tasks/central-mailer-and-forms-20261207f/stderr.log",
+  "artifacts": [
+    "tasks/central-mailer-and-forms-20261207f/artifacts/central-mail-forms-deployment-report.json"
+  ],
+  "error": null
+}

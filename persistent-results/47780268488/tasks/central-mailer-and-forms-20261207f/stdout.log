@@ -1,0 +1,323 @@
+CENTRAL_PHP_MAILER_AND_FORMS=SUCCESS
+{
+  "status": "central_php_mailer_and_forms_deployed",
+  "site": "https://prom-skupka.ru/",
+  "handler_version": "2.5.0",
+  "mail_to_primary": "alex_stroy2015@mail.ru",
+  "mail_bcc_secondary": "5954399@mail.ru",
+  "mail_from": "admin@prom-skupka.ru",
+  "mail_transport": "PHP mail()",
+  "mail_available": true,
+  "mail_test_message_sent": false,
+  "database_modified": false,
+  "database": {
+    "configured": false,
+    "checked": false,
+    "connected": null
+  },
+  "single_mail_endpoint": "/send-mail.php",
+  "thank_you_page": "/thank-you/",
+  "contacts_form": "/contacts/#contact-form",
+  "global_quote_modal": "app/views/partials/quote-modal.php",
+  "shared_mail_handler": "send-mail.php",
+  "attachments": {
+    "max_files": 5,
+    "max_total_bytes": 8388608,
+    "mime_types": [
+      "image/jpeg",
+      "image/png",
+      "image/webp",
+      "application/pdf"
+    ]
+  },
+  "routes_checked": [
+    {
+      "path": "/",
+      "http": 200,
+      "title": "Выкуп промышленного холодильного оборудования — prom-skupka",
+      "quoteModalCount": 1,
+      "quoteFormCount": 1,
+      "serviceAreaCount": 1,
+      "cityLinks": 76,
+      "oldMailboxVisible": false,
+      "oldMailtoVisible": false
+    },
+    {
+      "path": "/about/",
+      "http": 200,
+      "title": "О компании PROM-SKUPKA — PROM-SKUPKA",
+      "quoteModalCount": 1,
+      "quoteFormCount": 1,
+      "serviceAreaCount": 1,
+      "cityLinks": 76,
+      "oldMailboxVisible": false,
+      "oldMailtoVisible": false
+    },
+    {
+      "path": "/equipment/",
+      "http": 200,
+      "title": "Какое оборудование мы рассматриваем — PROM-SKUPKA",
+      "quoteModalCount": 1,
+      "quoteFormCount": 1,
+      "serviceAreaCount": 1,
+      "cityLinks": 76,
+      "oldMailboxVisible": false,
+      "oldMailtoVisible": false
+    },
+    {
+      "path": "/equipment/compressors/",
+      "http": 200,
+      "title": "Выкуп компрессоров и компрессорных агрегатов — PROM-SKUPKA",
+      "quoteModalCount": 1,
+      "quoteFormCount": 1,
+      "serviceAreaCount": 1,
+      "cityLinks": 76,
+      "oldMailboxVisible": false,
+      "oldMailtoVisible": false
+    },
+    {
+      "path": "/equipment/evaporators/",
+      "http": 200,
+      "title": "Выкуп промышленных испарителей — PROM-SKUPKA",
+      "quoteModalCount": 1,
+      "quoteFormCount": 1,
+      "serviceAreaCount": 1,
+      "cityLinks": 76,
+      "oldMailboxVisible": false,
+      "oldMailtoVisible": false
+    },
+    {
+      "path": "/equipment/condensers/",
+      "http": 200,
+      "title": "Выкуп промышленных конденсаторов — PROM-SKUPKA",
+      "quoteModalCount": 1,
+      "quoteFormCount": 1,
+      "serviceAreaCount": 1,
+      "cityLinks": 76,
+      "oldMailboxVisible": false,
+      "oldMailtoVisible": false
+    },
+    {
+      "path": "/equipment/refrigeration/",
+      "http": 200,
+      "title": "Выкуп промышленного холодильного оборудования — PROM-SKUPKA",
+      "quoteModalCount": 1,
+      "quoteFormCount": 1,
+      "serviceAreaCount": 1,
+      "cityLinks": 76,
+      "oldMailboxVisible": false,
+      "oldMailtoVisible": false
+    },
+    {
+      "path": "/services/",
+      "http": 200,
+      "title": "Работы с промышленным оборудованием — PROM-SKUPKA",
+      "quoteModalCount": 1,
+      "quoteFormCount": 1,
+      "serviceAreaCount": 1,
+      "cityLinks": 76,
+      "oldMailboxVisible": false,
+      "oldMailtoVisible": false
+    },
+    {
+      "path": "/prices/",
+      "http": 200,
+      "title": "Как формируется оценка — PROM-SKUPKA",
+      "quoteModalCount": 1,
+      "quoteFormCount": 1,
+      "serviceAreaCount": 1,
+      "cityLinks": 76,
+      "oldMailboxVisible": false,
+      "oldMailtoVisible": false
+    },
+    {
+      "path": "/gallery/",
+      "http": 200,
+      "title": "Фотографии оборудования и работ — PROM-SKUPKA",
+      "quoteModalCount": 1,
+      "quoteFormCount": 1,
+      "serviceAreaCount": 1,
+      "cityLinks": 76,
+      "oldMailboxVisible": false,
+      "oldMailtoVisible": false
+    },
+    {
+      "path": "/geography/",
+      "http": 200,
+      "title": "Работаем по всей России — PROM-SKUPKA",
+      "quoteModalCount": 1,
+      "quoteFormCount": 1,
+      "serviceAreaCount": 1,
+      "cityLinks": 76,
+      "oldMailboxVisible": false,
+      "oldMailtoVisible": false
+    },
+    {
+      "path": "/contacts/",
+      "http": 200,
+      "title": "Контакты и заявка на оценку — PROM-SKUPKA",
+      "quoteModalCount": 1,
+      "quoteFormCount": 1,
+      "serviceAreaCount": 1,
+      "cityLinks": 76,
+      "oldMailboxVisible": false,
+      "oldMailtoVisible": false
+    },
+    {
+      "path": "/privacy-policy/",
+      "http": 200,
+      "title": "Политика обработки персональных данных — PROM-SKUPKA",
+      "quoteModalCount": 1,
+      "quoteFormCount": 1,
+      "serviceAreaCount": 1,
+      "cityLinks": 76,
+      "oldMailboxVisible": false,
+      "oldMailtoVisible": false
+    },
+    {
+      "path": "/personal-data-consent/",
+      "http": 200,
+      "title": "Согласие на обработку персональных данных — PROM-SKUPKA",
+      "quoteModalCount": 1,
+      "quoteFormCount": 1,
+      "serviceAreaCount": 1,
+      "cityLinks": 76,
+      "oldMailboxVisible": false,
+      "oldMailtoVisible": false
+    },
+    {
+      "path": "/site-owner-info/",
+      "http": 200,
+      "title": "Сведения о владельце сайта — PROM-SKUPKA",
+      "quoteModalCount": 1,
+      "quoteFormCount": 1,
+      "serviceAreaCount": 1,
+      "cityLinks": 76,
+      "oldMailboxVisible": false,
+      "oldMailtoVisible": false
+    }
+  ],
+  "city_routes_checked": [
+    {
+      "path": "/balashiha/",
+      "http": 200,
+      "quote_ctas": 4
+    },
+    {
+      "path": "/himki/",
+      "http": 200,
+      "quote_ctas": 4
+    },
+    {
+      "path": "/naro-fominsk/",
+      "http": 200,
+      "quote_ctas": 4
+    }
+  ],
+  "mobile_checks": [
+    {
+      "path": "/contacts/",
+      "http": 200,
+      "width": 390,
+      "scrollWidth": 390,
+      "quoteModal": 1,
+      "contactForm": 1
+    },
+    {
+      "path": "/services/",
+      "http": 200,
+      "width": 390,
+      "scrollWidth": 390,
+      "quoteModal": 1,
+      "contactForm": 0
+    },
+    {
+      "path": "/balashiha/",
+      "http": 200,
+      "width": 390,
+      "scrollWidth": 390,
+      "quoteModal": 1,
+      "contactForm": 0
+    },
+    {
+      "path": "/thank-you/",
+      "http": 200,
+      "width": 390,
+      "scrollWidth": 390,
+      "quoteModal": 1,
+      "contactForm": 0
+    }
+  ],
+  "modal_interaction": {
+    "visible": true,
+    "formAction": "/send-mail.php",
+    "fileInput": true,
+    "city": ""
+  },
+  "source_hashes": {
+    "app/config/site.php": {
+      "before": "7c058d336fd0b5390aa078293723a0ec1622a01cc30d8c80d549906ae652c75f",
+      "after": "b0db548721105dd255336336c298fa235504ce4ed6316128d2992ebc8db0bf74"
+    },
+    "app/config/pages.php": {
+      "before": "df15fd8c42079615ac163c654b4c81339742e79ce75a3d3373cfa51fc6fb05d3",
+      "after": "b28c70b3a80c3a3319ffd508fdb06db7d214640f0a3efb96092bb7f5692ddc05"
+    },
+    "app/views/content-page.php": {
+      "before": "8c44beb7b0633ea686616b09884cc75ec70d8d761b4736cbb0a17bfbd2f7f255",
+      "after": "f6ecbcb5a2faf3bdf63254f04867514cdea995d4b35e53ce0acfc432f200eeba"
+    },
+    "app/views/footer.php": {
+      "before": "bcd02707e19e5afac8278596d004b19de36efc8b738f309c558072514e21e271",
+      "after": "6ff99d872579c72c0271b3a5d91c607c159799d805327d9320279f8f189da9b5"
+    },
+    "app/views/homepage-legacy-content.php": {
+      "before": "eb08d40f5203da44e13655d3731a021b2cd456bb839c4013ad0cd34e0b1cc8dc",
+      "after": "cee195d46099651d5ac970c197932db6a235f5ac31aeaf5c8417e9dc12d3e4ec"
+    },
+    "app/views/homepage-legacy-scripts.php": {
+      "before": "2617bc32f60f3a72919c5cd85246c6fbc4574d6f49d164688a6e2d7dd759d2ed",
+      "after": "5cddb1e726ddae4166b39f0c0f1f2f52f84c0093a9ec80b5931bf4584f4469bc"
+    },
+    "app/views/city-page.php": {
+      "before": "bfa17c387c1aa881ac408d01d8e4e3236e6804ceeaaf12c3789ab08d92b2e91e",
+      "after": "5994a21a95ab7aca7e1e9ff13beff9973ff2121384d1f01e9dfcec784defd1eb"
+    },
+    "app/views/partials/service-area.php": {
+      "before": "7571a739696497f0d52be126170b774bd34b5ffd7cdfa3b9a6e30a9c6c4f752c",
+      "after": "edb1289d73ffe788c9bd2b2df363687f99a081dfe6c18c3a569a129f4299a63a"
+    },
+    "assets/css/site.css": {
+      "before": "8908fbb1034507b514a610730f3b9c949b0dc7df55daaf808a6c0dabdec2ec50",
+      "after": "32047374d03f700dec21ff6760a5cc15ae43359a0fe03a425fdd833bf994fa6a"
+    },
+    "index.html": {
+      "before": "95fdf1f984e6a83fc219ea65fabd4833a4d97da837d6cd2a1511000ef78802e1",
+      "after": "0a9a57643c02bc8dbec9a07e1d4b32cbd559e32bf699f985c7ae1863ff014f77"
+    }
+  },
+  "new_files": {
+    "send-mail.php": "7a43807f68460386c53fa9d2d3b3d378c539ac7849054bb51c1ee3953511fd3b",
+    "app/views/partials/quote-modal.php": "2ebee01adcef216e5dd71ac9b94701655ef24bc4359a1b2717ff910bd0cad22a",
+    "assets/js/mail-forms.js": "7420d2957245e125a9b23648ff2cd6c35b566a8a2bff679db079d861147129d0",
+    "thank-you/index.php": "1ac849c7964471a123861b8839e68ae0f0f6c61c8b48eb818417e2943f17f47f"
+  },
+  "backups": {
+    "app/config/pages.php": "storage/backups/mail-forms-20261207/app__config__pages.php.bak",
+    "app/views/content-page.php": "storage/backups/mail-forms-20261207/app__views__content-page.php.bak",
+    "app/views/footer.php": "storage/backups/mail-forms-20261207/app__views__footer.php.bak",
+    "app/views/homepage-legacy-content.php": "storage/backups/mail-forms-20261207/app__views__homepage-legacy-content.php.bak",
+    "app/views/homepage-legacy-scripts.php": "storage/backups/mail-forms-20261207/app__views__homepage-legacy-scripts.php.bak",
+    "app/views/city-page.php": "storage/backups/mail-forms-20261207/app__views__city-page.php.bak",
+    "app/views/partials/service-area.php": "storage/backups/mail-forms-20261207/app__views__partials__service-area.php.bak",
+    "assets/css/site.css": "storage/backups/mail-forms-20261207/assets__css__site.css.bak",
+    "index.html": "storage/backups/mail-forms-20261207/index.html.bak",
+    "app/config/site.php": "storage/backups/mail-forms-20261207/app__config__site.php.bak"
+  },
+  "old_mailbox_absent_from_active_contact_sources": true,
+  "site_handler_reachable": true,
+  "site_files_modified": true,
+  "config_directory_modified": false,
+  "credentials_emitted": false,
+  "rollback_performed": false
+}
