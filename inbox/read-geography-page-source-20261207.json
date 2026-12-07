@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Read production templates and page-specific config for requested geography/contact redesign",
+  "workers": 1,
+  "timeout_seconds": 300,
+  "tasks": [
+    {
+      "id": "page-source-read-20261207",
+      "name": "Read target pages, PHP templates and styles without changing site",
+      "code": "import json, os, sys\nfrom pathlib import Path\nsys.path.insert(0, os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient, SiteHandlerError\n\napi = SiteFilesApiClient.from_environment()\npaths = [\n \"contacts/index.php\",\n \"geography/index.php\",\n \"app/config/pages.php\",\n \"app/views/content-page.php\",\n \"app/views/partials/service-area.php\",\n \"app/views/partials/quote-modal.php\",\n \"app/views/footer.php\",\n \"app/views/header.php\",\n \"assets/css/site.css\",\n \"assets/js/mail-forms.js\",\n]\nfiles = {}\nmissing = []\nfor path in paths:\n    try:\n        raw = api.read_bytes(path)\n        files[path] = raw.decode(\"utf-8-sig\")\n    except Exception as exc:\n        missing.append({\"path\": path, \"error\": type(exc).__name__})\nlisting = {}\nfor path in [\"app/views/partials\", \"assets/css\", \"assets/js\"]:\n    try:\n        listing[path] = api.list_dir(path, limit=500).get(\"items\", [])\n    except Exception as exc:\n        listing[path] = [{\"error\":type(exc).__name__}]\nresult = {\"status\":\"success\",\"files\":files,\"missing\":missing,\"directory_listing\":listing}\nout=Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"])\nout.mkdir(parents=True,exist_ok=True)\n(out/\"page-source-bundle.json\").write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding=\"utf-8\")\nfor path,text in files.items():\n    print(f\"--- {path} ({len(text)} chars) ---\")\n    print(text)\nprint(\"MISSING:\",json.dumps(missing,ensure_ascii=False))\nprint(\"DIRECTORIES:\",json.dumps(listing,ensure_ascii=False))\n",
+      "timeout_seconds": 240
+    }
+  ]
+}
