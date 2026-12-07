@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "D:\a\prom-skupka\prom-skupka\cloud-sandbox-output\tasks\service-area-all-pages-20261207\workspace\_cloud_task.py", line 70, in <module>
+    existing_backup_sha = live_sha(BACKUP)
+                          ^^^^^^^^^^^^^^^^
+  File "D:\a\prom-skupka\prom-skupka\cloud-sandbox-output\tasks\service-area-all-pages-20261207\workspace\_cloud_task.py", line 19, in live_sha
+    return str(api.hash(path).get("sha256") or "")
+               ^^^^^^^^^^^^^^
+  File "D:\a\prom-skupka\prom-skupka\sandbox\site_handler.py", line 546, in hash
+    return self.call("hash", path=self._path(path))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\prom-skupka\prom-skupka\sandbox\site_handler.py", line 420, in call
+    response = self.transport.post_json({"op": operation, **fields})
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\prom-skupka\prom-skupka\sandbox\site_handler.py", line 211, in post_json
+    raise error_type(
+site_handler.SiteHandlerError: Файловая операция отклонена. Проверьте путь, права доступа и защиту секретных файлов.

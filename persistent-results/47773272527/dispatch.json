@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "fd0d27e2358734ee1a05191a046ffb904f5883e8",
+  "run_id": "47773272527",
+  "manifests": [
+    {
+      "path": "inbox/service-area-all-pages-20261207-01.json",
+      "name": "Connect reusable service-area component to every published page and verify all routes",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 900,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}

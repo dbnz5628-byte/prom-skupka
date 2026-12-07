@@ -1,0 +1,15 @@
+{
+  "status": "failed_rolled_back",
+  "error_type": "SiteHandlerError",
+  "error": "Файловая операция отклонена. Проверьте путь, права доступа и защиту секретных файлов.",
+  "target": "app/views/content-page.php",
+  "backup": null,
+  "rollback": {
+    "attempted": false,
+    "restored": false,
+    "errors": []
+  },
+  "database_modified": false,
+  "config_directory_modified": false,
+  "credentials_emitted": false
+}

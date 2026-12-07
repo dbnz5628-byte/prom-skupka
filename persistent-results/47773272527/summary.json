@@ -1,0 +1,42 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-07T07:37:34.890475+00:00",
+  "finished_at_utc": "2026-12-07T07:37:38.584148+00:00",
+  "total_duration_seconds": 3.694,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "service-area-all-pages-20261207",
+      "name": "Make the shared service-area partial global in the common PHP content renderer and verify 15 existing routes plus all 76 city pages",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 900,
+      "duration_seconds": 3.685,
+      "started_at_utc": "2026-12-07T07:37:34.896504+00:00",
+      "finished_at_utc": "2026-12-07T07:37:38.582130+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\service-area-all-pages-20261207\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/service-area-all-pages-20261207/workspace",
+      "stdout": "tasks/service-area-all-pages-20261207/stdout.log",
+      "stderr": "tasks/service-area-all-pages-20261207/stderr.log",
+      "artifacts": [
+        "tasks/service-area-all-pages-20261207/artifacts/service-area-all-pages-report.json"
+      ],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
