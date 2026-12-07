@@ -1,0 +1,21 @@
+{
+  "status": "success",
+  "file": "app/views/header.php",
+  "backup": "storage/backups/yandex-metrika-114928292-20261207/header.php",
+  "checks": {
+    "counter_script_once": true,
+    "js_src_once": true,
+    "init_once": true,
+    "noscript_pixel_once": true,
+    "script_in_head": true,
+    "noscript_after_body_before_header": true,
+    "only_one_ym_init": true,
+    "backup_is_original": true
+  },
+  "checks_passed": 8,
+  "checks_total": 8,
+  "counter_id_text_occurrences": 3,
+  "header_sha256": "32bed5b4224ebba15f097da260d4ccc6e14978613d5b02892e708bff225d74c4",
+  "backup_sha256": "649aa5a903f2a9334a567eb6b0142101edd44b4894d10a1de347fbbacd9f11b8",
+  "database_modified": false
+}
