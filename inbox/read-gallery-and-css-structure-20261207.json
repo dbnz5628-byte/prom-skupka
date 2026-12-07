@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Read existing gallery components and styles for city page",
+  "workers": 1,
+  "timeout_seconds": 150,
+  "tasks": [
+    {
+      "id": "read-gallery-styles",
+      "name": "Read gallery data, lightbox behavior and site design tokens",
+      "code": "from __future__ import annotations\nimport json, os, sys\nfrom pathlib import Path\nsys.path.insert(0, os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient\napi=SiteFilesApiClient.from_environment()\nresult={}\nfor path in [\"app/views/partials/gallery-content.php\",\"assets/js/gallery-lightbox.js\",\"assets/css/site.css\",\"assets/css/homepage-legacy.css\",\"sitemap.xml\"]:\n    raw=api.read_bytes(path).decode(\"utf-8-sig\",errors=\"replace\")\n    if path.endswith(\"site.css\"):\n        lines=raw.splitlines()\n        result[path]=\"\\n\".join(lines[:240])\n    elif path.endswith(\"homepage-legacy.css\"):\n        lines=raw.splitlines()\n        hits=[i for i,line in enumerate(lines) if \".city-page-\" in line or \".city-equipment\" in line or \":root\" in line or \".container\" in line]\n        keep=set()\n        for i in hits:\n            keep.update(range(max(0,i-2),min(len(lines),i+10)))\n        result[path]=\"\\n\".join(lines[i] for i in sorted(keep))\n    elif path==\"sitemap.xml\":\n        result[path]=\"\\n\".join(line for line in raw.splitlines() if \"elektrostal\" in line.lower() or \"sitemap\" in line.lower())\n    else:\n        result[path]=raw\nout=Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"]); out.mkdir(parents=True,exist_ok=True)\n(out/\"gallery-and-style-reference.json\").write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding=\"utf-8\")\nfor k,v in result.items():\n print(\"\\\\n### \"+k+\"\\\\n\"+v[:16000])\nprint(\"TASK_FINISHED\")\n",
+      "timeout_seconds": 120
+    }
+  ]
+}
