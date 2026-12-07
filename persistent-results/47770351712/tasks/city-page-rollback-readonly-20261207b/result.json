@@ -1,0 +1,22 @@
+{
+  "id": "city-page-rollback-readonly-20261207b",
+  "name": "Verify all source checksums, no city routes remain and live homepage/services/geography/about return HTTP 200",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 300,
+  "duration_seconds": 6.771,
+  "started_at_utc": "2026-12-07T07:15:48.253370+00:00",
+  "finished_at_utc": "2026-12-07T07:15:55.025043+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\city-page-rollback-readonly-20261207b\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/city-page-rollback-readonly-20261207b/workspace",
+  "stdout": "tasks/city-page-rollback-readonly-20261207b/stdout.log",
+  "stderr": "tasks/city-page-rollback-readonly-20261207b/stderr.log",
+  "artifacts": [],
+  "error": "Task process exited with code 1."
+}
