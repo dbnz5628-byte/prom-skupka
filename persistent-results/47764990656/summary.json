@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-07T06:36:02.864654+00:00",
+  "finished_at_utc": "2026-12-07T06:37:27.509109+00:00",
+  "total_duration_seconds": 84.644,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "root-homepage-integration-deploy-20261207b",
+      "name": "Safely activate the verified original homepage in root and run live browser and route checks",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 1200,
+      "duration_seconds": 84.633,
+      "started_at_utc": "2026-12-07T06:36:02.873964+00:00",
+      "finished_at_utc": "2026-12-07T06:37:27.508115+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\root-homepage-integration-deploy-20261207b\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/root-homepage-integration-deploy-20261207b/workspace",
+      "stdout": "tasks/root-homepage-integration-deploy-20261207b/stdout.log",
+      "stderr": "tasks/root-homepage-integration-deploy-20261207b/stderr.log",
+      "artifacts": [
+        "tasks/root-homepage-integration-deploy-20261207b/artifacts/root-homepage-integration-deployment-report.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

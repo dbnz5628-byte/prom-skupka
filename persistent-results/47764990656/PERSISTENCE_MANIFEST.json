@@ -1,0 +1,60 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnz5628-byte/prom-skupka",
+  "run_id": "47764990656",
+  "run_attempt": 1,
+  "source_commit": "0049e83efeb27709369c4b704b340ffca0eec47b",
+  "results_branch": "sandbox-results/run-47764990656-attempt-1",
+  "published_at_utc": "2026-12-07T06:37:28.925065+00:00",
+  "persisted_file_count": 8,
+  "persisted_bytes": 103368,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 523,
+      "sha256": "7af0af658f6d12809efcdb78a93cc3e4997e521ef4b17090e4c2078546d6e62c"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1556,
+      "sha256": "08ef23358495cfd1a04b5fd93c2f43604efab74450215fd10d96b59431c56925"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 904,
+      "sha256": "b6ff1026493b6218bf65d54ab0fc20d965727aa8829c5c63d5d2469120cc1127"
+    },
+    {
+      "path": "tasks/root-homepage-integration-deploy-20261207b/artifacts/root-homepage-integration-deployment-report.json",
+      "size_bytes": 40700,
+      "sha256": "b31a0f315e8b29d645567a16ab970ee863ae1b15b08676a04ba5fadc3222e09b"
+    },
+    {
+      "path": "tasks/root-homepage-integration-deploy-20261207b/result.json",
+      "size_bytes": 1052,
+      "sha256": "b46e239ad433ac1e211b7210f9c297874c7ea99381f29518e9bfc3c91797a928"
+    },
+    {
+      "path": "tasks/root-homepage-integration-deploy-20261207b/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/root-homepage-integration-deploy-20261207b/stdout.log",
+      "size_bytes": 40737,
+      "sha256": "1042974fad8802426907c50257376753dbbe61ce027b7416a805336c523e08be"
+    },
+    {
+      "path": "tasks/root-homepage-integration-deploy-20261207b/workspace/_cloud_task.py",
+      "size_bytes": 17896,
+      "sha256": "9637645e0fc23f24d9570a975acc87a766cb314d20306a13546b648e8f1dd420"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47764990656"
+}
