@@ -1,0 +1,132 @@
+{
+  "pages_checked": 4,
+  "all_http_200": true,
+  "all_server_html_checks_pass": false,
+  "server_results": [
+    {
+      "url": "https://prom-skupka.ru/",
+      "status": 200,
+      "checks": {
+        "http_200": true,
+        "one_counter_external_script_in_head": false,
+        "init_call_once_in_head": true,
+        "noscript_after_body_before_header": true,
+        "noscript_pixel_once": true,
+        "counter_id_not_duplicated_in_body_script": false
+      },
+      "passed": false
+    },
+    {
+      "url": "https://prom-skupka.ru/elektrostal/",
+      "status": 200,
+      "checks": {
+        "http_200": true,
+        "one_counter_external_script_in_head": false,
+        "init_call_once_in_head": true,
+        "noscript_after_body_before_header": true,
+        "noscript_pixel_once": true,
+        "counter_id_not_duplicated_in_body_script": false
+      },
+      "passed": false
+    },
+    {
+      "url": "https://prom-skupka.ru/balashiha/",
+      "status": 200,
+      "checks": {
+        "http_200": true,
+        "one_counter_external_script_in_head": false,
+        "init_call_once_in_head": true,
+        "noscript_after_body_before_header": true,
+        "noscript_pixel_once": true,
+        "counter_id_not_duplicated_in_body_script": false
+      },
+      "passed": false
+    },
+    {
+      "url": "https://prom-skupka.ru/equipment/",
+      "status": 200,
+      "checks": {
+        "http_200": true,
+        "one_counter_external_script_in_head": false,
+        "init_call_once_in_head": true,
+        "noscript_after_body_before_header": true,
+        "noscript_pixel_once": true,
+        "counter_id_not_duplicated_in_body_script": false
+      },
+      "passed": false
+    }
+  ],
+  "browser": {
+    "available": true,
+    "error": null,
+    "checks": [
+      {
+        "url": "https://prom-skupka.ru/",
+        "viewport": 390,
+        "width": 390,
+        "documentWidth": 390,
+        "headCounterScripts": 1,
+        "initCount": 1,
+        "noscriptCount": 1,
+        "bodyStart": "<noscript><div><img src=\"https://mc.yandex.ru/watch/114928292\" style=\"position:absolute; left:-9999px;\" alt=\"\" /></div></noscript>",
+        "noOverflow": true
+      },
+      {
+        "url": "https://prom-skupka.ru/",
+        "viewport": 1440,
+        "width": 1440,
+        "documentWidth": 1440,
+        "headCounterScripts": 1,
+        "initCount": 1,
+        "noscriptCount": 1,
+        "bodyStart": "<noscript><div><img src=\"https://mc.yandex.ru/watch/114928292\" style=\"position:absolute; left:-9999px;\" alt=\"\" /></div></noscript>",
+        "noOverflow": true
+      },
+      {
+        "url": "https://prom-skupka.ru/elektrostal/",
+        "viewport": 390,
+        "width": 390,
+        "documentWidth": 390,
+        "headCounterScripts": 1,
+        "initCount": 1,
+        "noscriptCount": 1,
+        "bodyStart": "<noscript><div><img src=\"https://mc.yandex.ru/watch/114928292\" style=\"position:absolute; left:-9999px;\" alt=\"\" /></div></noscript>",
+        "noOverflow": true
+      },
+      {
+        "url": "https://prom-skupka.ru/elektrostal/",
+        "viewport": 1440,
+        "width": 1440,
+        "documentWidth": 1440,
+        "headCounterScripts": 1,
+        "initCount": 1,
+        "noscriptCount": 1,
+        "bodyStart": "<noscript><div><img src=\"https://mc.yandex.ru/watch/114928292\" style=\"position:absolute; left:-9999px;\" alt=\"\" /></div></noscript>",
+        "noOverflow": true
+      },
+      {
+        "url": "https://prom-skupka.ru/balashiha/",
+        "viewport": 390,
+        "width": 390,
+        "documentWidth": 390,
+        "headCounterScripts": 1,
+        "initCount": 1,
+        "noscriptCount": 1,
+        "bodyStart": "<noscript><div><img src=\"https://mc.yandex.ru/watch/114928292\" style=\"position:absolute; left:-9999px;\" alt=\"\" /></div></noscript>",
+        "noOverflow": true
+      },
+      {
+        "url": "https://prom-skupka.ru/balashiha/",
+        "viewport": 1440,
+        "width": 1440,
+        "documentWidth": 1440,
+        "headCounterScripts": 1,
+        "initCount": 1,
+        "noscriptCount": 1,
+        "bodyStart": "<noscript><div><img src=\"https://mc.yandex.ru/watch/114928292\" style=\"position:absolute; left:-9999px;\" alt=\"\" /></div></noscript>",
+        "noOverflow": true
+      }
+    ]
+  },
+  "database_modified": false
+}

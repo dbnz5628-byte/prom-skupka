@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "a1f3aeee03e834a7f7a3965a1f28ca92f2834d74",
+  "run_id": "47818091034",
+  "manifests": [
+    {
+      "path": "inbox/verify-yandex-metrika-live-pages-and-global-placement-20261207.json",
+      "name": "Verify Yandex Metrika on multiple live pages and responsive layouts",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 360,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}

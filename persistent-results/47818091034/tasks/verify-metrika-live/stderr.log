@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "D:\a\prom-skupka\prom-skupka\cloud-sandbox-output\tasks\verify-metrika-live\workspace\_cloud_task.py", line 80, in <module>
+    raise RuntimeError("Live page verification for Yandex Metrika did not pass.")
+RuntimeError: Live page verification for Yandex Metrika did not pass.
