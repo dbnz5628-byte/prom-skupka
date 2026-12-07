@@ -1,0 +1,24 @@
+{
+  "id": "metrika-preflight-inspect",
+  "name": "Verify Site Handler and inspect global header insertion points",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 150,
+  "duration_seconds": 3.977,
+  "started_at_utc": "2026-12-07T12:10:01.520237+00:00",
+  "finished_at_utc": "2026-12-07T12:10:05.498502+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\metrika-preflight-inspect\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/metrika-preflight-inspect/workspace",
+  "stdout": "tasks/metrika-preflight-inspect/stdout.log",
+  "stderr": "tasks/metrika-preflight-inspect/stderr.log",
+  "artifacts": [
+    "tasks/metrika-preflight-inspect/artifacts/metrika-preflight-and-header-inspection.json"
+  ],
+  "error": null
+}

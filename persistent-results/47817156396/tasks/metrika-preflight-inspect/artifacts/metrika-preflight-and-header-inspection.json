@@ -1,0 +1,34 @@
+{
+  "status": "success",
+  "handler_version": "2.5.0",
+  "site_files_api_reachable": true,
+  "features": [
+    "backup_list_restore",
+    "inventory_snapshots",
+    "pagination",
+    "recursive_inventory",
+    "resumable_upload",
+    "sha256",
+    "zip_create",
+    "zip_list_test_extract"
+  ],
+  "database": {
+    "configured": false,
+    "checked": false,
+    "connected": null
+  },
+  "credentials_emitted": false,
+  "database_modified": false,
+  "site_files_modified": false,
+  "header": {
+    "path": "app/views/header.php",
+    "sha256": "649aa5a903f2a9334a567eb6b0142101edd44b4894d10a1de347fbbacd9f11b8",
+    "has_head_close": true,
+    "has_body_open": true,
+    "existing_yandex_id_present": false,
+    "body_open_line": 53,
+    "head_close_line": 52,
+    "head_preview": " '' && $socialUrl !== '' && $socialImage !== ''): ?>\n  <meta property=\"og:type\" content=\"website\">\n  <meta property=\"og:locale\" content=\"ru_RU\">\n  <meta property=\"og:site_name\" content=\"PROM-SKUPKA\">\n  <meta property=\"og:title\" content=\"<?= h($socialTitle) ?>\">\n  <meta property=\"og:description\" content=\"<?= h($socialDescription) ?>\">\n  <meta property=\"og:url\" content=\"<?= h($socialUrl) ?>\">\n  <meta property=\"og:image\" content=\"<?= h($socialImage) ?>\">\n  <meta property=\"og:image:type\" content=\"image/jpeg\">\n  <meta property=\"og:image:alt\" content=\"<?= h($socialImageAlt) ?>\">\n  <meta name=\"twitter:card\" content=\"summary_large_image\">\n  <meta name=\"twitter:title\" content=\"<?= h($socialTitle) ?>\">\n  <meta name=\"twitter:description\" content=\"<?= h($socialDescription) ?>\">\n  <meta name=\"twitter:image\" content=\"<?= h($socialImage) ?>\">\n  <meta name=\"twitter:image:alt\" content=\"<?= h($socialImageAlt) ?>\">\n<?php endif; ?>\n  <link rel=\"stylesheet\" href=\"<?= h(preview_url('assets/css/site.css')) ?>\">\n  <link rel=\"stylesheet\" href=\"<?= h(preview_url('assets/css/components.css')) ?>\">\n  <link rel=\"stylesheet\" href=\"<?= h(preview_url('assets/css/responsive.css')) ?>\">\n  <link rel=\"stylesheet\" href=\"<?= h(preview_url('assets/css/site-expansion.css')) ?>\">\n<?php if (!empty($extraStylesheet)): ?>\n  <link rel=\"stylesheet\" href=\"<?= h(preview_url((string) $extraStylesheet)) ?>\">\n  <?php endif; ?>\n",
+    "body_open_context": "\n<a class=\"skip-link\" href=\"#main\">Перейти к содержимому</a>\n<header class=\"site-header\">\n  <div class=\"container header-row\">\n    <a class=\"brand\" href=\"<?= h(preview_url()) ?>\" aria-label=\"PROM-SKUPKA — главная\">\n      <?php if (!empty($siteConfig['logo_url'])): ?>\n        <img src=\"<?= h($siteConfig['logo_url']) ?>\" alt=\"\" width=\"44\" height=\"44\">\n      <?php else: ?>\n        <span class=\"brand-monogram\" aria-hidden=\"true\">PS</span>\n      <?php endif; ?>\n      <span class=\"brand-copy\"><strong>"
+  }
+}
