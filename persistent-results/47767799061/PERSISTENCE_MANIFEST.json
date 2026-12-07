@@ -1,0 +1,60 @@
+{
+  "status": "published",
+  "execution_status": "failed",
+  "execute_step_outcome": "failure",
+  "repository": "dbnz5628-byte/prom-skupka",
+  "run_id": "47767799061",
+  "run_attempt": 1,
+  "source_commit": "7889dc8007dfde37dd0b812b3d3aa0b8df99789f",
+  "results_branch": "sandbox-results/run-47767799061-attempt-1",
+  "published_at_utc": "2026-12-07T06:57:11.086043+00:00",
+  "persisted_file_count": 8,
+  "persisted_bytes": 58421,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 556,
+      "sha256": "01a66998a82729e324cbe5d3fa9678f917b7c152817f6817e1a0c1218978b4e6"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1653,
+      "sha256": "b4e9e9a9349e20a4aed3ef2c6b4bcffee34ba5e75154553cee7feb7f4e80c711"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1008,
+      "sha256": "9911b3ec7b41adf3ce0ff20247437822a14ef94f2a3e9c6ba3f52bc8e611cd18"
+    },
+    {
+      "path": "tasks/city-pages-shared-area-page-hero-deploy-20261207b/artifacts/city-pages-and-shared-service-area-deployment-report.json",
+      "size_bytes": 594,
+      "sha256": "d61fa734bcd2a19c6d13dd5f2cdbcbc31ccf3ee02c6194f9f6548654f2c2e448"
+    },
+    {
+      "path": "tasks/city-pages-shared-area-page-hero-deploy-20261207b/result.json",
+      "size_bytes": 1151,
+      "sha256": "b35425a03108a257e76662457a5283bc38142ebe5cfd23c142970b01fd1ee227"
+    },
+    {
+      "path": "tasks/city-pages-shared-area-page-hero-deploy-20261207b/stderr.log",
+      "size_bytes": 406,
+      "sha256": "400f3e8454561fd9ef15f39108d6ab0fa779294054d3fb1877b102bcdd0a666e"
+    },
+    {
+      "path": "tasks/city-pages-shared-area-page-hero-deploy-20261207b/stdout.log",
+      "size_bytes": 639,
+      "sha256": "6529df573aad7b64f12e856230897311352c7a1d3d494b3408287b57e2965685"
+    },
+    {
+      "path": "tasks/city-pages-shared-area-page-hero-deploy-20261207b/workspace/_cloud_task.py",
+      "size_bytes": 52414,
+      "sha256": "c88b07f0d7dc35912466666bc8e2e488e75c3f9b26354630f284725ec21284fb"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47767799061"
+}

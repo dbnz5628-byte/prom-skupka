@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "7889dc8007dfde37dd0b812b3d3aa0b8df99789f",
+  "run_id": "47767799061",
+  "manifests": [
+    {
+      "path": "inbox/city-pages-shared-area-page-hero-deploy-20261207-02.json",
+      "name": "Retry city pages and shared service-area deployment with corrected PHP canonical tag escaping",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1800,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}

@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "D:\a\prom-skupka\prom-skupka\cloud-sandbox-output\tasks\city-pages-shared-area-page-hero-deploy-20261207b\workspace\_cloud_task.py", line 159, in <module>
+    raise RuntimeError("Live file changed since the read-only audit; refusing modification: " + path)
+RuntimeError: Live file changed since the read-only audit; refusing modification: assets/css/site.css
