@@ -1,0 +1,43 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-07T11:22:04.726111+00:00",
+  "finished_at_utc": "2026-12-07T11:22:20.102258+00:00",
+  "total_duration_seconds": 15.376,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "final-verify-75-cities-r2",
+      "name": "Verify all 75 city pages, metadata, service area schema, sitemap and Elektrostal",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 440,
+      "duration_seconds": 15.364,
+      "started_at_utc": "2026-12-07T11:22:04.736176+00:00",
+      "finished_at_utc": "2026-12-07T11:22:20.101445+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\final-verify-75-cities-r2\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/final-verify-75-cities-r2/workspace",
+      "stdout": "tasks/final-verify-75-cities-r2/stdout.log",
+      "stderr": "tasks/final-verify-75-cities-r2/stderr.log",
+      "artifacts": [
+        "tasks/final-verify-75-cities-r2/artifacts/final-75-city-seo-audit.json",
+        "tasks/final-verify-75-cities-r2/artifacts/final-75-city-seo-summary.json"
+      ],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "status": "published",
+  "execution_status": "failed",
+  "execute_step_outcome": "failure",
+  "repository": "dbnz5628-byte/prom-skupka",
+  "run_id": "47809311517",
+  "run_attempt": 1,
+  "source_commit": "40b8c2c89da5a37ad02e8d6f6990674f65d3decf",
+  "results_branch": "sandbox-results/run-47809311517-attempt-1",
+  "published_at_utc": "2026-12-07T11:22:21.698140+00:00",
+  "persisted_file_count": 9,
+  "persisted_bytes": 132752,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 527,
+      "sha256": "4eff612bdd3807505386bafa64e99329a4a36c4a795b9c48c4b5093a6593a782"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1534,
+      "sha256": "f1ea789bfc7c547b651598e530df45ac1322b81b7c89065526c2345d131129b5"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 903,
+      "sha256": "456137e125fa63448b73ee8e3e7290b4d5f82497558e3109a1afe1c28786704e"
+    },
+    {
+      "path": "tasks/final-verify-75-cities-r2/artifacts/final-75-city-seo-audit.json",
+      "size_bytes": 102498,
+      "sha256": "b5bbd667023dcbd01a9cf7503dde1653eaa4f4ce423e2ce2554179dc8ab89bd8"
+    },
+    {
+      "path": "tasks/final-verify-75-cities-r2/artifacts/final-75-city-seo-summary.json",
+      "size_bytes": 8630,
+      "sha256": "98c955b10b00ec6fb6c939ad68e7b3cacf9c4c59fd12b6605bb3cb8f5a2c171a"
+    },
+    {
+      "path": "tasks/final-verify-75-cities-r2/result.json",
+      "size_bytes": 1027,
+      "sha256": "a11141156a7638db56a9c8bd30d35ee9027674619ad54dccccf2d82dae7621eb"
+    },
+    {
+      "path": "tasks/final-verify-75-cities-r2/stderr.log",
+      "size_bytes": 302,
+      "sha256": "61628b3e0c9515c14da15e0e2870e3f39311a8fc499568d1e9025e7fc1b81796"
+    },
+    {
+      "path": "tasks/final-verify-75-cities-r2/stdout.log",
+      "size_bytes": 8632,
+      "sha256": "665ded21771d10e5556b62a18718275ebac93df87b25a3eb9b74cc6221a94ca0"
+    },
+    {
+      "path": "tasks/final-verify-75-cities-r2/workspace/_cloud_task.py",
+      "size_bytes": 8699,
+      "sha256": "24d716c95c0a4d0ebd9b289d935723171f8e0ac98677dc668d066525a9ad70e7"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47809311517"
+}

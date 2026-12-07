@@ -1,0 +1,2887 @@
+{
+  "overall": {
+    "total_city_pages": 75,
+    "http_200": 75,
+    "all_city_checks_pass": false,
+    "passed_city_pages": 0,
+    "failed_city_pages": [
+      {
+        "slug": "balashiha",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "himki",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "podolsk",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "korolev",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "lyubertsy",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "mytishchi",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "kolomna",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "odintsovo",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "zheleznodorozhnyy",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "serpuhov",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "krasnogorsk",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "orehovo-zuevo",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "shchelkovo",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "sergiev-posad",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "zhukovskiy",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "pushkino",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "noginsk",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "domodedovo",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "ramenskoe",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "dolgoprudnyy",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "voskresensk",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "reutov",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "klin",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "lobnya",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "dubna",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "egorevsk",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "stupino",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "pavlovskiy-posad",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "naro-fominsk",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "dmitrov",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "chehov",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "ivanteevka",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "vidnoe",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "klimovsk",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "fryazino",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "lytkarino",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "solnechnogorsk",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "dzerzhinskiy",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "troitsk",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "kashira",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "protvino",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "krasnoznamensk",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "kotelniki",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "istra",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "shcherbinka",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "yubileynyy",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "shatura",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "mozhaysk",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "likino-dulevo",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "luhovitsy",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "dedovsk",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "krasnoarmeysk",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "ozery",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "zaraysk",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "losino-petrovskiy",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "volokolamsk",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "elektrogorsk",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "kubinka",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "staraya-kupavna",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "kurovskoe",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "hotkovo",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "bronnitsy",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "chernogolovka",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "roshal",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "pushchino",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "elektrougli",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "aprelevka",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "moskovskiy",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "golitsyno",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "zvenigorod",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "peresvet",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "ruza",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "taldom",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "krasnozavodsk",
+        "failed": [
+          "six_other_city_links"
+        ]
+      },
+      {
+        "slug": "yahroma",
+        "failed": [
+          "six_other_city_links"
+        ]
+      }
+    ],
+    "unique_live_titles": true,
+    "unique_live_descriptions": true,
+    "title_count": 75,
+    "description_count": 75,
+    "robots": {
+      "status": 200,
+      "has_sitemap": true
+    },
+    "sitemap": {
+      "status": 200,
+      "url_count": 95,
+      "all_city_urls_present": true
+    },
+    "elektrostal_exemplar": {
+      "http_200": true,
+      "canonical": true,
+      "one_h1": true,
+      "cta_absent": true,
+      "directory_76": true,
+      "not_generic": true
+    },
+    "template_hash": "3c8bc497082eaf161ffde4d692d8ee0e8083879dcef3503d3c47c1d98daeffe8",
+    "content_hash": "ef17c723b535a40a78788f79ee627beb4c3c55a412554a2d4935cd4b298fff3a",
+    "css_hash": "970d1bfce74fdccb0129ef7b9f481cbed7990919a97215b9bc1ee6968cd0493b",
+    "database_modified": false
+  },
+  "pages": [
+    {
+      "slug": "balashiha",
+      "city": "Балашиха",
+      "status": 200,
+      "title": "Выкуп холодильного оборудования в Балашихе | PROM-SKUPKA",
+      "description": "Выкуп промышленного холодильного оборудования в Балашихе: чиллеры и технологические холодильные машины. Оценка по фото и маркировке; демонтаж и вывоз — после согласования.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "himki",
+      "city": "Химки",
+      "status": 200,
+      "title": "Выкуп промышленного холода в Химках — PROM-SKUPKA",
+      "description": "Купим чиллеры, холодильные установки и компрессоры в Химках. Предварительно рассмотрим фото, модель и комплектность оборудования.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "podolsk",
+      "city": "Подольск",
+      "status": 200,
+      "title": "Выкуп чиллеров и агрегатов в Подольске | PROM-SKUPKA",
+      "description": "Выкуп холодильных машин и агрегатов в Подольске: можно предложить рабочую или остановленную технику. Условия осмотра и вывоза обсуждаются отдельно.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "korolev",
+      "city": "Королёв",
+      "status": 200,
+      "title": "Купим холодильное оборудование в Королёве — PROM-SKUPKA",
+      "description": "Промышленный холод на продажу в Королёве? Пришлите сведения о модели, состоянии и составе системы для предварительного рассмотрения.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "lyubertsy",
+      "city": "Люберцы",
+      "status": 200,
+      "title": "Выкуп промышленных холодильных машин в Люберцах | PROM-SKUPKA",
+      "description": "Рассмотрим выкуп чиллеров, компрессорных станций и испарителей в Люберцах. Начните с фотографий и доступной маркировки оборудования.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "mytishchi",
+      "city": "Мытищи",
+      "status": 200,
+      "title": "Выкуп холодильного оборудования в Мытищах | PROM-SKUPKA",
+      "description": "Выкуп промышленного холодильного оборудования в Мытищах: конденсаторы и другое оборудование холодильного контура. Оценка по фото и маркировке; демонтаж и вывоз — после согласования.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "kolomna",
+      "city": "Коломна",
+      "status": 200,
+      "title": "Выкуп промышленного холода в Коломне — PROM-SKUPKA",
+      "description": "Купим чиллеры, холодильные установки и компрессоры в Коломне. Предварительно рассмотрим фото, модель и комплектность оборудования.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "odintsovo",
+      "city": "Одинцово",
+      "status": 200,
+      "title": "Выкуп чиллеров и агрегатов в Одинцове | PROM-SKUPKA",
+      "description": "Выкуп холодильных машин и агрегатов в Одинцове: можно предложить рабочую или остановленную технику. Условия осмотра и вывоза обсуждаются отдельно.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "zheleznodorozhnyy",
+      "city": "Железнодорожный",
+      "status": 200,
+      "title": "Купим холодильное оборудование в Железнодорожном (Балашиха) — PROM-SKUPKA",
+      "description": "Промышленный холод на продажу в микрорайоне Железнодорожный в Балашихе? Пришлите сведения о модели, состоянии и составе системы для предварительного рассмотрения.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "serpuhov",
+      "city": "Серпухов",
+      "status": 200,
+      "title": "Выкуп промышленных холодильных машин в Серпухове | PROM-SKUPKA",
+      "description": "Рассмотрим выкуп чиллеров, компрессорных станций и испарителей в Серпухове. Начните с фотографий и доступной маркировки оборудования.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "krasnogorsk",
+      "city": "Красногорск",
+      "status": 200,
+      "title": "Выкуп холодильного оборудования в Красногорске | PROM-SKUPKA",
+      "description": "Выкуп промышленного холодильного оборудования в Красногорске: компрессорно-конденсаторные агрегаты и компрессоры. Оценка по фото и маркировке; демонтаж и вывоз — после согласования.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "orehovo-zuevo",
+      "city": "Орехово-Зуево",
+      "status": 200,
+      "title": "Выкуп промышленного холода в Орехово-Зуеве — PROM-SKUPKA",
+      "description": "Купим чиллеры, холодильные установки и компрессоры в Орехово-Зуеве. Предварительно рассмотрим фото, модель и комплектность оборудования.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "shchelkovo",
+      "city": "Щёлково",
+      "status": 200,
+      "title": "Выкуп чиллеров и агрегатов в Щёлкове | PROM-SKUPKA",
+      "description": "Выкуп холодильных машин и агрегатов в Щёлкове: можно предложить рабочую или остановленную технику. Условия осмотра и вывоза обсуждаются отдельно.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "sergiev-posad",
+      "city": "Сергиев Посад",
+      "status": 200,
+      "title": "Купим холодильное оборудование в Сергиевом Посаде — PROM-SKUPKA",
+      "description": "Промышленный холод на продажу в Сергиевом Посаде? Пришлите сведения о модели, состоянии и составе системы для предварительного рассмотрения.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "zhukovskiy",
+      "city": "Жуковский",
+      "status": 200,
+      "title": "Выкуп промышленных холодильных машин в Жуковском | PROM-SKUPKA",
+      "description": "Рассмотрим выкуп чиллеров, компрессорных станций и испарителей в Жуковском. Начните с фотографий и доступной маркировки оборудования.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "pushkino",
+      "city": "Пушкино",
+      "status": 200,
+      "title": "Выкуп холодильного оборудования в Пушкине | PROM-SKUPKA",
+      "description": "Выкуп промышленного холодильного оборудования в Пушкине: комплектные системы промышленного охлаждения. Оценка по фото и маркировке; демонтаж и вывоз — после согласования.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "noginsk",
+      "city": "Ногинск",
+      "status": 200,
+      "title": "Выкуп промышленного холода в Ногинске — PROM-SKUPKA",
+      "description": "Купим чиллеры, холодильные установки и компрессоры в Ногинске. Предварительно рассмотрим фото, модель и комплектность оборудования.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "domodedovo",
+      "city": "Домодедово",
+      "status": 200,
+      "title": "Выкуп чиллеров и агрегатов в Домодедове | PROM-SKUPKA",
+      "description": "Выкуп холодильных машин и агрегатов в Домодедове: можно предложить рабочую или остановленную технику. Условия осмотра и вывоза обсуждаются отдельно.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "ramenskoe",
+      "city": "Раменское",
+      "status": 200,
+      "title": "Купим холодильное оборудование в Раменском — PROM-SKUPKA",
+      "description": "Промышленный холод на продажу в Раменском? Пришлите сведения о модели, состоянии и составе системы для предварительного рассмотрения.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "dolgoprudnyy",
+      "city": "Долгопрудный",
+      "status": 200,
+      "title": "Выкуп промышленных холодильных машин в Долгопрудном | PROM-SKUPKA",
+      "description": "Рассмотрим выкуп чиллеров, компрессорных станций и испарителей в Долгопрудном. Начните с фотографий и доступной маркировки оборудования.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "voskresensk",
+      "city": "Воскресенск",
+      "status": 200,
+      "title": "Выкуп холодильного оборудования в Воскресенске | PROM-SKUPKA",
+      "description": "Выкуп промышленного холодильного оборудования в Воскресенске: холодильные установки и оборудование камер. Оценка по фото и маркировке; демонтаж и вывоз — после согласования.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "reutov",
+      "city": "Реутов",
+      "status": 200,
+      "title": "Выкуп промышленного холода в Реутове — PROM-SKUPKA",
+      "description": "Купим чиллеры, холодильные установки и компрессоры в Реутове. Предварительно рассмотрим фото, модель и комплектность оборудования.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "klin",
+      "city": "Клин",
+      "status": 200,
+      "title": "Выкуп чиллеров и агрегатов в Клину | PROM-SKUPKA",
+      "description": "Выкуп холодильных машин и агрегатов в Клину: можно предложить рабочую или остановленную технику. Условия осмотра и вывоза обсуждаются отдельно.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "lobnya",
+      "city": "Лобня",
+      "status": 200,
+      "title": "Купим холодильное оборудование в Лобне — PROM-SKUPKA",
+      "description": "Промышленный холод на продажу в Лобне? Пришлите сведения о модели, состоянии и составе системы для предварительного рассмотрения.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "dubna",
+      "city": "Дубна",
+      "status": 200,
+      "title": "Выкуп промышленных холодильных машин в Дубне | PROM-SKUPKA",
+      "description": "Рассмотрим выкуп чиллеров, компрессорных станций и испарителей в Дубне. Начните с фотографий и доступной маркировки оборудования.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "egorevsk",
+      "city": "Егорьевск",
+      "status": 200,
+      "title": "Выкуп холодильного оборудования в Егорьевске | PROM-SKUPKA",
+      "description": "Выкуп промышленного холодильного оборудования в Егорьевске: отдельные холодильные машины и агрегатные узлы. Оценка по фото и маркировке; демонтаж и вывоз — после согласования.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "stupino",
+      "city": "Ступино",
+      "status": 200,
+      "title": "Выкуп промышленного холода в Ступине — PROM-SKUPKA",
+      "description": "Купим чиллеры, холодильные установки и компрессоры в Ступине. Предварительно рассмотрим фото, модель и комплектность оборудования.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "pavlovskiy-posad",
+      "city": "Павловский Посад",
+      "status": 200,
+      "title": "Выкуп чиллеров и агрегатов в Павловском Посаде | PROM-SKUPKA",
+      "description": "Выкуп холодильных машин и агрегатов в Павловском Посаде: можно предложить рабочую или остановленную технику. Условия осмотра и вывоза обсуждаются отдельно.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "naro-fominsk",
+      "city": "Наро-Фоминск",
+      "status": 200,
+      "title": "Купим холодильное оборудование в Наро-Фоминске — PROM-SKUPKA",
+      "description": "Промышленный холод на продажу в Наро-Фоминске? Пришлите сведения о модели, состоянии и составе системы для предварительного рассмотрения.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "dmitrov",
+      "city": "Дмитров",
+      "status": 200,
+      "title": "Выкуп промышленных холодильных машин в Дмитрове | PROM-SKUPKA",
+      "description": "Рассмотрим выкуп чиллеров, компрессорных станций и испарителей в Дмитрове. Начните с фотографий и доступной маркировки оборудования.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "chehov",
+      "city": "Чехов",
+      "status": 200,
+      "title": "Выкуп холодильного оборудования в Чехове | PROM-SKUPKA",
+      "description": "Выкуп промышленного холодильного оборудования в Чехове: промышленные испарители и теплообменные узлы. Оценка по фото и маркировке; демонтаж и вывоз — после согласования.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "ivanteevka",
+      "city": "Ивантеевка",
+      "status": 200,
+      "title": "Выкуп промышленного холода в Ивантеевке — PROM-SKUPKA",
+      "description": "Купим чиллеры, холодильные установки и компрессоры в Ивантеевке. Предварительно рассмотрим фото, модель и комплектность оборудования.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "vidnoe",
+      "city": "Видное",
+      "status": 200,
+      "title": "Выкуп чиллеров и агрегатов в Видном | PROM-SKUPKA",
+      "description": "Выкуп холодильных машин и агрегатов в Видном: можно предложить рабочую или остановленную технику. Условия осмотра и вывоза обсуждаются отдельно.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "klimovsk",
+      "city": "Климовск",
+      "status": 200,
+      "title": "Купим холодильное оборудование в Климовске (Подольск) — PROM-SKUPKA",
+      "description": "Промышленный холод на продажу в Климовске, на территории городского округа Подольск? Пришлите сведения о модели, состоянии и составе системы для предварительного рассмотрения.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "fryazino",
+      "city": "Фрязино",
+      "status": 200,
+      "title": "Выкуп промышленных холодильных машин в Фрязино | PROM-SKUPKA",
+      "description": "Рассмотрим выкуп чиллеров, компрессорных станций и испарителей в Фрязино. Начните с фотографий и доступной маркировки оборудования.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "lytkarino",
+      "city": "Лыткарино",
+      "status": 200,
+      "title": "Выкуп холодильного оборудования в Лыткарино | PROM-SKUPKA",
+      "description": "Выкуп промышленного холодильного оборудования в Лыткарино: холодильные агрегаты для складских и коммерческих помещений. Оценка по фото и маркировке; демонтаж и вывоз — после согласования.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "solnechnogorsk",
+      "city": "Солнечногорск",
+      "status": 200,
+      "title": "Выкуп промышленного холода в Солнечногорске — PROM-SKUPKA",
+      "description": "Купим чиллеры, холодильные установки и компрессоры в Солнечногорске. Предварительно рассмотрим фото, модель и комплектность оборудования.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "dzerzhinskiy",
+      "city": "Дзержинский",
+      "status": 200,
+      "title": "Выкуп чиллеров и агрегатов в Дзержинском | PROM-SKUPKA",
+      "description": "Выкуп холодильных машин и агрегатов в Дзержинском: можно предложить рабочую или остановленную технику. Условия осмотра и вывоза обсуждаются отдельно.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "troitsk",
+      "city": "Троицк",
+      "status": 200,
+      "title": "Купим холодильное оборудование в Троицке (Москва) — PROM-SKUPKA",
+      "description": "Промышленный холод на продажу в Троицке, в составе Москвы? Пришлите сведения о модели, состоянии и составе системы для предварительного рассмотрения.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "kashira",
+      "city": "Кашира",
+      "status": 200,
+      "title": "Выкуп промышленных холодильных машин в Кашире | PROM-SKUPKA",
+      "description": "Рассмотрим выкуп чиллеров, компрессорных станций и испарителей в Кашире. Начните с фотографий и доступной маркировки оборудования.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "protvino",
+      "city": "Протвино",
+      "status": 200,
+      "title": "Выкуп холодильного оборудования в Протвино | PROM-SKUPKA",
+      "description": "Выкуп промышленного холодильного оборудования в Протвино: компрессорные станции, блоки и автоматику. Оценка по фото и маркировке; демонтаж и вывоз — после согласования.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "krasnoznamensk",
+      "city": "Краснознаменск",
+      "status": 200,
+      "title": "Выкуп промышленного холода в Краснознаменске — PROM-SKUPKA",
+      "description": "Купим чиллеры, холодильные установки и компрессоры в Краснознаменске. Предварительно рассмотрим фото, модель и комплектность оборудования.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "kotelniki",
+      "city": "Котельники",
+      "status": 200,
+      "title": "Выкуп чиллеров и агрегатов в Котельниках | PROM-SKUPKA",
+      "description": "Выкуп холодильных машин и агрегатов в Котельниках: можно предложить рабочую или остановленную технику. Условия осмотра и вывоза обсуждаются отдельно.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "istra",
+      "city": "Истра",
+      "status": 200,
+      "title": "Купим холодильное оборудование в Истре — PROM-SKUPKA",
+      "description": "Промышленный холод на продажу в Истре? Пришлите сведения о модели, состоянии и составе системы для предварительного рассмотрения.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "shcherbinka",
+      "city": "Щербинка",
+      "status": 200,
+      "title": "Выкуп промышленных холодильных машин в Щербинке (Москва) | PROM-SKUPKA",
+      "description": "Рассмотрим выкуп чиллеров, компрессорных станций и испарителей в Щербинке, в составе Москвы. Начните с фотографий и доступной маркировки оборудования.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "yubileynyy",
+      "city": "Юбилейный",
+      "status": 200,
+      "title": "Выкуп холодильного оборудования в Юбилейном (Королёв) | PROM-SKUPKA",
+      "description": "Выкуп промышленного холодильного оборудования в микрорайоне Юбилейный в Королёве: чиллеры и технологические холодильные машины. Оценка по фото и маркировке; демонтаж и вывоз — после согласования.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "shatura",
+      "city": "Шатура",
+      "status": 200,
+      "title": "Выкуп промышленного холода в Шатуре — PROM-SKUPKA",
+      "description": "Купим чиллеры, холодильные установки и компрессоры в Шатуре. Предварительно рассмотрим фото, модель и комплектность оборудования.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "mozhaysk",
+      "city": "Можайск",
+      "status": 200,
+      "title": "Выкуп чиллеров и агрегатов в Можайске | PROM-SKUPKA",
+      "description": "Выкуп холодильных машин и агрегатов в Можайске: можно предложить рабочую или остановленную технику. Условия осмотра и вывоза обсуждаются отдельно.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "likino-dulevo",
+      "city": "Ликино-Дулёво",
+      "status": 200,
+      "title": "Купим холодильное оборудование в Ликино-Дулёве — PROM-SKUPKA",
+      "description": "Промышленный холод на продажу в Ликино-Дулёве? Пришлите сведения о модели, состоянии и составе системы для предварительного рассмотрения.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "luhovitsy",
+      "city": "Луховицы",
+      "status": 200,
+      "title": "Выкуп промышленных холодильных машин в Луховицах | PROM-SKUPKA",
+      "description": "Рассмотрим выкуп чиллеров, компрессорных станций и испарителей в Луховицах. Начните с фотографий и доступной маркировки оборудования.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "dedovsk",
+      "city": "Дедовск",
+      "status": 200,
+      "title": "Выкуп холодильного оборудования в Дедовске | PROM-SKUPKA",
+      "description": "Выкуп промышленного холодильного оборудования в Дедовске: конденсаторы и другое оборудование холодильного контура. Оценка по фото и маркировке; демонтаж и вывоз — после согласования.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "krasnoarmeysk",
+      "city": "Красноармейск",
+      "status": 200,
+      "title": "Выкуп промышленного холода в Красноармейске — PROM-SKUPKA",
+      "description": "Купим чиллеры, холодильные установки и компрессоры в Красноармейске. Предварительно рассмотрим фото, модель и комплектность оборудования.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "ozery",
+      "city": "Озёры",
+      "status": 200,
+      "title": "Выкуп чиллеров и агрегатов в Озёрах | PROM-SKUPKA",
+      "description": "Выкуп холодильных машин и агрегатов в Озёрах: можно предложить рабочую или остановленную технику. Условия осмотра и вывоза обсуждаются отдельно.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "zaraysk",
+      "city": "Зарайск",
+      "status": 200,
+      "title": "Купим холодильное оборудование в Зарайске — PROM-SKUPKA",
+      "description": "Промышленный холод на продажу в Зарайске? Пришлите сведения о модели, состоянии и составе системы для предварительного рассмотрения.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "losino-petrovskiy",
+      "city": "Лосино-Петровский",
+      "status": 200,
+      "title": "Выкуп промышленных холодильных машин в Лосино-Петровском | PROM-SKUPKA",
+      "description": "Рассмотрим выкуп чиллеров, компрессорных станций и испарителей в Лосино-Петровском. Начните с фотографий и доступной маркировки оборудования.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "volokolamsk",
+      "city": "Волоколамск",
+      "status": 200,
+      "title": "Выкуп холодильного оборудования в Волоколамске | PROM-SKUPKA",
+      "description": "Выкуп промышленного холодильного оборудования в Волоколамске: компрессорно-конденсаторные агрегаты и компрессоры. Оценка по фото и маркировке; демонтаж и вывоз — после согласования.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "elektrogorsk",
+      "city": "Электрогорск",
+      "status": 200,
+      "title": "Выкуп промышленного холода в Электрогорске — PROM-SKUPKA",
+      "description": "Купим чиллеры, холодильные установки и компрессоры в Электрогорске. Предварительно рассмотрим фото, модель и комплектность оборудования.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "kubinka",
+      "city": "Кубинка",
+      "status": 200,
+      "title": "Выкуп чиллеров и агрегатов в Кубинке | PROM-SKUPKA",
+      "description": "Выкуп холодильных машин и агрегатов в Кубинке: можно предложить рабочую или остановленную технику. Условия осмотра и вывоза обсуждаются отдельно.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "staraya-kupavna",
+      "city": "Старая Купавна",
+      "status": 200,
+      "title": "Купим холодильное оборудование в Старой Купавне — PROM-SKUPKA",
+      "description": "Промышленный холод на продажу в Старой Купавне? Пришлите сведения о модели, состоянии и составе системы для предварительного рассмотрения.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "kurovskoe",
+      "city": "Куровское",
+      "status": 200,
+      "title": "Выкуп промышленных холодильных машин в Куровском | PROM-SKUPKA",
+      "description": "Рассмотрим выкуп чиллеров, компрессорных станций и испарителей в Куровском. Начните с фотографий и доступной маркировки оборудования.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "hotkovo",
+      "city": "Хотьково",
+      "status": 200,
+      "title": "Выкуп холодильного оборудования в Хотькове | PROM-SKUPKA",
+      "description": "Выкуп промышленного холодильного оборудования в Хотькове: комплектные системы промышленного охлаждения. Оценка по фото и маркировке; демонтаж и вывоз — после согласования.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "bronnitsy",
+      "city": "Бронницы",
+      "status": 200,
+      "title": "Выкуп промышленного холода в Бронницах — PROM-SKUPKA",
+      "description": "Купим чиллеры, холодильные установки и компрессоры в Бронницах. Предварительно рассмотрим фото, модель и комплектность оборудования.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "chernogolovka",
+      "city": "Черноголовка",
+      "status": 200,
+      "title": "Выкуп чиллеров и агрегатов в Черноголовке | PROM-SKUPKA",
+      "description": "Выкуп холодильных машин и агрегатов в Черноголовке: можно предложить рабочую или остановленную технику. Условия осмотра и вывоза обсуждаются отдельно.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "roshal",
+      "city": "Рошаль",
+      "status": 200,
+      "title": "Купим холодильное оборудование в Рошале — PROM-SKUPKA",
+      "description": "Промышленный холод на продажу в Рошале? Пришлите сведения о модели, состоянии и составе системы для предварительного рассмотрения.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "pushchino",
+      "city": "Пущино",
+      "status": 200,
+      "title": "Выкуп промышленных холодильных машин в Пущино | PROM-SKUPKA",
+      "description": "Рассмотрим выкуп чиллеров, компрессорных станций и испарителей в Пущино. Начните с фотографий и доступной маркировки оборудования.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "elektrougli",
+      "city": "Электроугли",
+      "status": 200,
+      "title": "Выкуп холодильного оборудования в Электроуглях | PROM-SKUPKA",
+      "description": "Выкуп промышленного холодильного оборудования в Электроуглях: холодильные установки и оборудование камер. Оценка по фото и маркировке; демонтаж и вывоз — после согласования.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "aprelevka",
+      "city": "Апрелевка",
+      "status": 200,
+      "title": "Выкуп промышленного холода в Апрелевке — PROM-SKUPKA",
+      "description": "Купим чиллеры, холодильные установки и компрессоры в Апрелевке. Предварительно рассмотрим фото, модель и комплектность оборудования.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "moskovskiy",
+      "city": "Московский",
+      "status": 200,
+      "title": "Выкуп чиллеров и агрегатов в Московском (Новая Москва) | PROM-SKUPKA",
+      "description": "Выкуп холодильных машин и агрегатов в Московском, в составе Москвы: можно предложить рабочую или остановленную технику. Условия осмотра и вывоза обсуждаются отдельно.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "golitsyno",
+      "city": "Голицыно",
+      "status": 200,
+      "title": "Купим холодильное оборудование в Голицыно — PROM-SKUPKA",
+      "description": "Промышленный холод на продажу в Голицыно? Пришлите сведения о модели, состоянии и составе системы для предварительного рассмотрения.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "zvenigorod",
+      "city": "Звенигород",
+      "status": 200,
+      "title": "Выкуп промышленных холодильных машин в Звенигороде | PROM-SKUPKA",
+      "description": "Рассмотрим выкуп чиллеров, компрессорных станций и испарителей в Звенигороде. Начните с фотографий и доступной маркировки оборудования.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "peresvet",
+      "city": "Пересвет",
+      "status": 200,
+      "title": "Выкуп холодильного оборудования в Пересвете | PROM-SKUPKA",
+      "description": "Выкуп промышленного холодильного оборудования в Пересвете: отдельные холодильные машины и агрегатные узлы. Оценка по фото и маркировке; демонтаж и вывоз — после согласования.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "ruza",
+      "city": "Руза",
+      "status": 200,
+      "title": "Выкуп промышленного холода в Рузе — PROM-SKUPKA",
+      "description": "Купим чиллеры, холодильные установки и компрессоры в Рузе. Предварительно рассмотрим фото, модель и комплектность оборудования.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "taldom",
+      "city": "Талдом",
+      "status": 200,
+      "title": "Выкуп чиллеров и агрегатов в Талдоме | PROM-SKUPKA",
+      "description": "Выкуп холодильных машин и агрегатов в Талдоме: можно предложить рабочую или остановленную технику. Условия осмотра и вывоза обсуждаются отдельно.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "krasnozavodsk",
+      "city": "Краснозаводск",
+      "status": 200,
+      "title": "Купим холодильное оборудование в Краснозаводске — PROM-SKUPKA",
+      "description": "Промышленный холод на продажу в Краснозаводске? Пришлите сведения о модели, состоянии и составе системы для предварительного рассмотрения.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "yahroma",
+      "city": "Яхрома",
+      "status": 200,
+      "title": "Выкуп промышленных холодильных машин в Яхроме | PROM-SKUPKA",
+      "description": "Рассмотрим выкуп чиллеров, компрессорных станций и испарителей в Яхроме. Начните с фотографий и доступной маркировки оборудования.",
+      "checks": {
+        "http_200": true,
+        "title_exact": true,
+        "description_exact": true,
+        "h1_exact": true,
+        "canonical": true,
+        "index_follow": true,
+        "social_meta": true,
+        "schema_types": true,
+        "schema_parse": true,
+        "area_served_matches": true,
+        "six_equipment_cards": true,
+        "eight_gallery_cards": true,
+        "four_faqs": true,
+        "76_city_links": true,
+        "six_other_city_links": false,
+        "form_action": true,
+        "form_city": true,
+        "form_source": true,
+        "no_cta_block": true,
+        "no_php_error": true
+      },
+      "failed": [
+        "six_other_city_links"
+      ]
+    }
+  ]
+}

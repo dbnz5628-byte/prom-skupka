@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "40b8c2c89da5a37ad02e8d6f6990674f65d3decf",
+  "run_id": "47809311517",
+  "manifests": [
+    {
+      "path": "inbox/final-audit-all-city-pages-75-20261207-r2.json",
+      "name": "Final audit of all 75 unique city SEO landing pages (hash import corrected)",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 480,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}

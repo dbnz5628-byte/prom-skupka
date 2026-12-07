@@ -1,0 +1,483 @@
+{
+  "total_city_pages": 75,
+  "http_200": 75,
+  "all_city_checks_pass": false,
+  "passed_city_pages": 0,
+  "failed_city_pages": [
+    {
+      "slug": "balashiha",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "himki",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "podolsk",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "korolev",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "lyubertsy",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "mytishchi",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "kolomna",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "odintsovo",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "zheleznodorozhnyy",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "serpuhov",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "krasnogorsk",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "orehovo-zuevo",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "shchelkovo",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "sergiev-posad",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "zhukovskiy",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "pushkino",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "noginsk",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "domodedovo",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "ramenskoe",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "dolgoprudnyy",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "voskresensk",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "reutov",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "klin",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "lobnya",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "dubna",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "egorevsk",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "stupino",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "pavlovskiy-posad",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "naro-fominsk",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "dmitrov",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "chehov",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "ivanteevka",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "vidnoe",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "klimovsk",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "fryazino",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "lytkarino",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "solnechnogorsk",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "dzerzhinskiy",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "troitsk",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "kashira",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "protvino",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "krasnoznamensk",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "kotelniki",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "istra",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "shcherbinka",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "yubileynyy",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "shatura",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "mozhaysk",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "likino-dulevo",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "luhovitsy",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "dedovsk",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "krasnoarmeysk",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "ozery",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "zaraysk",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "losino-petrovskiy",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "volokolamsk",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "elektrogorsk",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "kubinka",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "staraya-kupavna",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "kurovskoe",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "hotkovo",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "bronnitsy",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "chernogolovka",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "roshal",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "pushchino",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "elektrougli",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "aprelevka",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "moskovskiy",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "golitsyno",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "zvenigorod",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "peresvet",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "ruza",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "taldom",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "krasnozavodsk",
+      "failed": [
+        "six_other_city_links"
+      ]
+    },
+    {
+      "slug": "yahroma",
+      "failed": [
+        "six_other_city_links"
+      ]
+    }
+  ],
+  "unique_live_titles": true,
+  "unique_live_descriptions": true,
+  "title_count": 75,
+  "description_count": 75,
+  "robots": {
+    "status": 200,
+    "has_sitemap": true
+  },
+  "sitemap": {
+    "status": 200,
+    "url_count": 95,
+    "all_city_urls_present": true
+  },
+  "elektrostal_exemplar": {
+    "http_200": true,
+    "canonical": true,
+    "one_h1": true,
+    "cta_absent": true,
+    "directory_76": true,
+    "not_generic": true
+  },
+  "template_hash": "3c8bc497082eaf161ffde4d692d8ee0e8083879dcef3503d3c47c1d98daeffe8",
+  "content_hash": "ef17c723b535a40a78788f79ee627beb4c3c55a412554a2d4935cd4b298fff3a",
+  "css_hash": "970d1bfce74fdccb0129ef7b9f481cbed7990919a97215b9bc1ee6968cd0493b",
+  "database_modified": false
+}
