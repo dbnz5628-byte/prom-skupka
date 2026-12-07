@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "D:\a\prom-skupka\prom-skupka\cloud-sandbox-output\tasks\verify-city-button-directory\workspace\_cloud_task.py", line 70, in <module>
+    if not any("homepage-legacy.css" in x for x in data["loadedStylesheets"]): raise RuntimeError("Legacy stylesheet import was not loaded.")
+                                                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Legacy stylesheet import was not loaded.

@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "8fa3003baa4203d4e7980ecf9089ca380438613a",
+  "run_id": "47801329075",
+  "manifests": [
+    {
+      "path": "inbox/verify-elektrostal-button-city-directory-20261207.json",
+      "name": "Verify Elektrostal submit control and shared city directory after update",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 300,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}

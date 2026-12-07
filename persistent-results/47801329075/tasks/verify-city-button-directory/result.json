@@ -1,0 +1,22 @@
+{
+  "id": "verify-city-button-directory",
+  "name": "Verify 46px submit button, 76 city links, block position and mobile/desktop layout",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 270,
+  "duration_seconds": 8.782,
+  "started_at_utc": "2026-12-07T10:33:52.492351+00:00",
+  "finished_at_utc": "2026-12-07T10:34:01.273737+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\verify-city-button-directory\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/verify-city-button-directory/workspace",
+  "stdout": "tasks/verify-city-button-directory/stdout.log",
+  "stderr": "tasks/verify-city-button-directory/stderr.log",
+  "artifacts": [],
+  "error": "Task process exited with code 1."
+}
