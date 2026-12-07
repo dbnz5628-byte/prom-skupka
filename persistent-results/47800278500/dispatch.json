@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "b55e2234efd1cda5b60db11b9816054c5de7ee42",
+  "run_id": "47800278500",
+  "manifests": [
+    {
+      "path": "inbox/site-preflight-elektrostal-adjustments-20261207.json",
+      "name": "Read-only Site Handler preflight before Elektrostal page adjustments",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 180,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}
