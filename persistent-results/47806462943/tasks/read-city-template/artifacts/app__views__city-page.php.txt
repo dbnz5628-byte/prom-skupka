@@ -1,0 +1,120 @@
+<?php
+if (!defined('PROM_PREVIEW_BOOTSTRAPPED')) {
+    http_response_code(404);
+    exit;
+}
+$cityCatalog = require APP_ROOT . '/config/cities.php';
+if (!isset($citySlug, $cityCatalog[$citySlug])) {
+    http_response_code(404);
+    require APP_ROOT . '/views/404.php';
+    exit;
+}
+$activeCity = $cityCatalog[$citySlug];
+$cityName = (string) $activeCity['name'];
+$pageTitle = 'Выкуп промышленного холодильного оборудования в ' . $cityName;
+$fullPageTitle = $pageTitle . ' — PROM-SKUPKA';
+$pageDescription = 'Выкуп промышленного холодильного оборудования в ' . $cityName . ': холодильные машины, компрессоры, испарители и конденсаторы. Предварительная оценка по фото.';
+$canonicalUrl = 'https://prom-skupka.ru' . preview_url($activeCity['slug'] . '/');
+$activePage = 'geography';
+$extraStylesheet = 'assets/css/homepage-legacy.css';
+require APP_ROOT . '/views/header.php';
+?>
+<section class="page-hero city-page-hero">
+  <div class="container">
+    <nav class="breadcrumbs" aria-label="Хлебные крошки">
+      <a href="<?= h(preview_url()) ?>">Главная</a>
+      <span aria-hidden="true">/</span>
+      <a href="<?= h(preview_url('geography/')) ?>">География работы</a>
+      <span aria-hidden="true">/</span>
+      <span><?= h($cityName) ?></span>
+    </nav>
+    <span class="eyebrow">ВЫКУП ОБОРУДОВАНИЯ · <?= h($activeCity['group']) ?></span>
+    <h1>Выкуп промышленного холодильного оборудования в <?= h($cityName) ?></h1>
+    <p class="hero-lead">Рассматриваем предложения по выкупу промышленного холодильного оборудования в <?= h($cityName) ?> и по Московской области. Для начала обсуждения можно отправить фотографии, маркировку и краткое описание оборудования.</p>
+    <div class="hero-actions">
+      <a class="button button-primary" href="#site-quote-modal" data-open-quote>Отправить оборудование на оценку</a>
+      <a class="button button-secondary" href="tel:<?= h($siteConfig['phone_link']) ?>">Позвонить <?= h($siteConfig['phone_display']) ?></a>
+    </div>
+  </div>
+</section>
+
+<section class="section city-page-content">
+  <div class="container content-narrow">
+    <span class="eyebrow">РАБОТАЕМ В <?= h($cityName) ?></span>
+    <h2>Какое оборудование можно предложить в <?= h($cityName) ?></h2>
+    <p class="content-intro">В <?= h($cityName) ?> рассматриваем как отдельные агрегаты, так и комплектные системы промышленного холода. Можно обратиться с новым, бывшим в эксплуатации или неисправным оборудованием. Возможность осмотра, демонтажа, погрузки и вывоза обсуждается индивидуально после уточнения характеристик и условий на объекте.</p>
+    <div class="city-facts" aria-label="Основная информация">
+      <span>Новое, бывшее в эксплуатации и неисправное оборудование</span>
+      <span>Предварительное обсуждение по фотографиям и маркировке</span>
+      <span>Условия демонтажа и вывоза согласуются заранее</span>
+    </div>
+
+    <div class="section-heading">
+      <h2>Основные категории выкупа</h2>
+      <p>Для первичной оценки укажите модель, состояние, комплектность и местонахождение оборудования в <?= h($cityName) ?>.</p>
+    </div>
+    <div class="card-grid city-equipment-grid">
+      <article class="info-card">
+        <span class="card-number">01</span>
+        <h3>Холодильные машины и установки</h3>
+        <p>Промышленные холодильные машины, установки и системы охлаждения в различном состоянии.</p>
+      </article>
+      <article class="info-card">
+        <span class="card-number">02</span>
+        <h3>Компрессоры и агрегаты</h3>
+        <p>Компрессоры, компрессорные станции, блоки и отдельные агрегатные узлы.</p>
+      </article>
+      <article class="info-card">
+        <span class="card-number">03</span>
+        <h3>Испарители</h3>
+        <p>Промышленные испарители и теплообменное оборудование холодильных систем.</p>
+      </article>
+      <article class="info-card">
+        <span class="card-number">04</span>
+        <h3>Конденсаторы</h3>
+        <p>Воздушные и водяные конденсаторы, а также другое холодильное оборудование.</p>
+      </article>
+      <article class="info-card">
+        <span class="card-number">05</span>
+        <h3>Отдельные узлы и комплектующие</h3>
+        <p>Оборудование и компоненты, снятые с объекта или доступные отдельно от системы.</p>
+      </article>
+      <article class="info-card">
+        <span class="card-number">06</span>
+        <h3>Оборудование под демонтаж</h3>
+        <p>Рассматриваем предложения с объекта; состав и условия работ уточняются заранее.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section-muted city-page-steps">
+  <div class="container split-section">
+    <div>
+      <span class="eyebrow">ПОРЯДОК РАБОТЫ</span>
+      <h2>Как проходит обсуждение выкупа в <?= h($cityName) ?></h2>
+      <p>Сначала знакомимся с оборудованием и условиями на объекте, затем обсуждаем возможную оценку и дальнейшие действия.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><b>01</b><div><h3>Отправьте информацию</h3><p>Фотографии общего вида, маркировки, модель и город <?= h($cityName) ?>.</p></div></div>
+      <div class="step"><b>02</b><div><h3>Уточним характеристики</h3><p>Обсудим состояние, комплектность, доступ к оборудованию и его местонахождение.</p></div></div>
+      <div class="step"><b>03</b><div><h3>Согласуем условия</h3><p>Обсудим оценку, возможность осмотра, демонтажа, погрузки и вывоза.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section city-page-cta">
+  <div class="container cta-panel">
+    <div>
+      <span class="eyebrow">PROM-SKUPKA · <?= h($cityName) ?></span>
+      <h2>Есть промышленное холодильное оборудование в <?= h($cityName) ?>?</h2>
+      <p>Отправьте фотографии и доступную информацию. Укажите модель, состояние и местонахождение — обсудим возможность выкупа и дальнейшие действия.</p>
+    </div>
+    <a class="button button-primary" href="#site-quote-modal" data-open-quote>Отправить заявку</a>
+  </div>
+</section>
+
+<div id="legacy-home-content">
+  <?php require APP_ROOT . '/views/partials/service-area.php'; ?>
+</div>
+<?php require APP_ROOT . '/views/footer.php'; ?>

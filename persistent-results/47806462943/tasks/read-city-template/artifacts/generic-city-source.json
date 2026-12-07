@@ -1,0 +1,45 @@
+{
+  "app/views/city-page.php": {
+    "bytes": 8150,
+    "artifact": "app__views__city-page.php.txt"
+  },
+  "app/config/cities.php": {
+    "bytes": 11203,
+    "artifact": "app__config__cities.php.txt"
+  },
+  "app/config/site.php": {
+    "bytes": 555,
+    "artifact": "app__config__site.php.txt"
+  },
+  "app/views/partials/service-area.php": {
+    "bytes": 27530,
+    "artifact": "app__views__partials__service-area.php.txt"
+  },
+  "app/views/partials/quote-form.php": {
+    "error": "SiteFileNotFoundError: Запрошенный файл или путь не найден."
+  },
+  "assets/css/elektrostal-city.css": {
+    "bytes": 15184,
+    "artifact": "assets__css__elektrostal-city.css.txt"
+  },
+  "assets/css/site-expansion.css": {
+    "bytes": 28179,
+    "artifact": "assets__css__site-expansion.css.txt"
+  },
+  "assets/css/site.css": {
+    "bytes": 24688,
+    "artifact": "assets__css__site.css.txt"
+  },
+  "assets/css/responsive.css": {
+    "bytes": 1899,
+    "artifact": "assets__css__responsive.css.txt"
+  },
+  ".htaccess": {
+    "bytes": 42,
+    "artifact": ".htaccess.txt"
+  },
+  "app/bootstrap.php": {
+    "bytes": 1633,
+    "artifact": "app__bootstrap.php.txt"
+  }
+}

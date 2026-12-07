@@ -1,0 +1,34 @@
+{
+  "id": "read-city-template",
+  "name": "Read generic city template, city config and CSS",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 270,
+  "duration_seconds": 8.213,
+  "started_at_utc": "2026-12-07T11:05:31.390387+00:00",
+  "finished_at_utc": "2026-12-07T11:05:39.606105+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\read-city-template\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/read-city-template/workspace",
+  "stdout": "tasks/read-city-template/stdout.log",
+  "stderr": "tasks/read-city-template/stderr.log",
+  "artifacts": [
+    "tasks/read-city-template/artifacts/.htaccess.txt",
+    "tasks/read-city-template/artifacts/app__bootstrap.php.txt",
+    "tasks/read-city-template/artifacts/app__config__cities.php.txt",
+    "tasks/read-city-template/artifacts/app__config__site.php.txt",
+    "tasks/read-city-template/artifacts/app__views__city-page.php.txt",
+    "tasks/read-city-template/artifacts/app__views__partials__service-area.php.txt",
+    "tasks/read-city-template/artifacts/assets__css__elektrostal-city.css.txt",
+    "tasks/read-city-template/artifacts/assets__css__responsive.css.txt",
+    "tasks/read-city-template/artifacts/assets__css__site-expansion.css.txt",
+    "tasks/read-city-template/artifacts/assets__css__site.css.txt",
+    "tasks/read-city-template/artifacts/generic-city-source.json"
+  ],
+  "error": null
+}

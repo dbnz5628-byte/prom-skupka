@@ -1,0 +1,385 @@
+<?php
+declare(strict_types=1);
+
+return [
+    "balashiha" => [
+        'slug' => "balashiha",
+        'name' => "Балашиха",
+        'group' => "Крупные города",
+    ],
+    "himki" => [
+        'slug' => "himki",
+        'name' => "Химки",
+        'group' => "Крупные города",
+    ],
+    "podolsk" => [
+        'slug' => "podolsk",
+        'name' => "Подольск",
+        'group' => "Крупные города",
+    ],
+    "korolev" => [
+        'slug' => "korolev",
+        'name' => "Королёв",
+        'group' => "Крупные города",
+    ],
+    "lyubertsy" => [
+        'slug' => "lyubertsy",
+        'name' => "Люберцы",
+        'group' => "Крупные города",
+    ],
+    "mytishchi" => [
+        'slug' => "mytishchi",
+        'name' => "Мытищи",
+        'group' => "Крупные города",
+    ],
+    "elektrostal" => [
+        'slug' => "elektrostal",
+        'name' => "Электросталь",
+        'group' => "Крупные города",
+    ],
+    "kolomna" => [
+        'slug' => "kolomna",
+        'name' => "Коломна",
+        'group' => "Крупные города",
+    ],
+    "odintsovo" => [
+        'slug' => "odintsovo",
+        'name' => "Одинцово",
+        'group' => "Крупные города",
+    ],
+    "zheleznodorozhnyy" => [
+        'slug' => "zheleznodorozhnyy",
+        'name' => "Железнодорожный",
+        'group' => "Крупные города",
+    ],
+    "serpuhov" => [
+        'slug' => "serpuhov",
+        'name' => "Серпухов",
+        'group' => "Крупные города",
+    ],
+    "krasnogorsk" => [
+        'slug' => "krasnogorsk",
+        'name' => "Красногорск",
+        'group' => "Крупные города",
+    ],
+    "orehovo-zuevo" => [
+        'slug' => "orehovo-zuevo",
+        'name' => "Орехово-Зуево",
+        'group' => "Крупные города",
+    ],
+    "shchelkovo" => [
+        'slug' => "shchelkovo",
+        'name' => "Щёлково",
+        'group' => "Крупные города",
+    ],
+    "sergiev-posad" => [
+        'slug' => "sergiev-posad",
+        'name' => "Сергиев Посад",
+        'group' => "Крупные города",
+    ],
+    "zhukovskiy" => [
+        'slug' => "zhukovskiy",
+        'name' => "Жуковский",
+        'group' => "Крупные города",
+    ],
+    "pushkino" => [
+        'slug' => "pushkino",
+        'name' => "Пушкино",
+        'group' => "Крупные города",
+    ],
+    "noginsk" => [
+        'slug' => "noginsk",
+        'name' => "Ногинск",
+        'group' => "Крупные города",
+    ],
+    "domodedovo" => [
+        'slug' => "domodedovo",
+        'name' => "Домодедово",
+        'group' => "Крупные города",
+    ],
+    "ramenskoe" => [
+        'slug' => "ramenskoe",
+        'name' => "Раменское",
+        'group' => "Средние города",
+    ],
+    "dolgoprudnyy" => [
+        'slug' => "dolgoprudnyy",
+        'name' => "Долгопрудный",
+        'group' => "Средние города",
+    ],
+    "voskresensk" => [
+        'slug' => "voskresensk",
+        'name' => "Воскресенск",
+        'group' => "Средние города",
+    ],
+    "reutov" => [
+        'slug' => "reutov",
+        'name' => "Реутов",
+        'group' => "Средние города",
+    ],
+    "klin" => [
+        'slug' => "klin",
+        'name' => "Клин",
+        'group' => "Средние города",
+    ],
+    "lobnya" => [
+        'slug' => "lobnya",
+        'name' => "Лобня",
+        'group' => "Средние города",
+    ],
+    "dubna" => [
+        'slug' => "dubna",
+        'name' => "Дубна",
+        'group' => "Средние города",
+    ],
+    "egorevsk" => [
+        'slug' => "egorevsk",
+        'name' => "Егорьевск",
+        'group' => "Средние города",
+    ],
+    "stupino" => [
+        'slug' => "stupino",
+        'name' => "Ступино",
+        'group' => "Средние города",
+    ],
+    "pavlovskiy-posad" => [
+        'slug' => "pavlovskiy-posad",
+        'name' => "Павловский Посад",
+        'group' => "Средние города",
+    ],
+    "naro-fominsk" => [
+        'slug' => "naro-fominsk",
+        'name' => "Наро-Фоминск",
+        'group' => "Средние города",
+    ],
+    "dmitrov" => [
+        'slug' => "dmitrov",
+        'name' => "Дмитров",
+        'group' => "Средние города",
+    ],
+    "chehov" => [
+        'slug' => "chehov",
+        'name' => "Чехов",
+        'group' => "Средние города",
+    ],
+    "ivanteevka" => [
+        'slug' => "ivanteevka",
+        'name' => "Ивантеевка",
+        'group' => "Средние города",
+    ],
+    "vidnoe" => [
+        'slug' => "vidnoe",
+        'name' => "Видное",
+        'group' => "Средние города",
+    ],
+    "klimovsk" => [
+        'slug' => "klimovsk",
+        'name' => "Климовск",
+        'group' => "Средние города",
+    ],
+    "fryazino" => [
+        'slug' => "fryazino",
+        'name' => "Фрязино",
+        'group' => "Средние города",
+    ],
+    "lytkarino" => [
+        'slug' => "lytkarino",
+        'name' => "Лыткарино",
+        'group' => "Средние города",
+    ],
+    "solnechnogorsk" => [
+        'slug' => "solnechnogorsk",
+        'name' => "Солнечногорск",
+        'group' => "Средние города",
+    ],
+    "dzerzhinskiy" => [
+        'slug' => "dzerzhinskiy",
+        'name' => "Дзержинский",
+        'group' => "Малые города",
+    ],
+    "troitsk" => [
+        'slug' => "troitsk",
+        'name' => "Троицк",
+        'group' => "Малые города",
+    ],
+    "kashira" => [
+        'slug' => "kashira",
+        'name' => "Кашира",
+        'group' => "Малые города",
+    ],
+    "protvino" => [
+        'slug' => "protvino",
+        'name' => "Протвино",
+        'group' => "Малые города",
+    ],
+    "krasnoznamensk" => [
+        'slug' => "krasnoznamensk",
+        'name' => "Краснознаменск",
+        'group' => "Малые города",
+    ],
+    "kotelniki" => [
+        'slug' => "kotelniki",
+        'name' => "Котельники",
+        'group' => "Малые города",
+    ],
+    "istra" => [
+        'slug' => "istra",
+        'name' => "Истра",
+        'group' => "Малые города",
+    ],
+    "shcherbinka" => [
+        'slug' => "shcherbinka",
+        'name' => "Щербинка",
+        'group' => "Малые города",
+    ],
+    "yubileynyy" => [
+        'slug' => "yubileynyy",
+        'name' => "Юбилейный",
+        'group' => "Малые города",
+    ],
+    "shatura" => [
+        'slug' => "shatura",
+        'name' => "Шатура",
+        'group' => "Малые города",
+    ],
+    "mozhaysk" => [
+        'slug' => "mozhaysk",
+        'name' => "Можайск",
+        'group' => "Малые города",
+    ],
+    "likino-dulevo" => [
+        'slug' => "likino-dulevo",
+        'name' => "Ликино-Дулёво",
+        'group' => "Малые города",
+    ],
+    "luhovitsy" => [
+        'slug' => "luhovitsy",
+        'name' => "Луховицы",
+        'group' => "Малые города",
+    ],
+    "dedovsk" => [
+        'slug' => "dedovsk",
+        'name' => "Дедовск",
+        'group' => "Малые города",
+    ],
+    "krasnoarmeysk" => [
+        'slug' => "krasnoarmeysk",
+        'name' => "Красноармейск",
+        'group' => "Малые города",
+    ],
+    "ozery" => [
+        'slug' => "ozery",
+        'name' => "Озёры",
+        'group' => "Малые города",
+    ],
+    "zaraysk" => [
+        'slug' => "zaraysk",
+        'name' => "Зарайск",
+        'group' => "Малые города",
+    ],
+    "losino-petrovskiy" => [
+        'slug' => "losino-petrovskiy",
+        'name' => "Лосино-Петровский",
+        'group' => "Малые города",
+    ],
+    "volokolamsk" => [
+        'slug' => "volokolamsk",
+        'name' => "Волоколамск",
+        'group' => "Малые города",
+    ],
+    "elektrogorsk" => [
+        'slug' => "elektrogorsk",
+        'name' => "Электрогорск",
+        'group' => "Малые города",
+    ],
+    "kubinka" => [
+        'slug' => "kubinka",
+        'name' => "Кубинка",
+        'group' => "Малые города",
+    ],
+    "staraya-kupavna" => [
+        'slug' => "staraya-kupavna",
+        'name' => "Старая Купавна",
+        'group' => "Малые города",
+    ],
+    "kurovskoe" => [
+        'slug' => "kurovskoe",
+        'name' => "Куровское",
+        'group' => "Малые города",
+    ],
+    "hotkovo" => [
+        'slug' => "hotkovo",
+        'name' => "Хотьково",
+        'group' => "Малые города",
+    ],
+    "bronnitsy" => [
+        'slug' => "bronnitsy",
+        'name' => "Бронницы",
+        'group' => "Малые города",
+    ],
+    "chernogolovka" => [
+        'slug' => "chernogolovka",
+        'name' => "Черноголовка",
+        'group' => "Малые города",
+    ],
+    "roshal" => [
+        'slug' => "roshal",
+        'name' => "Рошаль",
+        'group' => "Малые города",
+    ],
+    "pushchino" => [
+        'slug' => "pushchino",
+        'name' => "Пущино",
+        'group' => "Малые города",
+    ],
+    "elektrougli" => [
+        'slug' => "elektrougli",
+        'name' => "Электроугли",
+        'group' => "Малые города",
+    ],
+    "aprelevka" => [
+        'slug' => "aprelevka",
+        'name' => "Апрелевка",
+        'group' => "Малые города",
+    ],
+    "moskovskiy" => [
+        'slug' => "moskovskiy",
+        'name' => "Московский",
+        'group' => "Малые города",
+    ],
+    "golitsyno" => [
+        'slug' => "golitsyno",
+        'name' => "Голицыно",
+        'group' => "Малые города",
+    ],
+    "zvenigorod" => [
+        'slug' => "zvenigorod",
+        'name' => "Звенигород",
+        'group' => "Малые города",
+    ],
+    "peresvet" => [
+        'slug' => "peresvet",
+        'name' => "Пересвет",
+        'group' => "Малые города",
+    ],
+    "ruza" => [
+        'slug' => "ruza",
+        'name' => "Руза",
+        'group' => "Малые города",
+    ],
+    "taldom" => [
+        'slug' => "taldom",
+        'name' => "Талдом",
+        'group' => "Малые города",
+    ],
+    "krasnozavodsk" => [
+        'slug' => "krasnozavodsk",
+        'name' => "Краснозаводск",
+        'group' => "Малые города",
+    ],
+    "yahroma" => [
+        'slug' => "yahroma",
+        'name' => "Яхрома",
+        'group' => "Малые города",
+    ],
+];

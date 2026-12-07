@@ -1,0 +1,1569 @@
+
+### app/views/city-page.php ###
+<?php
+if (!defined('PROM_PREVIEW_BOOTSTRAPPED')) {
+    http_response_code(404);
+    exit;
+}
+$cityCatalog = require APP_ROOT . '/config/cities.php';
+if (!isset($citySlug, $cityCatalog[$citySlug])) {
+    http_response_code(404);
+    require APP_ROOT . '/views/404.php';
+    exit;
+}
+$activeCity = $cityCatalog[$citySlug];
+$cityName = (string) $activeCity['name'];
+$pageTitle = 'Выкуп промышленного холодильного оборудования в ' . $cityName;
+$fullPageTitle = $pageTitle . ' — PROM-SKUPKA';
+$pageDescription = 'Выкуп промышленного холодильного оборудования в ' . $cityName . ': холодильные машины, компрессоры, испарители и конденсаторы. Предварительная оценка по фото.';
+$canonicalUrl = 'https://prom-skupka.ru' . preview_url($activeCity['slug'] . '/');
+$activePage = 'geography';
+$extraStylesheet = 'assets/css/homepage-legacy.css';
+require APP_ROOT . '/views/header.php';
+?>
+<section class="page-hero city-page-hero">
+  <div class="container">
+    <nav class="breadcrumbs" aria-label="Хлебные крошки">
+      <a href="<?= h(preview_url()) ?>">Главная</a>
+      <span aria-hidden="true">/</span>
+      <a href="<?= h(preview_url('geography/')) ?>">География работы</a>
+      <span aria-hidden="true">/</span>
+      <span><?= h($cityName) ?></span>
+    </nav>
+    <span class="eyebrow">ВЫКУП ОБОРУДОВАНИЯ · <?= h($activeCity['group']) ?></span>
+    <h1>Выкуп промышленного холодильного оборудования в <?= h($cityName) ?></h1>
+    <p class="hero-lead">Рассматриваем предложения по выкупу промышленного холодильного оборудования в <?= h($cityName) ?> и по Московской области. Для начала обсуждения можно отправить фотографии, маркировку и краткое описание оборудования.</p>
+    <div class="hero-actions">
+      <a class="button button-primary" href="#site-quote-modal" data-open-quote>Отправить оборудование на оценку</a>
+      <a class="button button-secondary" href="tel:<?= h($siteConfig['phone_link']) ?>">Позвонить <?= h($siteConfig['phone_display']) ?></a>
+    </div>
+  </div>
+</section>
+
+<section class="section city-page-content">
+  <div class="container content-narrow">
+    <span class="eyebrow">РАБОТАЕМ В <?= h($cityName) ?></span>
+    <h2>Какое оборудование можно предложить в <?= h($cityName) ?></h2>
+    <p class="content-intro">В <?= h($cityName) ?> рассматриваем как отдельные агрегаты, так и комплектные системы промышленного холода. Можно обратиться с новым, бывшим в эксплуатации или неисправным оборудованием. Возможность осмотра, демонтажа, погрузки и вывоза обсуждается индивидуально после уточнения характеристик и условий на объекте.</p>
+    <div class="city-facts" aria-label="Основная информация">
+      <span>Новое, бывшее в эксплуатации и неисправное оборудование</span>
+      <span>Предварительное обсуждение по фотографиям и маркировке</span>
+      <span>Условия демонтажа и вывоза согласуются заранее</span>
+    </div>
+
+    <div class="section-heading">
+      <h2>Основные категории выкупа</h2>
+      <p>Для первичной оценки укажите модель, состояние, комплектность и местонахождение оборудования в <?= h($cityName) ?>.</p>
+    </div>
+    <div class="card-grid city-equipment-grid">
+      <article class="info-card">
+        <span class="card-number">01</span>
+        <h3>Холодильные машины и установки</h3>
+        <p>Промышленные холодильные машины, установки и системы охлаждения в различном состоянии.</p>
+      </article>
+      <article class="info-card">
+        <span class="card-number">02</span>
+        <h3>Компрессоры и агрегаты</h3>
+        <p>Компрессоры, компрессорные станции, блоки и отдельные агрегатные узлы.</p>
+      </article>
+      <article class="info-card">
+        <span class="card-number">03</span>
+        <h3>Испарители</h3>
+        <p>Промышленные испарители и теплообменное оборудование холодильных систем.</p>
+      </article>
+      <article class="info-card">
+        <span class="card-number">04</span>
+        <h3>Конденсаторы</h3>
+        <p>Воздушные и водяные конденсаторы, а также другое холодильное оборудование.</p>
+      </article>
+      <article class="info-card">
+        <span class="card-number">05</span>
+        <h3>Отдельные узлы и комплектующие</h3>
+        <p>Оборудование и компоненты, снятые с объекта или доступные отдельно от системы.</p>
+      </article>
+      <article class="info-card">
+        <span class="card-number">06</span>
+        <h3>Оборудование под демонтаж</h3>
+        <p>Рассматриваем предложения с объекта; состав и условия работ уточняются заранее.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section-muted city-page-steps">
+  <div class="container split-section">
+    <div>
+      <span class="eyebrow">ПОРЯДОК РАБОТЫ</span>
+      <h2>Как проходит обсуждение выкупа в <?= h($cityName) ?></h2>
+      <p>Сначала знакомимся с оборудованием и условиями на объекте, затем обсуждаем возможную оценку и дальнейшие действия.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><b>01</b><div><h3>Отправьте информацию</h3><p>Фотографии общего вида, маркировки, модель и город <?= h($cityName) ?>.</p></div></div>
+      <div class="step"><b>02</b><div><h3>Уточним характеристики</h3><p>Обсудим состояние, комплектность, доступ к оборудованию и его местонахождение.</p></div></div>
+      <div class="step"><b>03</b><div><h3>Согласуем условия</h3><p>Обсудим оценку, возможность осмотра, демонтажа, погрузки и вывоза.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section city-page-cta">
+  <div class="container cta-panel">
+    <div>
+      <span class="eyebrow">PROM-SKUPKA · <?= h($cityName) ?></span>
+      <h2>Есть промышленное холодильное оборудование в <?= h($cityName) ?>?</h2>
+      <p>Отправьте фотографии и доступную информацию. Укажите модель, состояние и местонахождение — обсудим возможность выкупа и дальнейшие действия.</p>
+    </div>
+    <a class="button button-primary" href="#site-quote-modal" data-open-quote>Отправить заявку</a>
+  </div>
+</section>
+
+<div id="legacy-home-content">
+  <?php require APP_ROOT . '/views/partials/service-area.php'; ?>
+</div>
+<?php require APP_ROOT . '/views/footer.php'; ?>
+
+
+### app/config/cities.php ###
+<?php
+declare(strict_types=1);
+
+return [
+    "balashiha" => [
+        'slug' => "balashiha",
+        'name' => "Балашиха",
+        'group' => "Крупные города",
+    ],
+    "himki" => [
+        'slug' => "himki",
+        'name' => "Химки",
+        'group' => "Крупные города",
+    ],
+    "podolsk" => [
+        'slug' => "podolsk",
+        'name' => "Подольск",
+        'group' => "Крупные города",
+    ],
+    "korolev" => [
+        'slug' => "korolev",
+        'name' => "Королёв",
+        'group' => "Крупные города",
+    ],
+    "lyubertsy" => [
+        'slug' => "lyubertsy",
+        'name' => "Люберцы",
+        'group' => "Крупные города",
+    ],
+    "mytishchi" => [
+        'slug' => "mytishchi",
+        'name' => "Мытищи",
+        'group' => "Крупные города",
+    ],
+    "elektrostal" => [
+        'slug' => "elektrostal",
+        'name' => "Электросталь",
+        'group' => "Крупные города",
+    ],
+    "kolomna" => [
+        'slug' => "kolomna",
+        'name' => "Коломна",
+        'group' => "Крупные города",
+    ],
+    "odintsovo" => [
+        'slug' => "odintsovo",
+        'name' => "Одинцово",
+        'group' => "Крупные города",
+    ],
+    "zheleznodorozhnyy" => [
+        'slug' => "zheleznodorozhnyy",
+        'name' => "Железнодорожный",
+        'group' => "Крупные города",
+    ],
+    "serpuhov" => [
+        'slug' => "serpuhov",
+        'name' => "Серпухов",
+        'group' => "Крупные города",
+    ],
+    "krasnogorsk" => [
+        'slug' => "krasnogorsk",
+        'name' => "Красногорск",
+        'group' => "Крупные города",
+    ],
+    "orehovo-zuevo" => [
+        'slug' => "orehovo-zuevo",
+        'name' => "Орехово-Зуево",
+        'group' => "Крупные города",
+    ],
+    "shchelkovo" => [
+        'slug' => "shchelkovo",
+        'name' => "Щёлково",
+        'group' => "Крупные города",
+    ],
+    "sergiev-posad" => [
+        'slug' => "sergiev-posad",
+        'name' => "Сергиев Посад",
+        'group' => "Крупные города",
+    ],
+    "zhukovskiy" => [
+        'slug' => "zhukovskiy",
+        'name' => "Жуковский",
+        'group' => "Крупные города",
+    ],
+    "pushkino" => [
+        'slug' => "pushkino",
+        'name' => "Пушкино",
+        'group' => "Крупные города",
+    ],
+    "noginsk" => [
+        'slug' => "noginsk",
+        'name' => "Ногинск",
+        'group' => "Крупные города",
+    ],
+    "domodedovo" => [
+        'slug' => "domodedovo",
+        'name' => "Домодедово",
+        'group' => "Крупные города",
+    ],
+    "ramenskoe" => [
+        'slug' => "ramenskoe",
+        'name' => "Раменское",
+        'group' => "Средние города",
+    ],
+    "dolgoprudnyy" => [
+        'slug' => "dolgoprudnyy",
+        'name' => "Долгопрудный",
+        'group' => "Средние города",
+    ],
+    "voskresensk" => [
+        'slug' => "voskresensk",
+        'name' => "Воскресенск",
+        'group' => "Средние города",
+    ],
+    "reutov" => [
+        'slug' => "reutov",
+        'name' => "Реутов",
+        'group' => "Средние города",
+    ],
+    "klin" => [
+        'slug' => "klin",
+        'name' => "Клин",
+        'group' => "Средние города",
+    ],
+    "lobnya" => [
+        'slug' => "lobnya",
+        'name' => "Лобня",
+        'group' => "Средние города",
+    ],
+    "dubna" => [
+        'slug' => "dubna",
+        'name' => "Дубна",
+        'group' => "Средние города",
+    ],
+    "egorevsk" => [
+        'slug' => "egorevsk",
+        'name' => "Егорьевск",
+        'group' => "Средние города",
+    ],
+    "stupino" => [
+        'slug' => "stupino",
+        'name' => "Ступино",
+        'group' => "Средние города",
+    ],
+    "pavlovskiy-posad" => [
+        'slug' => "pavlovskiy-posad",
+        'name' => "Павловский Посад",
+        'group' => "Средние города",
+    ],
+    "naro-fominsk" => [
+        'slug' => "naro-fominsk",
+        'name' => "Наро-Фоминск",
+        'group' => "Средние города",
+    ],
+    "dmitrov" => [
+        'slug' => "dmitrov",
+        'name' => "Дмитров",
+        'group' => "Средние города",
+    ],
+    "chehov" => [
+        'slug' => "chehov",
+        'name' => "Чехов",
+        'group' => "Средние города",
+    ],
+    "ivanteevka" => [
+        'slug' => "ivanteevka",
+        'name' => "Ивантеевка",
+        'group' => "Средние города",
+    ],
+    "vidnoe" => [
+        'slug' => "vidnoe",
+        'name' => "Видное",
+        'group' => "Средние города",
+    ],
+    "klimovsk" => [
+        'slug' => "klimovsk",
+        'name' => "Климовск",
+        'group' => "Средние города",
+    ],
+    "fryazino" => [
+        'slug' => "fryazino",
+        'name' => "Фрязино",
+        'group' => "Средние города",
+    ],
+    "lytkarino" => [
+        'slug' => "lytkarino",
+        'name' => "Лыткарино",
+        'group' => "Средние города",
+    ],
+    "solnechnogorsk" => [
+        'slug' => "solnechnogorsk",
+        'name' => "Солнечногорск",
+        'group' => "Средние города",
+    ],
+    "dzerzhinskiy" => [
+        'slug' => "dzerzhinskiy",
+        'name' => "Дзержинский",
+        'group' => "Малые города",
+    ],
+    "troitsk" => [
+        'slug' => "troitsk",
+        'name' => "Троицк",
+        'group' => "Малые города",
+    ],
+    "kashira" => [
+        'slug' => "kashira",
+        'name' => "Кашира",
+        'group' => "Малые города",
+    ],
+    "protvino" => [
+        'slug' => "protvino",
+        'name' => "Протвино",
+        'group' => "Малые города",
+    ],
+    "krasnoznamensk" => [
+        'slug' => "krasnoznamensk",
+        'name' => "Краснознаменск",
+        'group' => "Малые города",
+    ],
+    "kotelniki" => [
+        'slug' => "kotelniki",
+        'name' => "Котельники",
+        'group' => "Малые города",
+    ],
+    "istra" => [
+        'slug' => "istra",
+        'name' => "Истра",
+        'group' => "Малые города",
+    ],
+    "shcherbinka" => [
+        'slug' => "shcherbinka",
+        'name' => "Щербинка",
+        'group' => "Малые города",
+    ],
+    "yubileynyy" => [
+        'slug' => "yubileynyy",
+        'name' => "Юбилейный",
+        'group' => "Малые города",
+    ],
+    "shatura" => [
+        'slug' => "shatura",
+        'name' => "Шатура",
+        'group' => "Малые города",
+    ],
+    "mozhaysk" => [
+        'slug' => "mozhaysk",
+        'name' => "Можайск",
+        'group' => "Малые города",
+    ],
+    "likino-dulevo" => [
+        'slug' => "likino-dulevo",
+        'name' => "Ликино-Дулёво",
+        'group' => "Малые города",
+    ],
+    "luhovitsy" => [
+        'slug' => "luhovitsy",
+        'name' => "Луховицы",
+        'group' => "Малые города",
+    ],
+    "dedovsk" => [
+        'slug' => "dedovsk",
+        'name' => "Дедовск",
+        'group' => "Малые города",
+    ],
+    "krasnoarmeysk" => [
+        'slug' => "krasnoarmeysk",
+        'name' => "Красноармейск",
+        'group' => "Малые города",
+    ],
+    "ozery" => [
+        'slug' => "ozery",
+        'name' => "Озёры",
+        'group' => "Малые города",
+    ],
+    "zaraysk" => [
+        'slug' => "zaraysk",
+        'name' => "Зарайск",
+        'group' => "Малые города",
+    ],
+    "losino-petrovskiy" => [
+        'slug' => "losino-petrovskiy",
+        'name' => "Лосино-Петровский",
+        'group' => "Малые города",
+    ],
+    "volokolamsk" => [
+        'slug' => "volokolamsk",
+        'name' => "Волоколамск",
+        'group' => "Малые города",
+    ],
+    "elektrogorsk" => [
+        'slug' => "elektrogorsk",
+        'name' => "Электрогорск",
+        'group' => "Малые города",
+    ],
+    "kubinka" => [
+        'slug' => "kubinka",
+        'name' => "Кубинка",
+        'group' => "Малые города",
+    ],
+    "staraya-kupavna" => [
+        'slug' => "staraya-kupavna",
+        'name' => "Старая Купавна",
+        'group' => "Малые города",
+    ],
+    "kurovskoe" => [
+        'slug' => "kurovskoe",
+        'name' => "Куровское",
+        'group' => "Малые города",
+    ],
+    "hotkovo" => [
+        'slug' => "hotkovo",
+        'name' => "Хотьково",
+        'group' => "Малые города",
+    ],
+    "bronnitsy" => [
+        'slug' => "bronnitsy",
+        'name' => "Бронницы",
+        'group' => "Малые города",
+    ],
+    "chernogolovka" => [
+        'slug' => "chernogolovka",
+        'name' => "Черноголовка",
+        'group' => "Малые города",
+    ],
+    "roshal" => [
+        'slug' => "roshal",
+        'name' => "Рошаль",
+        'group' => "Малые города",
+    ],
+    "pushchino" => [
+        'slug' => "pushchino",
+        'name' => "Пущино",
+        'group' => "Малые города",
+    ],
+    "elektrougli" => [
+        'slug' => "elektrougli",
+        'name' => "Электроугли",
+        'group' => "Малые города",
+    ],
+    "aprelevka" => [
+        'slug' => "aprelevka",
+        'name' => "Апрелевка",
+        'group' => "Малые города",
+    ],
+    "moskovskiy" => [
+        'slug' => "moskovskiy",
+        'name' => "Московский",
+        'group' => "Малые города",
+    ],
+    "golitsyno" => [
+        'slug' => "golitsyno",
+        'name' => "Голицыно",
+        'group' => "Малые города",
+    ],
+    "zvenigorod" => [
+        'slug' => "zvenigorod",
+        'name' => "Звенигород",
+        'group' => "Малые города",
+    ],
+    "peresvet" => [
+        'slug' => "peresvet",
+        'name' => "Пересвет",
+        'group' => "Малые города",
+    ],
+    "ruza" => [
+        'slug' => "ruza",
+        'name' => "Руза",
+        'group' => "Малые города",
+    ],
+    "taldom" => [
+        'slug' => "taldom",
+        'name' => "Талдом",
+        'group' => "Малые города",
+    ],
+    "krasnozavodsk" => [
+        'slug' => "krasnozavodsk",
+        'name' => "Краснозаводск",
+        'group' => "Малые города",
+    ],
+    "yahroma" => [
+        'slug' => "yahroma",
+        'name' => "Яхрома",
+        'group' => "Малые города",
+    ],
+];
+
+
+### app/config/site.php ###
+<?php
+declare(strict_types=1);
+
+return [
+    'site_name' => 'PROM-SKUPKA',
+    'tagline' => 'Выкуп промышленного холодильного оборудования',
+    'base_path' => '',
+    'logo_url' => '/assets/prom-skupka-logo-47706179164-47707262061.png',
+    'phone_display' => '+7 (915) 292-55-64',
+    'phone_link' => '+79152925564',
+    'email' => 'alex_stroy2015@mail.ru',
+    'whatsapp_url' => 'https://wa.me/79152925564',
+    'max_url' => 'https://max.ru/',
+    'region' => 'Работаем по всей России',
+];
+
+
+### app/views/partials/service-area.php ###
+
+<section class="service-area" id="geography" aria-labelledby="area-title">
+
+  <div class="area-background-grid" aria-hidden="true"></div>
+
+  <div class="wrap area-wrap">
+
+    <div class="area-top">
+
+      <div class="area-intro">
+
+        <p class="area-kicker"><span class="area-kicker-dot"></span> География выездов · Московская область</p>
+
+        <h2 id="area-title">Работаем в городах Московской области</h2>
+
+        <p class="area-lead">Выезжаем для осмотра и оценки промышленного холодильного оборудования. Принимаем заявки по всем городам ниже — предварительную оценку можно начать по фотографиям и маркировке.</p>
+
+        <div class="area-facts">
+
+          <div class="area-fact area-fact-main"><strong>76</strong><span>городов в перечне</span></div>
+
+          <div class="area-fact"><span class="area-fact-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"></path><circle cx="12" cy="10" r="2.5"></circle></svg></span><span>Выезд<br>на объект</span></div>
+
+          <div class="area-fact"><span class="area-fact-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4z"></path><path d="m7 15 3-3 2 2 3-4 2 2"></path><circle cx="9" cy="9" r="1"></circle></svg></span><span>Оценка<br>по фото</span></div>
+
+        </div>
+
+      </div>
+
+      <div class="area-map-visual" aria-label="Схематичная карта маршрутов выезда по Московской области">
+
+        <div class="area-map-topline"><span>СХЕМА ВЫЕЗДОВ</span><span class="area-map-region"><i></i> МОСКОВСКАЯ ОБЛАСТЬ</span></div>
+
+        <svg class="area-map-svg" viewBox="0 0 560 310" role="img" aria-hidden="true">
+
+          <defs>
+
+            <pattern id="area-map-dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1" fill="#9bd8f5" opacity=".27"></circle></pattern>
+
+            <linearGradient id="area-route" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#60d5f4"></stop><stop offset="1" stop-color="#ffb448"></stop></linearGradient>
+
+            <filter id="area-glow"><feGaussianBlur stdDeviation="4" result="blur"></feGaussianBlur><feMerge><feMergeNode in="blur"></feMergeNode><feMergeNode in="SourceGraphic"></feMergeNode></feMerge></filter>
+
+          </defs>
+
+          <rect x="0" y="0" width="560" height="310" rx="18" fill="url(#area-map-dots)"></rect>
+
+          <g fill="none" stroke="#75b9de" stroke-width="1.2" opacity=".22">
+
+            <path d="M-20 92C63 28 126 36 183 74s98 39 150 7 110-49 247-12"></path>
+
+            <path d="M-12 139c67-36 128-34 180 2s96 53 157 27 131-61 248-24"></path>
+
+            <path d="M-18 205c71-54 140-53 207-7s101 57 164 30 125-40 224-8"></path>
+
+            <path d="M45 328c44-76 91-107 149-97s103 61 164 36 93-71 167-83"></path>
+
+            <path d="M100-20c-5 72 24 112 83 145s85 77 82 206"></path>
+
+            <path d="M320-16c-29 69-16 121 34 157s66 87 57 191"></path>
+
+          </g>
+
+          <g fill="none" stroke="url(#area-route)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" filter="url(#area-glow)" opacity=".92">
+
+            <path d="M64 226C102 199 119 165 166 157s73 31 117 11 67-70 118-63 66 40 104 8"></path>
+
+            <path d="M91 68c36 36 56 52 102 53s72 47 110 75 82 19 113 48 65 23 98 7"></path>
+
+            <path d="M170 273c35-45 67-55 106-39s65 6 90-26 52-45 105-43"></path>
+
+          </g>
+
+          <g fill="#0c4770" stroke="#79d8f2" stroke-width="2">
+
+            <circle cx="64" cy="226" r="7"></circle><circle cx="166" cy="157" r="6"></circle>
+
+            <circle cx="283" cy="168" r="7"></circle><circle cx="401" cy="105" r="7"></circle>
+
+            <circle cx="505" cy="113" r="6"></circle><circle cx="91" cy="68" r="6"></circle>
+
+            <circle cx="303" cy="196" r="6"></circle><circle cx="416" cy="244" r="7"></circle>
+
+            <circle cx="170" cy="273" r="5"></circle><circle cx="471" cy="165" r="5"></circle>
+
+          </g>
+
+          <g fill="#fff" opacity=".9">
+
+            <circle cx="64" cy="226" r="2.2"></circle><circle cx="166" cy="157" r="2"></circle>
+
+            <circle cx="283" cy="168" r="2.2"></circle><circle cx="401" cy="105" r="2.2"></circle>
+
+            <circle cx="505" cy="113" r="2"></circle><circle cx="91" cy="68" r="2"></circle>
+
+            <circle cx="303" cy="196" r="2"></circle><circle cx="416" cy="244" r="2.2"></circle>
+
+            <circle cx="170" cy="273" r="1.8"></circle><circle cx="471" cy="165" r="1.8"></circle>
+
+          </g>
+
+          <g fill="none" stroke="#ffb448" stroke-width="1.5" opacity=".82">
+
+            <circle cx="283" cy="168" r="17"></circle><circle cx="401" cy="105" r="17"></circle><circle cx="64" cy="226" r="15"></circle>
+
+          </g>
+
+        </svg>
+
+        <div class="area-map-legend"><span><i class="area-legend-route"></i> Маршруты выезда</span><span><i class="area-legend-point"></i> Города региона</span></div>
+
+      </div>
+
+    </div>
+
+
+
+    <div class="area-service-grid" aria-label="Услуги при работе в городах Московской области">
+
+      <article class="area-service-card">
+
+        <span class="area-service-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"></path><circle cx="12" cy="10" r="2.5"></circle></svg></span>
+
+        <span><strong>Выезд и осмотр</strong><small>Согласуем выезд на объект и осмотр оборудования.</small></span>
+
+      </article>
+
+      <article class="area-service-card">
+
+        <span class="area-service-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4z"></path><path d="m7 15 3-3 2 2 3-4 2 2"></path><circle cx="9" cy="9" r="1"></circle></svg></span>
+
+        <span><strong>Предварительная оценка</strong><small>Уточним модель и состояние по фото и заводской табличке.</small></span>
+
+      </article>
+
+      <article class="area-service-card">
+
+        <span class="area-service-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h11v10H3z"></path><path d="M14 10h3.5l3.5 3.5V17h-7z"></path><circle cx="7" cy="18" r="1.6"></circle><circle cx="18" cy="18" r="1.6"></circle></svg></span>
+
+        <span><strong>Демонтаж и вывоз</strong><small>Обсудим порядок работ, погрузку и логистику заранее.</small></span>
+
+      </article>
+
+    </div>
+
+
+
+    <div class="area-cities-panel">
+
+      <div class="area-cities-heading">
+
+        <div><p class="area-cities-kicker">ОХВАТ РЕГИОНА</p><h3>Города, в которых мы работаем</h3></div>
+
+        <p>Найдите свой город в списке и отправьте заявку на оценку оборудования.</p>
+
+      </div>
+
+      <div class="area-city-groups">
+
+        <article class="area-city-group"><div class="area-city-group-head"><div><span class="area-group-number">01</span><h4>Крупные города</h4></div><span class="area-city-count">19 городов</span></div><ul class="area-city-list"><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Балашиха" href="/balashiha/" <?= (($activeCity['slug'] ?? '') === 'balashiha') ? 'aria-current="page"' : '' ?>>Балашиха</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Химки" href="/himki/" <?= (($activeCity['slug'] ?? '') === 'himki') ? 'aria-current="page"' : '' ?>>Химки</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Подольск" href="/podolsk/" <?= (($activeCity['slug'] ?? '') === 'podolsk') ? 'aria-current="page"' : '' ?>>Подольск</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Королёв" href="/korolev/" <?= (($activeCity['slug'] ?? '') === 'korolev') ? 'aria-current="page"' : '' ?>>Королёв</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Люберцы" href="/lyubertsy/" <?= (($activeCity['slug'] ?? '') === 'lyubertsy') ? 'aria-current="page"' : '' ?>>Люберцы</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Мытищи" href="/mytishchi/" <?= (($activeCity['slug'] ?? '') === 'mytishchi') ? 'aria-current="page"' : '' ?>>Мытищи</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Электросталь" href="/elektrostal/" <?= (($activeCity['slug'] ?? '') === 'elektrostal') ? 'aria-current="page"' : '' ?>>Электросталь</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Коломна" href="/kolomna/" <?= (($activeCity['slug'] ?? '') === 'kolomna') ? 'aria-current="page"' : '' ?>>Коломна</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Одинцово" href="/odintsovo/" <?= (($activeCity['slug'] ?? '') === 'odintsovo') ? 'aria-current="page"' : '' ?>>Одинцово</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Железнодорожный" href="/zheleznodorozhnyy/" <?= (($activeCity['slug'] ?? '') === 'zheleznodorozhnyy') ? 'aria-current="page"' : '' ?>>Железнодорожный</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Серпухов" href="/serpuhov/" <?= (($activeCity['slug'] ?? '') === 'serpuhov') ? 'aria-current="page"' : '' ?>>Серпухов</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Красногорск" href="/krasnogorsk/" <?= (($activeCity['slug'] ?? '') === 'krasnogorsk') ? 'aria-current="page"' : '' ?>>Красногорск</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Орехово-Зуево" href="/orehovo-zuevo/" <?= (($activeCity['slug'] ?? '') === 'orehovo-zuevo') ? 'aria-current="page"' : '' ?>>Орехово-Зуево</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Щёлково" href="/shchelkovo/" <?= (($activeCity['slug'] ?? '') === 'shchelkovo') ? 'aria-current="page"' : '' ?>>Щёлково</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Сергиев Посад" href="/sergiev-posad/" <?= (($activeCity['slug'] ?? '') === 'sergiev-posad') ? 'aria-current="page"' : '' ?>>Сергиев Посад</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Жуковский" href="/zhukovskiy/" <?= (($activeCity['slug'] ?? '') === 'zhukovskiy') ? 'aria-current="page"' : '' ?>>Жуковский</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Пушкино" href="/pushkino/" <?= (($activeCity['slug'] ?? '') === 'pushkino') ? 'aria-current="page"' : '' ?>>Пушкино</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Ногинск" href="/noginsk/" <?= (($activeCity['slug'] ?? '') === 'noginsk') ? 'aria-current="page"' : '' ?>>Ногинск</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Домодедово" href="/domodedovo/" <?= (($activeCity['slug'] ?? '') === 'domodedovo') ? 'aria-current="page"' : '' ?>>Домодедово</a></li></ul></article><article class="area-city-group"><div class="area-city-group-head"><div><span class="area-group-number">02</span><h4>Средние города</h4></div><span class="area-city-count">19 городов</span></div><ul class="area-city-list"><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Раменское" href="/ramenskoe/" <?= (($activeCity['slug'] ?? '') === 'ramenskoe') ? 'aria-current="page"' : '' ?>>Раменское</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Долгопрудный" href="/dolgoprudnyy/" <?= (($activeCity['slug'] ?? '') === 'dolgoprudnyy') ? 'aria-current="page"' : '' ?>>Долгопрудный</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Воскресенск" href="/voskresensk/" <?= (($activeCity['slug'] ?? '') === 'voskresensk') ? 'aria-current="page"' : '' ?>>Воскресенск</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Реутов" href="/reutov/" <?= (($activeCity['slug'] ?? '') === 'reutov') ? 'aria-current="page"' : '' ?>>Реутов</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Клин" href="/klin/" <?= (($activeCity['slug'] ?? '') === 'klin') ? 'aria-current="page"' : '' ?>>Клин</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Лобня" href="/lobnya/" <?= (($activeCity['slug'] ?? '') === 'lobnya') ? 'aria-current="page"' : '' ?>>Лобня</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Дубна" href="/dubna/" <?= (($activeCity['slug'] ?? '') === 'dubna') ? 'aria-current="page"' : '' ?>>Дубна</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Егорьевск" href="/egorevsk/" <?= (($activeCity['slug'] ?? '') === 'egorevsk') ? 'aria-current="page"' : '' ?>>Егорьевск</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Ступино" href="/stupino/" <?= (($activeCity['slug'] ?? '') === 'stupino') ? 'aria-current="page"' : '' ?>>Ступино</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Павловский Посад" href="/pavlovskiy-posad/" <?= (($activeCity['slug'] ?? '') === 'pavlovskiy-posad') ? 'aria-current="page"' : '' ?>>Павловский Посад</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Наро-Фоминск" href="/naro-fominsk/" <?= (($activeCity['slug'] ?? '') === 'naro-fominsk') ? 'aria-current="page"' : '' ?>>Наро-Фоминск</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Дмитров" href="/dmitrov/" <?= (($activeCity['slug'] ?? '') === 'dmitrov') ? 'aria-current="page"' : '' ?>>Дмитров</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Чехов" href="/chehov/" <?= (($activeCity['slug'] ?? '') === 'chehov') ? 'aria-current="page"' : '' ?>>Чехов</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Ивантеевка" href="/ivanteevka/" <?= (($activeCity['slug'] ?? '') === 'ivanteevka') ? 'aria-current="page"' : '' ?>>Ивантеевка</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Видное" href="/vidnoe/" <?= (($activeCity['slug'] ?? '') === 'vidnoe') ? 'aria-current="page"' : '' ?>>Видное</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Климовск" href="/klimovsk/" <?= (($activeCity['slug'] ?? '') === 'klimovsk') ? 'aria-current="page"' : '' ?>>Климовск</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Фрязино" href="/fryazino/" <?= (($activeCity['slug'] ?? '') === 'fryazino') ? 'aria-current="page"' : '' ?>>Фрязино</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Лыткарино" href="/lytkarino/" <?= (($activeCity['slug'] ?? '') === 'lytkarino') ? 'aria-current="page"' : '' ?>>Лыткарино</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Солнечногорск" href="/solnechnogorsk/" <?= (($activeCity['slug'] ?? '') === 'solnechnogorsk') ? 'aria-current="page"' : '' ?>>Солнечногорск</a></li></ul></article><article class="area-city-group area-city-group-wide"><div class="area-city-group-head"><div><span class="area-group-number">03</span><h4>Малые города</h4></div><span class="area-city-count">38 городов</span></div><ul class="area-city-list area-city-list-wide"><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Дзержинский" href="/dzerzhinskiy/" <?= (($activeCity['slug'] ?? '') === 'dzerzhinskiy') ? 'aria-current="page"' : '' ?>>Дзержинский</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Троицк" href="/troitsk/" <?= (($activeCity['slug'] ?? '') === 'troitsk') ? 'aria-current="page"' : '' ?>>Троицк</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Кашира" href="/kashira/" <?= (($activeCity['slug'] ?? '') === 'kashira') ? 'aria-current="page"' : '' ?>>Кашира</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Протвино" href="/protvino/" <?= (($activeCity['slug'] ?? '') === 'protvino') ? 'aria-current="page"' : '' ?>>Протвино</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Краснознаменск" href="/krasnoznamensk/" <?= (($activeCity['slug'] ?? '') === 'krasnoznamensk') ? 'aria-current="page"' : '' ?>>Краснознаменск</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Котельники" href="/kotelniki/" <?= (($activeCity['slug'] ?? '') === 'kotelniki') ? 'aria-current="page"' : '' ?>>Котельники</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Истра" href="/istra/" <?= (($activeCity['slug'] ?? '') === 'istra') ? 'aria-current="page"' : '' ?>>Истра</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Щербинка" href="/shcherbinka/" <?= (($activeCity['slug'] ?? '') === 'shcherbinka') ? 'aria-current="page"' : '' ?>>Щербинка</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Юбилейный" href="/yubileynyy/" <?= (($activeCity['slug'] ?? '') === 'yubileynyy') ? 'aria-current="page"' : '' ?>>Юбилейный</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Шатура" href="/shatura/" <?= (($activeCity['slug'] ?? '') === 'shatura') ? 'aria-current="page"' : '' ?>>Шатура</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Можайск" href="/mozhaysk/" <?= (($activeCity['slug'] ?? '') === 'mozhaysk') ? 'aria-current="page"' : '' ?>>Можайск</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Ликино-Дулёво" href="/likino-dulevo/" <?= (($activeCity['slug'] ?? '') === 'likino-dulevo') ? 'aria-current="page"' : '' ?>>Ликино-Дулёво</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Луховицы" href="/luhovitsy/" <?= (($activeCity['slug'] ?? '') === 'luhovitsy') ? 'aria-current="page"' : '' ?>>Луховицы</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Дедовск" href="/dedovsk/" <?= (($activeCity['slug'] ?? '') === 'dedovsk') ? 'aria-current="page"' : '' ?>>Дедовск</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Красноармейск" href="/krasnoarmeysk/" <?= (($activeCity['slug'] ?? '') === 'krasnoarmeysk') ? 'aria-current="page"' : '' ?>>Красноармейск</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Озёры" href="/ozery/" <?= (($activeCity['slug'] ?? '') === 'ozery') ? 'aria-current="page"' : '' ?>>Озёры</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Зарайск" href="/zaraysk/" <?= (($activeCity['slug'] ?? '') === 'zaraysk') ? 'aria-current="page"' : '' ?>>Зарайск</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Лосино-Петровский" href="/losino-petrovskiy/" <?= (($activeCity['slug'] ?? '') === 'losino-petrovskiy') ? 'aria-current="page"' : '' ?>>Лосино-Петровский</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Волоколамск" href="/volokolamsk/" <?= (($activeCity['slug'] ?? '') === 'volokolamsk') ? 'aria-current="page"' : '' ?>>Волоколамск</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Электрогорск" href="/elektrogorsk/" <?= (($activeCity['slug'] ?? '') === 'elektrogorsk') ? 'aria-current="page"' : '' ?>>Электрогорск</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Кубинка" href="/kubinka/" <?= (($activeCity['slug'] ?? '') === 'kubinka') ? 'aria-current="page"' : '' ?>>Кубинка</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Старая Купавна" href="/staraya-kupavna/" <?= (($activeCity['slug'] ?? '') === 'staraya-kupavna') ? 'aria-current="page"' : '' ?>>Старая Купавна</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Куровское" href="/kurovskoe/" <?= (($activeCity['slug'] ?? '') === 'kurovskoe') ? 'aria-current="page"' : '' ?>>Куровское</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Хотьково" href="/hotkovo/" <?= (($activeCity['slug'] ?? '') === 'hotkovo') ? 'aria-current="page"' : '' ?>>Хотьково</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Бронницы" href="/bronnitsy/" <?= (($activeCity['slug'] ?? '') === 'bronnitsy') ? 'aria-current="page"' : '' ?>>Бронницы</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Черноголовка" href="/chernogolovka/" <?= (($activeCity['slug'] ?? '') === 'chernogolovka') ? 'aria-current="page"' : '' ?>>Черноголовка</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Рошаль" href="/roshal/" <?= (($activeCity['slug'] ?? '') === 'roshal') ? 'aria-current="page"' : '' ?>>Рошаль</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Пущино" href="/pushchino/" <?= (($activeCity['slug'] ?? '') === 'pushchino') ? 'aria-current="page"' : '' ?>>Пущино</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Электроугли" href="/elektrougli/" <?= (($activeCity['slug'] ?? '') === 'elektrougli') ? 'aria-current="page"' : '' ?>>Электроугли</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Апрелевка" href="/aprelevka/" <?= (($activeCity['slug'] ?? '') === 'aprelevka') ? 'aria-current="page"' : '' ?>>Апрелевка</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Московский" href="/moskovskiy/" <?= (($activeCity['slug'] ?? '') === 'moskovskiy') ? 'aria-current="page"' : '' ?>>Московский</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Голицыно" href="/golitsyno/" <?= (($activeCity['slug'] ?? '') === 'golitsyno') ? 'aria-current="page"' : '' ?>>Голицыно</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Звенигород" href="/zvenigorod/" <?= (($activeCity['slug'] ?? '') === 'zvenigorod') ? 'aria-current="page"' : '' ?>>Звенигород</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Пересвет" href="/peresvet/" <?= (($activeCity['slug'] ?? '') === 'peresvet') ? 'aria-current="page"' : '' ?>>Пересвет</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Руза" href="/ruza/" <?= (($activeCity['slug'] ?? '') === 'ruza') ? 'aria-current="page"' : '' ?>>Руза</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Талдом" href="/taldom/" <?= (($activeCity['slug'] ?? '') === 'taldom') ? 'aria-current="page"' : '' ?>>Талдом</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Краснозаводск" href="/krasnozavodsk/" <?= (($activeCity['slug'] ?? '') === 'krasnozavodsk') ? 'aria-current="page"' : '' ?>>Краснозаводск</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Яхрома" href="/yahroma/" <?= (($activeCity['slug'] ?? '') === 'yahroma') ? 'aria-current="page"' : '' ?>>Яхрома</a></li></ul></article>
+
+      </div>
+
+      <div class="area-bottom-cta">
+
+        <div class="area-bottom-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4z"></path><path d="m4 7 8 6 8-6"></path></svg></div>
+
+        <div class="area-bottom-copy"><span>ЕСТЬ ОБОРУДОВАНИЕ В ОДНОМ ИЗ ЭТИХ ГОРОДОВ?</span><h4>Отправьте город и фотографии — начнём с оценки</h4><p>Уточним модель, состояние и согласуем дальнейшие действия и выезд.</p></div>
+
+        <a class="area-bottom-button" href="#site-quote-modal" data-open-quote>Оценить оборудование<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15"></path><path d="m13 6 6 6-6 6"></path></svg></a>
+
+      </div>
+
+      <p class="area-footnote">Выезд, осмотр, условия демонтажа и вывоза согласуем индивидуально до начала работ.</p>
+
+    </div>
+
+  </div>
+
+</section>
+
+### app/views/partials/quote-form.php ###
+SiteFileNotFoundError: Запрошенный файл или путь не найден.
+
+### assets/css/elektrostal-city.css ###
+@import url('/assets/css/homepage-legacy.css');
+/* Elektrostal city landing page — isolated styles only */
+.elektrostal-page{overflow:hidden;background:#fff}
+.elektrostal-page .section{padding-block:70px}
+.elektrostal-page .section-muted{background:#f2f7fb}
+.electro-hero{position:relative;isolation:isolate;min-height:530px;padding:45px 0 58px;background:#082f53 url('/assets/hero-industrial.jpg') center/cover no-repeat}
+.electro-hero:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(4,31,56,.97) 0%,rgba(4,39,68,.93) 44%,rgba(5,48,81,.72) 72%,rgba(5,48,81,.35) 100%),linear-gradient(0deg,rgba(3,27,48,.25),transparent 55%)}
+.electro-hero-inner{position:relative;z-index:1}
+.electro-breadcrumbs{margin-bottom:31px;color:#c2d7e8}
+.electro-breadcrumbs a{color:#9edcf5}
+.electro-breadcrumbs span:last-child{color:#fff}
+.electro-hero-kicker{color:#f6b85d}
+.electro-hero h1{max-width:820px;margin:15px 0 20px;color:#fff;font-size:clamp(35px,5.2vw,59px);line-height:1.04;letter-spacing:-1.6px}
+.electro-hero-lead{max-width:760px;color:#d9e8f2;font-size:18px;line-height:1.65}
+.electro-hero-actions{margin-top:29px}
+.electro-hero-phone{border-color:rgba(255,255,255,.35);background:rgba(255,255,255,.09);color:#fff}
+.electro-hero-points{display:flex;flex-wrap:wrap;gap:11px 22px;margin-top:27px;color:#e3edf4;font-size:12px;font-weight:700}
+.electro-hero-points span{display:inline-flex;align-items:center;gap:8px}
+.electro-hero-points i{display:grid;place-items:center;width:18px;height:18px;border-radius:50%;background:#ffb74d;color:#113c5d;font-size:11px;font-style:normal;font-weight:900}
+.electro-two-column{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(320px,.85fr);gap:54px;align-items:start}
+.electro-intro-copy h2,.electro-process-copy h2,.electro-faq-intro h2,.electro-form-copy h2{margin:11px 0 18px;color:#073b70;font-size:clamp(28px,3.8vw,40px);line-height:1.13;letter-spacing:-.8px}
+.electro-intro-copy p,.electro-process-copy p,.electro-local-inner>div>p,.electro-faq-intro>p,.electro-form-copy>p{margin:0 0 16px;color:#5d7487;font-size:15px;line-height:1.78}
+.electro-intro-panel{padding:27px 28px 22px;border:1px solid #dce8f0;border-radius:20px;background:#f8fbfd;box-shadow:0 13px 30px rgba(7,59,112,.055)}
+.electro-panel-label{display:block;margin-bottom:14px;color:#087fc3;font-size:10px;font-weight:900;letter-spacing:1.3px}
+.electro-panel-item{display:grid;grid-template-columns:37px minmax(0,1fr);gap:12px;padding:14px 0;border-bottom:1px solid #e4edf3}
+.electro-panel-number{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:#e6f4fb;color:#087fc3;font-size:11px;font-weight:900}
+.electro-panel-item strong{display:block;color:#123e60;font-size:14px}
+.electro-panel-item small{display:block;margin-top:4px;color:#708698;font-size:11px;line-height:1.5}
+.electro-panel-link{display:inline-flex;align-items:center;gap:8px;margin-top:19px;color:#087fc3;font-size:12px;font-weight:900;text-decoration:none}
+.electro-panel-link:hover{text-decoration:underline}
+.electro-section-heading{max-width:850px;margin-bottom:31px}
+.electro-section-heading h2{margin:10px 0 12px;color:#073b70;font-size:clamp(28px,3.8vw,40px);line-height:1.12;letter-spacing:-.8px}
+.electro-section-heading>p{max-width:780px;margin:0;color:#61798b;font-size:14px;line-height:1.75}
+.electro-equipment-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.electro-equipment-card{display:flex;flex-direction:column;min-height:260px;padding:22px;border:1px solid #dce7ef;border-radius:17px;background:#fff;box-shadow:0 7px 19px rgba(7,59,112,.045);transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease}
+.electro-equipment-card:hover{transform:translateY(-3px);border-color:#b9d8eb;box-shadow:0 14px 28px rgba(7,59,112,.09)}
+.electro-equipment-card-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:15px}
+.electro-equipment-number{color:#e78308;font-size:11px;font-weight:950;letter-spacing:1px}
+.electro-equipment-icon{width:37px;height:37px;padding:7px;border-radius:11px;background:#edf7fc;color:#087fc3}
+.electro-equipment-card h3{margin:0 0 9px;color:#073b70;font-size:18px;line-height:1.28}
+.electro-equipment-card p{margin:0 0 18px;color:#60788a;font-size:13px;line-height:1.65}
+.electro-equipment-card>a{display:inline-flex;align-items:center;gap:6px;margin-top:auto;color:#087fc3;font-size:11px;font-weight:900;text-decoration:none}
+.electro-equipment-card>a:hover{text-decoration:underline}
+.electro-equipment-card>a span{font-size:13px}
+.electro-equipment-note{display:flex;align-items:flex-start;gap:13px;margin-top:20px;padding:17px 19px;border:1px solid #f0dfc7;border-radius:13px;background:#fffaf2}
+.electro-equipment-note svg{flex:none;width:21px;height:21px;color:#d47b0b}
+.electro-equipment-note p{margin:0;color:#6b6255;font-size:12px;line-height:1.7}
+.electro-equipment-note strong{color:#123e60}
+.electro-gallery{background:#fff}
+.electro-gallery-heading{margin-bottom:25px}
+.electro-mini-gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}
+.electro-gallery-card{min-width:0;padding:0;overflow:hidden;border:1px solid #dce7ef;border-radius:13px;background:#fff;text-align:left;cursor:pointer;transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease}
+.electro-gallery-card:hover{transform:translateY(-2px);border-color:#a9d1e8;box-shadow:0 10px 22px rgba(7,59,112,.10)}
+.electro-gallery-image{position:relative;display:grid;place-items:center;height:142px;overflow:hidden;background:#f2f6f9}
+.electro-gallery-image img{display:block;width:100%;height:100%;object-fit:contain;padding:7px;transition:transform .2s ease}
+.electro-gallery-card:hover img{transform:scale(1.035)}
+.electro-gallery-zoom{position:absolute;right:9px;bottom:9px;display:grid;place-items:center;width:29px;height:29px;border:1px solid rgba(255,255,255,.55);border-radius:50%;background:rgba(5,52,87,.82);color:#fff}
+.electro-gallery-zoom svg{width:16px;height:16px}
+.electro-gallery-caption{display:block;min-height:39px;padding:9px 11px;color:#274b67;font-size:11px;font-weight:800;line-height:1.35}
+.electro-gallery-bottom{display:flex;align-items:center;justify-content:space-between;gap:15px;margin-top:16px;color:#8496a4;font-size:11px}
+.electro-gallery-bottom a{color:#087fc3;font-weight:900;text-decoration:none}
+.electro-gallery-bottom a:hover{text-decoration:underline}
+.electro-gallery-bottom a span{margin-left:4px}
+.electro-process-layout{grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:65px}
+.electro-process-copy>.button{margin-top:13px}
+.electro-process-steps{display:grid;gap:0}
+.electro-process-step{display:grid;grid-template-columns:44px minmax(0,1fr);gap:15px;padding:17px 0;border-bottom:1px solid #dce7ef}
+.electro-process-step:first-child{padding-top:0}
+.electro-process-step>span{display:grid;place-items:center;width:39px;height:39px;border:1px solid #cfe4f0;border-radius:12px;background:#fff;color:#e78308;font-size:12px;font-weight:950}
+.electro-process-step h3{margin:0 0 5px;color:#123e60;font-size:16px}
+.electro-process-step p{margin:0;color:#637c8e;font-size:12px;line-height:1.65}
+.electro-guide-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}
+.electro-guide-item{min-height:164px;padding:20px;border:1px solid #dce7ef;border-radius:15px;background:#fff}
+.electro-guide-item>span{display:grid;place-items:center;width:30px;height:30px;margin-bottom:14px;border-radius:9px;background:#edf7fc;color:#087fc3;font-size:12px;font-weight:950}
+.electro-guide-item strong{display:block;color:#123e60;font-size:14px}
+.electro-guide-item p{margin:7px 0 0;color:#6b8191;font-size:11px;line-height:1.6}
+.electro-local-inner{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:45px;align-items:center}
+.electro-local-inner h2{margin:10px 0 12px;color:#073b70;font-size:clamp(26px,3.4vw,36px);line-height:1.14;letter-spacing:-.7px}
+.electro-nearby-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.electro-nearby-links a{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:47px;padding:11px 14px;border:1px solid #dce7ef;border-radius:11px;background:#fff;color:#31546c;font-size:12px;font-weight:800;text-decoration:none;transition:background .16s ease,border-color .16s ease}
+.electro-nearby-links a span{color:#087fc3}
+.electro-nearby-links a:hover{border-color:#aed3e8;background:#edf8fd}
+.electro-faq-intro>a{display:inline-flex;gap:7px;margin-top:6px;color:#087fc3;font-size:12px;font-weight:900;text-decoration:none}
+.electro-faq-list{display:grid;gap:9px}
+.electro-faq-item{border:1px solid #dce7ef;border-radius:13px;background:#fff}
+.electro-faq-item summary{position:relative;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 18px;color:#123e60;font-size:13px;font-weight:850;line-height:1.45;cursor:pointer;list-style:none}
+.electro-faq-item summary::-webkit-details-marker{display:none}
+.electro-faq-item summary>span{position:relative;flex:none;width:22px;height:22px;border-radius:50%;background:#edf7fc}
+.electro-faq-item summary>span:before,.electro-faq-item summary>span:after{content:"";position:absolute;left:6px;top:10px;width:10px;height:2px;background:#087fc3;border-radius:2px}
+.electro-faq-item summary>span:after{transform:rotate(90deg);transition:transform .16s ease}
+.electro-faq-item[open] summary>span:after{transform:rotate(0)}
+.electro-faq-item>p{margin:0;padding:0 18px 17px;color:#61798a;font-size:12px;line-height:1.7}
+.electro-form-section{background:linear-gradient(180deg,#f2f7fb 0%,#eaf3f9 100%)}
+.electro-form-layout{display:grid;grid-template-columns:minmax(0,.86fr) minmax(0,1.14fr);gap:45px;align-items:start}
+.electro-form-copy h2{font-size:clamp(29px,3.7vw,40px)}
+.electro-form-promise{display:flex;align-items:center;gap:10px;margin-top:12px;color:#31546c;font-size:12px;font-weight:750}
+.electro-form-promise svg{width:19px;height:19px;flex:none;color:#087fc3}
+.electro-form-phone{display:grid;gap:4px;margin-top:24px;padding-top:19px;border-top:1px solid #d5e3ec}
+.electro-form-phone small{color:#6c8292;font-size:11px}
+.electro-form-phone a{color:#073b70;font-size:24px;font-weight:950;text-decoration:none}
+.electro-form-card{min-width:0;padding:27px 29px;border:1px solid #d5e5ef;border-radius:20px;background:#fff;box-shadow:0 15px 40px rgba(7,59,112,.09)}
+.electro-form-card-heading{display:flex;align-items:center;gap:12px;margin-bottom:18px;padding-bottom:17px;border-bottom:1px solid #e7eff4}
+.electro-form-mark{display:grid;place-items:center;width:43px;height:43px;border-radius:13px;background:linear-gradient(140deg,#087fc3,#073b70);color:#fff;font-size:13px;font-weight:950}
+.electro-form-card-heading strong{display:block;color:#073b70;font-size:16px;font-weight:900}
+.electro-form-card-heading small{display:block;margin-top:3px;color:#7a90a1;font-size:11px}
+.electro-city-form{gap:13px}
+.electro-city-form .site-quote-grid{gap:11px}
+.electro-city-form .site-quote-field{font-size:11px}
+.electro-city-form .site-quote-field input,.electro-city-form .site-quote-field select,.electro-city-form .site-quote-field textarea{min-height:45px}
+.electro-city-form .site-quote-field textarea{min-height:98px}
+.electro-city-form .site-quote-upload input{padding:9px;background:#f8fcff}
+.electro-city-form .site-quote-upload small{color:#7290a5;font-size:10px;font-weight:550}
+.electro-city-form .site-quote-submit{margin-top:2px}
+.electro-city-form .site-quote-note{margin-top:-3px}
+.electro-final-cta{padding:40px 0;background:linear-gradient(115deg,#062f58,#075b8d);color:#fff}
+.electro-final-cta-inner{display:flex;align-items:center;justify-content:space-between;gap:30px}
+.electro-final-cta .eyebrow{color:#a7dff4}
+.electro-final-cta h2{max-width:720px;margin:8px 0;color:#fff;font-size:clamp(23px,3vw,32px);line-height:1.16}
+.electro-final-cta p{max-width:720px;margin:0;color:#cbe1ed;font-size:13px;line-height:1.65}
+.electro-final-cta .button{flex:none}
+@media(max-width:900px){
+ .electro-hero{min-height:0}
+ .electro-two-column,.electro-process-layout,.electro-local-inner,.electro-form-layout{grid-template-columns:1fr;gap:28px}
+ .electro-intro-panel{max-width:none}
+ .electro-equipment-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .electro-process-layout{gap:24px}
+ .electro-guide-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .electro-local-inner{align-items:start}
+ .electro-final-cta-inner{align-items:flex-start;flex-direction:column}
+}
+@media(max-width:620px){
+ .elektrostal-page .section{padding-block:48px}
+ .electro-hero{padding:27px 0 37px;background-position:60% center}
+ .electro-breadcrumbs{gap:7px;margin-bottom:24px;font-size:10px}
+ .electro-hero h1{font-size:34px;letter-spacing:-.9px}
+ .electro-hero-lead{font-size:15px;line-height:1.6}
+ .electro-hero-actions{align-items:stretch;flex-direction:column;max-width:360px}
+ .electro-hero-actions .button{width:100%}
+ .electro-hero-points{display:grid;gap:9px;margin-top:20px}
+ .electro-two-column{gap:24px}
+ .electro-intro-copy h2,.electro-process-copy h2,.electro-faq-intro h2,.electro-form-copy h2{font-size:29px}
+ .electro-intro-copy p{font-size:14px}
+ .electro-intro-panel{padding:22px 19px}
+ .electro-section-heading h2{font-size:29px}
+ .electro-section-heading>p{font-size:13px}
+ .electro-equipment-grid{grid-template-columns:1fr;gap:11px}
+ .electro-equipment-card{min-height:0;padding:19px}
+ .electro-equipment-card h3{font-size:17px}
+ .electro-equipment-card p{margin-bottom:13px}
+ .electro-mini-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+ .electro-gallery-image{height:116px}
+ .electro-gallery-caption{min-height:43px;padding:8px;font-size:10px}
+ .electro-gallery-bottom{align-items:flex-start;flex-direction:column;gap:7px}
+ .electro-process-step{grid-template-columns:38px minmax(0,1fr);gap:11px}
+ .electro-process-step>span{width:34px;height:34px}
+ .electro-guide-grid{grid-template-columns:1fr 1fr;gap:9px}
+ .electro-guide-item{min-height:156px;padding:14px}
+ .electro-guide-item p{font-size:10px}
+ .electro-nearby-links{grid-template-columns:1fr 1fr}
+ .electro-nearby-links a{min-height:43px;padding:9px 10px;font-size:10px}
+ .electro-faq-item summary{padding:14px;font-size:12px}
+ .electro-faq-item>p{padding:0 14px 14px;font-size:11px}
+ .electro-form-card{padding:21px 16px;border-radius:16px}
+ .electro-city-form .site-quote-grid{grid-template-columns:1fr}
+ .electro-form-phone a{font-size:22px}
+ .electro-final-cta{padding:32px 0}
+ .electro-final-cta-inner{gap:20px}
+ .electro-final-cta .button{width:100%}
+ .gallery-lightbox-dialog{width:100%;max-width:100%}
+}
+
+
+/* Compact submit control: explicitly size the inline SVG so its intrinsic 300x150
+   dimensions cannot stretch the CSS Grid row or the button itself. */
+.electro-city-form .site-quote-submit {
+  align-self: start;
+  justify-self: stretch;
+  width: 100%;
+  height: 46px;
+  min-height: 46px;
+  max-height: 46px;
+  padding: 8px 18px;
+  box-sizing: border-box;
+  line-height: 1.2;
+}
+.electro-city-form .site-quote-submit svg {
+  display: block;
+  width: 18px;
+  height: 18px;
+  flex: 0 0 18px;
+}
+
+
+### assets/css/site-expansion.css ###
+
+
+/* Shared SVG-based page components: gallery, valuation, services and equipment */
+.equipment-section-kicker{display:inline-block;color:#087fc3;font-size:10px;font-weight:950;letter-spacing:1.35px;text-transform:uppercase}
+.equipment-outline-cta,.equipment-detail-button{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:48px;padding:12px 18px;border:1px solid #087fc3;border-radius:12px;background:#087fc3;color:#fff;font-size:13px;font-weight:900;text-decoration:none;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease}
+.equipment-outline-cta:hover,.equipment-detail-button:hover{transform:translateY(-2px);background:#073b70;box-shadow:0 10px 24px rgba(8,127,195,.2)}
+.equipment-outline-cta svg,.equipment-detail-button svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.equipment-index-section,.gallery-page-section,.prices-page-section,.services-page-section,.equipment-detail-section{width:min(1160px,calc(100% - 40px));margin:0 auto;padding:54px 0 70px}
+.equipment-index-heading{max-width:820px;margin:0 auto 30px;text-align:center}
+.equipment-index-heading h2{margin:10px 0 13px;color:#073b70;font-size:clamp(29px,4vw,43px);line-height:1.1;letter-spacing:-.9px}
+.equipment-index-heading>p{margin:0;color:#60798c;font-size:15px;line-height:1.75}
+.equipment-index-benefits{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:32px 0}
+.equipment-index-benefits>div{display:grid;grid-template-columns:42px minmax(0,1fr);align-items:center;gap:2px 11px;padding:15px;border:1px solid #e0eaf1;border-radius:14px;background:#f8fbfd}
+.equipment-index-benefits>div>span{grid-row:span 2;display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:#e6f4fb;color:#087fc3}
+.equipment-index-benefits svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.equipment-index-benefits strong{color:#143f5f;font-size:12px}
+.equipment-index-benefits small{color:#71889a;font-size:10px;line-height:1.4}
+.equipment-index-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.equipment-index-card{overflow:hidden;border:1px solid #dce8f0;border-radius:20px;background:#fff;box-shadow:0 8px 26px rgba(7,59,112,.055);transition:transform .2s ease,box-shadow .2s ease}
+.equipment-index-card:hover{transform:translateY(-4px);box-shadow:0 17px 36px rgba(7,59,112,.12)}
+.equipment-index-image{position:relative;display:block;overflow:hidden;height:220px;background:#e8f2f8}
+.equipment-index-image img{width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
+.equipment-index-card:hover .equipment-index-image img{transform:scale(1.045)}
+.equipment-index-number{position:absolute;top:13px;left:14px;display:grid;place-items:center;width:39px;height:39px;border:1px solid rgba(255,255,255,.55);border-radius:12px;background:rgba(5,49,83,.75);color:#fff;font-size:12px;font-weight:950;backdrop-filter:blur(5px)}
+.equipment-index-card-body{position:relative;padding:23px 22px 18px}
+.equipment-index-card-icon{position:absolute;right:20px;top:-23px;display:grid;place-items:center;width:46px;height:46px;border:4px solid #fff;border-radius:15px;background:#087fc3;color:#fff;box-shadow:0 5px 16px rgba(7,59,112,.18)}
+.equipment-index-card-icon svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.equipment-index-card h3{margin:0 56px 9px 0;font-size:18px;line-height:1.2}
+.equipment-index-card h3 a{color:#073b70;text-decoration:none}
+.equipment-index-card h3 a:hover{color:#087fc3}
+.equipment-index-card p{min-height:66px;margin:0;color:#6b8192;font-size:13px;line-height:1.65}
+.equipment-index-actions{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:18px;padding-top:14px;border-top:1px solid #e8eff4}
+.equipment-index-more{display:inline-flex;align-items:center;gap:9px;color:#087fc3;font-size:12px;font-weight:900;text-decoration:none}
+.equipment-index-more svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.equipment-index-order{display:grid;place-items:center;width:38px;height:38px;border:1px solid #d3e4ee;border-radius:11px;background:#f4faff;color:#087fc3;cursor:pointer}
+.equipment-index-order:hover{border-color:#087fc3;background:#e7f5fc}
+.equipment-index-order svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.equipment-index-bottom{display:flex;align-items:center;justify-content:space-between;gap:22px;margin-top:28px;padding:22px 25px;border:1px solid #d7e8f2;border-radius:18px;background:linear-gradient(120deg,#f1f8fc,#fff)}
+.equipment-index-bottom>div{display:grid;gap:4px}
+.equipment-index-bottom strong{color:#073b70;font-size:15px}
+.equipment-index-bottom span{color:#6b8192;font-size:12px}
+.equipment-request-section{width:min(1160px,calc(100% - 40px));margin:0 auto 70px}
+.equipment-request-shell{display:grid;grid-template-columns:.86fr 1.14fr;overflow:hidden;border:1px solid #d3e5ef;border-radius:25px;background:#fff;box-shadow:0 18px 48px rgba(7,59,112,.09)}
+.equipment-request-intro{padding:38px 36px;background:linear-gradient(145deg,#073b70,#07517d);color:#fff}
+.equipment-request-intro .equipment-section-kicker{color:#9edcf5}
+.equipment-request-intro h2{margin:12px 0;color:#fff;font-size:clamp(26px,3vw,35px);line-height:1.12;letter-spacing:-.65px}
+.equipment-request-intro>p{margin:0;color:#d0e6f2;font-size:13px;line-height:1.75}
+.equipment-request-promises{display:grid;gap:14px;margin:25px 0 0;padding:0;list-style:none}
+.equipment-request-promises li{display:flex;align-items:flex-start;gap:10px;color:#f1f8fc;font-size:12px;line-height:1.5}
+.equipment-request-promises svg{width:18px;height:18px;flex:none;margin-top:1px;fill:none;stroke:#ffbd66;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.equipment-request-contact{display:flex;align-items:center;gap:12px;margin-top:28px;padding-top:20px;border-top:1px solid rgba(255,255,255,.17)}
+.equipment-request-phone-icon{display:grid;place-items:center;width:40px;height:40px;border:1px solid rgba(255,255,255,.22);border-radius:12px;color:#ffbd66}
+.equipment-request-phone-icon svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.equipment-request-contact>span:last-child{display:grid;gap:2px}
+.equipment-request-contact small{color:#b9d5e6;font-size:10px}
+.equipment-request-contact a{color:#fff;font-size:17px;font-weight:900;text-decoration:none}
+.equipment-request-form-card{min-width:0;padding:32px 34px}
+.equipment-request-form-heading{display:flex;align-items:center;gap:12px;margin-bottom:21px;padding-bottom:17px;border-bottom:1px solid #e7eff4}
+.equipment-form-mark{display:grid;place-items:center;width:44px;height:44px;border-radius:14px;background:linear-gradient(140deg,#087fc3,#073b70);color:#fff;font-size:13px;font-weight:950}
+.equipment-request-form-heading strong{display:block;color:#073b70;font-size:16px}
+.equipment-request-form-heading small{display:block;margin-top:3px;color:#7b91a2;font-size:10px}
+.equipment-request-form{gap:13px}
+.equipment-request-form .site-quote-field{font-size:11px}
+.equipment-request-form .site-quote-field input,.equipment-request-form .site-quote-field select,.equipment-request-form .site-quote-field textarea{min-height:45px}
+.equipment-request-form .site-quote-field textarea{min-height:95px}
+.equipment-request-form .site-quote-submit{margin-top:3px}
+.equipment-request-form .site-quote-submit svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.gallery-page-section{padding-top:48px}
+.gallery-page-heading{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:26px}
+.gallery-page-heading h2{margin:8px 0 9px;color:#073b70;font-size:clamp(28px,3.8vw,40px);line-height:1.1;letter-spacing:-.7px}
+.gallery-page-heading p{max-width:740px;margin:0;color:#677e91;font-size:14px;line-height:1.7}
+.gallery-count{display:grid;justify-items:center;flex:none;min-width:100px;padding:12px 16px;border:1px solid #d9e8f1;border-radius:15px;background:#f4faff}
+.gallery-count strong{color:#087fc3;font-size:30px;line-height:1}
+.gallery-count span{margin-top:4px;color:#6e8799;font-size:10px;font-weight:800}
+.gallery-photo-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.gallery-photo-card{display:block;overflow:hidden;padding:0;border:1px solid #dce8f0;border-radius:18px;background:#fff;text-align:left;cursor:zoom-in;box-shadow:0 8px 22px rgba(7,59,112,.055);transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+.gallery-photo-card:hover{transform:translateY(-4px);border-color:#b9d8e9;box-shadow:0 15px 32px rgba(7,59,112,.12)}
+.gallery-photo-image{position:relative;display:block;overflow:hidden;aspect-ratio:4/3;background:#eaf3f8}
+.gallery-photo-image>img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
+.gallery-photo-card:hover .gallery-photo-image>img{transform:scale(1.045)}
+.gallery-photo-zoom{position:absolute;right:13px;bottom:13px;display:grid;place-items:center;width:42px;height:42px;border:1px solid rgba(255,255,255,.5);border-radius:13px;background:rgba(4,48,82,.78);color:#fff;opacity:0;transform:translateY(5px);transition:opacity .2s ease,transform .2s ease}
+.gallery-photo-zoom svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.gallery-photo-card:hover .gallery-photo-zoom,.gallery-photo-card:focus-visible .gallery-photo-zoom{opacity:1;transform:translateY(0)}
+.gallery-photo-number{position:absolute;top:12px;left:13px;display:grid;place-items:center;width:36px;height:34px;border:1px solid rgba(255,255,255,.4);border-radius:10px;background:rgba(4,48,82,.72);color:#fff;font-size:11px;font-weight:950}
+.gallery-photo-caption{display:block;padding:13px 15px;color:#31546d;font-size:12px;font-weight:850}
+.gallery-page-cta{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-top:28px;padding:22px 25px;border:1px solid #d7e8f2;border-radius:18px;background:#f5fafe}
+.gallery-page-cta>div{display:grid;gap:4px}
+.gallery-page-cta strong{color:#073b70;font-size:15px}
+.gallery-page-cta span{color:#6c8394;font-size:12px}
+.gallery-lightbox[hidden]{display:none!important}
+.gallery-lightbox{position:fixed;inset:0;z-index:3000;display:grid;place-items:center;padding:24px;background:rgba(2,17,31,.94);backdrop-filter:blur(8px)}
+.gallery-lightbox-dialog{position:relative;display:grid;grid-template-columns:56px minmax(0,1fr) 56px;grid-template-rows:minmax(0,1fr) auto auto;align-items:center;gap:0 16px;width:min(1100px,100%);height:min(88vh,850px);padding:56px 20px 20px}
+.gallery-lightbox-close{position:absolute;top:0;right:0;display:grid;place-items:center;width:44px;height:44px;border:1px solid rgba(255,255,255,.26);border-radius:13px;background:rgba(255,255,255,.08);color:#fff;cursor:pointer}
+.gallery-lightbox-close svg,.gallery-lightbox-arrow svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.gallery-lightbox-arrow{display:grid;place-items:center;width:52px;height:58px;border:1px solid rgba(255,255,255,.22);border-radius:15px;background:rgba(255,255,255,.08);color:#fff;cursor:pointer;transition:background .18s ease,transform .18s ease}
+.gallery-lightbox-arrow:hover{transform:scale(1.04);background:rgba(255,255,255,.17)}
+.gallery-lightbox-arrow:disabled{opacity:.35;cursor:default}
+.gallery-lightbox-stage{display:grid;place-items:center;min-width:0;min-height:0;height:100%;touch-action:pan-y;user-select:none}
+.gallery-lightbox-image{display:block;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;user-select:none;-webkit-user-drag:none}
+.gallery-lightbox-footer{grid-column:2;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:17px 0 0;color:#fff}
+.gallery-lightbox-footer p{margin:0;font-size:14px;font-weight:800}
+.gallery-lightbox-footer span{flex:none;color:#b9d7e8;font-size:12px;font-variant-numeric:tabular-nums}
+.gallery-lightbox-hint{grid-column:1/4;margin:11px 0 0;color:#9eb8c9;font-size:10px;text-align:center}
+body.gallery-lightbox-open{overflow:hidden}
+.prices-page-section{padding-top:46px}
+.prices-intro-panel{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:25px;align-items:center;overflow:hidden;padding:35px 40px;border-radius:24px;background:linear-gradient(120deg,#062f57,#07527e);color:#fff}
+.prices-intro-copy{position:relative;z-index:2}
+.prices-intro-copy .equipment-section-kicker{color:#9edcf5}
+.prices-intro-copy h2{max-width:700px;margin:11px 0;color:#fff;font-size:clamp(26px,3.4vw,37px);line-height:1.12}
+.prices-intro-copy p{max-width:740px;margin:0 0 20px;color:#d0e6f2;font-size:14px;line-height:1.75}
+.prices-intro-copy .equipment-outline-cta{border-color:#ffb34a;background:#ffb34a;color:#153b59}
+.prices-intro-copy .equipment-outline-cta:hover{background:#ffc36f}
+.prices-intro-art{display:grid;place-items:center;min-height:180px;border:1px solid rgba(255,255,255,.15);border-radius:20px;background:rgba(255,255,255,.06)}
+.prices-intro-art svg{width:min(100%,230px);height:auto;fill:none;stroke:#9cddf5;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.prices-factors-heading{margin:38px 0 18px}
+.prices-factors-heading h2,.prices-process-heading h2{margin:8px 0 0;color:#073b70;font-size:clamp(25px,3.3vw,34px);line-height:1.15}
+.prices-factor-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.prices-factor-card{position:relative;min-height:215px;padding:22px;border:1px solid #dce8f0;border-radius:17px;background:#fff;box-shadow:0 7px 21px rgba(7,59,112,.04)}
+.prices-factor-icon{display:grid;place-items:center;width:44px;height:44px;border-radius:14px;background:#eaf6fc;color:#087fc3}
+.prices-factor-icon svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.prices-factor-number{position:absolute;top:24px;right:22px;color:#e5edf3;font-size:24px;font-weight:950}
+.prices-factor-card h3{margin:19px 0 7px;color:#123e60;font-size:15px}
+.prices-factor-card p{margin:0;color:#72889a;font-size:12px;line-height:1.65}
+.prices-process{margin-top:42px;padding:31px;border:1px solid #dbe8f0;border-radius:21px;background:#f5fafe}
+.prices-process-heading{margin-bottom:20px}
+.prices-process-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+.prices-process-steps article{display:grid;grid-template-columns:42px 1fr;gap:10px;padding:17px;border-radius:14px;background:#fff}
+.prices-process-steps article>span{display:grid;place-items:center;width:38px;height:38px;border-radius:12px;background:#e8f5fb;color:#087fc3;font-size:12px;font-weight:950}
+.prices-process-steps h3{margin:0 0 6px;color:#123e60;font-size:14px}
+.prices-process-steps p{grid-column:2;margin:0;color:#71889a;font-size:11px;line-height:1.6}
+.services-page-section{padding-top:46px}
+.services-page-intro{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:28px;align-items:center;margin-bottom:30px}
+.services-page-intro h2{max-width:760px;margin:10px 0 12px;color:#073b70;font-size:clamp(27px,3.8vw,40px);line-height:1.1;letter-spacing:-.8px}
+.services-page-intro>div:first-child>p{max-width:770px;margin:0;color:#667e91;font-size:14px;line-height:1.75}
+.services-page-stats{display:grid;gap:8px;padding:15px;border:1px solid #dce8f0;border-radius:17px;background:#f5fafe}
+.services-page-stats>div{display:flex;align-items:center;gap:12px;padding:8px 5px;border-bottom:1px solid #e1ebf2}
+.services-page-stats>div:last-child{border-bottom:0}
+.services-page-stats strong{color:#087fc3;font-size:24px;font-weight:950}
+.services-page-stats span{color:#31546d;font-size:12px;font-weight:850}
+.services-cards-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px}
+.services-detail-card{overflow:hidden;border:1px solid #dce8f0;border-radius:18px;background:#fff;box-shadow:0 7px 20px rgba(7,59,112,.045)}
+.services-detail-photo{position:relative;height:155px;overflow:hidden;background:#eaf3f8}
+.services-detail-photo>img{width:100%;height:100%;object-fit:cover}
+.services-detail-icon{position:absolute;left:14px;bottom:12px;display:grid;place-items:center;width:39px;height:39px;border:3px solid #fff;border-radius:12px;background:#087fc3;color:#fff}
+.services-detail-icon svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.services-detail-number{position:absolute;right:13px;top:12px;color:#fff;font-size:12px;font-weight:950;text-shadow:0 2px 5px rgba(0,0,0,.4)}
+.services-detail-body{padding:18px}
+.services-detail-body h3{margin:0 0 8px;color:#073b70;font-size:15px;line-height:1.3}
+.services-detail-body p{margin:0;color:#6f8596;font-size:11px;line-height:1.65}
+.services-process-panel{margin-top:34px;padding:30px;border-radius:22px;background:linear-gradient(120deg,#062f57,#07527e);color:#fff}
+.services-process-heading .equipment-section-kicker{color:#9edcf5}
+.services-process-heading h2{margin:8px 0;color:#fff;font-size:clamp(25px,3vw,34px)}
+.services-process-heading>p{max-width:720px;margin:0;color:#c9e2ef;font-size:13px;line-height:1.65}
+.services-process-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px;margin-top:24px}
+.services-process-step{padding:19px;border:1px solid rgba(255,255,255,.17);border-radius:15px;background:rgba(255,255,255,.06)}
+.services-process-step>span{display:grid;place-items:center;width:36px;height:36px;border-radius:11px;background:#ffb34a;color:#153b59;font-size:12px;font-weight:950}
+.services-process-step h3{margin:14px 0 7px;color:#fff;font-size:14px}
+.services-process-step p{margin:0;color:#c6dfed;font-size:11px;line-height:1.6}
+.services-conditions{display:grid;grid-template-columns:56px 1fr;gap:17px;align-items:start;margin-top:22px;padding:23px;border:1px solid #d8e8f1;border-radius:17px;background:#f3f9fc}
+.services-condition-icon{display:grid;place-items:center;width:52px;height:52px;border-radius:15px;background:#e1f2fa;color:#087fc3}
+.services-condition-icon svg{width:27px;height:27px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.services-conditions h2{margin:0 0 6px;color:#073b70;font-size:18px}
+.services-conditions p{margin:0;color:#698194;font-size:12px;line-height:1.7}
+.equipment-detail-section{padding-top:42px}
+.equipment-detail-intro{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center}
+.equipment-detail-photo{position:relative;overflow:hidden;height:370px;border-radius:22px;background:#eaf3f8}
+.equipment-detail-photo>img{width:100%;height:100%;object-fit:cover}
+.equipment-detail-photo>span{position:absolute;left:16px;bottom:16px;display:flex;align-items:center;gap:8px;padding:10px 13px;border:1px solid rgba(255,255,255,.45);border-radius:12px;background:rgba(5,49,83,.8);color:#fff;font-size:11px;font-weight:850;backdrop-filter:blur(5px)}
+.equipment-detail-photo>span svg{width:17px;height:17px;fill:none;stroke:#ffbd66;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.equipment-detail-copy h2{margin:9px 0 12px;color:#073b70;font-size:clamp(27px,3.3vw,36px);line-height:1.12}
+.equipment-detail-copy>p{margin:0;color:#667e91;font-size:14px;line-height:1.8}
+.equipment-detail-action-row{display:flex;align-items:center;flex-wrap:wrap;gap:14px;margin-top:22px}
+.equipment-detail-phone{display:inline-flex;align-items:center;gap:8px;color:#073b70;font-size:13px;font-weight:900;text-decoration:none}
+.equipment-detail-phone svg{width:18px;height:18px;fill:none;stroke:#087fc3;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.equipment-detail-columns{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:35px}
+.equipment-detail-list-panel{padding:27px;border:1px solid #dce8f0;border-radius:19px;background:#fff;box-shadow:0 8px 23px rgba(7,59,112,.045)}
+.equipment-detail-list-accent{background:#f4f9fc}
+.equipment-detail-list-panel h2{margin:7px 0 17px;color:#073b70;font-size:22px;line-height:1.2}
+.equipment-detail-check-list{display:grid;gap:13px;margin:0;padding:0;list-style:none}
+.equipment-detail-check-list li{display:flex;align-items:flex-start;gap:10px;color:#4f6a7e;font-size:12px;line-height:1.6}
+.equipment-detail-check-list svg{width:18px;height:18px;flex:none;margin-top:1px;fill:none;stroke:#0b8dbe;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.equipment-detail-services{margin-top:36px}
+.equipment-detail-services-heading h2,.equipment-detail-gallery h2,.equipment-detail-faq h2,.equipment-detail-related h2{margin:8px 0 8px;color:#073b70;font-size:clamp(24px,3vw,31px);line-height:1.15}
+.equipment-detail-services-heading>p{margin:0;color:#718799;font-size:13px}
+.equipment-detail-services-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:18px}
+.equipment-detail-services-grid article{display:flex;align-items:flex-start;gap:11px;padding:16px;border:1px solid #dce8f0;border-radius:14px;background:#f8fbfd}
+.equipment-detail-services-grid article>span{display:grid;place-items:center;flex:none;width:31px;height:31px;border-radius:10px;background:#e4f3fa;color:#087fc3;font-size:10px;font-weight:950}
+.equipment-detail-services-grid p{margin:0;color:#4e697d;font-size:11px;line-height:1.6}
+.equipment-detail-gallery{display:grid;grid-template-columns:.75fr 1.25fr;align-items:center;gap:24px;margin-top:35px;padding:25px;border-radius:19px;background:#f2f8fc}
+.equipment-detail-photo-strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.equipment-detail-photo-strip a{display:block;overflow:hidden;height:115px;border-radius:12px;background:#e4eff5}
+.equipment-detail-photo-strip img{width:100%;height:100%;object-fit:cover;transition:transform .25s ease}
+.equipment-detail-photo-strip a:hover img{transform:scale(1.06)}
+.equipment-detail-gallery-link{display:inline-flex;align-items:center;gap:8px;grid-column:2;color:#087fc3;font-size:12px;font-weight:900;text-decoration:none}
+.equipment-detail-gallery-link svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.equipment-detail-faq{display:grid;grid-template-columns:.7fr 1.3fr;gap:25px;margin-top:36px}
+.equipment-detail-faq-list{display:grid;gap:9px}
+.equipment-detail-faq-list details{padding:15px 17px;border:1px solid #dce8f0;border-radius:13px;background:#fff}
+.equipment-detail-faq-list summary{display:flex;align-items:center;justify-content:space-between;gap:15px;color:#163f5e;font-size:13px;font-weight:850;cursor:pointer;list-style:none}
+.equipment-detail-faq-list summary::-webkit-details-marker{display:none}
+.equipment-detail-faq-list summary svg{width:17px;height:17px;flex:none;fill:none;stroke:#087fc3;stroke-width:1.8;transition:transform .2s}
+.equipment-detail-faq-list details[open] summary svg{transform:rotate(180deg)}
+.equipment-detail-faq-list details p{margin:11px 0 0;color:#708799;font-size:12px;line-height:1.7}
+.equipment-detail-related{margin-top:34px;padding-top:25px;border-top:1px solid #e2ebf1}
+.equipment-detail-related-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:15px}
+.equipment-detail-related-links a{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 14px;border:1px solid #e0eaf1;border-radius:11px;background:#f8fbfd;color:#31546d;font-size:11px;font-weight:800;text-decoration:none}
+.equipment-detail-related-links a:hover{border-color:#aed3e8;background:#edf7fc;color:#087fc3}
+.equipment-detail-related-links svg{width:15px;height:15px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:980px){
+ .equipment-index-benefits{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .equipment-index-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .services-cards-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .services-process-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .prices-factor-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .equipment-detail-services-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:760px){
+ .equipment-request-shell{grid-template-columns:1fr}
+ .equipment-request-intro{padding:28px 25px}
+ .equipment-request-form-card{padding:26px 24px}
+ .gallery-photo-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+ .gallery-lightbox{padding:10px}
+ .gallery-lightbox-dialog{grid-template-columns:42px minmax(0,1fr) 42px;gap:0 7px;width:100%;height:90vh;padding:54px 0 13px}
+ .gallery-lightbox-arrow{width:40px;height:48px}
+ .prices-intro-panel{grid-template-columns:1fr;padding:28px}
+ .prices-intro-art{display:none}
+ .prices-process-steps{grid-template-columns:1fr}
+ .services-page-intro{grid-template-columns:1fr}
+ .services-page-stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+ .services-page-stats>div{align-items:flex-start;flex-direction:column;border-bottom:0}
+ .equipment-detail-intro{grid-template-columns:1fr}
+ .equipment-detail-photo{height:300px}
+ .equipment-detail-faq{grid-template-columns:1fr}
+ .equipment-detail-gallery{grid-template-columns:1fr}
+ .equipment-detail-gallery-link{grid-column:1}
+}
+@media(max-width:520px){
+ .equipment-index-section,.gallery-page-section,.prices-page-section,.services-page-section,.equipment-detail-section{width:calc(100% - 30px);padding:34px 0 48px}
+ .equipment-index-grid,.services-cards-grid{grid-template-columns:1fr}
+ .equipment-index-benefits{grid-template-columns:1fr 1fr;gap:8px}
+ .equipment-index-benefits>div{grid-template-columns:34px 1fr;padding:10px;gap:2px 8px}
+ .equipment-index-benefits>div>span{width:33px;height:33px}
+ .equipment-index-benefits strong{font-size:10px}
+ .equipment-index-benefits small{font-size:9px}
+ .equipment-index-image{height:205px}
+ .equipment-index-bottom{align-items:flex-start;flex-direction:column;padding:18px}
+ .equipment-index-bottom .equipment-outline-cta{width:100%}
+ .equipment-request-section{width:calc(100% - 30px);margin-bottom:48px}
+ .equipment-request-intro{padding:24px 20px}
+ .equipment-request-form-card{padding:22px 16px}
+ .equipment-request-form .site-quote-grid{grid-template-columns:1fr}
+ .gallery-page-heading{align-items:flex-start;flex-direction:column}
+ .gallery-count{display:flex;align-items:center;gap:8px;padding:8px 12px}
+ .gallery-count strong{font-size:20px}
+ .gallery-photo-grid{grid-template-columns:1fr;gap:13px}
+ .gallery-photo-image{aspect-ratio:5/4}
+ .gallery-photo-zoom{opacity:1;transform:none;width:36px;height:36px}
+ .gallery-page-cta{align-items:flex-start;flex-direction:column;padding:18px}
+ .gallery-page-cta .equipment-outline-cta{width:100%}
+ .gallery-lightbox-footer{align-items:flex-start;flex-direction:column;gap:5px;padding-top:10px}
+ .gallery-lightbox-footer p{font-size:12px}
+ .gallery-lightbox-hint{font-size:9px}
+ .prices-intro-panel{padding:23px 19px}
+ .prices-intro-copy h2{font-size:27px}
+ .prices-factor-grid{grid-template-columns:1fr}
+ .prices-factor-card{min-height:0}
+ .prices-process{padding:20px 15px}
+ .services-process-panel{padding:22px 17px}
+ .services-process-grid{grid-template-columns:1fr}
+ .services-conditions{grid-template-columns:1fr}
+ .equipment-detail-photo{height:240px}
+ .equipment-detail-columns{grid-template-columns:1fr}
+ .equipment-detail-list-panel{padding:21px 18px}
+ .equipment-detail-services-grid{grid-template-columns:1fr}
+ .equipment-detail-gallery{padding:19px 15px}
+ .equipment-detail-photo-strip a{height:85px}
+ .equipment-detail-related-links{grid-template-columns:1fr 1fr}
+}
+@media(prefers-reduced-motion:reduce){
+ .equipment-index-card,.equipment-index-image img,.gallery-photo-card,.gallery-photo-image>img,.gallery-photo-zoom,.gallery-lightbox-arrow,.equipment-detail-photo-strip img{transition:none!important}
+}
+
+
+### assets/css/site.css ###
+:root{--navy:#073b70;--blue:#087fc3;--orange:#e78308;--ink:#16344d;--muted:#60778a;--pale:#f1f6fa;--line:#dce7ef;--white:#fff;--radius:18px;--shadow:0 12px 32px rgba(7,59,112,.09);--container:1160px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);background:#fff;font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.6}
+a{color:inherit}
+button,a{-webkit-tap-highlight-color:transparent}
+img{max-width:100%;height:auto}
+.container{width:min(var(--container),calc(100% - 40px));margin-inline:auto}
+.skip-link{position:absolute;left:-9999px;top:8px;z-index:1000;padding:10px 14px;background:#fff;color:var(--navy)}
+.skip-link:focus{left:10px}
+.site-header{position:relative;z-index:20;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 4px 20px rgba(7,59,112,.04)}
+.header-row{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:84px}
+.brand{display:inline-flex;align-items:center;gap:11px;text-decoration:none;min-width:190px}
+.brand img{width:44px;height:44px;object-fit:contain}
+.brand-monogram{display:grid;place-items:center;flex:none;width:44px;height:44px;border-radius:13px;background:linear-gradient(145deg,var(--blue),var(--navy));color:#fff;font-weight:900;letter-spacing:-1px}
+.brand-copy{display:grid;line-height:1.15}
+.brand-copy strong{font-size:17px;font-weight:900;letter-spacing:.5px;color:var(--navy)}
+.brand-copy small{margin-top:5px;font-size:9px;font-weight:800;letter-spacing:1.35px;color:var(--muted)}
+.desktop-nav{display:flex;align-items:center;justify-content:center;gap:clamp(10px,1.35vw,22px)}
+.desktop-nav a,.mobile-nav a{font-size:13px;font-weight:750;text-decoration:none;color:#31516b;transition:color .18s ease}
+.desktop-nav a:hover,.desktop-nav a.is-active,.mobile-nav a.is-active{color:var(--blue)}
+.header-actions{display:flex;align-items:center;gap:12px}
+.header-phone{white-space:nowrap;color:var(--navy);font-size:14px;font-weight:900;text-decoration:none}
+.hero{position:relative;overflow:hidden;padding:76px 0 82px;background:radial-gradient(circle at 85% 12%,rgba(8,127,195,.13),transparent 30%),linear-gradient(125deg,#f5faff,#eaf5fb 62%,#f8fbfd)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(280px,.75fr);gap:56px;align-items:center}
+.eyebrow{display:inline-block;color:var(--blue);font-size:11px;font-weight:900;letter-spacing:1.35px;text-transform:uppercase}
+.hero h1,.page-hero h1{max-width:760px;margin:14px 0 18px;color:var(--navy);font-size:clamp(36px,5vw,58px);line-height:1.08;letter-spacing:-1.6px}
+.hero-lead{max-width:700px;margin:0;color:#47637a;font-size:19px;line-height:1.55}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.button{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 20px;border:1px solid transparent;border-radius:12px;font:inherit;font-size:14px;font-weight:850;text-decoration:none;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease}
+.button:hover{transform:translateY(-2px)}
+.button-primary{background:linear-gradient(120deg,var(--blue),var(--navy));color:#fff;box-shadow:0 8px 18px rgba(8,127,195,.18)}
+.button-secondary{background:#fff;border-color:#cddfea;color:var(--navy)}
+.hero-points{display:grid;gap:8px;margin:28px 0 0;padding:0;list-style:none;color:#47637a;font-size:14px}
+.hero-points li:before{content:"✓";display:inline-grid;place-items:center;width:20px;height:20px;margin-right:9px;border-radius:50%;background:#d9eef9;color:var(--blue);font-weight:900}
+.hero-panel{padding:28px;border:1px solid #d5e7f2;border-radius:24px;background:rgba(255,255,255,.82);box-shadow:var(--shadow)}
+.panel-kicker{display:block;margin-bottom:18px;color:var(--muted);font-size:10px;font-weight:900;letter-spacing:1.3px}
+.panel-stat{display:flex;align-items:center;gap:18px;padding:17px 0;border-bottom:1px solid var(--line)}
+.panel-stat strong{color:var(--orange);font-size:26px;letter-spacing:-1px}
+.panel-stat span{color:var(--navy);font-size:16px;font-weight:800}
+.panel-note{padding-top:18px;color:var(--muted);font-size:13px}
+.section{padding:76px 0}
+.section-muted{background:var(--pale)}
+.section-heading{max-width:720px;margin-bottom:32px}
+.section-heading h2,.split-section h2,.cta-panel h2{margin:10px 0 12px;color:var(--navy);font-size:clamp(28px,3.8vw,40px);line-height:1.15;letter-spacing:-.7px}
+.section-heading p,.split-section>div>p,.cta-panel p{margin:0;color:var(--muted)}
+.card-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.info-card{display:flex;flex-direction:column;min-height:220px;padding:23px;border:1px solid var(--line);border-radius:var(--radius);background:#fff;text-decoration:none;box-shadow:0 5px 16px rgba(7,59,112,.035);transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}
+.info-card:hover{transform:translateY(-4px);border-color:#b9d8eb;box-shadow:var(--shadow)}
+.card-number{color:var(--orange);font-size:12px;font-weight:900;letter-spacing:1px}
+.info-card h2,.info-card h3{margin:17px 0 8px;color:var(--navy);font-size:19px;line-height:1.25}
+.info-card p{margin:0 0 20px;color:var(--muted);font-size:14px}
+.card-link{margin-top:auto;color:var(--blue);font-size:13px;font-weight:900}
+.split-section{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:start}
+.steps{display:grid;gap:10px}
+.step{display:grid;grid-template-columns:48px 1fr;gap:17px;padding:17px 0;border-bottom:1px solid var(--line)}
+.step>b{display:grid;place-items:center;width:42px;height:42px;border-radius:13px;background:#fff;color:var(--orange);font-size:15px}
+.step h3{margin:0 0 4px;color:var(--navy);font-size:17px}
+.step p{margin:0;color:var(--muted);font-size:14px}
+.cta-panel{display:flex;align-items:center;justify-content:space-between;gap:28px;padding:34px;border:1px solid #d7e8f2;border-radius:24px;background:linear-gradient(125deg,#f3faff,#fff)}
+.page-hero{position:relative;isolation:isolate;overflow:hidden;padding:54px 0 58px;background-color:#edf7fd;background-image:linear-gradient(90deg,#edf7fd 0%,rgba(237,247,253,.98) 24%,rgba(237,247,253,.91) 39%,rgba(237,247,253,.72) 54%,rgba(237,247,253,.36) 70%,rgba(237,247,253,.1) 86%,rgba(237,247,253,0) 100%),url("/assets/event-6-hero-4k.png");background-size:cover,cover;background-position:center center,right center;background-repeat:no-repeat}
+.page-hero h1{font-size:clamp(34px,4.6vw,50px)}
+.breadcrumbs{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:24px;color:var(--muted);font-size:12px}
+.breadcrumbs a{color:var(--blue);text-decoration:none}
+.content-narrow{max-width:980px}
+.content-intro{max-width:850px;margin:0 0 28px;color:#47637a;font-size:18px;line-height:1.7}
+.content-card-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.notice-panel{margin:24px 0;padding:20px 22px;border:1px solid #f0d7b4;border-left:4px solid var(--orange);border-radius:12px;background:#fffaf3}
+.notice-panel strong{color:var(--navy)}
+.notice-panel p{margin:6px 0 0;color:#6b5b48;font-size:14px}
+.contact-details{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:30px}
+.contact-details a{display:grid;gap:6px;padding:20px;border:1px solid var(--line);border-radius:14px;text-decoration:none;background:#fff}
+.contact-details span{color:var(--muted);font-size:12px}
+.contact-details strong{color:var(--navy);font-size:16px}
+.site-footer{padding:56px 0 18px;background:#062f58;color:#eaf4fb}
+.footer-grid{display:grid;grid-template-columns:1.3fr .8fr 1fr 1.2fr;gap:34px}
+.brand-footer .brand-copy strong{color:#fff}
+.brand-footer .brand-copy small{color:#b7d0e3}
+.footer-brand-block p{max-width:300px;color:#c2d7e7;font-size:13px}
+.footer-region{display:inline-block;color:#83c9ed;font-size:11px;font-weight:900;letter-spacing:.8px}
+.footer-heading{margin:5px 0 16px;color:#fff;font-size:12px;font-weight:900;letter-spacing:.9px;text-transform:uppercase}
+.footer-nav,.footer-contact-list{display:grid;gap:9px}
+.footer-nav a,.footer-contact-list a{color:#c8ddeb;font-size:13px;text-decoration:none}
+.footer-nav a:hover,.footer-contact-list a:hover{color:#fff}
+.footer-bottom{display:flex;justify-content:space-between;gap:20px;margin-top:42px;padding-top:16px;border-top:1px solid rgba(255,255,255,.16);color:#aac4d7;font-size:12px}
+.footer-bottom a{color:#fff;text-decoration:none}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+
+/* City landing pages */
+.city-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:24px 0}
+.city-facts span{display:flex;align-items:center;min-height:54px;padding:12px 16px;border:1px solid var(--line);border-radius:13px;background:#fff;color:var(--navy);font-size:13px;font-weight:800;box-shadow:0 5px 16px rgba(7,59,112,.035)}
+.city-equipment-grid .info-card{min-height:190px}
+.city-page-steps{max-width:900px;margin-inline:auto}
+.city-page-cta{margin-top:12px}
+@media(max-width:780px){.city-facts{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.city-facts{grid-template-columns:1fr}.city-equipment-grid{grid-template-columns:1fr}}
+
+/* Central mail forms and equipment quote modal */
+.site-quote-overlay[hidden]{display:none!important}
+.site-quote-overlay{position:fixed;inset:0;z-index:2600;display:grid;place-items:center;padding:18px;background:rgba(3,25,46,.76);backdrop-filter:blur(10px);opacity:0;visibility:hidden;pointer-events:none;transition:opacity .2s ease,visibility .2s ease}
+.site-quote-overlay.is-open{opacity:1;visibility:visible;pointer-events:auto}
+.site-quote-dialog{position:relative;width:min(100%,720px);max-height:min(94vh,900px);overflow:auto;padding:34px 38px 30px;border:1px solid #cfe5f3;border-radius:25px;background:radial-gradient(circle at 100% 0,rgba(85,196,232,.15),transparent 35%),linear-gradient(150deg,#fff 0%,#f7fbfe 60%,#edf7fd 100%);box-shadow:0 32px 100px rgba(0,18,37,.38);transform:translateY(14px) scale(.99);transition:transform .22s ease}
+.site-quote-overlay.is-open .site-quote-dialog{transform:translateY(0) scale(1)}
+.site-quote-dialog:before{content:"";position:absolute;left:34px;right:34px;top:0;height:4px;border-radius:0 0 8px 8px;background:linear-gradient(90deg,#087fc3 0%,#55c4e8 55%,#f28a0a 100%)}
+.site-quote-close{position:absolute;top:15px;right:15px;width:40px;height:40px;border:1px solid #d5e7f2;border-radius:12px;background:#fff;color:#315a79;font-size:26px;line-height:1;cursor:pointer}
+.site-quote-close:hover{color:#b85f00;border-color:#f6c37c;background:#fff5e8}
+.site-quote-brand{display:flex;align-items:center;gap:12px;margin:0 54px 15px 0}
+.site-quote-monogram{display:grid;place-items:center;width:44px;height:44px;border-radius:13px;color:#fff;background:linear-gradient(140deg,#087fc3,#073b70);font-weight:950}
+.site-quote-brand strong{display:block;color:#073b70;font-size:15px;font-weight:950;letter-spacing:.3px}
+.site-quote-brand small{display:block;margin-top:3px;color:#7290a5;font-size:9px;font-weight:750;letter-spacing:.45px}
+.site-quote-kicker{display:block;margin:5px 0 7px;color:#087fc3;font-size:10px;font-weight:950;letter-spacing:1.3px}
+.site-quote-dialog h2{margin:0;color:#052d56;font-size:clamp(25px,4vw,34px);line-height:1.12;letter-spacing:-.7px}
+.site-quote-intro{margin:10px 0 20px;color:#58738a;font-size:13px;line-height:1.6}
+.site-quote-form{display:grid;gap:13px}
+.site-quote-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.site-quote-field{display:grid;gap:6px;color:#244b6b;font-size:12px;font-weight:850}
+.site-quote-field input,.site-quote-field select,.site-quote-field textarea{width:100%;min-width:0;min-height:45px;padding:11px 13px;border:1px solid #cfe2ef;border-radius:11px;outline:none;background:#fff;color:#123b60;font:inherit;font-size:14px;font-weight:550;box-shadow:inset 0 1px 2px rgba(7,59,112,.035)}
+.site-quote-field textarea{min-height:82px;resize:vertical}
+.site-quote-field input:focus,.site-quote-field select:focus,.site-quote-field textarea:focus{border-color:#168cc8;box-shadow:0 0 0 3px rgba(8,127,195,.12)}
+.site-quote-field input::placeholder,.site-quote-field textarea::placeholder{color:#9aafbf;font-weight:450}
+.site-quote-upload input{padding:9px;background:#f8fcff}
+.site-quote-upload small{color:#7290a5;font-size:10px;font-weight:550}
+.site-quote-consent{display:flex;align-items:flex-start;gap:9px;color:#5a7488;font-size:11px;font-weight:600;line-height:1.5}
+.site-quote-consent input{width:17px;height:17px;flex:0 0 auto;margin:1px 0 0;accent-color:#087fc3}
+.site-quote-consent a{color:#087fc3}
+.site-quote-submit{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;min-height:52px;padding:13px 20px;border:0;border-radius:13px;color:#fff;background:linear-gradient(115deg,#ffad27 0%,#f28a0a 50%,#e96e00 100%);box-shadow:0 11px 26px rgba(242,138,10,.26);font:inherit;font-size:14px;font-weight:900;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease}
+.site-quote-submit:hover{transform:translateY(-2px);box-shadow:0 15px 30px rgba(242,138,10,.36)}
+.site-quote-note{margin:0;color:#7890a3;font-size:10px;line-height:1.5;text-align:center}
+.site-honeypot{position:absolute!important;left:-10000px!important;width:1px!important;height:1px!important;overflow:hidden!important}
+.site-contact-form-panel{margin-top:30px;padding:28px;border:1px solid #cfe5f3;border-radius:20px;background:linear-gradient(145deg,#fff,#f2f9fd);box-shadow:0 12px 30px rgba(7,59,112,.07)}
+.site-contact-form-panel h2{margin:0 0 8px;color:#073b70;font-size:25px;line-height:1.2}
+.site-contact-form-panel>p{margin:0 0 20px;color:#58738a;font-size:13px}
+.site-contact-form{display:grid;gap:14px}
+.site-contact-form .site-quote-grid{gap:12px}
+.site-contact-form .site-quote-field input,.site-contact-form .site-quote-field select,.site-contact-form .site-quote-field textarea{min-height:48px}
+.site-contact-form .site-quote-field textarea{min-height:112px}
+.site-form-error{margin:0 0 16px;padding:12px 14px;border:1px solid #f3c7b9;border-radius:10px;background:#fff5f1;color:#9a3e26;font-size:13px}
+body.site-quote-open{overflow:hidden}
+@media(max-width:620px){
+ .site-quote-overlay{align-items:center;padding:9px}
+ .site-quote-dialog{width:100%;max-height:96vh;padding:27px 17px 20px;border-radius:19px}
+ .site-quote-dialog:before{left:18px;right:18px}
+ .site-quote-close{top:11px;right:11px;width:36px;height:36px}
+ .site-quote-brand{margin-right:43px;gap:9px}
+ .site-quote-monogram{width:39px;height:39px}
+ .site-quote-brand small{font-size:8px}
+ .site-quote-grid{grid-template-columns:1fr}
+ .site-contact-form-panel{padding:20px 16px}
+}
+@media(prefers-reduced-motion:reduce){.site-quote-overlay,.site-quote-dialog,.site-quote-close,.site-quote-submit{transition:none!important}}
+
+
+/* Geography page — isolated coverage directory and equipment valuation form */
+.geo-page-container{display:grid;gap:26px}
+.geo-coverage-section{padding:48px 0 58px;background:linear-gradient(180deg,#f3f8fc 0%,#fff 100%)}
+.geo-route-banner{position:relative;isolation:isolate;display:grid;grid-template-columns:minmax(0,1fr) 190px;gap:32px;align-items:center;overflow:hidden;padding:38px 42px;border-radius:25px;background:linear-gradient(118deg,#062e55 0%,#075181 58%,#087eaf 100%);box-shadow:0 20px 46px rgba(5,48,84,.18);color:#fff}
+.geo-route-copy{position:relative;z-index:2;max-width:740px}
+.geo-kicker{display:inline-block;color:#9cddf5;font-size:10px;font-weight:900;letter-spacing:1.35px}
+.geo-route-copy h2{max-width:700px;margin:12px 0;color:#fff;font-size:clamp(25px,3.8vw,39px);line-height:1.13;letter-spacing:-.7px}
+.geo-route-copy>p{max-width:690px;margin:0;color:#d0e7f4;font-size:14px;line-height:1.7}
+.geo-route-benefits{display:flex;flex-wrap:wrap;gap:9px;margin-top:22px}
+.geo-route-benefits span{display:inline-flex;align-items:center;gap:7px;padding:8px 11px;border:1px solid rgba(202,235,249,.24);border-radius:999px;background:rgba(255,255,255,.08);color:#f2faff;font-size:11px;font-weight:750}
+.geo-route-benefits i{display:grid;place-items:center;width:17px;height:17px;border-radius:50%;background:#ffb34a;color:#173c59;font-size:11px;font-style:normal;font-weight:950}
+.geo-route-stat{position:relative;z-index:2;display:grid;justify-items:center;align-content:center;min-height:164px;padding:18px;border:1px solid rgba(255,255,255,.24);border-radius:21px;background:rgba(255,255,255,.09);backdrop-filter:blur(8px);text-align:center}
+.geo-route-stat strong{color:#ffbd66;font-size:74px;font-weight:950;line-height:.95;letter-spacing:-4px}
+.geo-route-stat span{margin-top:7px;color:#fff;font-size:17px;font-weight:900}
+.geo-route-stat small{margin-top:3px;color:#c5e0ef;font-size:11px}
+.geo-route-orbit{position:absolute;z-index:1;right:110px;border:1px solid rgba(172,226,248,.12);border-radius:50%;pointer-events:none}
+.geo-route-orbit-one{top:-190px;width:460px;height:460px}
+.geo-route-orbit-two{top:-130px;right:40px;width:320px;height:320px}
+.geo-directory-panel{padding:30px 34px 22px;border:1px solid #dce8f0;border-radius:24px;background:#fff;box-shadow:0 12px 35px rgba(7,59,112,.055)}
+.geo-directory-heading{display:flex;align-items:end;justify-content:space-between;gap:28px;padding-bottom:22px}
+.geo-kicker-light{color:#087fc3}
+.geo-directory-heading h2{max-width:560px;margin:8px 0 0;color:#073b70;font-size:clamp(23px,3vw,31px);line-height:1.16;letter-spacing:-.5px}
+.geo-directory-heading>p{max-width:350px;margin:0;color:#6b8192;font-size:13px;line-height:1.6}
+.geo-city-groups{border-top:1px solid #e8eff4}
+.geo-city-group{display:grid;grid-template-columns:205px minmax(0,1fr);gap:22px;padding:22px 0;border-bottom:1px solid #e8eff4}
+.geo-city-group-heading{display:flex;align-items:flex-start;gap:13px}
+.geo-group-number{display:grid;place-items:center;flex:none;width:38px;height:38px;border:1px solid #cfe5f3;border-radius:12px;background:#f1f8fc;color:#087fc3;font-size:12px;font-weight:950}
+.geo-city-group-heading h3{margin:1px 0 4px;color:#123e60;font-size:15px;line-height:1.3}
+.geo-city-group-heading>div>span{color:#8095a5;font-size:11px}
+.geo-city-tags{display:flex;flex-wrap:wrap;gap:8px}
+.geo-city-chip{display:inline-flex;align-items:center;gap:9px;min-height:34px;padding:7px 10px;border:1px solid #e0eaf1;border-radius:9px;background:#f8fbfd;color:#31546d;font-size:12px;font-weight:700;text-decoration:none;transition:background .16s ease,border-color .16s ease,color .16s ease,transform .16s ease}
+.geo-city-chip i{color:#88a6bb;font-size:12px;font-style:normal;transition:transform .16s ease,color .16s ease}
+.geo-city-chip:hover{transform:translateY(-1px);border-color:#b9d9eb;background:#eaf6fc;color:#075b91}
+.geo-city-chip:hover i{transform:translate(2px,-2px);color:#087fc3}
+.geo-directory-foot{display:flex;align-items:center;gap:13px;padding-top:21px}
+.geo-directory-foot-mark{display:grid;place-items:center;flex:none;width:34px;height:34px;border-radius:50%;background:#fff3e1;color:#d57a08;font-size:22px;font-weight:500}
+.geo-directory-foot p{flex:1;margin:0;color:#728698;font-size:12px;line-height:1.55}
+.geo-directory-foot p strong{color:#264c68}
+.geo-directory-foot>a{flex:none;color:#087fc3;font-size:12px;font-weight:850;text-decoration:none}
+.geo-directory-foot>a span{margin-left:4px}
+.geo-assessment-section{padding:66px 0 78px;background:linear-gradient(180deg,#fff 0%,#f2f8fc 100%)}
+.geo-assessment-heading{max-width:760px;margin:0 auto 30px;text-align:center}
+.geo-assessment-heading h2{margin:9px 0 12px;color:#073b70;font-size:clamp(27px,3.7vw,39px);line-height:1.12;letter-spacing:-.8px}
+.geo-assessment-heading>p{max-width:700px;margin:0 auto;color:#687f91;font-size:14px;line-height:1.7}
+.geo-assessment-layout{display:grid;grid-template-columns:minmax(250px,.78fr) minmax(0,1.22fr);gap:22px;align-items:stretch}
+.geo-assessment-aside{position:relative;overflow:hidden;padding:30px;border-radius:22px;background:linear-gradient(150deg,#073b70 0%,#064e7c 100%);color:#fff;box-shadow:0 16px 38px rgba(7,59,112,.14)}
+.geo-aside-kicker{color:#a7dff4;font-size:10px;font-weight:900;letter-spacing:1.2px}
+.geo-assessment-aside h3{margin:10px 0 23px;color:#fff;font-size:24px;line-height:1.2;letter-spacing:-.4px}
+.geo-assessment-steps{display:grid;gap:19px;margin:0;padding:0;list-style:none}
+.geo-assessment-steps li{display:grid;grid-template-columns:37px minmax(0,1fr);gap:12px;align-items:start}
+.geo-assessment-steps li>span{display:grid;place-items:center;width:34px;height:34px;border:1px solid rgba(186,226,244,.35);border-radius:10px;background:rgba(255,255,255,.08);color:#ffbd66;font-size:11px;font-weight:950}
+.geo-assessment-steps strong{display:block;color:#fff;font-size:13px}
+.geo-assessment-steps small{display:block;margin-top:4px;color:#c6dfed;font-size:11px;line-height:1.55}
+.geo-aside-note{display:flex;align-items:flex-start;gap:10px;margin-top:26px;padding:13px;border:1px solid rgba(255,255,255,.16);border-radius:13px;background:rgba(255,255,255,.07)}
+.geo-aside-note>span{display:grid;place-items:center;flex:none;width:20px;height:20px;border-radius:50%;background:#ffbd66;color:#153f5e;font-size:12px;font-weight:950}
+.geo-aside-note p{margin:0;color:#d7e9f3;font-size:11px;line-height:1.55}
+.geo-assessment-card{min-width:0;padding:27px 30px;border:1px solid #d4e5ef;border-radius:22px;background:#fff;box-shadow:0 14px 36px rgba(7,59,112,.07)}
+.geo-form-card-heading{display:flex;align-items:center;gap:12px;margin-bottom:20px;padding-bottom:17px;border-bottom:1px solid #e7eff4}
+.geo-form-card-icon{display:grid;place-items:center;width:42px;height:42px;border-radius:13px;background:linear-gradient(140deg,#087fc3,#073b70);color:#fff;font-size:13px;font-weight:950;letter-spacing:.3px}
+.geo-form-card-heading strong{display:block;color:#073b70;font-size:16px;font-weight:900}
+.geo-form-card-heading small{display:block;margin-top:3px;color:#7a90a1;font-size:11px}
+.geo-assessment-form{gap:13px}
+.geo-assessment-form .site-quote-grid{gap:12px}
+.geo-assessment-form .site-quote-field{font-size:11px}
+.geo-assessment-form .site-quote-field input,.geo-assessment-form .site-quote-field select,.geo-assessment-form .site-quote-field textarea{min-height:45px}
+.geo-assessment-form .site-quote-field textarea{min-height:96px}
+.geo-assessment-form .site-quote-submit{margin-top:2px}
+.geo-assessment-form .site-quote-note{margin-top:-3px}
+@media(max-width:900px){
+ .geo-route-banner{grid-template-columns:minmax(0,1fr) 150px;padding:30px}
+ .geo-route-stat{min-height:145px}
+ .geo-route-stat strong{font-size:64px}
+ .geo-directory-panel{padding:26px}
+ .geo-city-group{grid-template-columns:175px minmax(0,1fr);gap:15px}
+ .geo-assessment-layout{grid-template-columns:1fr}
+ .geo-assessment-aside{padding:25px}
+ .geo-assessment-steps{grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+ .geo-assessment-steps li{grid-template-columns:32px minmax(0,1fr);gap:8px}
+ .geo-assessment-steps li>span{width:30px;height:30px}
+}
+@media(max-width:620px){
+ .geo-coverage-section{padding:28px 0 40px}
+ .geo-route-banner{grid-template-columns:1fr;gap:20px;padding:25px 20px;border-radius:19px}
+ .geo-route-copy h2{font-size:27px}
+ .geo-route-copy>p{font-size:13px}
+ .geo-route-benefits{gap:7px;margin-top:17px}
+ .geo-route-benefits span{font-size:10px;padding:7px 9px}
+ .geo-route-stat{display:flex;justify-content:flex-start;align-items:baseline;gap:8px;min-height:0;padding:12px 14px;text-align:left}
+ .geo-route-stat strong{font-size:42px;letter-spacing:-2px}
+ .geo-route-stat span{margin:0;font-size:15px}
+ .geo-route-stat small{margin:0 0 0 auto;font-size:10px}
+ .geo-directory-panel{padding:21px 17px;border-radius:18px}
+ .geo-directory-heading{display:block;padding-bottom:16px}
+ .geo-directory-heading h2{font-size:23px}
+ .geo-directory-heading>p{margin-top:10px;font-size:12px}
+ .geo-city-group{grid-template-columns:1fr;gap:12px;padding:17px 0}
+ .geo-city-group-heading{align-items:center}
+ .geo-city-tags{gap:7px}
+ .geo-city-chip{min-height:33px;padding:7px 9px;font-size:11px}
+ .geo-directory-foot{align-items:flex-start;flex-wrap:wrap;gap:9px}
+ .geo-directory-foot p{flex:1 1 calc(100% - 46px)}
+ .geo-directory-foot>a{margin-left:44px}
+ .geo-assessment-section{padding:44px 0 54px}
+ .geo-assessment-heading{text-align:left;margin-bottom:22px}
+ .geo-assessment-heading h2{font-size:29px}
+ .geo-assessment-heading>p{font-size:13px}
+ .geo-assessment-aside{padding:22px 19px}
+ .geo-assessment-aside h3{font-size:21px;margin-bottom:18px}
+ .geo-assessment-steps{grid-template-columns:1fr;gap:14px}
+ .geo-assessment-card{padding:21px 16px;border-radius:18px}
+}
+@media(prefers-reduced-motion:reduce){
+ .geo-city-chip,.geo-city-chip i{transition:none!important}
+ .geo-city-chip:hover{transform:none}
+}
+
+
+
+### assets/css/responsive.css ###
+@media(max-width:1050px){
+  .desktop-nav{gap:10px}.desktop-nav a{font-size:12px}.header-phone{font-size:12px}.header-actions{gap:8px}
+  .card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .footer-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:780px){
+  .container{width:min(var(--container),calc(100% - 30px))}
+  .header-row{min-height:72px;gap:12px}
+  .desktop-nav{display:none}
+  .header-phone{display:none}
+  .header-contact{min-height:42px;padding:9px 13px;font-size:12px}
+  .menu-toggle{display:grid}
+  .mobile-nav:not([hidden]){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;padding-top:0}
+  .mobile-nav a{padding:10px 12px;border-radius:9px;background:#f3f8fc}
+  .mobile-nav .button{grid-column:1/-1;margin-top:7px}
+  .hero{padding:54px 0 58px}
+  .hero-grid{grid-template-columns:1fr;gap:30px}
+  .hero-panel{max-width:560px}
+  .split-section{grid-template-columns:1fr;gap:28px}
+  .cta-panel{align-items:flex-start;flex-direction:column}
+  .content-card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .contact-details{grid-template-columns:1fr}
+}
+@media(max-width:520px){
+  .brand{min-width:0;gap:8px}
+  .brand img,.brand-monogram{width:39px;height:39px}
+  .brand-copy strong{font-size:14px}
+  .brand-copy small{font-size:8px;letter-spacing:1px}
+  .header-actions{gap:7px}
+  .header-contact{width:42px;min-width:42px;padding:0;font-size:0}
+  .header-contact:after{content:"+";font-size:23px;line-height:1}
+  .hero h1,.page-hero h1{font-size:36px;letter-spacing:-1px}
+  .hero-lead{font-size:16px}
+  .hero-actions{display:grid}
+  .hero-actions .button{width:100%}
+  .section{padding:54px 0}
+  .card-grid,.content-card-grid{grid-template-columns:1fr}
+  .info-card{min-height:0}
+  .footer-grid{grid-template-columns:1fr;gap:25px}
+  .footer-bottom{flex-direction:column}
+  .page-hero{padding:38px 0 42px}
+  .contact-drawer{padding:22px}
+}
+
+
+### .htaccess ###
+Options -Indexes
+DirectoryIndex index.php
+
+
+### app/bootstrap.php ###
+<?php
+declare(strict_types=1);
+
+/*
+ * PHP preview bootstrap.
+ * Direct requests are blocked; pages include this file from within the preview.
+ */
+$requestedScript = $_SERVER['SCRIPT_FILENAME'] ?? '';
+if ($requestedScript !== '' && realpath($requestedScript) === realpath(__FILE__)) {
+    http_response_code(404);
+    exit;
+}
+
+if (!defined('PROM_PREVIEW_BOOTSTRAPPED')) {
+    define('PROM_PREVIEW_BOOTSTRAPPED', true);
+}
+if (!defined('APP_ROOT')) {
+    define('APP_ROOT', __DIR__);
+}
+if (!defined('SITE_ROOT')) {
+    define('SITE_ROOT', dirname(__DIR__));
+}
+
+$siteConfig = require APP_ROOT . '/config/site.php';
+if (!defined('SITE_BASE_PATH')) {
+    define('SITE_BASE_PATH', (string) $siteConfig['base_path']);
+}
+
+function h(?string $value): string
+{
+    return htmlspecialchars($value ?? '', ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
+}
+
+function preview_url(string $path = ''): string
+{
+    $path = ltrim($path, '/');
+    return SITE_BASE_PATH . ($path === '' ? '/' : '/' . $path);
+}
+
+function preview_navigation(): array
+{
+    return [
+        ['key' => 'home', 'label' => 'Главная', 'path' => ''],
+        ['key' => 'equipment', 'label' => 'Оборудование', 'path' => 'equipment/'],
+        ['key' => 'services', 'label' => 'Услуги', 'path' => 'services/'],
+        ['key' => 'prices', 'label' => 'Оценка и цены', 'path' => 'prices/'],
+        ['key' => 'gallery', 'label' => 'Галерея', 'path' => 'gallery/'],
+        ['key' => 'geography', 'label' => 'География', 'path' => 'geography/'],
+        ['key' => 'contacts', 'label' => 'Контакты', 'path' => 'contacts/'],
+    ];
+}
+
