@@ -1,0 +1,133 @@
+{
+  "redirects_without_following": {
+    "https://prom-skupka.ru/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/",
+      "location": null,
+      "content_type": "text/html; charset=UTF-8",
+      "server": "nginx/1.30.7"
+    },
+    "http://prom-skupka.ru/": {
+      "status": 200,
+      "final_url": "http://prom-skupka.ru/",
+      "location": null,
+      "content_type": "text/html; charset=UTF-8",
+      "server": "nginx/1.30.7"
+    },
+    "https://www.prom-skupka.ru/": {
+      "status": 200,
+      "final_url": "https://www.prom-skupka.ru/",
+      "location": null,
+      "content_type": "text/html; charset=UTF-8",
+      "server": "nginx/1.30.7"
+    },
+    "http://www.prom-skupka.ru/": {
+      "status": 200,
+      "final_url": "http://www.prom-skupka.ru/",
+      "location": null,
+      "content_type": "text/html; charset=UTF-8",
+      "server": "nginx/1.30.7"
+    },
+    "https://prom-skupka.ru/index.html": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/index.html",
+      "location": null,
+      "content_type": "text/html; charset=utf-8",
+      "server": "nginx/1.30.7"
+    },
+    "https://prom-skupka.ru/index.php": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/index.php",
+      "location": null,
+      "content_type": "text/html; charset=UTF-8",
+      "server": "nginx/1.30.7"
+    }
+  },
+  "robots": {
+    "status": 200,
+    "content_type": "text/plain; charset=utf-8",
+    "references_sitemap": true
+  },
+  "xml_sitemap": {
+    "status": 200,
+    "content_type": "application/xml",
+    "url_count": 95,
+    "unique_url_count": 95,
+    "parse_error": null
+  },
+  "html_sitemap": {
+    "status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "title": "Карта сайта — PROM-SKUPKA",
+    "h1": [
+      "Карта сайта"
+    ],
+    "canonical": [
+      "https://prom-skupka.ru/sitemap.html"
+    ],
+    "robots": "index,follow",
+    "linked_xml_url_count": 95,
+    "unique_linked_xml_url_count": 95,
+    "missing_xml_urls": [],
+    "jsonld_errors": [],
+    "metrika_init_count": 1,
+    "metrika_noscript_count": 1
+  },
+  "pages_checked": 95,
+  "issue_counts": {
+    "non_200_pages": 0,
+    "missing_titles": 0,
+    "duplicate_title_groups": 0,
+    "missing_descriptions": 0,
+    "missing_or_multiple_canonical": 0,
+    "canonical_mismatches": 0,
+    "missing_og": 0,
+    "missing_jsonld": 0,
+    "invalid_jsonld": 0,
+    "noindex_pages": 0,
+    "missing_h1": 0,
+    "multiple_h1": 0,
+    "metrika_count_not_one": 0,
+    "missing_favicon_links": 0,
+    "missing_sitemap_html_link": 0,
+    "images_without_alt_total": 0
+  },
+  "assets": {
+    "/favicon.ico": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/favicon.ico",
+      "location": null,
+      "content_type": "image/x-icon",
+      "server": "nginx/1.30.7"
+    },
+    "/assets/favicon.svg": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/assets/favicon.svg",
+      "location": null,
+      "content_type": "image/svg+xml",
+      "server": "nginx/1.30.7"
+    },
+    "/assets/apple-touch-icon-47707262061.png": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/assets/apple-touch-icon-47707262061.png",
+      "location": null,
+      "content_type": "image/png",
+      "server": "nginx/1.30.7"
+    },
+    "/assets/favicon-32-47707262061.png": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/assets/favicon-32-47707262061.png",
+      "location": null,
+      "content_type": "image/png",
+      "server": "nginx/1.30.7"
+    },
+    "/assets/equipment-gallery/equipment-01-full.jpg": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "location": null,
+      "content_type": "image/jpeg",
+      "server": "nginx/1.30.7"
+    }
+  },
+  "database_modified": false
+}

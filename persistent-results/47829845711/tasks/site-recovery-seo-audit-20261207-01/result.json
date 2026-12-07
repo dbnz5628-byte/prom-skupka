@@ -1,0 +1,25 @@
+{
+  "id": "site-recovery-seo-audit-20261207-01",
+  "name": "Check redirect targets and re-audit robots, XML/HTML sitemap, all public pages and core SEO signals",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 900,
+  "duration_seconds": 19.315,
+  "started_at_utc": "2026-12-07T13:22:53.374542+00:00",
+  "finished_at_utc": "2026-12-07T13:23:12.689678+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\site-recovery-seo-audit-20261207-01\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/site-recovery-seo-audit-20261207-01/workspace",
+  "stdout": "tasks/site-recovery-seo-audit-20261207-01/stdout.log",
+  "stderr": "tasks/site-recovery-seo-audit-20261207-01/stderr.log",
+  "artifacts": [
+    "tasks/site-recovery-seo-audit-20261207-01/artifacts/site-recovery-seo-report.json",
+    "tasks/site-recovery-seo-audit-20261207-01/artifacts/site-recovery-seo-summary.json"
+  ],
+  "error": null
+}

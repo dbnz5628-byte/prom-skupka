@@ -1,0 +1,24 @@
+{
+  "id": "site-handler-preflight-after-htaccess-rename-20261207-01",
+  "name": "Read-only Site Handler connectivity and capability check",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 180,
+  "duration_seconds": 2.379,
+  "started_at_utc": "2026-12-07T13:22:53.374542+00:00",
+  "finished_at_utc": "2026-12-07T13:22:55.755059+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\prom-skupka\\prom-skupka\\sandbox\\tasks\\site_handler_preflight.py"
+  ],
+  "workspace": "tasks/site-handler-preflight-after-htaccess-rename-20261207-01/workspace",
+  "stdout": "tasks/site-handler-preflight-after-htaccess-rename-20261207-01/stdout.log",
+  "stderr": "tasks/site-handler-preflight-after-htaccess-rename-20261207-01/stderr.log",
+  "artifacts": [
+    "tasks/site-handler-preflight-after-htaccess-rename-20261207-01/artifacts/site-handler-preflight.json"
+  ],
+  "error": null
+}

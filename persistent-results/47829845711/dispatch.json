@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "ab4c8570fdd957fc6302269b0fb92db50179f579",
+  "run_id": "47829845711",
+  "manifests": [
+    {
+      "path": "inbox/site-recovery-seo-audit-20261207-01.json",
+      "name": "Site recovery after .htaccess rename — Site Handler preflight and full SEO HTTP audit",
+      "task_count": 2
+    }
+  ],
+  "task_count": 2,
+  "workers_requested": 2,
+  "workers_used": 2,
+  "default_timeout_seconds": 1100,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}

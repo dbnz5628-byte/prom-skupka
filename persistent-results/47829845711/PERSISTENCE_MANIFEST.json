@@ -1,0 +1,85 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnz5628-byte/prom-skupka",
+  "run_id": "47829845711",
+  "run_attempt": 1,
+  "source_commit": "ab4c8570fdd957fc6302269b0fb92db50179f579",
+  "results_branch": "sandbox-results/run-47829845711-attempt-1",
+  "published_at_utc": "2026-12-07T13:23:14.302442+00:00",
+  "persisted_file_count": 13,
+  "persisted_bytes": 159881,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 535,
+      "sha256": "431bf0186411f568ce8acaa1e0b561661f722f5b1deec3c785e315e61a04dd56"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 2753,
+      "sha256": "fdd41b8704f28a8a006563dc1513ea5c797c63380ed7ab19ffe365affe086293"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1454,
+      "sha256": "90619b718ae4d126038b8983f5831248a475b2c2172e4ec1198d4a57643203c3"
+    },
+    {
+      "path": "tasks/site-handler-preflight-after-htaccess-rename-20261207-01/artifacts/site-handler-preflight.json",
+      "size_bytes": 532,
+      "sha256": "ea2733627bfc9b4bd2fdf93ec05b07b1ccbdd562391cf32d5eae04fae3f3698c"
+    },
+    {
+      "path": "tasks/site-handler-preflight-after-htaccess-rename-20261207-01/result.json",
+      "size_bytes": 1006,
+      "sha256": "64ddcf614de6304dde77947d6b73b7a061a7c2fcc215e33b9d1a2232d896f537"
+    },
+    {
+      "path": "tasks/site-handler-preflight-after-htaccess-rename-20261207-01/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/site-handler-preflight-after-htaccess-rename-20261207-01/stdout.log",
+      "size_bytes": 566,
+      "sha256": "7076f00b4f06f639811a0f352219ca2cce4eb0e79316b2ad95a4014efd07f7b1"
+    },
+    {
+      "path": "tasks/site-recovery-seo-audit-20261207-01/artifacts/site-recovery-seo-report.json",
+      "size_bytes": 133726,
+      "sha256": "3a28552e4d5703be634cf8aaaf7d041dd282a347f21ca0ba2da26bc73d6b8e4b"
+    },
+    {
+      "path": "tasks/site-recovery-seo-audit-20261207-01/artifacts/site-recovery-seo-summary.json",
+      "size_bytes": 3977,
+      "sha256": "33648d964d913bd44e71e946ecbc5c0e50306b79807e9d4fbfc78d967f354066"
+    },
+    {
+      "path": "tasks/site-recovery-seo-audit-20261207-01/result.json",
+      "size_bytes": 1088,
+      "sha256": "abc575f636ca929bb907262912a832257b3f2a0cb26e09c90192fa946a3f9c47"
+    },
+    {
+      "path": "tasks/site-recovery-seo-audit-20261207-01/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/site-recovery-seo-audit-20261207-01/stdout.log",
+      "size_bytes": 3979,
+      "sha256": "310c34e14533636ee09ff9d69b2fd68aea6c7ce4880dc4d06c3016dfccba59b2"
+    },
+    {
+      "path": "tasks/site-recovery-seo-audit-20261207-01/workspace/_cloud_task.py",
+      "size_bytes": 10265,
+      "sha256": "d869d9b9f3ad8ee600ce0df40e3253a4aa85cc15116894f19e019b765845934f"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47829845711"
+}
