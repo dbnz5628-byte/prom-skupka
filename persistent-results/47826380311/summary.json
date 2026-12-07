@@ -1,0 +1,40 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-07T13:03:41.076305+00:00",
+  "finished_at_utc": "2026-12-07T13:03:44.538988+00:00",
+  "total_duration_seconds": 3.462,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "seo-redirect-location-diagnostic-20261207-01",
+      "name": "Read Location headers for canonical host and Site Handler endpoint",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 90,
+      "duration_seconds": 3.454,
+      "started_at_utc": "2026-12-07T13:03:41.083380+00:00",
+      "finished_at_utc": "2026-12-07T13:03:44.537716+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\seo-redirect-location-diagnostic-20261207-01\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/seo-redirect-location-diagnostic-20261207-01/workspace",
+      "stdout": "tasks/seo-redirect-location-diagnostic-20261207-01/stdout.log",
+      "stderr": "tasks/seo-redirect-location-diagnostic-20261207-01/stderr.log",
+      "artifacts": [],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

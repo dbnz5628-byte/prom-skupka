@@ -1,0 +1,30 @@
+{
+  "https://prom-skupka.ru/": {
+    "status": 301,
+    "location": "https://prom-skupka.ru/",
+    "server": "nginx/1.30.7",
+    "content_type": "text/html; charset=iso-8859-1",
+    "body": "<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">\n<html><head>\n<title>301 Moved Permanently</title>\n</head><body>\n<h1>Moved Permanently</h1>\n<p>The document has moved <a href=\"https://prom-skupka.ru/\">here</a>.</p>\n</body></html>\n"
+  },
+  "https://prom-skupka.ru/cloud-agent/handler.php": {
+    "status": 301,
+    "location": "https://prom-skupka.ru/cloud-agent/handler.php",
+    "server": "nginx/1.30.7",
+    "content_type": "text/html; charset=iso-8859-1",
+    "body": "<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">\n<html><head>\n<title>301 Moved Permanently</title>\n</head><body>\n<h1>Moved Permanently</h1>\n<p>The document has moved <a href=\"https://prom-skupka.ru/cloud-agent/handler.php\">here</a>.</p>\n</body></html>\n"
+  },
+  "http://prom-skupka.ru/": {
+    "status": 301,
+    "location": "https://prom-skupka.ru/",
+    "server": "nginx/1.30.7",
+    "content_type": "text/html; charset=iso-8859-1",
+    "body": "<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">\n<html><head>\n<title>301 Moved Permanently</title>\n</head><body>\n<h1>Moved Permanently</h1>\n<p>The document has moved <a href=\"https://prom-skupka.ru/\">here</a>.</p>\n</body></html>\n"
+  },
+  "https://www.prom-skupka.ru/": {
+    "status": 301,
+    "location": "https://prom-skupka.ru/",
+    "server": "nginx/1.30.7",
+    "content_type": "text/html; charset=iso-8859-1",
+    "body": "<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">\n<html><head>\n<title>301 Moved Permanently</title>\n</head><body>\n<h1>Moved Permanently</h1>\n<p>The document has moved <a href=\"https://prom-skupka.ru/\">here</a>.</p>\n</body></html>\n"
+  }
+}
