@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-07T10:30:29.566811+00:00",
+  "finished_at_utc": "2026-12-07T10:30:38.193225+00:00",
+  "total_duration_seconds": 8.626,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "inspect-city-css-rules",
+      "name": "Extract relevant submit-button and service-area CSS rules and city link counts",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 120,
+      "duration_seconds": 8.618,
+      "started_at_utc": "2026-12-07T10:30:29.572920+00:00",
+      "finished_at_utc": "2026-12-07T10:30:38.192295+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\inspect-city-css-rules\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/inspect-city-css-rules/workspace",
+      "stdout": "tasks/inspect-city-css-rules/stdout.log",
+      "stderr": "tasks/inspect-city-css-rules/stderr.log",
+      "artifacts": [
+        "tasks/inspect-city-css-rules/artifacts/city-area-css-rules.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
