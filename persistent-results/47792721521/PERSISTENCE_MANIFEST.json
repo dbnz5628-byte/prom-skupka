@@ -1,0 +1,60 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnz5628-byte/prom-skupka",
+  "run_id": "47792721521",
+  "run_attempt": 1,
+  "source_commit": "73415dcfa9f5ee468ae872e8ac02a2cff774c1cc",
+  "results_branch": "sandbox-results/run-47792721521-attempt-1",
+  "published_at_utc": "2026-12-07T09:44:16.119319+00:00",
+  "persisted_file_count": 8,
+  "persisted_bytes": 165776,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 519,
+      "sha256": "fe050d3664fdf7502e8082519a3b150046e496c66423bad47e000524ed932a96"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1509,
+      "sha256": "bc9ee361266ae643938c15aae2589dce7fb0d20e6862d45b808d274ff8412d46"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 867,
+      "sha256": "8a0a7643aae303d106e4ec3fdb9b51ddbe70cfde07c9c3168e4e40e6c5529ab1"
+    },
+    {
+      "path": "tasks/deploy-site-expansion-20261207-r7/artifacts/site-expansion-deployment-report.json",
+      "size_bytes": 15533,
+      "sha256": "0b48ac4d730d039a72f5c33196edbc5bc04c996503fc466173b9b08ee7d2562b"
+    },
+    {
+      "path": "tasks/deploy-site-expansion-20261207-r7/result.json",
+      "size_bytes": 1005,
+      "sha256": "027af496714b0966d6eeb6db5338e76e0207dc4a69d763d9a4f195e9c71d9548"
+    },
+    {
+      "path": "tasks/deploy-site-expansion-20261207-r7/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/deploy-site-expansion-20261207-r7/stdout.log",
+      "size_bytes": 15570,
+      "sha256": "d4e35b16edb2e1f4b2b63eea4351a154c9d9f399994087e71b90283b9a9ff975"
+    },
+    {
+      "path": "tasks/deploy-site-expansion-20261207-r7/workspace/_cloud_task.py",
+      "size_bytes": 130773,
+      "sha256": "1afda13147664d5a49ad45ce3d34c33bb065f0cbc6bf840d3b5c62a2b15d1172"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47792721521"
+}

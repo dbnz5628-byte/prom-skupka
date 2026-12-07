@@ -1,0 +1,431 @@
+SITE_EXPANSION_DEPLOYMENT=SUCCESS
+{
+  "status": "success",
+  "repository": "dbnz5628-byte/prom-skupka",
+  "site": "https://prom-skupka.ru",
+  "site_handler_version": "2.5.0",
+  "pages": {
+    "/": {
+      "http": 200,
+      "h1": "Купим дорого промышленное холодильное оборудование",
+      "forms": 0,
+      "phone_fields": 1,
+      "phone_masked_fields": 1,
+      "inline_request_forms": 0,
+      "city_area_count": 1,
+      "city_links": 76,
+      "svg_icons": 56
+    },
+    "/gallery/": {
+      "http": 200,
+      "h1": "Фотографии оборудования и работ",
+      "forms": 0,
+      "phone_fields": 1,
+      "phone_masked_fields": 1,
+      "inline_request_forms": 0,
+      "city_area_count": 1,
+      "city_links": 76,
+      "svg_icons": 30
+    },
+    "/prices/": {
+      "http": 200,
+      "h1": "Как формируется оценка",
+      "forms": 1,
+      "phone_fields": 2,
+      "phone_masked_fields": 2,
+      "inline_request_forms": 1,
+      "city_area_count": 1,
+      "city_links": 76,
+      "svg_icons": 19
+    },
+    "/services/": {
+      "http": 200,
+      "h1": "Работы с промышленным оборудованием",
+      "forms": 1,
+      "phone_fields": 2,
+      "phone_masked_fields": 2,
+      "inline_request_forms": 1,
+      "city_area_count": 1,
+      "city_links": 76,
+      "svg_icons": 22
+    },
+    "/equipment/": {
+      "http": 200,
+      "h1": "Какое оборудование мы рассматриваем",
+      "forms": 1,
+      "phone_fields": 2,
+      "phone_masked_fields": 2,
+      "inline_request_forms": 1,
+      "city_area_count": 1,
+      "city_links": 76,
+      "svg_icons": 36
+    },
+    "/equipment/chillers/": {
+      "http": 200,
+      "h1": "Выкуп промышленных холодильных машин",
+      "forms": 1,
+      "phone_fields": 2,
+      "phone_masked_fields": 2,
+      "inline_request_forms": 1,
+      "city_area_count": 1,
+      "city_links": 76,
+      "svg_icons": 32
+    },
+    "/equipment/refrigeration-units/": {
+      "http": 200,
+      "h1": "Выкуп промышленных холодильных установок",
+      "forms": 1,
+      "phone_fields": 2,
+      "phone_masked_fields": 2,
+      "inline_request_forms": 1,
+      "city_area_count": 1,
+      "city_links": 76,
+      "svg_icons": 32
+    },
+    "/equipment/compressor-units/": {
+      "http": 200,
+      "h1": "Выкуп компрессорных установок и станций",
+      "forms": 1,
+      "phone_fields": 2,
+      "phone_masked_fields": 2,
+      "inline_request_forms": 1,
+      "city_area_count": 1,
+      "city_links": 76,
+      "svg_icons": 32
+    },
+    "/equipment/refrigeration-aggregates/": {
+      "http": 200,
+      "h1": "Выкуп промышленных холодильных агрегатов",
+      "forms": 1,
+      "phone_fields": 2,
+      "phone_masked_fields": 2,
+      "inline_request_forms": 1,
+      "city_area_count": 1,
+      "city_links": 76,
+      "svg_icons": 32
+    },
+    "/equipment/evaporators/": {
+      "http": 200,
+      "h1": "Выкуп промышленных испарителей",
+      "forms": 1,
+      "phone_fields": 2,
+      "phone_masked_fields": 2,
+      "inline_request_forms": 1,
+      "city_area_count": 1,
+      "city_links": 76,
+      "svg_icons": 32
+    },
+    "/equipment/compressors/": {
+      "http": 200,
+      "h1": "Выкуп компрессоров и компрессорных агрегатов",
+      "forms": 1,
+      "phone_fields": 2,
+      "phone_masked_fields": 2,
+      "inline_request_forms": 1,
+      "city_area_count": 1,
+      "city_links": 76,
+      "svg_icons": 32
+    },
+    "/contacts/": {
+      "http": 200,
+      "h1": "Контакты и заявка на оценку",
+      "forms": 1,
+      "phone_fields": 2,
+      "phone_masked_fields": 2,
+      "inline_request_forms": 0,
+      "city_area_count": 1,
+      "city_links": 76,
+      "svg_icons": 9
+    },
+    "/geography/": {
+      "http": 200,
+      "h1": "Работаем по всей России",
+      "forms": 1,
+      "phone_fields": 2,
+      "phone_masked_fields": 2,
+      "inline_request_forms": 0,
+      "city_area_count": 0,
+      "city_links": 0,
+      "svg_icons": 0
+    },
+    "/index.html": {
+      "http": 200,
+      "h1": "Купим дорого промышленное холодильное оборудование",
+      "forms": 0,
+      "phone_fields": 1,
+      "phone_masked_fields": 1,
+      "inline_request_forms": 0,
+      "city_area_count": 1,
+      "city_links": 76,
+      "svg_icons": 56
+    },
+    "equipment_index_links": [
+      "/equipment/chillers/",
+      "/equipment/refrigeration-units/",
+      "/equipment/compressor-units/",
+      "/equipment/refrigeration-aggregates/",
+      "/equipment/evaporators/",
+      "/equipment/compressors/"
+    ],
+    "homepage_equipment_links": [
+      "/equipment/chillers/",
+      "/equipment/refrigeration-units/",
+      "/equipment/compressor-units/",
+      "/equipment/refrigeration-aggregates/",
+      "/equipment/evaporators/",
+      "/equipment/compressors/"
+    ],
+    "gallery_interaction": {
+      "photos": 18,
+      "desktop_columns": 3,
+      "lightbox_open": true,
+      "arrow_next": true,
+      "keyboard_previous": true,
+      "drag_navigation": true,
+      "escape_close": true
+    },
+    "prices_services": {
+      "prices_factors": 4,
+      "services_cards": 8,
+      "forms_present": true
+    },
+    "phone_mask_examples": {
+      "ten_digit_input": "+7 (915) 292-55-64",
+      "eight_prefix_input": "+7 (915) 292-55-64"
+    },
+    "mobile": {
+      "/gallery/": 390,
+      "/prices/": 390,
+      "/services/": 390,
+      "/equipment/": 390,
+      "/equipment/chillers/": 390,
+      "/equipment/compressors/": 390
+    }
+  },
+  "new_equipment_routes": [
+    "/equipment/chillers/",
+    "/equipment/refrigeration-units/",
+    "/equipment/compressor-units/",
+    "/equipment/refrigeration-aggregates/",
+    "/equipment/evaporators/",
+    "/equipment/compressors/"
+  ],
+  "phone_mask_applies_to_all_type_tel_and_named_phone_fields": true,
+  "gallery_image_count": 18,
+  "gallery_interactions": [
+    "click-open",
+    "arrow-buttons",
+    "keyboard-arrows",
+    "mouse-drag",
+    "escape-close"
+  ],
+  "sitemap": {
+    "exists": true,
+    "new_urls_added": 4
+  },
+  "backup_files": {
+    "app/views/content-page.php": {
+      "path": "storage/backups/site-expansion-20261207-r7/app-views-content-page.php.bak",
+      "bytes": 7416,
+      "sha256": "4d1e712c1297e2baefe06de51bddb215dcf3b09fdb7f3cd10ee15cef3fdcc4ee"
+    },
+    "app/config/pages.php": {
+      "path": "storage/backups/site-expansion-20261207-r7/app-config-pages.php.bak",
+      "bytes": 18801,
+      "sha256": "b28c70b3a80c3a3319ffd508fdb06db7d214640f0a3efb96092bb7f5692ddc05"
+    },
+    "app/views/footer.php": {
+      "path": "storage/backups/site-expansion-20261207-r7/app-views-footer.php.bak",
+      "bytes": 3963,
+      "sha256": "6ff99d872579c72c0271b3a5d91c607c159799d805327d9320279f8f189da9b5"
+    },
+    "app/views/homepage-legacy-content.php": {
+      "path": "storage/backups/site-expansion-20261207-r7/app-views-homepage-legacy-content.php.bak",
+      "bytes": 42120,
+      "sha256": "cee195d46099651d5ac970c197932db6a235f5ac31aeaf5c8417e9dc12d3e4ec"
+    },
+    "assets/css/site.css": {
+      "path": "storage/backups/site-expansion-20261207-r7/assets-css-site.css.bak",
+      "bytes": 24688,
+      "sha256": "2453f0e0942a92c8ef6b112e4c473cac37a173f744703585bfdea92f5029f3f7"
+    },
+    "index.html": {
+      "path": "storage/backups/site-expansion-20261207-r7/index.html.bak",
+      "bytes": 179274,
+      "sha256": "0a9a57643c02bc8dbec9a07e1d4b32cbd559e32bf699f985c7ae1863ff014f77"
+    },
+    "sitemap.xml": {
+      "path": "storage/backups/site-expansion-20261207-r7/sitemap.xml.bak",
+      "bytes": 9275,
+      "sha256": "b3f09c13019ecf1801bcba38912f1d6b43e68ac4ca7571d6d433bf62cb4166d2"
+    },
+    "app/views/header.php": {
+      "path": "storage/backups/site-expansion-20261207-r7/app-views-header.php.bak",
+      "bytes": 3271,
+      "sha256": "c177782f0d4e738c51744e14ca4bbe8e6905f42a0d01e469b3ae7c95684aa95d"
+    }
+  },
+  "updated_files": {
+    "app/views/content-page.php": {
+      "bytes": 7967,
+      "sha256": "569f34479f0198fa75e938e387f049e2e33ac14a522a4ecdc903ae808de63b63"
+    },
+    "app/config/pages.php": {
+      "bytes": 21840,
+      "sha256": "e1cd98d86184fc627efc08ad3a1da565cc494fba221e91f6df58c4f7641db7b4"
+    },
+    "app/views/footer.php": {
+      "bytes": 4189,
+      "sha256": "e612f9599183f651d5b696f4488c527f570a4b6ce4679cad00b5c262feffcb8b"
+    },
+    "app/views/homepage-legacy-content.php": {
+      "bytes": 42227,
+      "sha256": "f0df368a72e72daa07a25a0fe3142f46dd1a10da2dd4534986c7d294714698e6"
+    },
+    "index.html": {
+      "bytes": 179436,
+      "sha256": "3f697cc6fbab88dd16d54082dd0b36fa4e7add03e096e2f19a93c5ae044135d9"
+    },
+    "app/views/header.php": {
+      "bytes": 3359,
+      "sha256": "6f75e466ddb0598e79088cf97423ae38e9115d86fe5612b5b5dd716b224b0a8d"
+    },
+    "sitemap.xml": {
+      "bytes": 9746,
+      "sha256": "d306691d18103bb1ce3f309319320eaa0ad6621b3ec83b0542e641192e95f619"
+    },
+    "app/views/partials/equipment-request-form.php": {
+      "bytes": 6349,
+      "sha256": "4baf39bde21319d86e200ec4e0e7aaaf09969f407569090757fb091575ddd121"
+    },
+    "app/views/partials/gallery-content.php": {
+      "bytes": 5136,
+      "sha256": "8a1e734494709da7c3f09726c4b8d4ed6e50e4212199dd6a2e2b9b055d7c4b50"
+    },
+    "app/views/partials/prices-content.php": {
+      "bytes": 4415,
+      "sha256": "c3d542a71f77c229f12bbec51e4bd2e7fd946e189eebdc92fcabcd13009760f8"
+    },
+    "app/views/partials/services-content.php": {
+      "bytes": 8731,
+      "sha256": "32135566dfa5d7db10316cec77bbf3223875cb8631200101d76ff8aeffd90605"
+    },
+    "app/views/partials/equipment-index-content.php": {
+      "bytes": 6852,
+      "sha256": "e5d1099a3445e8a8047829bbd93bbf0e10b896fc8702f715b5c084f184c8a4fb"
+    },
+    "app/views/partials/equipment-detail.php": {
+      "bytes": 20011,
+      "sha256": "a066da83ba8dcbd47cbb43b9b277db66f4402ef3c5743eb94e3c2c848121dfb1"
+    },
+    "assets/js/phone-mask.js": {
+      "bytes": 4057,
+      "sha256": "e4e79868e935a46864e041b81bc04e44715f3d1399b0b2c46c512421c380ee5a"
+    },
+    "assets/js/gallery-lightbox.js": {
+      "bytes": 3884,
+      "sha256": "62e7fc67e29900e719fed096ab01debadb8a7441e0a587007241e63d74ed45a2"
+    },
+    "assets/css/site-expansion.css": {
+      "bytes": 28179,
+      "sha256": "5c4c0bf6f762fa7d5d721a22602799e7187b319359a492bca233b34ea692a7c6"
+    },
+    "equipment/chillers/index.php": {
+      "bytes": 132,
+      "sha256": "bdfa601ce6b5ff996c6f56c45ec9b715e2f08e07b937c8988cb0d80397759edc"
+    },
+    "equipment/refrigeration-units/index.php": {
+      "bytes": 143,
+      "sha256": "9dca50a1349eddf1c03a1dbcd0bc8179d210081bec34c6f8f35b87e150ff1aad"
+    },
+    "equipment/compressor-units/index.php": {
+      "bytes": 140,
+      "sha256": "09f8cc7db5b0b3ca63e04bea3737aa4791564cc1eba1bd8adcc5337890752658"
+    },
+    "equipment/refrigeration-aggregates/index.php": {
+      "bytes": 148,
+      "sha256": "074c1052223e4d73921ce2c58d2dcf771e798c6b35d4dc24afa208e8bb387a47"
+    }
+  },
+  "php_lint": {
+    "available": true,
+    "files": {
+      "app/views/content-page.php": {
+        "returncode": 0,
+        "stdout": "No syntax errors detected in C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\prom-site-expansion-lint-mxf6qntg\\0-content-page.php\n",
+        "stderr": ""
+      },
+      "app/config/pages.php": {
+        "returncode": 0,
+        "stdout": "No syntax errors detected in C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\prom-site-expansion-lint-mxf6qntg\\1-pages.php\n",
+        "stderr": ""
+      },
+      "app/views/footer.php": {
+        "returncode": 0,
+        "stdout": "No syntax errors detected in C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\prom-site-expansion-lint-mxf6qntg\\2-footer.php\n",
+        "stderr": ""
+      },
+      "app/views/homepage-legacy-content.php": {
+        "returncode": 0,
+        "stdout": "No syntax errors detected in C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\prom-site-expansion-lint-mxf6qntg\\3-homepage-legacy-content.php\n",
+        "stderr": ""
+      },
+      "app/views/header.php": {
+        "returncode": 0,
+        "stdout": "No syntax errors detected in C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\prom-site-expansion-lint-mxf6qntg\\5-header.php\n",
+        "stderr": ""
+      },
+      "app/views/partials/equipment-request-form.php": {
+        "returncode": 0,
+        "stdout": "No syntax errors detected in C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\prom-site-expansion-lint-mxf6qntg\\7-equipment-request-form.php\n",
+        "stderr": ""
+      },
+      "app/views/partials/gallery-content.php": {
+        "returncode": 0,
+        "stdout": "No syntax errors detected in C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\prom-site-expansion-lint-mxf6qntg\\8-gallery-content.php\n",
+        "stderr": ""
+      },
+      "app/views/partials/prices-content.php": {
+        "returncode": 0,
+        "stdout": "No syntax errors detected in C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\prom-site-expansion-lint-mxf6qntg\\9-prices-content.php\n",
+        "stderr": ""
+      },
+      "app/views/partials/services-content.php": {
+        "returncode": 0,
+        "stdout": "No syntax errors detected in C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\prom-site-expansion-lint-mxf6qntg\\10-services-content.php\n",
+        "stderr": ""
+      },
+      "app/views/partials/equipment-index-content.php": {
+        "returncode": 0,
+        "stdout": "No syntax errors detected in C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\prom-site-expansion-lint-mxf6qntg\\11-equipment-index-content.php\n",
+        "stderr": ""
+      },
+      "app/views/partials/equipment-detail.php": {
+        "returncode": 0,
+        "stdout": "No syntax errors detected in C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\prom-site-expansion-lint-mxf6qntg\\12-equipment-detail.php\n",
+        "stderr": ""
+      },
+      "equipment/chillers/index.php": {
+        "returncode": 0,
+        "stdout": "No syntax errors detected in C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\prom-site-expansion-lint-mxf6qntg\\13-index.php\n",
+        "stderr": ""
+      },
+      "equipment/refrigeration-units/index.php": {
+        "returncode": 0,
+        "stdout": "No syntax errors detected in C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\prom-site-expansion-lint-mxf6qntg\\14-index.php\n",
+        "stderr": ""
+      },
+      "equipment/compressor-units/index.php": {
+        "returncode": 0,
+        "stdout": "No syntax errors detected in C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\prom-site-expansion-lint-mxf6qntg\\15-index.php\n",
+        "stderr": ""
+      },
+      "equipment/refrigeration-aggregates/index.php": {
+        "returncode": 0,
+        "stdout": "No syntax errors detected in C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\prom-site-expansion-lint-mxf6qntg\\16-index.php\n",
+        "stderr": ""
+      }
+    }
+  },
+  "database_modified": false
+}
