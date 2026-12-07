@@ -1,0 +1,40 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-07T07:13:40.533369+00:00",
+  "finished_at_utc": "2026-12-07T07:13:50.510928+00:00",
+  "total_duration_seconds": 9.977,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "city-page-rollback-readonly-20261207",
+      "name": "Verify all modified root files restored, generated city pages removed, backups retained and live routes available",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 300,
+      "duration_seconds": 9.967,
+      "started_at_utc": "2026-12-07T07:13:40.541450+00:00",
+      "finished_at_utc": "2026-12-07T07:13:50.508915+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\city-page-rollback-readonly-20261207\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/city-page-rollback-readonly-20261207/workspace",
+      "stdout": "tasks/city-page-rollback-readonly-20261207/stdout.log",
+      "stderr": "tasks/city-page-rollback-readonly-20261207/stderr.log",
+      "artifacts": [],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

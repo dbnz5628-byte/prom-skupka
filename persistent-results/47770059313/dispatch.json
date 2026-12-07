@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "3093ab0cdb193b2807b7a1edddac8fca7d54b0d5",
+  "run_id": "47770059313",
+  "manifests": [
+    {
+      "path": "inbox/city-page-rollback-readonly-20261207-01.json",
+      "name": "Verify state after guarded city page rollback",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 300,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
