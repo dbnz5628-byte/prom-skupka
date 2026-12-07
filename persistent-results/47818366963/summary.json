@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-07T12:16:55.246102+00:00",
+  "finished_at_utc": "2026-12-07T12:17:10.410983+00:00",
+  "total_duration_seconds": 15.166,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "verify-metrika-live-r2",
+      "name": "Audit dynamic script loader in head, noscript fallback, remote endpoint and pages",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 330,
+      "duration_seconds": 15.155,
+      "started_at_utc": "2026-12-07T12:16:55.255910+00:00",
+      "finished_at_utc": "2026-12-07T12:17:10.410983+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\verify-metrika-live-r2\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/verify-metrika-live-r2/workspace",
+      "stdout": "tasks/verify-metrika-live-r2/stdout.log",
+      "stderr": "tasks/verify-metrika-live-r2/stderr.log",
+      "artifacts": [
+        "tasks/verify-metrika-live-r2/artifacts/metrika-live-verification-corrected.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
