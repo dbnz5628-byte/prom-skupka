@@ -1,0 +1,85 @@
+{
+  "sitemap_status": 200,
+  "sitemap_url_count": 95,
+  "page_count_checked": 95,
+  "non_200_count": 0,
+  "missing_title_count": 0,
+  "duplicate_title_groups": 0,
+  "missing_description_count": 0,
+  "duplicate_description_groups": 0,
+  "missing_canonical_count": 19,
+  "canonical_mismatch_count": 0,
+  "noindex_count": 0,
+  "missing_h1_count": 0,
+  "multiple_h1_count": 0,
+  "jsonld_errors_count": 0,
+  "no_jsonld_pages": 19,
+  "missing_og_image_count": 19,
+  "images_missing_alt_total": 0,
+  "special_paths": {
+    "/index.html": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/index.html",
+      "content_type": "text/html; charset=utf-8",
+      "title": "Выкуп промышленного холодильного оборудования — prom-skupka",
+      "canonical": [
+        "https://prom-skupka.ru/"
+      ],
+      "robots": "",
+      "body_bytes": 179436
+    },
+    "/php-site-preview/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/php-site-preview/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Главная — PROM-SKUPKA",
+      "canonical": [],
+      "robots": "noindex,nofollow",
+      "body_bytes": 12086
+    },
+    "/php-site-preview/index.php": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/php-site-preview/index.php",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Главная — PROM-SKUPKA",
+      "canonical": [],
+      "robots": "noindex,nofollow",
+      "body_bytes": 12086
+    },
+    "/assets/favicon.svg": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/assets/favicon.svg",
+      "content_type": "image/svg+xml"
+    },
+    "/favicon.ico": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/favicon.ico",
+      "content_type": "image/x-icon"
+    },
+    "/favicon.svg": {
+      "status": 404,
+      "final_url": "https://prom-skupka.ru/favicon.svg",
+      "content_type": "text/html; charset=iso-8859-1"
+    },
+    "/site.webmanifest": {
+      "status": 404,
+      "final_url": "https://prom-skupka.ru/site.webmanifest",
+      "content_type": "text/html; charset=iso-8859-1"
+    },
+    "/sitemap.html": {
+      "status": 404,
+      "final_url": "https://prom-skupka.ru/sitemap.html",
+      "content_type": "text/html; charset=iso-8859-1"
+    },
+    "/sitemap/": {
+      "status": 404,
+      "final_url": "https://prom-skupka.ru/sitemap/",
+      "content_type": "text/html; charset=iso-8859-1"
+    },
+    "/http://www.prom-skupka.ru/": {
+      "status": 404,
+      "final_url": "https://prom-skupka.ru/http://www.prom-skupka.ru/",
+      "content_type": "text/html; charset=iso-8859-1"
+    }
+  }
+}

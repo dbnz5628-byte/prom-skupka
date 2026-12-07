@@ -1,0 +1,43 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-07T12:37:48.815980+00:00",
+  "finished_at_utc": "2026-12-07T12:38:02.614665+00:00",
+  "total_duration_seconds": 13.797,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "seo-all-pages-metadata-audit-20261207-01",
+      "name": "Check status, canonical, metadata, headings, JSON-LD and duplicate routes for every sitemap URL",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 840,
+      "duration_seconds": 13.788,
+      "started_at_utc": "2026-12-07T12:37:48.823797+00:00",
+      "finished_at_utc": "2026-12-07T12:38:02.613264+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\seo-all-pages-metadata-audit-20261207-01\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/seo-all-pages-metadata-audit-20261207-01/workspace",
+      "stdout": "tasks/seo-all-pages-metadata-audit-20261207-01/stdout.log",
+      "stderr": "tasks/seo-all-pages-metadata-audit-20261207-01/stderr.log",
+      "artifacts": [
+        "tasks/seo-all-pages-metadata-audit-20261207-01/artifacts/seo-page-audit-summary.json",
+        "tasks/seo-all-pages-metadata-audit-20261207-01/artifacts/seo-page-audit.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

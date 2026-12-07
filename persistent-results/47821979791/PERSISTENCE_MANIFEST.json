@@ -1,0 +1,65 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnz5628-byte/prom-skupka",
+  "run_id": "47821979791",
+  "run_attempt": 1,
+  "source_commit": "b0f813da7030b6f56cef6f0cc084766ba8f08c27",
+  "results_branch": "sandbox-results/run-47821979791-attempt-1",
+  "published_at_utc": "2026-12-07T12:38:03.997690+00:00",
+  "persisted_file_count": 9,
+  "persisted_bytes": 409928,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 511,
+      "sha256": "ca5e30b2eeed2a0b691e5ac5c6c23a3ae148eb6984c06d0a20c33286ab51d6a0"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1614,
+      "sha256": "50d08b3790caf84d1413de33676efc75ae54272ee719b9bc2ce65707c450e073"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 954,
+      "sha256": "356f5f62576bcfa9db6190ef7b2de54a64069bf1dda78090a3cdcec47d9eee49"
+    },
+    {
+      "path": "tasks/seo-all-pages-metadata-audit-20261207-01/artifacts/seo-page-audit-summary.json",
+      "size_bytes": 2756,
+      "sha256": "7763f7964083ab8a59eab1ada7f0c5d54d2ca4a3a58cf696bd66f2f381c1d6e3"
+    },
+    {
+      "path": "tasks/seo-all-pages-metadata-audit-20261207-01/artifacts/seo-page-audit.json",
+      "size_bytes": 390527,
+      "sha256": "b2a249c3b70762b4acf9177f8bf3db433c328b4b58bf5d7e0e00cb5a3f40c231"
+    },
+    {
+      "path": "tasks/seo-all-pages-metadata-audit-20261207-01/result.json",
+      "size_bytes": 1106,
+      "sha256": "3946f71b03ce4e8a6f52d607aa46a7d297b5bd5bd8b57813a755e1d71a5050ca"
+    },
+    {
+      "path": "tasks/seo-all-pages-metadata-audit-20261207-01/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/seo-all-pages-metadata-audit-20261207-01/stdout.log",
+      "size_bytes": 2758,
+      "sha256": "b6f1626045a2adc17da5defbeab4beee78f6c3a0096373eac468d6977cb6b8f3"
+    },
+    {
+      "path": "tasks/seo-all-pages-metadata-audit-20261207-01/workspace/_cloud_task.py",
+      "size_bytes": 9702,
+      "sha256": "e037d12576a572d81407648c856e36a1bcfc31dfbd6d7f183768b59ae397d472"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47821979791"
+}
