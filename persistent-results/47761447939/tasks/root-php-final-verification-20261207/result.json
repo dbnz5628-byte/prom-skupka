@@ -1,0 +1,24 @@
+{
+  "id": "root-php-final-verification-20261207",
+  "name": "Verify all production URLs, resources, favicon, rollback copy and Site Handler fingerprints",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 240,
+  "duration_seconds": 23.892,
+  "started_at_utc": "2026-12-07T06:08:42.145655+00:00",
+  "finished_at_utc": "2026-12-07T06:09:06.038952+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\root-php-final-verification-20261207\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/root-php-final-verification-20261207/workspace",
+  "stdout": "tasks/root-php-final-verification-20261207/stdout.log",
+  "stderr": "tasks/root-php-final-verification-20261207/stderr.log",
+  "artifacts": [
+    "tasks/root-php-final-verification-20261207/artifacts/root-php-final-verification.json"
+  ],
+  "error": null
+}
