@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "08289871c26d04e105e2a5c2ab395fdcf7760f61",
+  "run_id": "47764320637",
+  "manifests": [
+    {
+      "path": "inbox/homepage-integration-preview-qa-20261207-01.json",
+      "name": "Read-only browser verification of staged full-content PHP homepage",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 900,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}

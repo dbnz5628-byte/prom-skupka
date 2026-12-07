@@ -1,0 +1,24 @@
+{
+  "id": "homepage-integration-preview-qa-20261207",
+  "name": "Verify preserved live homepage content, shared header/footer and interactions in preview",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 900,
+  "duration_seconds": 21.617,
+  "started_at_utc": "2026-12-07T06:31:07.002643+00:00",
+  "finished_at_utc": "2026-12-07T06:31:28.620006+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\homepage-integration-preview-qa-20261207\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/homepage-integration-preview-qa-20261207/workspace",
+  "stdout": "tasks/homepage-integration-preview-qa-20261207/stdout.log",
+  "stderr": "tasks/homepage-integration-preview-qa-20261207/stderr.log",
+  "artifacts": [
+    "tasks/homepage-integration-preview-qa-20261207/artifacts/homepage-integration-preview-qa.json"
+  ],
+  "error": null
+}
