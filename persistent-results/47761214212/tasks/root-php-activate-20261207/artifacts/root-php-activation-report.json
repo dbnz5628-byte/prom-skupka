@@ -1,0 +1,114 @@
+{
+  "status": "active",
+  "activation_error": null,
+  "direct_php_entry": {
+    "status": 200,
+    "title": "Главная — PROM-SKUPKA",
+    "h1": "Выкупаем промышленное холодильное оборудование"
+  },
+  "browser_qa": {
+    "routes": [
+      {
+        "path": "/",
+        "status": 200,
+        "h1": "Выкупаем промышленное холодильное оборудование"
+      },
+      {
+        "path": "/about/",
+        "status": 200,
+        "h1": "О компании PROM-SKUPKA"
+      },
+      {
+        "path": "/equipment/",
+        "status": 200,
+        "h1": "Какое оборудование мы рассматриваем"
+      },
+      {
+        "path": "/equipment/compressors/",
+        "status": 200,
+        "h1": "Выкуп компрессоров и компрессорных агрегатов"
+      },
+      {
+        "path": "/equipment/evaporators/",
+        "status": 200,
+        "h1": "Выкуп промышленных испарителей"
+      },
+      {
+        "path": "/equipment/condensers/",
+        "status": 200,
+        "h1": "Выкуп промышленных конденсаторов"
+      },
+      {
+        "path": "/equipment/refrigeration/",
+        "status": 200,
+        "h1": "Выкуп промышленного холодильного оборудования"
+      },
+      {
+        "path": "/services/",
+        "status": 200,
+        "h1": "Работы с промышленным оборудованием"
+      },
+      {
+        "path": "/prices/",
+        "status": 200,
+        "h1": "Как формируется оценка"
+      },
+      {
+        "path": "/gallery/",
+        "status": 200,
+        "h1": "Фотографии оборудования и работ"
+      },
+      {
+        "path": "/geography/",
+        "status": 200,
+        "h1": "Работаем по всей России"
+      },
+      {
+        "path": "/contacts/",
+        "status": 200,
+        "h1": "Контакты и заявка на оценку"
+      },
+      {
+        "path": "/privacy-policy/",
+        "status": 200,
+        "h1": "Политика обработки персональных данных"
+      },
+      {
+        "path": "/personal-data-consent/",
+        "status": 200,
+        "h1": "Согласие на обработку персональных данных"
+      },
+      {
+        "path": "/site-owner-info/",
+        "status": 200,
+        "h1": "Сведения о владельце сайта"
+      }
+    ],
+    "mobile": {
+      "menu_opens": true,
+      "contact_drawer_opens_and_closes": true,
+      "horizontal_overflow": false
+    },
+    "private_view_status": 403
+  },
+  "http_errors": [],
+  "failed_requests": [
+    {
+      "url": "https://prom-skupka.ru/assets/prom-skupka-logo-47706179164-47707262061.png",
+      "failure": "net::ERR_ABORTED"
+    }
+  ],
+  "console_errors": [
+    "Failed to load resource: the server responded with a status of 404 ()"
+  ],
+  "rollback_errors": [],
+  "homepage_after_rollback": null,
+  "root_index_html_sha256": "95fdf1f984e6a83fc219ea65fabd4833a4d97da837d6cd2a1511000ef78802e1",
+  "site_handler_updater_sha256": "d1243b87786200a5650504352db85b53a7480fcca4033d8f1a7a73a87a8b929b",
+  "server_backup_path": "php-site-preview/storage/backups/root-index-before-migration-20261207.html",
+  "server_backup_sha256": "95fdf1f984e6a83fc219ea65fabd4833a4d97da837d6cd2a1511000ef78802e1",
+  "cloud_agent_modified": false,
+  "config_directory_modified": false,
+  "database_modified": false,
+  "old_index_html_preserved": true
+}

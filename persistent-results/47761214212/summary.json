@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-07T06:07:00.540002+00:00",
+  "finished_at_utc": "2026-12-07T06:07:34.058904+00:00",
+  "total_duration_seconds": 33.518,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "root-php-activate-20261207",
+      "name": "Switch root to verified PHP homepage, validate all URLs and rollback automatically on failure",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 850,
+      "duration_seconds": 33.51,
+      "started_at_utc": "2026-12-07T06:07:00.546887+00:00",
+      "finished_at_utc": "2026-12-07T06:07:34.056893+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\root-php-activate-20261207\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/root-php-activate-20261207/workspace",
+      "stdout": "tasks/root-php-activate-20261207/stdout.log",
+      "stderr": "tasks/root-php-activate-20261207/stderr.log",
+      "artifacts": [
+        "tasks/root-php-activate-20261207/artifacts/root-php-activation-report.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
