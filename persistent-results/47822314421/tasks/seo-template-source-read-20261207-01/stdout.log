@@ -1,0 +1,142 @@
+{
+  ".htaccess": {
+    "size": 42,
+    "error": null
+  },
+  "robots.txt": {
+    "size": 68,
+    "error": null
+  },
+  "sitemap.xml": {
+    "size": 9746,
+    "error": null
+  },
+  "index.php": {
+    "size": 771,
+    "error": null
+  },
+  "index.html": {
+    "size": 179436,
+    "error": null
+  },
+  "app/.htaccess": {
+    "size": 154,
+    "error": null
+  },
+  "app/bootstrap.php": {
+    "size": 1633,
+    "error": null
+  },
+  "app/config/site.php": {
+    "size": 555,
+    "error": null
+  },
+  "app/config/pages.php": {
+    "size": 21840,
+    "error": null
+  },
+  "app/config/cities.php": {
+    "size": 11203,
+    "error": null
+  },
+  "app/views/header.php": {
+    "size": 5545,
+    "error": null
+  },
+  "app/views/footer.php": {
+    "size": 4189,
+    "error": null
+  },
+  "app/views/content-page.php": {
+    "size": 7967,
+    "error": null
+  },
+  "app/views/homepage-legacy-content.php": {
+    "size": 42227,
+    "error": null
+  },
+  "app/views/homepage-legacy-scripts.php": {
+    "size": 7680,
+    "error": null
+  },
+  "app/views/partials/equipment-detail.php": {
+    "size": 20011,
+    "error": null
+  },
+  "app/views/partials/equipment-index-content.php": {
+    "size": 6852,
+    "error": null
+  },
+  "app/views/partials/services-content.php": {
+    "size": 8731,
+    "error": null
+  },
+  "app/views/partials/prices-content.php": {
+    "size": 4415,
+    "error": null
+  },
+  "app/views/partials/gallery-content.php": {
+    "size": 5136,
+    "error": null
+  },
+  "app/views/partials/geography-content.php": {
+    "size": 17153,
+    "error": null
+  },
+  "about/index.php": {
+    "size": 129,
+    "error": null
+  },
+  "equipment/index.php": {
+    "size": 133,
+    "error": null
+  },
+  "equipment/chillers/index.php": {
+    "size": 132,
+    "error": null
+  },
+  "services/index.php": {
+    "size": 132,
+    "error": null
+  },
+  "prices/index.php": {
+    "size": 130,
+    "error": null
+  },
+  "gallery/index.php": {
+    "size": 131,
+    "error": null
+  },
+  "geography/index.php": {
+    "size": 133,
+    "error": null
+  },
+  "contacts/index.php": {
+    "size": 132,
+    "error": null
+  },
+  "privacy-policy/index.php": {
+    "size": 138,
+    "error": null
+  },
+  "personal-data-consent/index.php": {
+    "size": 145,
+    "error": null
+  },
+  "site-owner-info/index.php": {
+    "size": 139,
+    "error": null
+  },
+  "php-site-preview/index.php": {
+    "size": 5605,
+    "error": null
+  },
+  "php-site-preview/app/views/header.php": {
+    "size": 2932,
+    "error": null
+  },
+  "php-site-preview/app/views/content-page.php": {
+    "size": 2801,
+    "error": null
+  }
+}

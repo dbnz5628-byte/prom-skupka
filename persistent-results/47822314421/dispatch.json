@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "a294a25feca6d3f4265575880b2cc4a6d69d0e29",
+  "run_id": "47822314421",
+  "manifests": [
+    {
+      "path": "inbox/seo-template-source-read-20261207-01.json",
+      "name": "Read-only SEO template and routing source inspection",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 300,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}
