@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-07T09:19:10.546868+00:00",
+  "finished_at_utc": "2026-12-07T09:19:35.866477+00:00",
+  "total_duration_seconds": 25.319,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "site-review-20261207",
+      "name": "Read-only site preflight, templates, image inventory and live page audit",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 420,
+      "duration_seconds": 25.309,
+      "started_at_utc": "2026-12-07T09:19:10.555864+00:00",
+      "finished_at_utc": "2026-12-07T09:19:35.865944+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\site-review-20261207\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/site-review-20261207/workspace",
+      "stdout": "tasks/site-review-20261207/stdout.log",
+      "stderr": "tasks/site-review-20261207/stderr.log",
+      "artifacts": [
+        "tasks/site-review-20261207/artifacts/site-review-forms-gallery-services-equipment.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

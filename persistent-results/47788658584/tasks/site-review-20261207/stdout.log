@@ -1,0 +1,206 @@
+SITE_REVIEW=SUCCESS
+{
+  "preflight": {
+    "status": "success",
+    "handler_version": "2.5.0",
+    "site_files_api_reachable": true,
+    "database_configured": false,
+    "features": [
+      "backup_list_restore",
+      "inventory_snapshots",
+      "pagination",
+      "recursive_inventory",
+      "resumable_upload",
+      "sha256",
+      "zip_create",
+      "zip_list_test_extract"
+    ],
+    "credentials_emitted": false,
+    "database_modified": false,
+    "site_files_modified": false
+  },
+  "missing": [],
+  "inventory_counts": {
+    "uploads/gallery": 0,
+    "uploads/equipment": 0,
+    "assets/equipment-gallery": 36,
+    "assets/images": 0,
+    "assets": 69
+  },
+  "browser_checks": {
+    "/": {
+      "http": 200,
+      "h1": [
+        "Купим дорого промышленное холодильное оборудование"
+      ],
+      "forms": 1,
+      "tel_fields": 1,
+      "phone_field_names": [
+        {
+          "name": "phone",
+          "id": "",
+          "placeholder": "+7 (___) ___-__-__",
+          "form": "site-quote-form"
+        }
+      ],
+      "images": 25,
+      "main_svg_icons": 56,
+      "service_area": 1,
+      "city_links": 76,
+      "quote_modal_forms": 1
+    },
+    "/gallery/": {
+      "http": 200,
+      "h1": [
+        "Фотографии оборудования и работ"
+      ],
+      "forms": 1,
+      "tel_fields": 1,
+      "phone_field_names": [
+        {
+          "name": "phone",
+          "id": "",
+          "placeholder": "+7 (___) ___-__-__",
+          "form": "site-quote-form"
+        }
+      ],
+      "images": 0,
+      "main_svg_icons": 8,
+      "service_area": 1,
+      "city_links": 76,
+      "quote_modal_forms": 1
+    },
+    "/prices/": {
+      "http": 200,
+      "h1": [
+        "Как формируется оценка"
+      ],
+      "forms": 1,
+      "tel_fields": 1,
+      "phone_field_names": [
+        {
+          "name": "phone",
+          "id": "",
+          "placeholder": "+7 (___) ___-__-__",
+          "form": "site-quote-form"
+        }
+      ],
+      "images": 0,
+      "main_svg_icons": 8,
+      "service_area": 1,
+      "city_links": 76,
+      "quote_modal_forms": 1
+    },
+    "/services/": {
+      "http": 200,
+      "h1": [
+        "Работы с промышленным оборудованием"
+      ],
+      "forms": 1,
+      "tel_fields": 1,
+      "phone_field_names": [
+        {
+          "name": "phone",
+          "id": "",
+          "placeholder": "+7 (___) ___-__-__",
+          "form": "site-quote-form"
+        }
+      ],
+      "images": 0,
+      "main_svg_icons": 8,
+      "service_area": 1,
+      "city_links": 76,
+      "quote_modal_forms": 1
+    },
+    "/equipment/": {
+      "http": 200,
+      "h1": [
+        "Какое оборудование мы рассматриваем"
+      ],
+      "forms": 1,
+      "tel_fields": 1,
+      "phone_field_names": [
+        {
+          "name": "phone",
+          "id": "",
+          "placeholder": "+7 (___) ___-__-__",
+          "form": "site-quote-form"
+        }
+      ],
+      "images": 0,
+      "main_svg_icons": 8,
+      "service_area": 1,
+      "city_links": 76,
+      "quote_modal_forms": 1
+    },
+    "/contacts/": {
+      "http": 200,
+      "h1": [
+        "Контакты и заявка на оценку"
+      ],
+      "forms": 2,
+      "tel_fields": 2,
+      "phone_field_names": [
+        {
+          "name": "phone",
+          "id": "",
+          "placeholder": "+7 (___) ___-__-__",
+          "form": "site-contact-form"
+        },
+        {
+          "name": "phone",
+          "id": "",
+          "placeholder": "+7 (___) ___-__-__",
+          "form": "site-quote-form"
+        }
+      ],
+      "images": 0,
+      "main_svg_icons": 8,
+      "service_area": 1,
+      "city_links": 76,
+      "quote_modal_forms": 1
+    },
+    "/geography/": {
+      "http": 200,
+      "h1": [
+        "Работаем по всей России"
+      ],
+      "forms": 2,
+      "tel_fields": 2,
+      "phone_field_names": [
+        {
+          "name": "phone",
+          "id": "",
+          "placeholder": "+7 (___) ___-__-__",
+          "form": "site-contact-form geo-assessment-form"
+        },
+        {
+          "name": "phone",
+          "id": "",
+          "placeholder": "+7 (___) ___-__-__",
+          "form": "site-quote-form"
+        }
+      ],
+      "images": 0,
+      "main_svg_icons": 0,
+      "service_area": 0,
+      "city_links": 0,
+      "quote_modal_forms": 1
+    }
+  },
+  "homepage_equipment_links": [],
+  "homepage_matches": [
+    {
+      "needle": "Готовы дорого купить",
+      "excerpt": "e-main\">\n\n\n<section class=\"hero\"><div class=\"wrap hero-grid\"><div><p class=\"kicker\">Промышленное оборудование · Выкуп по России</p><h1>Купим <em>дорого</em> промышленное холодильное оборудование</h1><p class=\"lead\">Покупаем новое, бывшее в употреблении и неисправное оборудование. Организуем оценку, демонтаж, погрузку и вывоз.</p><ul class=\"checks\"><li><span class=\"tick\">✓</span> Новое, б/у и неисправное оборудование</li><li><span class=\"tick\">✓</span> Работаем по всей России</li><li><span class=\"tick\">✓</span> Согласуем стоимость заранее</li><li><span class=\"tick\">✓</span> Помогаем с демонтажем и вывозом</li></ul><div class=\"actions\"><a class=\"btn primary\" href=\"#site-quote-modal\" data-open-quote>Оценить оборудование →</a><a class=\"btn blue\" href=\"tel:+79152925564\">☎ Позвонить нам</a></div><p class=\"note\">Для предварительной оценки отправьте фотографии и краткое описание оборудования.</p></div></div></section>\n\n<section class=\"benefits\" aria-label=\"Преимущества покупки и вывоза\"><div class=\"wrap benefit-grid\">\n\n<div class=\"benefit\"><span class=\"bi\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" focusable=\"false\"><rect x=\"3.25\" y=\"5.25\" width=\"17.5\" height=\"13.5\" rx=\"2.5\"></rect><path d=\"M7 9h.01M17 15h.01M12 8.2v7.6m2.1-5.8c0-1.1-.9-1.8-2.1-1.8s-2.1.7-2.1 1.8.9 1.5 2.1 1.5 2.1.4 2.1 1.5-.9 1.8-2.1 1.8-2.1-.7-2.1-1.8\"></path></svg></span><span><b>Выгодная цена</b><small>Оценка по состоянию</small></span></div>\n\n<div class=\"benefit\"><span class=\"bi\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" focusable=\"false\"><path d=\"M14.7 6.3a5 5 0 0 0-6.5 6.5L3.5 17.5a2 2 0 1 0 2.8 2.8l4.7-4.7a5 5 0 0 0 6.5-6.5l-3 3-2.5-2.5z\"></path></svg></span><span><b>Демонтаж</b><small>Помощь с разборкой</small></span></div>\n\n<div class=\"benefit\"><span class=\"bi\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" focusable=\"false\"><path d=\"M3 7.5h11.5v9H3z\"></path><path d=\"M14.5 10h3.2l3.3 3.2v3.3h-6.5z\"></path><circle cx=\"7\" cy=\"18\" r=\"1.7\"></circle><circle cx=\"17.5\" cy=\"18\" r=\"1.7\"></circle></svg></span><span><b>Самовывоз</b><small>По всей России</small></span></div>\n\n<div class=\"benefit\"><span class=\"bi\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" focusable=\"false\"><circle cx=\"12\" cy=\"12\" r=\"9\"></circle><path d=\"m8 12.2 2.5 2.5 5.5-5.5\"></path></svg></span><span><b>Оплата</b><small>После согласования</small></span></div>\n\n</div></section>\n\n<section class=\"section white\" id=\"equipment\"><div class=\"wrap\"><div class=\"heading\"><p class=\"kicker\">Выкуп промышленного оборудования по России</p><h2>Готовы дорого купить промышленное холодильное оборудование</h2><p>Выкупаем холодильные машины, установки и агрегаты в рабочем и неисправном состоянии. Осмотр в день обращения, демонтаж и самовывоз за наш счёт — работаем в любом городе России.</p></div><div class=\"equipment-grid\"><article class=\"equipment-card\"><div class=\"equipment-photo\"><img src=\"/assets/equipment-01.jpg\" alt=\"Промышленная холодильная машина — фотография со старого сайта\" width=\"500\" height=\"400\" loading=\"lazy\" decoding=\"async"
+    },
+    {
+      "needle": "Готовы дорого",
+      "excerpt": "e-main\">\n\n\n<section class=\"hero\"><div class=\"wrap hero-grid\"><div><p class=\"kicker\">Промышленное оборудование · Выкуп по России</p><h1>Купим <em>дорого</em> промышленное холодильное оборудование</h1><p class=\"lead\">Покупаем новое, бывшее в употреблении и неисправное оборудование. Организуем оценку, демонтаж, погрузку и вывоз.</p><ul class=\"checks\"><li><span class=\"tick\">✓</span> Новое, б/у и неисправное оборудование</li><li><span class=\"tick\">✓</span> Работаем по всей России</li><li><span class=\"tick\">✓</span> Согласуем стоимость заранее</li><li><span class=\"tick\">✓</span> Помогаем с демонтажем и вывозом</li></ul><div class=\"actions\"><a class=\"btn primary\" href=\"#site-quote-modal\" data-open-quote>Оценить оборудование →</a><a class=\"btn blue\" href=\"tel:+79152925564\">☎ Позвонить нам</a></div><p class=\"note\">Для предварительной оценки отправьте фотографии и краткое описание оборудования.</p></div></div></section>\n\n<section class=\"benefits\" aria-label=\"Преимущества покупки и вывоза\"><div class=\"wrap benefit-grid\">\n\n<div class=\"benefit\"><span class=\"bi\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" focusable=\"false\"><rect x=\"3.25\" y=\"5.25\" width=\"17.5\" height=\"13.5\" rx=\"2.5\"></rect><path d=\"M7 9h.01M17 15h.01M12 8.2v7.6m2.1-5.8c0-1.1-.9-1.8-2.1-1.8s-2.1.7-2.1 1.8.9 1.5 2.1 1.5 2.1.4 2.1 1.5-.9 1.8-2.1 1.8-2.1-.7-2.1-1.8\"></path></svg></span><span><b>Выгодная цена</b><small>Оценка по состоянию</small></span></div>\n\n<div class=\"benefit\"><span class=\"bi\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" focusable=\"false\"><path d=\"M14.7 6.3a5 5 0 0 0-6.5 6.5L3.5 17.5a2 2 0 1 0 2.8 2.8l4.7-4.7a5 5 0 0 0 6.5-6.5l-3 3-2.5-2.5z\"></path></svg></span><span><b>Демонтаж</b><small>Помощь с разборкой</small></span></div>\n\n<div class=\"benefit\"><span class=\"bi\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" focusable=\"false\"><path d=\"M3 7.5h11.5v9H3z\"></path><path d=\"M14.5 10h3.2l3.3 3.2v3.3h-6.5z\"></path><circle cx=\"7\" cy=\"18\" r=\"1.7\"></circle><circle cx=\"17.5\" cy=\"18\" r=\"1.7\"></circle></svg></span><span><b>Самовывоз</b><small>По всей России</small></span></div>\n\n<div class=\"benefit\"><span class=\"bi\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" focusable=\"false\"><circle cx=\"12\" cy=\"12\" r=\"9\"></circle><path d=\"m8 12.2 2.5 2.5 5.5-5.5\"></path></svg></span><span><b>Оплата</b><small>После согласования</small></span></div>\n\n</div></section>\n\n<section class=\"section white\" id=\"equipment\"><div class=\"wrap\"><div class=\"heading\"><p class=\"kicker\">Выкуп промышленного оборудования по России</p><h2>Готовы дорого купить промышленное холодильное оборудование</h2><p>Выкупаем холодильные машины, установки и агрегаты в рабочем и неисправном состоянии. Осмотр в день обращения, демонтаж и самовывоз за наш счёт — работаем в любом городе России.</p></div><div class=\"equipment-grid\"><article class=\"equipment-card\"><div class=\"equipment-photo\"><img src=\"/assets/equipment-01.jpg\" alt=\"Промышленная холодильная машина — фотография со старого сайта\" width=\"500\" height=\"400\" loading=\"lazy\" decoding=\"async"
+    },
+    {
+      "needle": "промышленные холодильные",
+      "excerpt": "</li></ul><div class=\"actions\"><a class=\"btn primary\" href=\"#site-quote-modal\" data-open-quote>Оценить оборудование →</a><a class=\"btn blue\" href=\"tel:+79152925564\">☎ Позвонить нам</a></div><p class=\"note\">Для предварительной оценки отправьте фотографии и краткое описание оборудования.</p></div></div></section>\n\n<section class=\"benefits\" aria-label=\"Преимущества покупки и вывоза\"><div class=\"wrap benefit-grid\">\n\n<div class=\"benefit\"><span class=\"bi\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" focusable=\"false\"><rect x=\"3.25\" y=\"5.25\" width=\"17.5\" height=\"13.5\" rx=\"2.5\"></rect><path d=\"M7 9h.01M17 15h.01M12 8.2v7.6m2.1-5.8c0-1.1-.9-1.8-2.1-1.8s-2.1.7-2.1 1.8.9 1.5 2.1 1.5 2.1.4 2.1 1.5-.9 1.8-2.1 1.8-2.1-.7-2.1-1.8\"></path></svg></span><span><b>Выгодная цена</b><small>Оценка по состоянию</small></span></div>\n\n<div class=\"benefit\"><span class=\"bi\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" focusable=\"false\"><path d=\"M14.7 6.3a5 5 0 0 0-6.5 6.5L3.5 17.5a2 2 0 1 0 2.8 2.8l4.7-4.7a5 5 0 0 0 6.5-6.5l-3 3-2.5-2.5z\"></path></svg></span><span><b>Демонтаж</b><small>Помощь с разборкой</small></span></div>\n\n<div class=\"benefit\"><span class=\"bi\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" focusable=\"false\"><path d=\"M3 7.5h11.5v9H3z\"></path><path d=\"M14.5 10h3.2l3.3 3.2v3.3h-6.5z\"></path><circle cx=\"7\" cy=\"18\" r=\"1.7\"></circle><circle cx=\"17.5\" cy=\"18\" r=\"1.7\"></circle></svg></span><span><b>Самовывоз</b><small>По всей России</small></span></div>\n\n<div class=\"benefit\"><span class=\"bi\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" focusable=\"false\"><circle cx=\"12\" cy=\"12\" r=\"9\"></circle><path d=\"m8 12.2 2.5 2.5 5.5-5.5\"></path></svg></span><span><b>Оплата</b><small>После согласования</small></span></div>\n\n</div></section>\n\n<section class=\"section white\" id=\"equipment\"><div class=\"wrap\"><div class=\"heading\"><p class=\"kicker\">Выкуп промышленного оборудования по России</p><h2>Готовы дорого купить промышленное холодильное оборудование</h2><p>Выкупаем холодильные машины, установки и агрегаты в рабочем и неисправном состоянии. Осмотр в день обращения, демонтаж и самовывоз за наш счёт — работаем в любом городе России.</p></div><div class=\"equipment-grid\"><article class=\"equipment-card\"><div class=\"equipment-photo\"><img src=\"/assets/equipment-01.jpg\" alt=\"Промышленная холодильная машина — фотография со старого сайта\" width=\"500\" height=\"400\" loading=\"lazy\" decoding=\"async\"><span class=\"equipment-number\">01</span></div><div class=\"equipment-card-body\"><h3>Холодильная машина</h3><p>Промышленные холодильные машины в рабочем и неисправном состоянии.</p><ul class=\"equipment-points\"><li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M2.5 12s3.4-6 9.5-6 9.5 6 9.5 6-3.4 6-9.5 6-9.5-6-9.5-6z\"></path><circle cx=\"12\" cy=\"12\" r=\"2.6\"></circle></svg>Осмотр в день обращения</li><li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M3 7h11v10H3z\"></path><path d=\"M14 10h3.2l3.3 3.2V17H14z\"></path><circle cx=\"7\" cy=\"18\" r=\"1.6\"></circle><circl"
+    }
+  ]
+}

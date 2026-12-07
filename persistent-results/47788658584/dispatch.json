@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "490927ac82c395e8a64523a6df5909ec2747a656",
+  "run_id": "47788658584",
+  "manifests": [
+    {
+      "path": "inbox/site-review-20261207-forms-gallery-services-equipment.json",
+      "name": "Read-only preflight and audit existing forms, gallery images, homepage equipment category links and target pages",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 480,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}
