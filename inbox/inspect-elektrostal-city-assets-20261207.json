@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Inspect Elektrostal page and existing equipment gallery",
+  "workers": 1,
+  "timeout_seconds": 150,
+  "tasks": [
+    {
+      "id": "inspect-elektrostal-files",
+      "name": "Read-only inspection of city page and candidate equipment photos",
+      "code": "from __future__ import annotations\nimport json, os, sys\nfrom pathlib import Path\nsys.path.insert(0, os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient\napi = SiteFilesApiClient.from_environment()\nresult = {\n  \"elektrostal\": api.list_dir(\"elektrostal\", limit=200, cursor=0),\n  \"aprelevka\": api.list_dir(\"aprelevka\", limit=200, cursor=0),\n  \"assets_equipment_gallery\": api.list_dir(\"assets/equipment-gallery\", limit=200, cursor=0),\n  \"assets_root\": api.list_dir(\"assets\", limit=200, cursor=0),\n}\nout = Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"])\nout.mkdir(parents=True, exist_ok=True)\n(out / \"city-and-gallery-inventory.json\").write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding=\"utf-8\")\nfor name, data in result.items():\n    print(\"\\\\n### \" + name)\n    print(json.dumps(data, ensure_ascii=False, indent=2)[:12000])\nprint(\"TASK_FINISHED\")\n",
+      "timeout_seconds": 120
+    }
+  ]
+}
