@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "91627edf319608015ad22d34689a1ab9b01880d0",
+  "run_id": "47777588937",
+  "manifests": [
+    {
+      "path": "inbox/email-forms-site-audit-20261207-01.json",
+      "name": "Read-only site preflight and audit existing email addresses, contact forms, mail links and PHP routing",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 600,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}

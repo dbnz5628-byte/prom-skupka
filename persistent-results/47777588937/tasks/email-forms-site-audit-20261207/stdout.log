@@ -1,0 +1,840 @@
+SITE_HANDLER_PREFLIGHT_AND_EMAIL_AUDIT=SUCCESS
+{
+  "status": "success",
+  "handler_version": "2.5.0",
+  "site_files_api_reachable": true,
+  "database": {
+    "configured": false,
+    "checked": false,
+    "connected": null
+  },
+  "available_features": [
+    "backup_list_restore",
+    "inventory_snapshots",
+    "pagination",
+    "recursive_inventory",
+    "resumable_upload",
+    "sha256",
+    "zip_create",
+    "zip_list_test_extract"
+  ],
+  "inventory_count": 195,
+  "source_files_read": 18,
+  "inventory_sample": [
+    {
+      "path": ".htaccess",
+      "meta": {
+        "name": ".htaccess",
+        "type": "file",
+        "size": 42
+      }
+    },
+    {
+      "path": "about",
+      "meta": {
+        "name": "about",
+        "type": "directory",
+        "size": null
+      }
+    },
+    {
+      "path": "app",
+      "meta": {
+        "name": "app",
+        "type": "directory",
+        "size": null
+      }
+    },
+    {
+      "path": "app/bootstrap.php",
+      "meta": {
+        "name": "bootstrap.php",
+        "type": "file",
+        "size": 1633
+      }
+    },
+    {
+      "path": "app/config",
+      "meta": {
+        "name": "config",
+        "type": "directory",
+        "size": null
+      }
+    },
+    {
+      "path": "app/config/cities.php",
+      "meta": {
+        "name": "cities.php",
+        "type": "file",
+        "size": 11203
+      }
+    },
+    {
+      "path": "app/config/pages.php",
+      "meta": {
+        "name": "pages.php",
+        "type": "file",
+        "size": 19094
+      }
+    },
+    {
+      "path": "app/config/site.php",
+      "meta": {
+        "name": "site.php",
+        "type": "file",
+        "size": 552
+      }
+    },
+    {
+      "path": "app/views",
+      "meta": {
+        "name": "views",
+        "type": "directory",
+        "size": null
+      }
+    },
+    {
+      "path": "app/views/404.php",
+      "meta": {
+        "name": "404.php",
+        "type": "file",
+        "size": 329
+      }
+    },
+    {
+      "path": "app/views/city-page.php",
+      "meta": {
+        "name": "city-page.php",
+        "type": "file",
+        "size": 8686
+      }
+    },
+    {
+      "path": "app/views/content-page.php",
+      "meta": {
+        "name": "content-page.php",
+        "type": "file",
+        "size": 2958
+      }
+    },
+    {
+      "path": "app/views/footer.php",
+      "meta": {
+        "name": "footer.php",
+        "type": "file",
+        "size": 3688
+      }
+    },
+    {
+      "path": "app/views/header.php",
+      "meta": {
+        "name": "header.php",
+        "type": "file",
+        "size": 3271
+      }
+    },
+    {
+      "path": "app/views/homepage-legacy-content.php",
+      "meta": {
+        "name": "homepage-legacy-content.php",
+        "type": "file",
+        "size": 45779
+      }
+    },
+    {
+      "path": "app/views/homepage-legacy-scripts.php",
+      "meta": {
+        "name": "homepage-legacy-scripts.php",
+        "type": "file",
+        "size": 12180
+      }
+    },
+    {
+      "path": "app/views/partials",
+      "meta": {
+        "name": "partials",
+        "type": "directory",
+        "size": null
+      }
+    },
+    {
+      "path": "app/views/partials/service-area.php",
+      "meta": {
+        "name": "service-area.php",
+        "type": "file",
+        "size": 28289
+      }
+    },
+    {
+      "path": "aprelevka",
+      "meta": {
+        "name": "aprelevka",
+        "type": "directory",
+        "size": null
+      }
+    },
+    {
+      "path": "assets",
+      "meta": {
+        "name": "assets",
+        "type": "directory",
+        "size": null
+      }
+    },
+    {
+      "path": "assets/apple-touch-icon-47707029716.png",
+      "meta": {
+        "name": "apple-touch-icon-47707029716.png",
+        "type": "file",
+        "size": 22566
+      }
+    },
+    {
+      "path": "assets/apple-touch-icon-47707130167.png",
+      "meta": {
+        "name": "apple-touch-icon-47707130167.png",
+        "type": "file",
+        "size": 22566
+      }
+    },
+    {
+      "path": "assets/apple-touch-icon-47707262061.png",
+      "meta": {
+        "name": "apple-touch-icon-47707262061.png",
+        "type": "file",
+        "size": 22566
+      }
+    },
+    {
+      "path": "assets/brand",
+      "meta": {
+        "name": "brand",
+        "type": "directory",
+        "size": null
+      }
+    },
+    {
+      "path": "assets/brand/apple-touch-icon-47706996485.png",
+      "meta": {
+        "name": "apple-touch-icon-47706996485.png",
+        "type": "file",
+        "size": 22566
+      }
+    },
+    {
+      "path": "assets/brand/favicon-32-47706996485.png",
+      "meta": {
+        "name": "favicon-32-47706996485.png",
+        "type": "file",
+        "size": 1650
+      }
+    },
+    {
+      "path": "assets/brand/prom-skupka-logo-47706179164-47706996485.png",
+      "meta": {
+        "name": "prom-skupka-logo-47706179164-47706996485.png",
+        "type": "file",
+        "size": 833299
+      }
+    },
+    {
+      "path": "assets/chiller-machines.jpg",
+      "meta": {
+        "name": "chiller-machines.jpg",
+        "type": "file",
+        "size": 18975
+      }
+    },
+    {
+      "path": "assets/compressor-aggregates.jpg",
+      "meta": {
+        "name": "compressor-aggregates.jpg",
+        "type": "file",
+        "size": 21262
+      }
+    },
+    {
+      "path": "assets/contact-ui",
+      "meta": {
+        "name": "contact-ui",
+        "type": "directory",
+        "size": null
+      }
+    }
+  ],
+  "email_related_lines": [
+    {
+      "path": "app/config/pages.php",
+      "line": 149,
+      "text": "['title' => 'Электронная почта', 'text' => 'zakaz@promskupka.ru', 'href' => 'contacts/'],"
+    },
+    {
+      "path": "app/config/pages.php",
+      "line": 174,
+      "text": "'site-owner-info' => ["
+    },
+    {
+      "path": "app/views/city-page.php",
+      "line": 25,
+      "text": "$cityEmailHref = 'mailto:' . $siteConfig['email']"
+    },
+    {
+      "path": "app/views/city-page.php",
+      "line": 64,
+      "text": "<article class=\"info-card\">"
+    },
+    {
+      "path": "app/views/city-page.php",
+      "line": 69,
+      "text": "<article class=\"info-card\">"
+    },
+    {
+      "path": "app/views/city-page.php",
+      "line": 74,
+      "text": "<article class=\"info-card\">"
+    },
+    {
+      "path": "app/views/city-page.php",
+      "line": 79,
+      "text": "<article class=\"info-card\">"
+    },
+    {
+      "path": "app/views/city-page.php",
+      "line": 84,
+      "text": "<article class=\"info-card\">"
+    },
+    {
+      "path": "app/views/city-page.php",
+      "line": 89,
+      "text": "<article class=\"info-card\">"
+    },
+    {
+      "path": "app/views/content-page.php",
+      "line": 36,
+      "text": "<a class=\"info-card\" href=\"<?= h(preview_url($card['href'])) ?>\">"
+    },
+    {
+      "path": "app/views/content-page.php",
+      "line": 48,
+      "text": "<a href=\"mailto:<?= h($siteConfig['email']) ?>\"><span>Электронная почта</span><strong><?= h($siteConfig['email']) ?></strong></a>"
+    },
+    {
+      "path": "app/views/footer.php",
+      "line": 28,
+      "text": "<a href=\"mailto:<?= h($siteConfig['email']) ?>\"><?= h($siteConfig['email']) ?></a>"
+    },
+    {
+      "path": "app/views/footer.php",
+      "line": 38,
+      "text": "<a href=\"<?= h(preview_url('site-owner-info/')) ?>\">Сведения о владельце сайта</a>"
+    },
+    {
+      "path": "app/views/footer.php",
+      "line": 50,
+      "text": "<a class=\"drawer-contact\" href=\"mailto:<?= h($siteConfig['email']) ?>\"><span>Электронная почта</span><strong><?= h($siteConfig['email']) ?></strong></a>"
+    },
+    {
+      "path": "app/views/homepage-legacy-content.php",
+      "line": 4,
+      "text": "<section class=\"hero\"><div class=\"wrap hero-grid\"><div><p class=\"kicker\">Промышленное оборудование · Выкуп по России</p><h1>Купим <em>дорого</em> промышленное холодильное оборудование</h1><p class=\"lead\">Покупаем новое, бывшее в употреблении и неисправное оборудование. Организуем оценку, демонтаж, погрузку и вывоз.</p><ul class=\"checks\"><li><span class=\"tick\">✓</span> Новое, б/у и неисправное оборудование</li><li><span class=\"tick\">✓</span> Работаем по всей России</li><li><span class=\"tick\">✓</s"
+    },
+    {
+      "path": "app/views/homepage-legacy-content.php",
+      "line": 18,
+      "text": "<section class=\"section white\" id=\"equipment\"><div class=\"wrap\"><div class=\"heading\"><p class=\"kicker\">Выкуп промышленного оборудования по России</p><h2>Готовы дорого купить промышленное холодильное оборудование</h2><p>Выкупаем холодильные машины, установки и агрегаты в рабочем и неисправном состоянии. Осмотр в день обращения, демонтаж и самовывоз за наш счёт — работаем в любом городе России.</p></div><div class=\"equipment-grid\"><article class=\"equipment-card\"><div class=\"equipment-photo\"><img s"
+    },
+    {
+      "path": "app/views/homepage-legacy-content.php",
+      "line": 52,
+      "text": "<a class=\"banner-action\" href=\"mailto:zakaz@promskupka.ru?subject=Оценка%20промышленного%20холодильного%20оборудования&amp;body=Здравствуйте!%20Прошу%20оценить%20оборудование.%0A%0AМодель%20и%20описание:%20%0AГород:%20%0AСостояние:%20%0AКонтактный%20телефон:%20\">"
+    },
+    {
+      "path": "app/views/homepage-legacy-content.php",
+      "line": 129,
+      "text": "<section class=\"nomenclature-section\" id=\"nomenclature\"><div class=\"wrap\"><div class=\"nom-heading\"><p class=\"nom-kicker\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M4 5h16M4 12h16M4 19h10\"></path><circle cx=\"18\" cy=\"19\" r=\"2\"></circle></svg>Заводские обозначения и модели</p><h2>Номенклатуры и серии</h2><p>Ниже собраны маркировки, которые были указаны на старом сайте. Сверьте обозначение с табличкой на корпусе — так мы быстрее определим модель и подготовим предложение "
+    },
+    {
+      "path": "app/views/homepage-legacy-content.php",
+      "line": 141,
+      "text": "<section class=\"section contacts\" id=\"contacts\"><div class=\"wrap contact-grid\"><div class=\"contact-copy\"><p class=\"kicker\">Свяжитесь с нами</p><h2>Обсудим выкуп вашего оборудования</h2><p>Позвоните или отправьте описание и фотографии оборудования по электронной почте. Это поможет быстрее перейти к предварительной оценке.</p><div class=\"contact-pairs\"><div class=\"contact-pair\"><i>☎</i><span><small>Телефон</small><a href=\"tel:+79152925564\">+7 (915) 292-55-64</a></span></div><div class=\"contact-pai"
+    },
+    {
+      "path": "app/views/homepage-legacy-content.php",
+      "line": 169,
+      "text": "<p class=\"lead-modal-note\">После нажатия откроется почтовое приложение с подготовленной заявкой для zakaz@promskupka.ru.</p>"
+    },
+    {
+      "path": "app/views/homepage-legacy-scripts.php",
+      "line": 297,
+      "text": "var url='mailto:zakaz@promskupka.ru?subject='+"
+    },
+    {
+      "path": "app/views/partials/service-area.php",
+      "line": 13,
+      "text": "$areaMailHref = 'mailto:' . $siteConfig['email']"
+    },
+    {
+      "path": "assets/css/homepage-legacy.css",
+      "line": 112,
+      "text": "#legacy-home-content .contact-panel .email{display: block; margin-top: 5px; color: rgb(157, 224, 255); font-size: 13px; font-weight: 700; text-decoration: none;}"
+    },
+    {
+      "path": "assets/css/homepage-legacy.css",
+      "line": 502,
+      "text": "#legacy-home-content .footer-email{display: inline-block; margin: 10px 0px 0px; color: rgb(156, 221, 245); text-decoration: none; font-size: 12px; font-weight: 750;}"
+    },
+    {
+      "path": "assets/css/homepage-legacy.css",
+      "line": 503,
+      "text": "#legacy-home-content .footer-email:hover{color: rgb(255, 255, 255); text-decoration: underline; text-underline-offset: 3px;}"
+    },
+    {
+      "path": "assets/css/responsive.css",
+      "line": 38,
+      "text": ".info-card{min-height:0}"
+    },
+    {
+      "path": "assets/css/site.css",
+      "line": 48,
+      "text": ".info-card{display:flex;flex-direction:column;min-height:220px;padding:23px;border:1px solid var(--line);border-radius:var(--radius);background:#fff;text-decoration:none;box-shadow:0 5px 16px rgba(7,59,112,.035);transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}"
+    },
+    {
+      "path": "assets/css/site.css",
+      "line": 49,
+      "text": ".info-card:hover{transform:translateY(-4px);border-color:#b9d8eb;box-shadow:var(--shadow)}"
+    },
+    {
+      "path": "assets/css/site.css",
+      "line": 51,
+      "text": ".info-card h2,.info-card h3{margin:17px 0 8px;color:var(--navy);font-size:19px;line-height:1.25}"
+    },
+    {
+      "path": "assets/css/site.css",
+      "line": 52,
+      "text": ".info-card p{margin:0 0 20px;color:var(--muted);font-size:14px}"
+    },
+    {
+      "path": "assets/css/site.css",
+      "line": 93,
+      "text": ".city-equipment-grid .info-card{min-height:190px}"
+    },
+    {
+      "path": "index.html",
+      "line": 19,
+      "text": ":root{--navy:#073b70;--deep:#052d56;--blue:#087fc3;--pale:#edf7fd;--ink:#123b60;--muted:#58738a;--orange:#f28a0a;--line:#cfe5f3;--shadow:0 16px 42px rgba(7,59,112,.12);font-family:Inter,\"Segoe UI\",Arial,sans-serif;color-scheme:light}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:#f7fbfe;color:var(--ink);line-height:1.55}a{color:inherit}img{display:block;max-width:100%}.wrap{width:min(1180px,calc(100% - 40px));margin:auto}.header{position:stic"
+    },
+    {
+      "path": "index.html",
+      "line": 624,
+      "text": ".footer-email{display:inline-block;margin:10px 0 0;color:#9cddf5;text-decoration:none;font-size:12px;font-weight:750}"
+    },
+    {
+      "path": "index.html",
+      "line": 625,
+      "text": ".footer-email:hover{color:#fff;text-decoration:underline;text-underline-offset:3px}"
+    },
+    {
+      "path": "index.html",
+      "line": 1062,
+      "text": "<section class=\"hero\"><div class=\"wrap hero-grid\"><div><p class=\"kicker\">Промышленное оборудование · Выкуп по России</p><h1>Купим <em>дорого</em> промышленное холодильное оборудование</h1><p class=\"lead\">Покупаем новое, бывшее в употреблении и неисправное оборудование. Организуем оценку, демонтаж, погрузку и вывоз.</p><ul class=\"checks\"><li><span class=\"tick\">✓</span> Новое, б/у и неисправное оборудование</li><li><span class=\"tick\">✓</span> Работаем по всей России</li><li><span class=\"tick\">✓</s"
+    },
+    {
+      "path": "index.html",
+      "line": 1076,
+      "text": "<section class=\"section white\" id=\"equipment\"><div class=\"wrap\"><div class=\"heading\"><p class=\"kicker\">Выкуп промышленного оборудования по России</p><h2>Готовы дорого купить промышленное холодильное оборудование</h2><p>Выкупаем холодильные машины, установки и агрегаты в рабочем и неисправном состоянии. Осмотр в день обращения, демонтаж и самовывоз за наш счёт — работаем в любом городе России.</p></div><div class=\"equipment-grid\"><article class=\"equipment-card\"><div class=\"equipment-photo\"><img s"
+    },
+    {
+      "path": "index.html",
+      "line": 1110,
+      "text": "<a class=\"banner-action\" href=\"mailto:zakaz@promskupka.ru?subject=Оценка%20промышленного%20холодильного%20оборудования&body=Здравствуйте!%20Прошу%20оценить%20оборудование.%0A%0AМодель%20и%20описание:%20%0AГород:%20%0AСостояние:%20%0AКонтактный%20телефон:%20\">"
+    },
+    {
+      "path": "index.html",
+      "line": 1187,
+      "text": "<section class=\"nomenclature-section\" id=\"nomenclature\"><div class=\"wrap\"><div class=\"nom-heading\"><p class=\"nom-kicker\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M4 5h16M4 12h16M4 19h10\"/><circle cx=\"18\" cy=\"19\" r=\"2\"/></svg>Заводские обозначения и модели</p><h2>Номенклатуры и серии</h2><p>Ниже собраны маркировки, которые были указаны на старом сайте. Сверьте обозначение с табличкой на корпусе — так мы быстрее определим модель и подготовим предложение по выкупу.</p>"
+    },
+    {
+      "path": "index.html",
+      "line": 1359,
+      "text": "<a class=\"area-bottom-button\" href=\"mailto:zakaz@promskupka.ru?subject=Оценка%20холодильного%20оборудования%20в%20Московской%20области&amp;body=Здравствуйте!%20Прошу%20оценить%20оборудование.%0AГород:%20%0AМодель:%20%0AСостояние:%20%0AФотографии%20и%20дополнительная%20информация:%20\">Оценить оборудование<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 12h15\"/><path d=\"m13 6 6 6-6 6\"/></svg></a>"
+    },
+    {
+      "path": "index.html",
+      "line": 1377,
+      "text": "<section class=\"section contacts\" id=\"contacts\"><div class=\"wrap contact-grid\"><div class=\"contact-copy\"><p class=\"kicker\">Свяжитесь с нами</p><h2>Обсудим выкуп вашего оборудования</h2><p>Позвоните или отправьте описание и фотографии оборудования по электронной почте. Это поможет быстрее перейти к предварительной оценке.</p><div class=\"contact-pairs\"><div class=\"contact-pair\"><i>☎</i><span><small>Телефон</small><a href=\"tel:+79152925564\">+7 (915) 292-55-64</a></span></div><div class=\"contact-pai"
+    },
+    {
+      "path": "index.html",
+      "line": 1410,
+      "text": "<a class=\"footer-email\" href=\"mailto:zakaz@promskupka.ru\">zakaz@promskupka.ru</a>"
+    },
+    {
+      "path": "index.html",
+      "line": 1424,
+      "text": "<a href=\"mailto:zakaz@promskupka.ru?subject=Оценка%20холодильного%20оборудования&body=Здравствуйте!%20Прошу%20оценить%20оборудование.%0A%0AМодель:%20%0AГород:%20%0AСостояние:%20%0AТелефон%20для%20связи:%20\">Отправить запрос <b aria-hidden=\"true\">→</b></a>"
+    },
+    {
+      "path": "index.html",
+      "line": 1435,
+      "text": "<a class=\"footer-legal-link\" href=\"/site-owner-info/\" title=\"Страница документа будет добавлена позже\">Сведения о владельце сайта</a>"
+    },
+    {
+      "path": "index.html",
+      "line": 1657,
+      "text": "<a class=\"drawer-contact-row\" href=\"mailto:zakaz@promskupka.ru\">"
+    },
+    {
+      "path": "index.html",
+      "line": 1659,
+      "text": "<span><small>ЭЛЕКТРОННАЯ ПОЧТА</small><strong>zakaz@promskupka.ru</strong></span>"
+    },
+    {
+      "path": "index.html",
+      "line": 1678,
+      "text": "<a class=\"drawer-main-cta\" href=\"mailto:zakaz@promskupka.ru?subject=Запрос%20на%20оценку%20оборудования&body=Здравствуйте!%20Прошу%20связаться%20со%20мной%20по%20вопросу%20выкупа%20оборудования.%0A%0AМодель:%20%0AГород:%20%0AСостояние:%20%0AДополнительная%20информация:%20\">Написать запрос <span aria-hidden=\"true\">→</span></a>"
+    },
+    {
+      "path": "index.html",
+      "line": 1821,
+      "text": "<p class=\"lead-modal-note\">После нажатия откроется почтовое приложение с подготовленной заявкой для zakaz@promskupka.ru.</p>"
+    },
+    {
+      "path": "index.html",
+      "line": 1932,
+      "text": "var url='mailto:zakaz@promskupka.ru?subject='+"
+    }
+  ],
+  "forms_and_mail_lines": [
+    {
+      "path": "app/views/city-page.php",
+      "line": 25,
+      "text": "$cityEmailHref = 'mailto:' . $siteConfig['email']"
+    },
+    {
+      "path": "app/views/content-page.php",
+      "line": 48,
+      "text": "<a href=\"mailto:<?= h($siteConfig['email']) ?>\"><span>Электронная почта</span><strong><?= h($siteConfig['email']) ?></strong></a>"
+    },
+    {
+      "path": "app/views/content-page.php",
+      "line": 57,
+      "text": "<button class=\"button button-primary\" type=\"button\" data-open-contact>Связаться с нами</button>"
+    },
+    {
+      "path": "app/views/footer.php",
+      "line": 28,
+      "text": "<a href=\"mailto:<?= h($siteConfig['email']) ?>\"><?= h($siteConfig['email']) ?></a>"
+    },
+    {
+      "path": "app/views/footer.php",
+      "line": 45,
+      "text": "<div class=\"contact-overlay\" data-contact-overlay hidden></div>"
+    },
+    {
+      "path": "app/views/footer.php",
+      "line": 50,
+      "text": "<a class=\"drawer-contact\" href=\"mailto:<?= h($siteConfig['email']) ?>\"><span>Электронная почта</span><strong><?= h($siteConfig['email']) ?></strong></a>"
+    },
+    {
+      "path": "app/views/header.php",
+      "line": 49,
+      "text": "<button class=\"button button-primary header-contact\" type=\"button\" data-open-contact>Связаться</button>"
+    },
+    {
+      "path": "app/views/header.php",
+      "line": 59,
+      "text": "<button class=\"button button-primary\" type=\"button\" data-open-contact>Связаться с нами</button>"
+    },
+    {
+      "path": "app/views/homepage-legacy-content.php",
+      "line": 4,
+      "text": "<section class=\"hero\"><div class=\"wrap hero-grid\"><div><p class=\"kicker\">Промышленное оборудование · Выкуп по России</p><h1>Купим <em>дорого</em> промышленное холодильное оборудование</h1><p class=\"lead\">Покупаем новое, бывшее в употреблении и неисправное оборудование. Организуем оценку, демонтаж, погрузку и вывоз.</p><ul class=\"checks\"><li><span class=\"tick\">✓</span> Новое, б/у и неисправное оборудование</li><li><span class=\"tick\">✓</span> Работаем по всей России</li><li><span class=\"tick\">✓</s"
+    },
+    {
+      "path": "app/views/homepage-legacy-content.php",
+      "line": 18,
+      "text": "<section class=\"section white\" id=\"equipment\"><div class=\"wrap\"><div class=\"heading\"><p class=\"kicker\">Выкуп промышленного оборудования по России</p><h2>Готовы дорого купить промышленное холодильное оборудование</h2><p>Выкупаем холодильные машины, установки и агрегаты в рабочем и неисправном состоянии. Осмотр в день обращения, демонтаж и самовывоз за наш счёт — работаем в любом городе России.</p></div><div class=\"equipment-grid\"><article class=\"equipment-card\"><div class=\"equipment-photo\"><img s"
+    },
+    {
+      "path": "app/views/homepage-legacy-content.php",
+      "line": 52,
+      "text": "<a class=\"banner-action\" href=\"mailto:zakaz@promskupka.ru?subject=Оценка%20промышленного%20холодильного%20оборудования&amp;body=Здравствуйте!%20Прошу%20оценить%20оборудование.%0A%0AМодель%20и%20описание:%20%0AГород:%20%0AСостояние:%20%0AКонтактный%20телефон:%20\">"
+    },
+    {
+      "path": "app/views/homepage-legacy-content.php",
+      "line": 129,
+      "text": "<section class=\"nomenclature-section\" id=\"nomenclature\"><div class=\"wrap\"><div class=\"nom-heading\"><p class=\"nom-kicker\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M4 5h16M4 12h16M4 19h10\"></path><circle cx=\"18\" cy=\"19\" r=\"2\"></circle></svg>Заводские обозначения и модели</p><h2>Номенклатуры и серии</h2><p>Ниже собраны маркировки, которые были указаны на старом сайте. Сверьте обозначение с табличкой на корпусе — так мы быстрее определим модель и подготовим предложение "
+    },
+    {
+      "path": "app/views/homepage-legacy-content.php",
+      "line": 141,
+      "text": "<section class=\"section contacts\" id=\"contacts\"><div class=\"wrap contact-grid\"><div class=\"contact-copy\"><p class=\"kicker\">Свяжитесь с нами</p><h2>Обсудим выкуп вашего оборудования</h2><p>Позвоните или отправьте описание и фотографии оборудования по электронной почте. Это поможет быстрее перейти к предварительной оценке.</p><div class=\"contact-pairs\"><div class=\"contact-pair\"><i>☎</i><span><small>Телефон</small><a href=\"tel:+79152925564\">+7 (915) 292-55-64</a></span></div><div class=\"contact-pai"
+    },
+    {
+      "path": "app/views/homepage-legacy-content.php",
+      "line": 156,
+      "text": "<form class=\"lead-modal-form\" id=\"lead-modal-form\">"
+    },
+    {
+      "path": "app/views/homepage-legacy-content.php",
+      "line": 158,
+      "text": "<input id=\"lead-modal-name\" name=\"name\" type=\"text\" placeholder=\"Как к вам обращаться\" autocomplete=\"name\" minlength=\"2\" maxlength=\"80\" required=\"\">"
+    },
+    {
+      "path": "app/views/homepage-legacy-content.php",
+      "line": 161,
+      "text": "<input id=\"lead-modal-phone\" name=\"phone\" type=\"tel\" placeholder=\"+7 (___) ___-__-__\" autocomplete=\"tel\" inputmode=\"tel\" minlength=\"7\" maxlength=\"24\" required=\"\">"
+    },
+    {
+      "path": "app/views/homepage-legacy-content.php",
+      "line": 164,
+      "text": "<input id=\"lead-modal-consent\" name=\"consent\" type=\"checkbox\" value=\"yes\" required=\"\">"
+    },
+    {
+      "path": "app/views/homepage-legacy-content.php",
+      "line": 168,
+      "text": "</form>"
+    },
+    {
+      "path": "app/views/homepage-legacy-scripts.php",
+      "line": 240,
+      "text": "?event.target.closest('a.btn,.equipment-offer,.banner-action,.nom-action,.area-bottom-button,.footer-offer-card > a,.drawer-main-cta,[data-open-contacts]:not(.header-contact-trigger)')"
+    },
+    {
+      "path": "app/views/homepage-legacy-scripts.php",
+      "line": 297,
+      "text": "var url='mailto:zakaz@promskupka.ru?subject='+"
+    },
+    {
+      "path": "app/views/partials/service-area.php",
+      "line": 13,
+      "text": "$areaMailHref = 'mailto:' . $siteConfig['email']"
+    },
+    {
+      "path": "assets/js/site.js",
+      "line": 20,
+      "text": "const overlay = document.querySelector('[data-contact-overlay]');"
+    },
+    {
+      "path": "assets/js/site.js",
+      "line": 21,
+      "text": "const openButtons = document.querySelectorAll('[data-open-contact]');"
+    },
+    {
+      "path": "index.html",
+      "line": 1039,
+      "text": "<button class=\"header-contact-trigger\" type=\"button\" data-open-contacts aria-haspopup=\"dialog\" aria-controls=\"contact-drawer\" aria-expanded=\"false\" aria-label=\"Открыть контакты\">"
+    },
+    {
+      "path": "index.html",
+      "line": 1054,
+      "text": "<button type=\"button\" data-open-contacts>+7 (915) 292-55-64 · Связаться</button>"
+    },
+    {
+      "path": "index.html",
+      "line": 1062,
+      "text": "<section class=\"hero\"><div class=\"wrap hero-grid\"><div><p class=\"kicker\">Промышленное оборудование · Выкуп по России</p><h1>Купим <em>дорого</em> промышленное холодильное оборудование</h1><p class=\"lead\">Покупаем новое, бывшее в употреблении и неисправное оборудование. Организуем оценку, демонтаж, погрузку и вывоз.</p><ul class=\"checks\"><li><span class=\"tick\">✓</span> Новое, б/у и неисправное оборудование</li><li><span class=\"tick\">✓</span> Работаем по всей России</li><li><span class=\"tick\">✓</s"
+    },
+    {
+      "path": "index.html",
+      "line": 1076,
+      "text": "<section class=\"section white\" id=\"equipment\"><div class=\"wrap\"><div class=\"heading\"><p class=\"kicker\">Выкуп промышленного оборудования по России</p><h2>Готовы дорого купить промышленное холодильное оборудование</h2><p>Выкупаем холодильные машины, установки и агрегаты в рабочем и неисправном состоянии. Осмотр в день обращения, демонтаж и самовывоз за наш счёт — работаем в любом городе России.</p></div><div class=\"equipment-grid\"><article class=\"equipment-card\"><div class=\"equipment-photo\"><img s"
+    },
+    {
+      "path": "index.html",
+      "line": 1110,
+      "text": "<a class=\"banner-action\" href=\"mailto:zakaz@promskupka.ru?subject=Оценка%20промышленного%20холодильного%20оборудования&body=Здравствуйте!%20Прошу%20оценить%20оборудование.%0A%0AМодель%20и%20описание:%20%0AГород:%20%0AСостояние:%20%0AКонтактный%20телефон:%20\">"
+    },
+    {
+      "path": "index.html",
+      "line": 1187,
+      "text": "<section class=\"nomenclature-section\" id=\"nomenclature\"><div class=\"wrap\"><div class=\"nom-heading\"><p class=\"nom-kicker\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M4 5h16M4 12h16M4 19h10\"/><circle cx=\"18\" cy=\"19\" r=\"2\"/></svg>Заводские обозначения и модели</p><h2>Номенклатуры и серии</h2><p>Ниже собраны маркировки, которые были указаны на старом сайте. Сверьте обозначение с табличкой на корпусе — так мы быстрее определим модель и подготовим предложение по выкупу.</p>"
+    },
+    {
+      "path": "index.html",
+      "line": 1359,
+      "text": "<a class=\"area-bottom-button\" href=\"mailto:zakaz@promskupka.ru?subject=Оценка%20холодильного%20оборудования%20в%20Московской%20области&amp;body=Здравствуйте!%20Прошу%20оценить%20оборудование.%0AГород:%20%0AМодель:%20%0AСостояние:%20%0AФотографии%20и%20дополнительная%20информация:%20\">Оценить оборудование<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 12h15\"/><path d=\"m13 6 6 6-6 6\"/></svg></a>"
+    },
+    {
+      "path": "index.html",
+      "line": 1377,
+      "text": "<section class=\"section contacts\" id=\"contacts\"><div class=\"wrap contact-grid\"><div class=\"contact-copy\"><p class=\"kicker\">Свяжитесь с нами</p><h2>Обсудим выкуп вашего оборудования</h2><p>Позвоните или отправьте описание и фотографии оборудования по электронной почте. Это поможет быстрее перейти к предварительной оценке.</p><div class=\"contact-pairs\"><div class=\"contact-pair\"><i>☎</i><span><small>Телефон</small><a href=\"tel:+79152925564\">+7 (915) 292-55-64</a></span></div><div class=\"contact-pai"
+    },
+    {
+      "path": "index.html",
+      "line": 1410,
+      "text": "<a class=\"footer-email\" href=\"mailto:zakaz@promskupka.ru\">zakaz@promskupka.ru</a>"
+    },
+    {
+      "path": "index.html",
+      "line": 1411,
+      "text": "<button class=\"footer-drawer-link\" type=\"button\" data-open-contacts>Все способы связи <span aria-hidden=\"true\">→</span></button>"
+    },
+    {
+      "path": "index.html",
+      "line": 1424,
+      "text": "<a href=\"mailto:zakaz@promskupka.ru?subject=Оценка%20холодильного%20оборудования&body=Здравствуйте!%20Прошу%20оценить%20оборудование.%0A%0AМодель:%20%0AГород:%20%0AСостояние:%20%0AТелефон%20для%20связи:%20\">Отправить запрос <b aria-hidden=\"true\">→</b></a>"
+    },
+    {
+      "path": "index.html",
+      "line": 1657,
+      "text": "<a class=\"drawer-contact-row\" href=\"mailto:zakaz@promskupka.ru\">"
+    },
+    {
+      "path": "index.html",
+      "line": 1678,
+      "text": "<a class=\"drawer-main-cta\" href=\"mailto:zakaz@promskupka.ru?subject=Запрос%20на%20оценку%20оборудования&body=Здравствуйте!%20Прошу%20связаться%20со%20мной%20по%20вопросу%20выкупа%20оборудования.%0A%0AМодель:%20%0AГород:%20%0AСостояние:%20%0AДополнительная%20информация:%20\">Написать запрос <span aria-hidden=\"true\">→</span></a>"
+    },
+    {
+      "path": "index.html",
+      "line": 1683,
+      "text": "<button class=\"floating-action floating-phone\" type=\"button\" data-open-contacts aria-label=\"Открыть контакты\" aria-haspopup=\"dialog\" aria-controls=\"contact-drawer\" aria-expanded=\"false\">"
+    },
+    {
+      "path": "index.html",
+      "line": 1739,
+      "text": "var openButtons=Array.prototype.slice.call(document.querySelectorAll('[data-open-contacts]'));"
+    },
+    {
+      "path": "index.html",
+      "line": 1808,
+      "text": "<form class=\"lead-modal-form\" id=\"lead-modal-form\">"
+    },
+    {
+      "path": "index.html",
+      "line": 1810,
+      "text": "<input id=\"lead-modal-name\" name=\"name\" type=\"text\" placeholder=\"Как к вам обращаться\" autocomplete=\"name\" minlength=\"2\" maxlength=\"80\" required>"
+    },
+    {
+      "path": "index.html",
+      "line": 1813,
+      "text": "<input id=\"lead-modal-phone\" name=\"phone\" type=\"tel\" placeholder=\"+7 (___) ___-__-__\" autocomplete=\"tel\" inputmode=\"tel\" minlength=\"7\" maxlength=\"24\" required>"
+    },
+    {
+      "path": "index.html",
+      "line": 1816,
+      "text": "<input id=\"lead-modal-consent\" name=\"consent\" type=\"checkbox\" value=\"yes\" required>"
+    },
+    {
+      "path": "index.html",
+      "line": 1820,
+      "text": "</form>"
+    },
+    {
+      "path": "index.html",
+      "line": 1875,
+      "text": "?event.target.closest('a.btn,.equipment-offer,.banner-action,.nom-action,.area-bottom-button,.footer-offer-card > a,.drawer-main-cta,[data-open-contacts]:not(.header-contact-trigger)')"
+    },
+    {
+      "path": "index.html",
+      "line": 1932,
+      "text": "var url='mailto:zakaz@promskupka.ru?subject='+"
+    }
+  ],
+  "mail_handler_lines": [
+    {
+      "path": "app/views/homepage-legacy-content.php",
+      "line": 167,
+      "text": "<button class=\"lead-modal-submit\" type=\"submit\"><span>Получить предложение</span><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 12h15M13 5l7 7-7 7\"></path></svg></button>"
+    },
+    {
+      "path": "app/views/homepage-legacy-scripts.php",
+      "line": 276,
+      "text": "form.addEventListener('submit',function(event){"
+    },
+    {
+      "path": "assets/css/homepage-legacy.css",
+      "line": 617,
+      "text": "#legacy-home-content .lead-modal-submit{position: relative; isolation: isolate; overflow: hidden; display: flex; align-items: center; justify-content: center; gap: 12px; width: 100%; min-height: 55px; margin-top: 3px; padding: 14px 22px; border: 0px; border-radius: 15px; color: rgb(255, 255, 255); background: linear-gradient(115deg, rgb(255, 173, 39) 0%, rgb(242, 138, 10) 50%, rgb(233, 110, 0) 100%); box-shadow: rgba(242, 138, 10, 0.29) 0px 11px 26px, rgba(255, 255, 255, 0.25) 0px 1px 0px inset;"
+    },
+    {
+      "path": "assets/css/homepage-legacy.css",
+      "line": 618,
+      "text": "#legacy-home-content .lead-modal-submit::before{content: \"\"; position: absolute; z-index: -1; top: -60%; bottom: -60%; left: -46%; width: 32%; transform: skewX(-22deg); background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.72), transparent); animation: 3.3s ease-in-out 0s infinite normal none running lead-modal-shine;}"
+    },
+    {
+      "path": "assets/css/homepage-legacy.css",
+      "line": 619,
+      "text": "#legacy-home-content .lead-modal-submit:hover{transform: translateY(-3px); filter: saturate(1.12); box-shadow: rgba(242, 138, 10, 0.42) 0px 16px 34px, rgba(242, 138, 10, 0.11) 0px 0px 0px 4px;}"
+    },
+    {
+      "path": "assets/css/homepage-legacy.css",
+      "line": 620,
+      "text": "#legacy-home-content .lead-modal-submit:active{transform: translateY(-1px) scale(0.995);}"
+    },
+    {
+      "path": "assets/css/homepage-legacy.css",
+      "line": 621,
+      "text": "#legacy-home-content .lead-modal-submit svg{width: 18px; height: 18px; fill: none; stroke: currentcolor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round;}"
+    },
+    {
+      "path": "assets/css/homepage-legacy.css",
+      "line": 622,
+      "text": "#legacy-home-content .lead-modal-submit span{position: relative; z-index: 1;}"
+    },
+    {
+      "path": "assets/css/homepage-legacy.css",
+      "line": 642,
+      "text": "@media (prefers-reduced-motion: reduce) {#legacy-home-content .lead-modal-overlay, #legacy-home-content .lead-modal-dialog, #legacy-home-content .lead-modal-close, #legacy-home-content .lead-modal-submit{transition: none !important;}"
+    },
+    {
+      "path": "assets/css/homepage-legacy.css",
+      "line": 643,
+      "text": "#legacy-home-content .lead-modal-submit::before{animation: auto ease 0s 1 normal none running none !important;}}"
+    },
+    {
+      "path": "index.html",
+      "line": 792,
+      "text": ".lead-modal-submit{"
+    },
+    {
+      "path": "index.html",
+      "line": 801,
+      "text": ".lead-modal-submit:before{"
+    },
+    {
+      "path": "index.html",
+      "line": 807,
+      "text": ".lead-modal-submit:hover{"
+    },
+    {
+      "path": "index.html",
+      "line": 811,
+      "text": ".lead-modal-submit:active{transform:translateY(-1px) scale(.995)}"
+    },
+    {
+      "path": "index.html",
+      "line": 812,
+      "text": ".lead-modal-submit svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}"
+    },
+    {
+      "path": "index.html",
+      "line": 813,
+      "text": ".lead-modal-submit span{position:relative;z-index:1}"
+    },
+    {
+      "path": "index.html",
+      "line": 836,
+      "text": ".lead-modal-overlay,.lead-modal-dialog,.lead-modal-close,.lead-modal-submit{transition:none!important}"
+    },
+    {
+      "path": "index.html",
+      "line": 837,
+      "text": ".lead-modal-submit:before{animation:none!important}"
+    },
+    {
+      "path": "index.html",
+      "line": 1819,
+      "text": "<button class=\"lead-modal-submit\" type=\"submit\"><span>Получить предложение</span><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 12h15M13 5l7 7-7 7\"></path></svg></button>"
+    },
+    {
+      "path": "index.html",
+      "line": 1911,
+      "text": "form.addEventListener('submit',function(event){"
+    }
+  ],
+  "read_errors": [],
+  "credentials_emitted": false,
+  "database_modified": false,
+  "site_files_modified": false
+}

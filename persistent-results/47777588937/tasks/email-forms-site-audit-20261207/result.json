@@ -1,0 +1,25 @@
+{
+  "id": "email-forms-site-audit-20261207",
+  "name": "Verify Site Handler and inventory website source files for all existing forms, contact addresses, mailto links, mail handlers and page routing",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 600,
+  "duration_seconds": 13.403,
+  "started_at_utc": "2026-12-07T08:08:36.893602+00:00",
+  "finished_at_utc": "2026-12-07T08:08:50.297310+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\email-forms-site-audit-20261207\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/email-forms-site-audit-20261207/workspace",
+  "stdout": "tasks/email-forms-site-audit-20261207/stdout.log",
+  "stderr": "tasks/email-forms-site-audit-20261207/stderr.log",
+  "artifacts": [
+    "tasks/email-forms-site-audit-20261207/artifacts/site-email-forms-audit.json",
+    "tasks/email-forms-site-audit-20261207/artifacts/site-source-snapshot.json"
+  ],
+  "error": null
+}

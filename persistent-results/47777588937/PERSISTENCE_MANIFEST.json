@@ -1,0 +1,65 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnz5628-byte/prom-skupka",
+  "run_id": "47777588937",
+  "run_attempt": 1,
+  "source_commit": "91627edf319608015ad22d34689a1ab9b01880d0",
+  "results_branch": "sandbox-results/run-47777588937-attempt-1",
+  "published_at_utc": "2026-12-07T08:08:51.369185+00:00",
+  "persisted_file_count": 9,
+  "persisted_bytes": 535916,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 548,
+      "sha256": "3f2f658570a33237aaa60c4b61ee28a1f2c926ab207211b14d45845a082275f3"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1604,
+      "sha256": "397417496596462bcc91e44a444bc6f375a0068df13f41acb8e420372550a0ff"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 953,
+      "sha256": "95921b5e8e4e54127775f38d9e1c3d11cd0885fc0c87d8c88b5c1c9002d23aff"
+    },
+    {
+      "path": "tasks/email-forms-site-audit-20261207/artifacts/site-email-forms-audit.json",
+      "size_bytes": 42056,
+      "sha256": "8c1eebc5f9025bec7fcd55804e4eb9c343a477b2bee2c2e0d87f539179cc4541"
+    },
+    {
+      "path": "tasks/email-forms-site-audit-20261207/artifacts/site-source-snapshot.json",
+      "size_bytes": 441876,
+      "sha256": "30239a79ceb6a2ce093a561dcf5d50495eff66acd560a976a00ac440fb3b6da0"
+    },
+    {
+      "path": "tasks/email-forms-site-audit-20261207/result.json",
+      "size_bytes": 1096,
+      "sha256": "1259f68a879dd74b5cf1d7afa96f760594ebd7a5c7432f68507f87461134e5fb"
+    },
+    {
+      "path": "tasks/email-forms-site-audit-20261207/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/email-forms-site-audit-20261207/stdout.log",
+      "size_bytes": 42106,
+      "sha256": "7cddd716be8691ac5ff29599898fac606ee770cbc9d1e22d29aa0e7f130ae3f5"
+    },
+    {
+      "path": "tasks/email-forms-site-audit-20261207/workspace/_cloud_task.py",
+      "size_bytes": 5677,
+      "sha256": "438dd4b5f7871563cdb91ef12f91de0882d66dce19492e307e00097c5f731983"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47777588937"
+}
