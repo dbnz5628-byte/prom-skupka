@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-07T10:13:35.624043+00:00",
+  "finished_at_utc": "2026-12-07T10:13:58.566164+00:00",
+  "total_duration_seconds": 22.942,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "verify-elektrostal-live",
+      "name": "Verify live city page, backup, CSS, gallery, form and assets without writing or sending email",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 270,
+      "duration_seconds": 22.933,
+      "started_at_utc": "2026-12-07T10:13:35.631843+00:00",
+      "finished_at_utc": "2026-12-07T10:13:58.564155+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\verify-elektrostal-live\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/verify-elektrostal-live/workspace",
+      "stdout": "tasks/verify-elektrostal-live/stdout.log",
+      "stderr": "tasks/verify-elektrostal-live/stderr.log",
+      "artifacts": [
+        "tasks/verify-elektrostal-live/artifacts/elektrostal-city-page-verification.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
