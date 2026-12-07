@@ -1,0 +1,24 @@
+{
+  "id": "homepage-final-cleanup-20261207",
+  "name": "Clean five exact browser-test artifacts from preview and reverify root homepage",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 900,
+  "duration_seconds": 37.42,
+  "started_at_utc": "2026-12-07T06:39:25.973933+00:00",
+  "finished_at_utc": "2026-12-07T06:40:03.394034+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\homepage-final-cleanup-20261207\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/homepage-final-cleanup-20261207/workspace",
+  "stdout": "tasks/homepage-final-cleanup-20261207/stdout.log",
+  "stderr": "tasks/homepage-final-cleanup-20261207/stderr.log",
+  "artifacts": [
+    "tasks/homepage-final-cleanup-20261207/artifacts/homepage-final-cleanup-report.json"
+  ],
+  "error": null
+}

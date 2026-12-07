@@ -1,0 +1,82 @@
+{
+  "status": "cleanup_complete_root_still_verified",
+  "temporary_test_files_removed": [
+    {
+      "path": "php-site-preview/app/views/header-home-test.php",
+      "sha256": "06c1982ffbfce21eb95e56328a7597cfffca7e088c3b3af4b811b004f0e5d163",
+      "deleted": true
+    },
+    {
+      "path": "php-site-preview/app/views/homepage-legacy-content.php",
+      "sha256": "dd09e0d371437d5e4fdf1d3f069f781749e25e8d0e3feb349c660783ef9b4676",
+      "deleted": true
+    },
+    {
+      "path": "php-site-preview/app/views/homepage-legacy-scripts.php",
+      "sha256": "36a103c84d000b2a2a05853eb69db9dc7d424398663a973a7d63f63b62e39bda",
+      "deleted": true
+    },
+    {
+      "path": "php-site-preview/assets/css/homepage-legacy.css",
+      "sha256": "470e6e94754b2defbb03161148a75d41f93073c343c9ac20bcf1c2a73150cf9d",
+      "deleted": true
+    },
+    {
+      "path": "php-site-preview/homepage-integration-test.php",
+      "sha256": "2b1aa8ef3efbab4a8927012529e72322121874b1b3388784a583a36a755345b1",
+      "deleted": true
+    }
+  ],
+  "original_php_preview_http": 200,
+  "about_route_http": 200,
+  "final_root_browser_qa": {
+    "desktop": {
+      "http": 200,
+      "state": {
+        "title": "Выкуп промышленного холодильного оборудования — prom-skupka",
+        "h1": [
+          "Купим дорого промышленное холодильное оборудование"
+        ],
+        "sections": 10,
+        "header": 1,
+        "footer": 1,
+        "mainTextLength": 8069,
+        "width": 1440,
+        "scrollWidth": 1440
+      },
+      "bad_responses": [],
+      "console_errors": []
+    },
+    "mobile": {
+      "http": 200,
+      "state": {
+        "title": "Выкуп промышленного холодильного оборудования — prom-skupka",
+        "h1": [
+          "Купим дорого промышленное холодильное оборудование"
+        ],
+        "sections": 10,
+        "header": 1,
+        "footer": 1,
+        "mainTextLength": 8069,
+        "width": 390,
+        "scrollWidth": 390
+      },
+      "bad_responses": [],
+      "console_errors": []
+    }
+  },
+  "root_file_hashes": {
+    "index.html": "95fdf1f984e6a83fc219ea65fabd4833a4d97da837d6cd2a1511000ef78802e1",
+    "index.php": "54fa20d0c803995e6e9bb7d930d3be5c0be88b8416b9a7e1f76b8bffbef4f276",
+    ".htaccess": "83182e2c69d8e9c8cb6fad08be5890461d894a4b16fd25c597f5f4adde38a8c1",
+    "app/views/header.php": "374b421658c0e19e6f695684bd968332aa0f22e9dbee8e8c146d61558a09d633",
+    "app/views/footer.php": "bcd02707e19e5afac8278596d004b19de36efc8b738f309c558072514e21e271",
+    "app/views/homepage-legacy-content.php": "dd09e0d371437d5e4fdf1d3f069f781749e25e8d0e3feb349c660783ef9b4676",
+    "app/views/homepage-legacy-scripts.php": "36a103c84d000b2a2a05853eb69db9dc7d424398663a973a7d63f63b62e39bda",
+    "assets/css/homepage-legacy.css": "470e6e94754b2defbb03161148a75d41f93073c343c9ac20bcf1c2a73150cf9d",
+    "cloud-agent/updater.php": "d1243b87786200a5650504352db85b53a7480fcca4033d8f1a7a73a87a8b929b"
+  },
+  "database_modified": false,
+  "config_directory_modified": false,
+  "protected_updater_unchanged": true
+}
