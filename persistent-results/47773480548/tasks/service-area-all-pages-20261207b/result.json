@@ -1,0 +1,24 @@
+{
+  "id": "service-area-all-pages-20261207b",
+  "name": "Safely make service-area partial and homepage legacy CSS global for all 15 existing routes and all 76 city pages",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 900,
+  "duration_seconds": 34.54,
+  "started_at_utc": "2026-12-07T07:39:01.014473+00:00",
+  "finished_at_utc": "2026-12-07T07:39:35.555828+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\service-area-all-pages-20261207b\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/service-area-all-pages-20261207b/workspace",
+  "stdout": "tasks/service-area-all-pages-20261207b/stdout.log",
+  "stderr": "tasks/service-area-all-pages-20261207b/stderr.log",
+  "artifacts": [
+    "tasks/service-area-all-pages-20261207b/artifacts/service-area-all-pages-report.json"
+  ],
+  "error": null
+}

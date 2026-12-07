@@ -1,0 +1,201 @@
+{
+  "status": "service_area_connected_to_all_pages",
+  "site": "https://prom-skupka.ru/",
+  "handler_version": "2.5.0",
+  "target": "app/views/content-page.php",
+  "backup": "storage/backups/city-pages-shared-area-20261207/content-page-before-all-pages.php",
+  "backup_sha256": "7809ab72a7f815f403f24845d23f868250bf7c559673484f39632e4739d73a95",
+  "original_sha256": "7809ab72a7f815f403f24845d23f868250bf7c559673484f39632e4739d73a95",
+  "new_sha256": "8c44beb7b0633ea686616b09884cc75ec70d8d761b4736cbb0a17bfbd2f7f255",
+  "global_include": true,
+  "global_homepage_legacy_stylesheet": true,
+  "static_route_count": 15,
+  "static_routes": [
+    {
+      "path": "/",
+      "http": 200,
+      "title": "Выкуп промышленного холодильного оборудования — prom-skupka",
+      "serviceAreaCount": 1,
+      "cityLinks": 76,
+      "pageHeroCount": 0,
+      "pageHeroImage": ""
+    },
+    {
+      "path": "/about/",
+      "http": 200,
+      "title": "О компании PROM-SKUPKA — PROM-SKUPKA",
+      "serviceAreaCount": 1,
+      "cityLinks": 76,
+      "pageHeroCount": 1,
+      "pageHeroImage": "linear-gradient(90deg, rgb(237, 247, 253) 0%, rgba(237, 247, 253, 0.98) 24%, rgba(237, 247, 253, 0.91) 39%, rgba(237, 247, 253, 0.72) 54%, rgba(237, 247, 253, 0.36) 70%, rgba(237, 247, 253, 0.1) 86%, rgba(237, 247, 253, 0) 100%), url(\"https://prom-skupka.ru/assets/event-6-hero-4k.png\")"
+    },
+    {
+      "path": "/equipment/",
+      "http": 200,
+      "title": "Какое оборудование мы рассматриваем — PROM-SKUPKA",
+      "serviceAreaCount": 1,
+      "cityLinks": 76,
+      "pageHeroCount": 1,
+      "pageHeroImage": "linear-gradient(90deg, rgb(237, 247, 253) 0%, rgba(237, 247, 253, 0.98) 24%, rgba(237, 247, 253, 0.91) 39%, rgba(237, 247, 253, 0.72) 54%, rgba(237, 247, 253, 0.36) 70%, rgba(237, 247, 253, 0.1) 86%, rgba(237, 247, 253, 0) 100%), url(\"https://prom-skupka.ru/assets/event-6-hero-4k.png\")"
+    },
+    {
+      "path": "/equipment/compressors/",
+      "http": 200,
+      "title": "Выкуп компрессоров и компрессорных агрегатов — PROM-SKUPKA",
+      "serviceAreaCount": 1,
+      "cityLinks": 76,
+      "pageHeroCount": 1,
+      "pageHeroImage": "linear-gradient(90deg, rgb(237, 247, 253) 0%, rgba(237, 247, 253, 0.98) 24%, rgba(237, 247, 253, 0.91) 39%, rgba(237, 247, 253, 0.72) 54%, rgba(237, 247, 253, 0.36) 70%, rgba(237, 247, 253, 0.1) 86%, rgba(237, 247, 253, 0) 100%), url(\"https://prom-skupka.ru/assets/event-6-hero-4k.png\")"
+    },
+    {
+      "path": "/equipment/evaporators/",
+      "http": 200,
+      "title": "Выкуп промышленных испарителей — PROM-SKUPKA",
+      "serviceAreaCount": 1,
+      "cityLinks": 76,
+      "pageHeroCount": 1,
+      "pageHeroImage": "linear-gradient(90deg, rgb(237, 247, 253) 0%, rgba(237, 247, 253, 0.98) 24%, rgba(237, 247, 253, 0.91) 39%, rgba(237, 247, 253, 0.72) 54%, rgba(237, 247, 253, 0.36) 70%, rgba(237, 247, 253, 0.1) 86%, rgba(237, 247, 253, 0) 100%), url(\"https://prom-skupka.ru/assets/event-6-hero-4k.png\")"
+    },
+    {
+      "path": "/equipment/condensers/",
+      "http": 200,
+      "title": "Выкуп промышленных конденсаторов — PROM-SKUPKA",
+      "serviceAreaCount": 1,
+      "cityLinks": 76,
+      "pageHeroCount": 1,
+      "pageHeroImage": "linear-gradient(90deg, rgb(237, 247, 253) 0%, rgba(237, 247, 253, 0.98) 24%, rgba(237, 247, 253, 0.91) 39%, rgba(237, 247, 253, 0.72) 54%, rgba(237, 247, 253, 0.36) 70%, rgba(237, 247, 253, 0.1) 86%, rgba(237, 247, 253, 0) 100%), url(\"https://prom-skupka.ru/assets/event-6-hero-4k.png\")"
+    },
+    {
+      "path": "/equipment/refrigeration/",
+      "http": 200,
+      "title": "Выкуп промышленного холодильного оборудования — PROM-SKUPKA",
+      "serviceAreaCount": 1,
+      "cityLinks": 76,
+      "pageHeroCount": 1,
+      "pageHeroImage": "linear-gradient(90deg, rgb(237, 247, 253) 0%, rgba(237, 247, 253, 0.98) 24%, rgba(237, 247, 253, 0.91) 39%, rgba(237, 247, 253, 0.72) 54%, rgba(237, 247, 253, 0.36) 70%, rgba(237, 247, 253, 0.1) 86%, rgba(237, 247, 253, 0) 100%), url(\"https://prom-skupka.ru/assets/event-6-hero-4k.png\")"
+    },
+    {
+      "path": "/services/",
+      "http": 200,
+      "title": "Работы с промышленным оборудованием — PROM-SKUPKA",
+      "serviceAreaCount": 1,
+      "cityLinks": 76,
+      "pageHeroCount": 1,
+      "pageHeroImage": "linear-gradient(90deg, rgb(237, 247, 253) 0%, rgba(237, 247, 253, 0.98) 24%, rgba(237, 247, 253, 0.91) 39%, rgba(237, 247, 253, 0.72) 54%, rgba(237, 247, 253, 0.36) 70%, rgba(237, 247, 253, 0.1) 86%, rgba(237, 247, 253, 0) 100%), url(\"https://prom-skupka.ru/assets/event-6-hero-4k.png\")"
+    },
+    {
+      "path": "/prices/",
+      "http": 200,
+      "title": "Как формируется оценка — PROM-SKUPKA",
+      "serviceAreaCount": 1,
+      "cityLinks": 76,
+      "pageHeroCount": 1,
+      "pageHeroImage": "linear-gradient(90deg, rgb(237, 247, 253) 0%, rgba(237, 247, 253, 0.98) 24%, rgba(237, 247, 253, 0.91) 39%, rgba(237, 247, 253, 0.72) 54%, rgba(237, 247, 253, 0.36) 70%, rgba(237, 247, 253, 0.1) 86%, rgba(237, 247, 253, 0) 100%), url(\"https://prom-skupka.ru/assets/event-6-hero-4k.png\")"
+    },
+    {
+      "path": "/gallery/",
+      "http": 200,
+      "title": "Фотографии оборудования и работ — PROM-SKUPKA",
+      "serviceAreaCount": 1,
+      "cityLinks": 76,
+      "pageHeroCount": 1,
+      "pageHeroImage": "linear-gradient(90deg, rgb(237, 247, 253) 0%, rgba(237, 247, 253, 0.98) 24%, rgba(237, 247, 253, 0.91) 39%, rgba(237, 247, 253, 0.72) 54%, rgba(237, 247, 253, 0.36) 70%, rgba(237, 247, 253, 0.1) 86%, rgba(237, 247, 253, 0) 100%), url(\"https://prom-skupka.ru/assets/event-6-hero-4k.png\")"
+    },
+    {
+      "path": "/geography/",
+      "http": 200,
+      "title": "Работаем по всей России — PROM-SKUPKA",
+      "serviceAreaCount": 1,
+      "cityLinks": 76,
+      "pageHeroCount": 1,
+      "pageHeroImage": "linear-gradient(90deg, rgb(237, 247, 253) 0%, rgba(237, 247, 253, 0.98) 24%, rgba(237, 247, 253, 0.91) 39%, rgba(237, 247, 253, 0.72) 54%, rgba(237, 247, 253, 0.36) 70%, rgba(237, 247, 253, 0.1) 86%, rgba(237, 247, 253, 0) 100%), url(\"https://prom-skupka.ru/assets/event-6-hero-4k.png\")"
+    },
+    {
+      "path": "/contacts/",
+      "http": 200,
+      "title": "Контакты и заявка на оценку — PROM-SKUPKA",
+      "serviceAreaCount": 1,
+      "cityLinks": 76,
+      "pageHeroCount": 1,
+      "pageHeroImage": "linear-gradient(90deg, rgb(237, 247, 253) 0%, rgba(237, 247, 253, 0.98) 24%, rgba(237, 247, 253, 0.91) 39%, rgba(237, 247, 253, 0.72) 54%, rgba(237, 247, 253, 0.36) 70%, rgba(237, 247, 253, 0.1) 86%, rgba(237, 247, 253, 0) 100%), url(\"https://prom-skupka.ru/assets/event-6-hero-4k.png\")"
+    },
+    {
+      "path": "/privacy-policy/",
+      "http": 200,
+      "title": "Политика обработки персональных данных — PROM-SKUPKA",
+      "serviceAreaCount": 1,
+      "cityLinks": 76,
+      "pageHeroCount": 1,
+      "pageHeroImage": "linear-gradient(90deg, rgb(237, 247, 253) 0%, rgba(237, 247, 253, 0.98) 24%, rgba(237, 247, 253, 0.91) 39%, rgba(237, 247, 253, 0.72) 54%, rgba(237, 247, 253, 0.36) 70%, rgba(237, 247, 253, 0.1) 86%, rgba(237, 247, 253, 0) 100%), url(\"https://prom-skupka.ru/assets/event-6-hero-4k.png\")"
+    },
+    {
+      "path": "/personal-data-consent/",
+      "http": 200,
+      "title": "Согласие на обработку персональных данных — PROM-SKUPKA",
+      "serviceAreaCount": 1,
+      "cityLinks": 76,
+      "pageHeroCount": 1,
+      "pageHeroImage": "linear-gradient(90deg, rgb(237, 247, 253) 0%, rgba(237, 247, 253, 0.98) 24%, rgba(237, 247, 253, 0.91) 39%, rgba(237, 247, 253, 0.72) 54%, rgba(237, 247, 253, 0.36) 70%, rgba(237, 247, 253, 0.1) 86%, rgba(237, 247, 253, 0) 100%), url(\"https://prom-skupka.ru/assets/event-6-hero-4k.png\")"
+    },
+    {
+      "path": "/site-owner-info/",
+      "http": 200,
+      "title": "Сведения о владельце сайта — PROM-SKUPKA",
+      "serviceAreaCount": 1,
+      "cityLinks": 76,
+      "pageHeroCount": 1,
+      "pageHeroImage": "linear-gradient(90deg, rgb(237, 247, 253) 0%, rgba(237, 247, 253, 0.98) 24%, rgba(237, 247, 253, 0.91) 39%, rgba(237, 247, 253, 0.72) 54%, rgba(237, 247, 253, 0.36) 70%, rgba(237, 247, 253, 0.1) 86%, rgba(237, 247, 253, 0) 100%), url(\"https://prom-skupka.ru/assets/event-6-hero-4k.png\")"
+    }
+  ],
+  "city_route_count": 76,
+  "city_pages_all_http_200": true,
+  "city_pages_all_have_one_component": true,
+  "city_pages_all_have_76_links": true,
+  "page_hero_routes_checked": [
+    "/about/",
+    "/equipment/",
+    "/equipment/compressors/",
+    "/equipment/evaporators/",
+    "/equipment/condensers/",
+    "/equipment/refrigeration/",
+    "/services/",
+    "/prices/",
+    "/gallery/",
+    "/geography/",
+    "/contacts/",
+    "/privacy-policy/",
+    "/personal-data-consent/",
+    "/site-owner-info/"
+  ],
+  "mobile_checks": [
+    {
+      "path": "/services/",
+      "http": 200,
+      "width": 390,
+      "scrollWidth": 390,
+      "serviceAreaCount": 1,
+      "cityLinks": 76
+    },
+    {
+      "path": "/privacy-policy/",
+      "http": 200,
+      "width": 390,
+      "scrollWidth": 390,
+      "serviceAreaCount": 1,
+      "cityLinks": 76
+    },
+    {
+      "path": "/balashiha/",
+      "http": 200,
+      "width": 390,
+      "scrollWidth": 390,
+      "serviceAreaCount": 1,
+      "cityLinks": 76
+    }
+  ],
+  "site_files_api_reachable": true,
+  "database_modified": false,
+  "config_directory_modified": false,
+  "credentials_emitted": false,
+  "rollback_performed": false
+}
