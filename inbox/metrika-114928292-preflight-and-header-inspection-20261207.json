@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Read-only preflight and inspect global header before Yandex Metrika installation",
+  "workers": 1,
+  "timeout_seconds": 180,
+  "tasks": [
+    {
+      "id": "metrika-preflight-inspect",
+      "name": "Verify Site Handler and inspect global header insertion points",
+      "code": "import os,sys,json,hashlib\nfrom pathlib import Path\nsys.path.insert(0,os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient\napi=SiteFilesApiClient.from_environment()\nhandler=api.handler_capabilities()\nping=api.ping()\ncap=api.capabilities(refresh=True)\nfeatures=cap.get(\"features\",{}) if isinstance(cap,dict) else {}\ndb={\"configured\":features.get(\"database\") is True,\"checked\":False,\"connected\":None}\nif db[\"configured\"]:\n r=api.db_ping(); db.update({\"checked\":True,\"connected\":r.get(\"connected\") is True})\nheader=api.read_bytes(\"app/views/header.php\").decode(\"utf-8-sig\")\nheader_info={\n \"path\":\"app/views/header.php\",\"sha256\":hashlib.sha256(header.encode(\"utf-8\")).hexdigest(),\n \"has_head_close\":header.count(\"</head>\")==1,\n \"has_body_open\":header.count(\"<body>\")==1,\n \"existing_yandex_id_present\":\"114928292\" in header or \"mc.yandex.ru/metrika\" in header,\n \"body_open_line\":next((i+1 for i,l in enumerate(header.splitlines()) if \"<body>\" in l),None),\n \"head_close_line\":next((i+1 for i,l in enumerate(header.splitlines()) if \"</head>\" in l),None),\n \"head_preview\":header.split(\"</head>\")[0][-1400:],\n \"body_open_context\":header.split(\"<body>\",1)[1][:500] if \"<body>\" in header else None,\n}\nresult={\n \"status\":\"success\",\"handler_version\":handler.get(\"capabilities\",{}).get(\"handler\",{}).get(\"version\"),\n \"site_files_api_reachable\":isinstance(ping,dict),\"features\":sorted(k for k,v in features.items() if v is True),\n \"database\":db,\"credentials_emitted\":False,\"database_modified\":False,\"site_files_modified\":False,\n \"header\":header_info\n}\nout=Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"]); out.mkdir(parents=True,exist_ok=True)\n(out/\"metrika-preflight-and-header-inspection.json\").write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding=\"utf-8\")\nprint(json.dumps(result,ensure_ascii=False,indent=2))\n",
+      "timeout_seconds": 150
+    }
+  ]
+}
