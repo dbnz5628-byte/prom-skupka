@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-07T10:00:36.049622+00:00",
+  "finished_at_utc": "2026-12-07T10:00:39.746658+00:00",
+  "total_duration_seconds": 3.696,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "inspect-city-route",
+      "name": "Read existing route entry and check live page response",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 120,
+      "duration_seconds": 3.686,
+      "started_at_utc": "2026-12-07T10:00:36.057734+00:00",
+      "finished_at_utc": "2026-12-07T10:00:39.744640+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\inspect-city-route\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/inspect-city-route/workspace",
+      "stdout": "tasks/inspect-city-route/stdout.log",
+      "stderr": "tasks/inspect-city-route/stderr.log",
+      "artifacts": [
+        "tasks/inspect-city-route/artifacts/city-entry-and-app-structure.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "elektrostal/index.php": "<?php\ndeclare(strict_types=1);\n$citySlug = \"elektrostal\";\nrequire_once dirname(__DIR__) . '/app/bootstrap.php';\nrequire APP_ROOT . '/views/city-page.php';\n",
+  "aprelevka/index.php": "<?php\ndeclare(strict_types=1);\n$citySlug = \"aprelevka\";\nrequire_once dirname(__DIR__) . '/app/bootstrap.php';\nrequire APP_ROOT . '/views/city-page.php';\n",
+  "index.php": "<?php\nrequire_once __DIR__ . '/app/bootstrap.php';\n$pageTitle = 'Выкуп промышленного холодильного оборудования';\n$fullPageTitle = 'Выкуп промышленного холодильного оборудования — prom-skupka';\n$pageDescription = 'Купим дорого промышленное холодильное оборудование. Выкуп, оценка, демонтаж, погрузка и вывоз по всей России.';\n$activePage = 'home';\n$extraStylesheet = 'assets/css/homepage-legacy.css';\nrequire APP_ROOT . '/views/header.php';\nrequire APP_ROOT . '/views/homepage-legacy-content.php';\nrequire APP_ROOT . '/views/homepage-legacy-scripts.php';\nrequire APP_ROOT . '/views/footer.php';\n",
+  "app_tree": {
+    "path": "app",
+    "items": [
+      {
+        "name": "bootstrap.php",
+        "path": "app/bootstrap.php",
+        "type": "file",
+        "size": 1633,
+        "modified": 1796623433,
+        "depth": 1
+      },
+      {
+        "name": "config",
+        "path": "app/config",
+        "type": "directory",
+        "size": null,
+        "modified": 1796636610,
+        "depth": 1
+      },
+      {
+        "name": "cities.php",
+        "path": "app/config/cities.php",
+        "type": "file",
+        "size": 11203,
+        "modified": 1796628631,
+        "depth": 2
+      },
+      {
+        "name": "pages.php",
+        "path": "app/config/pages.php",
+        "type": "file",
+        "size": 21840,
+        "modified": 1796636610,
+        "depth": 2
+      },
+      {
+        "name": "site.php",
+        "path": "app/config/site.php",
+        "type": "file",
+        "size": 555,
+        "modified": 1796632029,
+        "depth": 2
+      },
+      {
+        "name": "views",
+        "path": "app/views",
+        "type": "directory",
+        "size": null,
+        "modified": 1796636613,
+        "depth": 1
+      },
+      {
+        "name": "404.php",
+        "path": "app/views/404.php",
+        "type": "file",
+        "size": 329,
+        "modified": 1796623441,
+        "depth": 2
+      },
+      {
+        "name": "city-page.php",
+        "path": "app/views/city-page.php",
+        "type": "file",
+        "size": 8150,
+        "modified": 1796632017,
+        "depth": 2
+      },
+      {
+        "name": "content-page.php",
+        "path": "app/views/content-page.php",
+        "type": "file",
+        "size": 7967,
+        "modified": 1796636610,
+        "depth": 2
+      },
+      {
+        "name": "footer.php",
+        "path": "app/views/footer.php",
+        "type": "file",
+        "size": 4189,
+        "modified": 1796636611,
+        "depth": 2
+      },
+      {
+        "name": "header.php",
+        "path": "app/views/header.php",
+        "type": "file",
+        "size": 3359,
+        "modified": 1796636613,
+        "depth": 2
+      },
+      {
+        "name": "homepage-legacy-content.php",
+        "path": "app/views/homepage-legacy-content.php",
+        "type": "file",
+        "size": 42227,
+        "modified": 1796636612,
+        "depth": 2
+      },
+      {
+        "name": "homepage-legacy-scripts.php",
+        "path": "app/views/homepage-legacy-scripts.php",
+        "type": "file",
+        "size": 7680,
+        "modified": 1796632014,
+        "depth": 2
+      },
+      {
+        "name": "partials",
+        "path": "app/views/partials",
+        "type": "directory",
+        "size": null,
+        "modified": 1796636617,
+        "depth": 2
+      },
+      {
+        "name": "equipment-detail.php",
+        "path": "app/views/partials/equipment-detail.php",
+        "type": "file",
+        "size": 20011,
+        "modified": 1796636617,
+        "depth": 3
+      },
+      {
+        "name": "equipment-index-content.php",
+        "path": "app/views/partials/equipment-index-content.php",
+        "type": "file",
+        "size": 6852,
+        "modified": 1796636616,
+        "depth": 3
+      },
+      {
+        "name": "equipment-request-form.php",
+        "path": "app/views/partials/equipment-request-form.php",
+        "type": "file",
+        "size": 6349,
+        "modified": 1796636614,
+        "depth": 3
+      },
+      {
+        "name": "gallery-content.php",
+        "path": "app/views/partials/gallery-content.php",
+        "type": "file",
+        "size": 5136,
+        "modified": 1796636615,
+        "depth": 3
+      },
+      {
+        "name": "geography-content.php",
+        "path": "app/views/partials/geography-content.php",
+        "type": "file",
+        "size": 17153,
+        "modified": 1796634070,
+        "depth": 3
+      },
+      {
+        "name": "prices-content.php",
+        "path": "app/views/partials/prices-content.php",
+        "type": "file",
+        "size": 4415,
+        "modified": 1796636615,
+        "depth": 3
+      },
+      {
+        "name": "quote-modal.php",
+        "path": "app/views/partials/quote-modal.php",
+        "type": "file",
+        "size": 4836,
+        "modified": 1796632035,
+        "depth": 3
+      },
+      {
+        "name": "service-area.php",
+        "path": "app/views/partials/service-area.php",
+        "type": "file",
+        "size": 27530,
+        "modified": 1796632020,
+        "depth": 3
+      },
+      {
+        "name": "services-content.php",
+        "path": "app/views/partials/services-content.php",
+        "type": "file",
+        "size": 8731,
+        "modified": 1796636616,
+        "depth": 3
+      }
+    ],
+    "count": 23,
+    "scanned_entries": 23,
+    "cursor": 0,
+    "next_cursor": null,
+    "has_more": false,
+    "scan_truncated": false,
+    "scan_id": "17842d21d90817cffedb4b8d9d1d14e7",
+    "snapshot_expires_at": 1796641238
+  },
+  "live_http": {
+    "status": 200,
+    "final_url": "https://prom-skupka.ru/elektrostal/",
+    "content_type": "text/html; charset=UTF-8",
+    "html_sample": "<!doctype html>\n<html lang=\"ru\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <meta name=\"robots\" content=\"index,follow\">\n  <meta name=\"description\" content=\"Выкуп промышленного холодильного оборудования в Электросталь: холодильные машины, компрессоры, испарители и конденсаторы. Предварительная оценка по фото.\">\n    <title>Выкуп промышленного холодильного оборудования в Электросталь — PROM-SKUPKA</title>\n  <link rel=\"canonical\" href=\"https://prom-skupka.ru/elektrostal/\">\n  <link rel=\"stylesheet\" href=\"/assets/css/site.css\">\n  <link rel=\"stylesheet\" href=\"/assets/css/components.css\">\n  <link rel=\"stylesheet\" href=\"/assets/css/responsive.css\">\n  <link rel=\"stylesheet\" href=\"/assets/css/site-expansion.css\">\n  <link rel=\"stylesheet\" href=\"/assets/css/homepage-legacy.css\">\n  </head>\n<body>\n<a class=\"skip-link\" href=\"#main\">Перейти к содержимому</a>\n<header class=\"site-header\">\n  <div class=\"container header-row\">\n    <a class=\"brand\" href=\"/\" aria-label=\"PROM-SKUPKA — главная\">\n              <img src=\"/assets/prom-skupka-logo-47706179164-47707262061.png\" alt=\"\" width=\"44\" height=\"44\">\n            <span class=\"brand-copy\"><strong>PROM-SKUPKA</strong><small>ПРОМЫШЛЕННЫЙ ХОЛОД</small></span>\n    </a>\n    <nav class=\"desktop-nav\" aria-label=\"Основная навигация\">\n              <a class=\"\" href=\"/\">Главная</a>\n              <a class=\"\" href=\"/equipment/\">Оборудование</a>\n              <a class=\"\" href=\"/services/\">Услуги</a>\n              <a class=\"\" href=\"/prices/\">Оценка и цены</a>\n              <a class=\"\" href=\"/gallery/\">Галерея</a>\n              <a class=\"is-active\" href=\"/geography/\">География</a>\n              <a class=\"\" href=\"/contacts/\">Контакты</a>\n          </nav>\n    <div class=\"header-actions\">\n      <a class=\"header-phone\" href=\"tel:+79152925564\">+7 (915) 292-55-64</a>\n      <button class=\"button button-primary header-contact\" type=\"button\" data-open-contact>Связаться</button>\n      <button class=\"menu-toggle\" type=\"button\" aria-expanded=\"false\" aria-controls=\"mobile-nav\" data-menu-toggle>\n        <span class=\"sr-only\">Открыть меню</span><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 6h16M4 12h16M4 18h16\"/></svg>\n      </button>\n    </div>\n  </div>\n  <nav class=\"mobile-nav container\" id=\"mobile-nav\" aria-label=\"Мобильная навигация\" hidden>\n          <a class=\"\" href=\"/\">Главная</a>\n          <a class=\"\" href=\"/equipment/\">Оборудование</a>\n          <a class=\"\" href=\"/services/\">Услуги</a>\n          <a class=\"\" href=\"/prices/\">Оценка и цены</a>\n          <a class=\"\" href=\"/gallery/\">Галерея</a>\n          <a class=\"is-active\" href=\"/geography/\">География</a>\n          <a class=\"\" href=\"/contacts/\">Контакты</a>\n        <button class=\"button button-primary\" type=\"button\" data-open-contact>Связаться с нами</button>\n  </nav>\n</header>\n<main id=\"main\">\n<section class=\"page-hero city-page-hero\">\n  <div class=\"container\">\n    <nav class=\"breadcrumbs\" aria-label=\"Хлебные крошки\">\n      <a href=\"/\">Главная</a>\n      <span aria-hidden=\"true\">/</span>\n      <a href=\"/geography/\">География работы</a>\n      <span aria-hidden=\"true\">/</span>\n      <span>Электросталь</span>\n    </nav>\n    <span class=\"eyebrow\">ВЫКУП ОБОРУДОВАНИЯ · Крупные города</span>\n    <h1>Выкуп промышленного холодильного оборудования в Электросталь</h1>\n    <p class=\"hero-lead\">Рассматриваем предложения по выкупу промышленного холодильного оборудования в Электросталь и по Московской области. Для начала обсуждения можно отправить фотографии, маркировку и краткое описание оборудования.</p>\n    <div class=\"hero-actions\">\n      <a class=\"button button-primary\" href=\"#site-quote-modal\" data-open-quote>Отправить оборудование на оценку</a>\n      <a class=\"button button-secondary\" href=\"tel:+79152925564\">Позвонить +7 (915) 292-55-64</a>\n    </div>\n  </div>\n</section>\n\n<section class=\"section city-page-content\">\n  <div class=\"container content-narrow\">\n    <span class=\"eyebrow\">РАБОТАЕМ В Электросталь</span>\n    <h2>Какое оборудование можно предложить в Электросталь</h2>\n    <p class=\"content-intro\">В Электросталь рассматриваем как отдельные агрегаты, так и комплектные системы промышленного холода. Можно обратиться с новым, бывшим в эксплуатации или неисправным оборудованием. Возможность осмотра, демонтажа, погрузки и вывоза обсуждается индивидуально после уточнения характеристик и условий на объекте.</p>\n    <div class=\"city-facts\" aria-label=\"Основная информация\">\n      <span>Новое, бывшее в эксплуатации и неисправное оборудование</span>\n      <span>Предварительное обсуждение по фотографиям и маркировке</span>\n      <span>Условия демонтажа и вывоза согласуются заранее</span>\n    </div>\n\n    <div class=\"section-heading\">\n      <h2>Основные категории выкупа</h2>\n      <p>Для первичной оценки укажите модель, состояние, комплектность и местонахождение оборудования в Электросталь.</p>\n    </div>\n    <div class=\"card-grid city-equipment-grid\">\n      <article class=\"info-card\">\n        <span class=\"card-number\">01</span>\n        <h3>Холодильные машины и установки</h3>\n        <p>Промышленные холодильные машины, установки и системы охлаждения в различном состоянии.</p>\n      </article>\n      <article class=\"info-card\">\n        <span class=\"card-number\">02</span>\n        <h3>Компрессоры и агрегаты</h3>\n        <p>Компрессоры, компрессорные станции, блоки и отдельные агрегатные узлы.</p>\n      </article>\n      <article class=\"info-card\">\n        <span class=\"card-number\">03</span>\n        <h3>Испарители</h3>\n        <p>Промышленные испарители и теплообменное оборудование холодильных систем.</p>\n      </article>\n      <article class=\"info-card\">\n        <span class=\"card-number\">04</span>\n        <h3>Конденсаторы</h3>\n        <p>Воздушные и водяные конденсаторы, а также другое холодильное оборудование.</p>\n      </article>\n      <article class=\"info-card\">\n        <span class=\"card-number\">05</span>\n        <h3>Отдельные узлы и комплектующие</h3>\n        <p>Оборудование и компоненты, снятые с объекта или доступные отдельно от системы.</p>\n      </article>\n      <article class=\"info-card\">\n        <span class=\"card-number\">06</span>\n        <h3>Оборудование под демонтаж</h3>\n        <p>Рассматриваем предложения с объекта; состав и условия работ уточняются заранее.</p>\n      </article>\n    </div>\n  </div>\n</section>\n\n<section class=\"section section-muted city-page-steps\">\n  <div class=\"container split-section\">\n    <div>\n      <span class=\"eyebrow\">ПОРЯДОК РАБОТЫ</span>\n      <h2>Как проходит обсуждение выкупа в Электросталь</h2>\n      <p>Сначала знакомимся с оборудованием и условиями на объекте, затем обсуждаем возможную оценку и дальнейшие действия.</p>\n    </div>\n    <div class=\"steps\">\n      <div class=\"step\"><b>01</b><div><h3>Отправьте информацию</h3><p>Фотографии общего вида, маркировки, модель и город Электросталь.</p></div></div>\n      <div class=\"step\"><b>02</b><div><h3>Уточним характеристики</h3><p>Обсудим состояние, комплектность, доступ к оборудованию и его местонахождение.</p></div></div>\n      <div class=\"step\"><b>03</b><div><h3>Согласуем условия</h3><p>Обсудим оценку, возможность осмотра, демонтажа, погрузки и вывоза.</p></div></div>\n    </div>\n  </div>\n</section>\n\n<section class=\"section city-page-cta\">\n  <div class=\"container cta-panel\">\n    <div>\n      <span class=\"eyebrow\">PROM-SKUPKA · Электросталь</span>\n      <h2>Есть промышленное холодильное оборудование в Электросталь?</h2>\n      <p>Отправьте фотографии и доступную информацию. Укажите модель, состояние и местонахождение — обсудим возможность выкупа и дальнейшие действия.</p>\n    </div>\n    <a class=\"button button-primary\" href=\"#site-quote-modal\" data-open-quote>Отправить заявку</a>\n  </div>\n</section>\n\n<div id=\"legacy-home-content\">\n  \n<section class=\"service-area\" id=\"geography\" aria-labelledby=\"area-title\">\n\n  <div class=\"area-background-grid\" aria-hidden=\"true\"></div>\n\n  <div class=\"wrap area-wrap\">\n\n    <div class=\"area-top\">\n\n      <div class=\"area-intro\">\n\n        <p class=\"area-kicker\"><span class=\"area-kicker-dot\"></span> География выездов · Московская область</p>\n\n        <h2 id=\"area-title\">Работаем в городах Московской области</h2>\n\n        <p class=\"area-lead\">Выезжаем для осмотра и оценки промышленного холодильного оборудования. Принимаем заявки по всем городам ниже — предварительную оценку можно начать по фотографиям и маркировке.</p>\n\n        <div class=\"area-facts\">\n\n          <div class=\"area-fact area-fact-main\"><strong>76</strong><span>городов в перечне</span></div>\n\n          <div class=\"area-fact\"><span class=\"area-fact-icon\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z\"></path><circle cx=\"12\" cy=\"10\" r=\"2.5\"></circle></svg></span><span>Выезд<br>на объект</span></div>\n\n          <div class=\"area-fact\"><span class=\"area-fact-icon\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 5h16v14H4z\"></path><path d=\"m7 15 3-3 2 2 3-4 2 2\"></path><circle cx=\"9\" cy=\"9\" r=\"1\"></circle></svg></span><span>Оценка<br>по фото</span></div>\n\n        </div>\n\n      </div>\n\n      <div class=\"area-map-visual\" aria-label=\"Схематичная карта маршрутов выезда по Московской области\">\n\n        <div class=\"area-map-topline\"><span>СХЕМА ВЫЕЗДОВ</span><span class=\"area-map-region\"><i></i> МОСКОВСКАЯ ОБЛАСТЬ</span></div>\n\n        <svg class=\"area-map-svg\" viewBox=\"0 0 560 310\" role=\"img\" aria-hidden=\"true\">\n\n          <defs>\n\n            <pattern id=\"area-map-dots\" width=\"22\" height=\"22\" patternUnits=\"userSpaceOnUse\"><circle cx=\"1.5\" cy=\"1.5\" r=\"1\" fill=\"#9bd8f5\" opacity=\".27\"></circle></pattern>\n\n            <linearGradient id=\"area-route\" x1=\"0\" x2=\"1\" y1=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#60d5f4\"></stop><stop offset=\"1\" stop-color=\"#ffb448\"></stop></linearGradient>\n\n            <filter id=\"area-glow\"><feGaussianBlur stdDeviation=\"4\" result=\"blur\"></feGaussianBlur><feMerge><feMergeNode in=\"blur\"></feMergeNode><feMergeNode in=\"SourceGraphic\"></feMergeNode></feMerge></filter>\n\n          </defs>\n\n          <rect x=\"0\" y=\"0\" width=\"560\" height=\"310\" rx=\"18\" fill=\"url(#area-map-dots)\"></rect>\n\n          <g fill=\"none\" stroke=\"#75b9de\" stroke-width=\"1.2\" opacity=\".22\">\n\n            <path d=\"M-20 92C63 28 126 36 183 74s98 39 150 7 110-49 247-12\"></path>\n\n            <path d=\"M-12 139c67-36 128-34 180 2s96 53 157 27 131-61 248-24\"></path>\n\n            <path d=\"M-18 205c71-54 140-53 207-7s101 57 164 30 125-40 224-8\"></path>\n\n            <path d=\"M45 328c44-76 91-107 149-97s103 61 164 36 93-71 167-83\"></path>\n\n            <path d=\"M100-20c-5 72 24 112 83 145s85 77 82 206\"></path>\n\n            <path d=\"M320-16c-29 69-16 121 34 157s66 87 57 191\"></path>\n\n          </g>\n\n          <g fill=\"none\" stroke=\"url(#area-route)\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" filter=\"url(#area-glow)\" opacity=\".92\">\n\n            <path d=\"M64 226C102 199 119 165 166 157s73 31 117 11 67-70 118-63 66 40 104 8\"></path>\n\n            <path d=\"M91 68c36 36 56 52 102 53s72 47 110 75 82 19 113 48 65 23 98 7\"></path>\n\n            <path d=\"M170 273c35-45 67-55 106-39s65 6 90-26 52-45 105-43\"></path>\n\n          </g>\n\n          <g fill=\"#0c4770\" stroke=\"#79d8f2\" stroke-width=\"2\">\n\n            <circle cx=\"64\" cy=\"226\" r=\"7\"></circle><circle cx=\"166\" cy=\"157\" r=\"6\"></circle>\n\n            <circle cx=\"283\" cy=\"168\" r=\"7\"></circle><circle cx=\"401\" cy=\"105\" r=\"7\"></circle>\n\n            <circle cx=\"505\" cy=\"113\" r=\"6\"></circle><circle cx=\"91\" cy=\"68\" r=\"6\"></circle>\n\n            <circle cx=\"303\" cy=\"196\" r=\"6\"></circle><circle cx=\"416\" cy=\"244\" r=\"7\"></circle>\n\n            <circle cx=\"170\" cy=\"273\" r=\"5\"></circle><circle cx=\"471\" cy=\"165\" r=\"5\"></circle>\n\n          </g>\n\n          <g fill=\"#fff\" opacity=\".9\">\n\n            <circle cx=\"64\" cy=\"226\" r=\"2.2\"></circle><circle cx=\"166\" cy=\"157\" r=\"2\"></circle>\n\n            <circle cx=\"283\" cy=\"168\" r=\"2.2\"></circle><circle cx=\"401\" cy=\"105\" r=\"2.2\"></circle>\n\n            <circle cx=\"505\" cy=\"113\" r=\"2\"></circle><c"
+  }
+}
