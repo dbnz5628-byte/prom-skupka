@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "3fcb0bdb873d7a89a15b351868c7b0f80259db7d",
+  "run_id": "47804555773",
+  "manifests": [
+    {
+      "path": "inbox/verify-elektrostal-seo-live-20261207.json",
+      "name": "Read-only final verification after Elektrostal SEO deployment",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 300,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}

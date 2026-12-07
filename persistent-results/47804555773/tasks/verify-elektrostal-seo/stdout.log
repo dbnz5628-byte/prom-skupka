@@ -1,0 +1,319 @@
+{
+  "status": "success",
+  "checks": {
+    "page_http_200": true,
+    "robots_http_200": true,
+    "sitemap_http_200": true,
+    "canonical_correct": true,
+    "robots_index_follow": true,
+    "meta_description_present": true,
+    "description_mentions_city": true,
+    "og_title_present": true,
+    "og_description_present": true,
+    "og_image_present": true,
+    "twitter_card_present": true,
+    "cta_absent_live": true,
+    "one_h1": true,
+    "service_schema_present": true,
+    "breadcrumb_schema_present": true,
+    "faq_schema_preserved": true,
+    "page_in_sitemap": true,
+    "robots_sitemap_declared": true,
+    "city_directory_76_links": true,
+    "city_directory_after_city_cta": true,
+    "page_has_phone_form": true,
+    "backup_template_present": true,
+    "backup_header_present": true
+  },
+  "page": {
+    "status": 200,
+    "final_url": "https://prom-skupka.ru/elektrostal/",
+    "title": "Выкуп промышленного холодильного оборудования в Электростали | PROM-SKUPKA",
+    "title_length": 74,
+    "meta": {
+      "viewport": [
+        "width=device-width, initial-scale=1"
+      ],
+      "robots": [
+        "index,follow"
+      ],
+      "description": [
+        "Выкуп промышленного холодильного оборудования в Электростали: чиллеры, установки и компрессоры. Оценка по фото, демонтаж и вывоз по согласованию."
+      ],
+      "og:type": [
+        "website"
+      ],
+      "og:locale": [
+        "ru_RU"
+      ],
+      "og:site_name": [
+        "PROM-SKUPKA"
+      ],
+      "og:title": [
+        "Выкуп промышленного холодильного оборудования в Электростали | PROM-SKUPKA"
+      ],
+      "og:description": [
+        "Выкуп промышленного холодильного оборудования в Электростали: чиллеры, установки и компрессоры. Оценка по фото, демонтаж и вывоз по согласованию."
+      ],
+      "og:url": [
+        "https://prom-skupka.ru/elektrostal/"
+      ],
+      "og:image": [
+        "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg"
+      ],
+      "og:image:type": [
+        "image/jpeg"
+      ],
+      "og:image:alt": [
+        "Промышленная холодильная машина — пример оборудования PROM-SKUPKA"
+      ],
+      "twitter:card": [
+        "summary_large_image"
+      ],
+      "twitter:title": [
+        "Выкуп промышленного холодильного оборудования в Электростали | PROM-SKUPKA"
+      ],
+      "twitter:description": [
+        "Выкуп промышленного холодильного оборудования в Электростали: чиллеры, установки и компрессоры. Оценка по фото, демонтаж и вывоз по согласованию."
+      ],
+      "twitter:image": [
+        "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg"
+      ],
+      "twitter:image:alt": [
+        "Промышленная холодильная машина — пример оборудования PROM-SKUPKA"
+      ]
+    },
+    "canonical": [
+      "https://prom-skupka.ru/elektrostal/"
+    ],
+    "headings": [
+      {
+        "level": "h1",
+        "text": "Выкуп промышленного холодильного оборудования в Электростали"
+      },
+      {
+        "level": "h2",
+        "text": "Выкуп холодильного оборудования у предприятий и организаций Электростали"
+      },
+      {
+        "level": "h2",
+        "text": "Какое промышленное холодильное оборудование принимаем к рассмотрению в Электростали"
+      },
+      {
+        "level": "h3",
+        "text": "Холодильные машины и чиллеры"
+      },
+      {
+        "level": "h3",
+        "text": "Холодильные установки"
+      },
+      {
+        "level": "h3",
+        "text": "Компрессорные установки"
+      },
+      {
+        "level": "h3",
+        "text": "Холодильные агрегаты"
+      },
+      {
+        "level": "h3",
+        "text": "Промышленные испарители"
+      },
+      {
+        "level": "h3",
+        "text": "Промышленные компрессоры"
+      },
+      {
+        "level": "h2",
+        "text": "Примеры промышленного холодильного оборудования"
+      },
+      {
+        "level": "h2",
+        "text": "Как продать промышленное холодильное оборудование в Электростали"
+      },
+      {
+        "level": "h3",
+        "text": "Отправьте фото и маркировку"
+      },
+      {
+        "level": "h3",
+        "text": "Уточним характеристики"
+      },
+      {
+        "level": "h3",
+        "text": "Обсудим оценку и осмотр"
+      },
+      {
+        "level": "h3",
+        "text": "Согласуем дальнейшие работы"
+      },
+      {
+        "level": "h2",
+        "text": "Как подготовить оборудование к предварительной оценке"
+      },
+      {
+        "level": "h2",
+        "text": "Рассматриваем предложения в Электростали и рядом"
+      },
+      {
+        "level": "h2",
+        "text": "Частые вопросы об оценке оборудования в Электростали"
+      },
+      {
+        "level": "h2",
+        "text": "Предложите промышленное холодильное оборудование к выкупу"
+      },
+      {
+        "level": "h2",
+        "text": "Работаем в городах Московской области"
+      },
+      {
+        "level": "h3",
+        "text": "Города, в которых мы работаем"
+      },
+      {
+        "level": "h4",
+        "text": "Крупные города"
+      },
+      {
+        "level": "h4",
+        "text": "Средние города"
+      },
+      {
+        "level": "h4",
+        "text": "Малые города"
+      },
+      {
+        "level": "h4",
+        "text": "Отправьте город и фотографии — начнём с оценки"
+      },
+      {
+        "level": "h2",
+        "text": "Навигация"
+      },
+      {
+        "level": "h2",
+        "text": "Контакты"
+      },
+      {
+        "level": "h2",
+        "text": "Документы"
+      },
+      {
+        "level": "h2",
+        "text": "Свяжитесь с нами"
+      },
+      {
+        "level": "h2",
+        "text": "Оценить оборудование"
+      }
+    ],
+    "heading_counts": {
+      "h1": 1,
+      "h2": 14,
+      "h3": 11
+    },
+    "internal_anchor_count": 121,
+    "city_link_count": 76,
+    "service_area_schema": [
+      {
+        "@type": "City",
+        "name": "Электросталь",
+        "containedInPlace": {
+          "@type": "AdministrativeArea",
+          "name": "Московская область",
+          "containedInPlace": {
+            "@type": "Country",
+            "name": "Россия"
+          }
+        }
+      }
+    ],
+    "schema_types": [
+      "FAQPage",
+      "Organization",
+      "Service",
+      "WebPage",
+      "BreadcrumbList"
+    ],
+    "breadcrumb_items": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Главная",
+        "item": "https://prom-skupka.ru/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "География выкупа",
+        "item": "https://prom-skupka.ru/geography/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Электросталь",
+        "item": "https://prom-skupka.ru/elektrostal/"
+      }
+    ],
+    "jsonld_parse_errors": []
+  },
+  "robots": {
+    "status": 200,
+    "content_type": "text/plain; charset=utf-8",
+    "body": "User-agent: *\nAllow: /\n\nSitemap: https://prom-skupka.ru/sitemap.xml\n"
+  },
+  "sitemap": {
+    "status": 200,
+    "total_urls": 95,
+    "page_in_sitemap": true
+  },
+  "og_image": {
+    "status": 200,
+    "content_type": "image/jpeg",
+    "bytes": 92864,
+    "dimensions": {
+      "width": 800,
+      "height": 600
+    }
+  },
+  "backups": {
+    "template_path": "storage/backups/elektrostal-seo-20261207/elektrostal.php",
+    "template_sha256": "b29fdc7e8fec27267001a67680cf30339a8f469d0b13b69ed7bcaa092bebc78d",
+    "header_path": "storage/backups/elektrostal-seo-20261207/header.php",
+    "header_sha256": "6f75e466ddb0598e79088cf97423ae38e9115d86fe5612b5b5dd716b224b0a8d"
+  },
+  "source_hashes": {
+    "app/views/city-pages/elektrostal.php": "54ca831e6544cadeca013656250d5d50acb6be9cb487f1d2a7bffc2624cd5e1c",
+    "app/views/header.php": "649aa5a903f2a9334a567eb6b0142101edd44b4894d10a1de347fbbacd9f11b8",
+    "robots.txt": "00ee1aaaaaca52fec76bb93f00f7943307270afbda59d3170b2122310d26c9d2"
+  },
+  "database_modified": false,
+  "browser": {
+    "available": true,
+    "checks": [
+      {
+        "width": 390,
+        "innerWidth": 390,
+        "documentWidth": 390,
+        "clientWidth": 390,
+        "buttonHeight": 46,
+        "cityLinks": 76,
+        "ctaCount": 0,
+        "mainH1": 1,
+        "ogImageWidth": null
+      },
+      {
+        "width": 1440,
+        "innerWidth": 1440,
+        "documentWidth": 1440,
+        "clientWidth": 1440,
+        "buttonHeight": 46,
+        "cityLinks": 76,
+        "ctaCount": 0,
+        "mainH1": 1,
+        "ogImageWidth": 800
+      }
+    ]
+  }
+}

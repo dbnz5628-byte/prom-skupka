@@ -1,0 +1,44 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-07T10:53:42.434478+00:00",
+  "finished_at_utc": "2026-12-07T10:53:56.300351+00:00",
+  "total_duration_seconds": 13.866,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "verify-elektrostal-seo",
+      "name": "Verify live city SEO, robots, sitemap, backups and responsive page",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 270,
+      "duration_seconds": 13.855,
+      "started_at_utc": "2026-12-07T10:53:42.442816+00:00",
+      "finished_at_utc": "2026-12-07T10:53:56.298340+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\verify-elektrostal-seo\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/verify-elektrostal-seo/workspace",
+      "stdout": "tasks/verify-elektrostal-seo/stdout.log",
+      "stderr": "tasks/verify-elektrostal-seo/stderr.log",
+      "artifacts": [
+        "tasks/verify-elektrostal-seo/artifacts/elektrostal-live-after.html",
+        "tasks/verify-elektrostal-seo/artifacts/elektrostal-seo-final-verification.json",
+        "tasks/verify-elektrostal-seo/artifacts/robots-live.txt"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

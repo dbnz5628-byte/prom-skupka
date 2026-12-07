@@ -1,0 +1,70 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnz5628-byte/prom-skupka",
+  "run_id": "47804555773",
+  "run_attempt": 1,
+  "source_commit": "3fcb0bdb873d7a89a15b351868c7b0f80259db7d",
+  "results_branch": "sandbox-results/run-47804555773-attempt-1",
+  "published_at_utc": "2026-12-07T10:53:57.756128+00:00",
+  "persisted_file_count": 10,
+  "persisted_bytes": 115035,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 509,
+      "sha256": "4ed8d035a03639111c1db086f11242d864d70f4d2accb92f661fce3fe2a14b08"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1546,
+      "sha256": "47f4e07a166499b1968e4be6003e44fa731befefa38f2d8ce48d578fcd6bbb55"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 893,
+      "sha256": "b47166ce1669ffeac9f279265fa0f4b56ef96c2e12180e0e409fef859bf38b28"
+    },
+    {
+      "path": "tasks/verify-elektrostal-seo/artifacts/elektrostal-live-after.html",
+      "size_bytes": 80026,
+      "sha256": "487cdee09d26dfe93e3960730534a82ca0955001b9ed9d0da429bd6030a72cf8"
+    },
+    {
+      "path": "tasks/verify-elektrostal-seo/artifacts/elektrostal-seo-final-verification.json",
+      "size_bytes": 10327,
+      "sha256": "091547637c14dd12214dd442ae0bffb4dfc71d317b32f54a8c3d51cd4d362265"
+    },
+    {
+      "path": "tasks/verify-elektrostal-seo/artifacts/robots-live.txt",
+      "size_bytes": 72,
+      "sha256": "605cab51e9c09b2ec64534acc054d5093a73bf69b36582bb4c85c4feb4334829"
+    },
+    {
+      "path": "tasks/verify-elektrostal-seo/result.json",
+      "size_bytes": 1034,
+      "sha256": "ab106a403b9bc27f75d30e62edbeade66d7c24b6bd2271f8cf114bc01d51c1be"
+    },
+    {
+      "path": "tasks/verify-elektrostal-seo/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/verify-elektrostal-seo/stdout.log",
+      "size_bytes": 10329,
+      "sha256": "6c676eca5d7e24714dd22ec2704d63b9d8cada43c2d2e2d5eef4a237236f5fb5"
+    },
+    {
+      "path": "tasks/verify-elektrostal-seo/workspace/_cloud_task.py",
+      "size_bytes": 10299,
+      "sha256": "c0cb7587440ab9908a9e312f36b248cde8269e4116313d7b5a8c5410ff2ed73c"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47804555773"
+}
