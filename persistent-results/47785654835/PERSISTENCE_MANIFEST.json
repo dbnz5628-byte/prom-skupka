@@ -1,0 +1,60 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnz5628-byte/prom-skupka",
+  "run_id": "47785654835",
+  "run_attempt": 1,
+  "source_commit": "3294508dcbc0c3fab86fc7175366aabb7671ec1e",
+  "results_branch": "sandbox-results/run-47785654835-attempt-1",
+  "published_at_utc": "2026-12-07T09:01:21.910224+00:00",
+  "persisted_file_count": 8,
+  "persisted_bytes": 50840,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 550,
+      "sha256": "3839bbdc1cd1352f1e915984cd59632a64f2628ffba80f0c98a32d969fa76e4a"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1556,
+      "sha256": "e097f981bf5372159e7300d6f2d5acd3862ffb082b32b1a7585abb13de53bcd9"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 905,
+      "sha256": "550bb2b1a239483d0896789a037d6cbdce2305090c97e8a4c2e635fba2528516"
+    },
+    {
+      "path": "tasks/deploy-geography-contact-redesign-20261207/artifacts/geography-contact-redesign-report.json",
+      "size_bytes": 3212,
+      "sha256": "03f1556959fb12b59b47a14f33c4c827744fdb2574249c85552cebfb791ea4fa"
+    },
+    {
+      "path": "tasks/deploy-geography-contact-redesign-20261207/result.json",
+      "size_bytes": 1052,
+      "sha256": "5d12b5fd9cd13c15a4f6e5887a0d647ef1ac471dd53683218ef33d060ef4226f"
+    },
+    {
+      "path": "tasks/deploy-geography-contact-redesign-20261207/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/deploy-geography-contact-redesign-20261207/stdout.log",
+      "size_bytes": 3250,
+      "sha256": "203e3873eba616214f2d42366f36e035da0160ac2fadeaadd9eea4e1070c6f3e"
+    },
+    {
+      "path": "tasks/deploy-geography-contact-redesign-20261207/workspace/_cloud_task.py",
+      "size_bytes": 40315,
+      "sha256": "e43d5e94ca2a2f45cb967174dee09772e08bac5d8cc72a1464bad4a449a12007"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47785654835"
+}

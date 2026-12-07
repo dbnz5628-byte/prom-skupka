@@ -1,0 +1,102 @@
+{
+  "status": "success",
+  "site": "https://prom-skupka.ru",
+  "repository": "dbnz5628-byte/prom-skupka",
+  "changes": {
+    "contacts_cards_removed": true,
+    "geography_shared_city_block_replaced_only_on_geography": true,
+    "geography_city_links": 76,
+    "geography_custom_assessment_form": true,
+    "mailer_endpoint": "send-mail.php",
+    "mailer_type": "equipment_quote",
+    "source_page": "/geography/",
+    "shared_service_area_unchanged": true
+  },
+  "backup_files": {
+    "app/views/content-page.php": {
+      "path": "storage/backups/geography-contact-redesign-20261207/app-views-content-page.php.bak",
+      "bytes": 7247,
+      "sha256": "f6ecbcb5a2faf3bdf63254f04867514cdea995d4b35e53ce0acfc432f200eeba"
+    },
+    "assets/css/site.css": {
+      "path": "storage/backups/geography-contact-redesign-20261207/assets-css-site.css.bak",
+      "bytes": 14780,
+      "sha256": "32047374d03f700dec21ff6760a5cc15ae43359a0fe03a425fdd833bf994fa6a"
+    }
+  },
+  "updated_files": {
+    "app/views/content-page.php": {
+      "bytes": 7416,
+      "sha256": "4d1e712c1297e2baefe06de51bddb215dcf3b09fdb7f3cd10ee15cef3fdcc4ee"
+    },
+    "assets/css/site.css": {
+      "bytes": 24688,
+      "sha256": "2453f0e0942a92c8ef6b112e4c473cac37a173f744703585bfdea92f5029f3f7"
+    },
+    "app/views/partials/geography-content.php": {
+      "bytes": 17153,
+      "sha256": "97a6310015f1fa5c109ae989de30061c57560a427a3e8ca4876f55e8d33da5a4"
+    }
+  },
+  "php_lint": {
+    "available": true,
+    "files": {
+      "app/views/content-page.php": {
+        "returncode": 0,
+        "stdout": "No syntax errors detected in C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\prom-geography-lint-j8pc3zqp\\0-content-page.php\n",
+        "stderr": ""
+      },
+      "app/views/partials/geography-content.php": {
+        "returncode": 0,
+        "stdout": "No syntax errors detected in C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\prom-geography-lint-j8pc3zqp\\2-geography-content.php\n",
+        "stderr": ""
+      }
+    }
+  },
+  "browser_checks": {
+    "contacts": {
+      "http": 200,
+      "content_card_grids": 0,
+      "contact_form_count": 1,
+      "contact_form_action": "/send-mail.php",
+      "contact_details_count": 1
+    },
+    "geography": {
+      "http": 200,
+      "city_links": 76,
+      "unique_city_urls": 76,
+      "assessment_form_count": 1,
+      "form_action": "/send-mail.php",
+      "form_type": "equipment_quote",
+      "source_page": "/geography/",
+      "legacy_content": {
+        "service_area": 0,
+        "content_intro": 0,
+        "card_grid": 0,
+        "cta_panel": 0,
+        "area_bottom_cta": 0
+      }
+    },
+    "mobile": {
+      "viewport": 390,
+      "geography_scroll_width": 390,
+      "contacts_scroll_width": 390
+    },
+    "/services/": {
+      "http": 200,
+      "shared_service_area_count": 1,
+      "shared_city_links": 76
+    },
+    "/about/": {
+      "http": 200,
+      "shared_service_area_count": 1,
+      "shared_city_links": 76
+    },
+    "/balashiha/": {
+      "http": 200,
+      "shared_service_area_count": 1,
+      "shared_city_links": 76
+    }
+  },
+  "database_modified": false
+}

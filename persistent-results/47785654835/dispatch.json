@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "3294508dcbc0c3fab86fc7175366aabb7671ec1e",
+  "run_id": "47785654835",
+  "manifests": [
+    {
+      "path": "inbox/geography-contact-redesign-20261207.json",
+      "name": "Remove contacts cards and replace only geography page with redesigned city directory and valuation form",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 600,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}

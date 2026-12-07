@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-07T09:01:00.774151+00:00",
+  "finished_at_utc": "2026-12-07T09:01:20.565416+00:00",
+  "total_duration_seconds": 19.791,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "deploy-geography-contact-redesign-20261207",
+      "name": "Deploy page-scoped geography redesign and remove contacts cards; backup, verify and rollback on failure",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 540,
+      "duration_seconds": 19.781,
+      "started_at_utc": "2026-12-07T09:01:00.782212+00:00",
+      "finished_at_utc": "2026-12-07T09:01:20.563402+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\deploy-geography-contact-redesign-20261207\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/deploy-geography-contact-redesign-20261207/workspace",
+      "stdout": "tasks/deploy-geography-contact-redesign-20261207/stdout.log",
+      "stderr": "tasks/deploy-geography-contact-redesign-20261207/stderr.log",
+      "artifacts": [
+        "tasks/deploy-geography-contact-redesign-20261207/artifacts/geography-contact-redesign-report.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
