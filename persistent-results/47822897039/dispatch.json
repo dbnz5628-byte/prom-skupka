@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "01eda18cadeb5e2bff70f8f7a812cdcffcffac45",
+  "run_id": "47822897039",
+  "manifests": [
+    {
+      "path": "inbox/seo-city-template-assets-20261207-01.json",
+      "name": "Inspect city renderer and available social/favicon image assets",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 300,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}

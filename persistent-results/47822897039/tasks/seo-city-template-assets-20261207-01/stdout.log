@@ -1,0 +1,80 @@
+{
+  "files": {
+    "app/views/city-page.php": {
+      "size": 29429,
+      "text_excerpt": "<?php\ndeclare(strict_types=1);\n\nif (!defined('PROM_PREVIEW_BOOTSTRAPPED')) {\n    http_response_code(404);\n    exit;\n}\n\n$cityCatalog = require APP_ROOT . '/config/cities.php';\nif (!isset($citySlug, $cityCatalog[$citySlug]) || $citySlug === 'elektrostal') {\n    http_response_code(404);\n    require APP_ROOT . '/views/404.php';\n    exit;\n}\n$citySeoCatalog = json_decode((string) file_get_contents(APP_ROOT . '/config/city-seo-content.json'), true);\nif (!is_array($citySeoCatalog) || !isset($citySeoCatalog[$citySlug])) {\n    http_response_code(404);\n    require APP_ROOT . '/views/404.php';\n    exit;\n}\n\n$activeCity = $cityCatalog[$citySlug];\n$cityName = (string) $activeCity['name'];\n$citySeo = $citySeoCatalog[$citySlug];\n$relatedCities = is_array($citySeo['related_cities'] ?? null) ? $citySeo['related_cities'] : [];\n$locationPhrase = (string) $citySeo['location_phrase'];\n$canonicalUrl = 'https://prom-skupka.ru/' . rawurlencode((string) $activeCity['slug']) . '/';\n$pageTitle = (string) $citySeo['title'];\n$fullPageTitle = $pageTitle;\n$pageDescription = (string) $citySeo['description'];\n$activePage = 'geography';\n$extraStylesheet = 'assets/css/city-landing.css';\n$socialTitle = $fullPageTitle;\n$socialDescription = $pageDescription;\n$socialUrl = $canonicalUrl;\n$socialImage = 'https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg';\n$socialImageAlt = 'Промышленное холодильное оборудование — пример оборудования PROM-SKUPKA';\n\n$equipmentItems = [\n    [\n        'number' => '01',"
+    },
+    "app/views/city-pages/elektrostal.php": {
+      "size": 36221,
+      "text_excerpt": "<?php\ndeclare(strict_types=1);\n\nif (!defined('PROM_PREVIEW_BOOTSTRAPPED')) {\n    http_response_code(404);\n    exit;\n}\n\n$cityCatalog = require APP_ROOT . '/config/cities.php';\nif (!isset($cityCatalog['elektrostal'])) {\n    http_response_code(404);\n    require APP_ROOT . '/views/404.php';\n    exit;\n}\n\n$activeCity = $cityCatalog['elektrostal'];\n$cityName = (string) $activeCity['name'];\n$pageTitle = 'Выкуп промышленного холодильного оборудования в Электростали';\n$fullPageTitle = $pageTitle . ' | PROM-SKUPKA';\n$pageDescription = 'Выкуп промышленного холодильного оборудования в Электростали: чиллеры, установки и компрессоры. Оценка по фото, демонтаж и вывоз по согласованию.';\n$canonicalUrl = 'https://prom-skupka.ru/elektrostal/';\n$activePage = 'geography';\n$extraStylesheet = 'assets/css/elektrostal-city.css';\n$socialTitle = $fullPageTitle;\n$socialDescription = $pageDescription;\n$socialUrl = $canonicalUrl;\n$socialImage = 'https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg';\n$socialImageAlt = 'Промышленная холодильная машина — пример оборудования PROM-SKUPKA';\n\n$equipmentItems = [\n    [\n        'number' => '01',\n        'title' => 'Холодильные машины и чиллеры',\n        'description' => 'Промышленные чиллеры для охлаждения воды и технологических контуров, холодильные машины и установки в сборе.',\n        'href' => 'equipment/chillers/',\n        'link' => 'Подробнее о выкупе холодильных машин',\n        'icon' => '<path d=\"M12 3v18M4.5 7.5l15 9M4.5 16.5l15-9M5 5l2 2M"
+    },
+    "app/views/header.php": {
+      "size": 5545,
+      "text_excerpt": "<?php\nif (!defined('PROM_PREVIEW_BOOTSTRAPPED')) {\n    http_response_code(404);\n    exit;\n}\nglobal $siteConfig;\n$pageTitle = isset($pageTitle) ? (string) $pageTitle : $siteConfig['site_name'];\n$pageDescription = isset($pageDescription) ? (string) $pageDescription : $siteConfig['tagline'];\n$socialTitle = isset($socialTitle) ? (string) $socialTitle : '';\n$socialDescription = isset($socialDescription) ? (string) $socialDescription : '';\n$socialUrl = isset($socialUrl) ? (string) $socialUrl : '';\n$socialImage = isset($socialImage) ? (string) $socialImage : '';\n$socialImageAlt = isset($socialImageAlt) ? (string) $socialImageAlt : '';\n\n$activePage = isset($activePage) ? (string) $activePage : '';\n?>\n<!doctype html>\n<html lang=\"ru\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <meta name=\"robots\" content=\"index,follow\">\n  <meta name=\"description\" content=\"<?= h($pageDescription) ?>\">\n  <?php $documentTitle = isset($fullPageTitle) ? (string) $fullPageTitle : ($pageTitle . ' — ' . $siteConfig['site_name']); ?>\n  <title><?= h($documentTitle) ?></title>\n<?php if (!empty($canonicalUrl)): ?>\n  <link rel=\"canonical\" href=\"<?= h($canonicalUrl) ?>\">\n<?php endif; ?>\n<?php if ($socialTitle !== '' && $socialDescription !== '' && $socialUrl !== '' && $socialImage !== ''): ?>\n  <meta property=\"og:type\" content=\"website\">\n  <meta property=\"og:locale\" content=\"ru_RU\">\n  <meta property=\"og:site_name\" content=\"PROM-SKUPKA\">\n  <meta property=\""
+    },
+    "app/views/footer.php": {
+      "size": 4189,
+      "text_excerpt": "<?php\nif (!defined('PROM_PREVIEW_BOOTSTRAPPED')) {\n    http_response_code(404);\n    exit;\n}\nglobal $siteConfig;\n?>\n</main>\n<footer class=\"site-footer\">\n  <div class=\"container footer-grid\">\n    <div class=\"footer-brand-block\">\n      <a class=\"brand brand-footer\" href=\"<?= h(preview_url()) ?>\"><span class=\"brand-monogram\" aria-hidden=\"true\">PS</span><span class=\"brand-copy\"><strong>PROM-SKUPKA</strong><small>ПРОМЫШЛЕННЫЙ ХОЛОД</small></span></a>\n      <p>Выкуп промышленного холодильного оборудования, компрессорных агрегатов, испарителей и конденсаторов.</p>\n      <span class=\"footer-region\"><?= h($siteConfig['region']) ?></span>\n    </div>\n    <div>\n      <h2 class=\"footer-heading\">Навигация</h2>\n      <nav class=\"footer-nav\" aria-label=\"Навигация в подвале\">\n        <?php foreach (preview_navigation() as $item): ?>\n          <a href=\"<?= h(preview_url($item['path'])) ?>\"><?= h($item['label']) ?></a>\n        <?php endforeach; ?>\n      </nav>\n    </div>\n    <div>\n      <h2 class=\"footer-heading\">Контакты</h2>\n      <div class=\"footer-contact-list\">\n        <a href=\"tel:<?= h($siteConfig['phone_link']) ?>\"><?= h($siteConfig['phone_display']) ?></a>\n        <a href=\"mailto:<?= h($siteConfig['email']) ?>\"><?= h($siteConfig['email']) ?></a>\n        <a href=\"<?= h($siteConfig['whatsapp_url']) ?>\" target=\"_blank\" rel=\"noopener noreferrer\">WhatsApp</a>\n        <a href=\"<?= h($siteConfig['max_url']) ?>\" target=\"_blank\" rel=\"noopener noreferrer\">MAX</a>\n      </div>\n    </div>\n    <div>"
+    },
+    "app/views/content-page.php": {
+      "size": 7967,
+      "text_excerpt": "<?php\nif (!defined('PROM_PREVIEW_BOOTSTRAPPED')) {\n    http_response_code(404);\n    exit;\n}\n$pageCatalog = require APP_ROOT . '/config/pages.php';\nif (!isset($pageKey, $pageCatalog[$pageKey])) {\n    http_response_code(404);\n    require APP_ROOT . '/views/404.php';\n    exit;\n}\n$page = $pageCatalog[$pageKey];\n$pageTitle = $page['title'];\n$pageDescription = $page['description'];\n$activePage = $page['active'];\n$extraStylesheet = 'assets/css/homepage-legacy.css';\nrequire APP_ROOT . '/views/header.php';\n?>\n<section class=\"page-hero\">\n  <div class=\"container\">\n    <div class=\"breadcrumbs\"><a href=\"<?= h(preview_url()) ?>\">Главная</a><span aria-hidden=\"true\">/</span><span><?= h($page['title']) ?></span></div>\n    <span class=\"eyebrow\"><?= h($page['eyebrow']) ?></span>\n    <h1><?= h($page['title']) ?></h1>\n    <p class=\"hero-lead\"><?= h($page['lead']) ?></p>\n  </div>\n</section>\n\n<?php if ($pageKey === 'geography'): ?>\n  <?php require APP_ROOT . '/views/partials/geography-content.php'; ?>\n<?php elseif ($pageKey === 'gallery'): ?>\n  <?php require APP_ROOT . '/views/partials/gallery-content.php'; ?>\n<?php elseif ($pageKey === 'prices'): ?>\n  <?php require APP_ROOT . '/views/partials/prices-content.php'; ?>\n<?php elseif ($pageKey === 'services'): ?>\n  <?php require APP_ROOT . '/views/partials/services-content.php'; ?>\n<?php elseif ($pageKey === 'equipment'): ?>\n  <?php require APP_ROOT . '/views/partials/equipment-index-content.php'; ?>\n<?php elseif (in_array($pageKey, ['chillers', 'refri"
+    },
+    "index.php": {
+      "size": 771,
+      "text_excerpt": "<?php\nrequire_once __DIR__ . '/app/bootstrap.php';\n$pageTitle = 'Выкуп промышленного холодильного оборудования';\n$fullPageTitle = 'Выкуп промышленного холодильного оборудования — prom-skupka';\n$pageDescription = 'Купим дорого промышленное холодильное оборудование. Выкуп, оценка, демонтаж, погрузка и вывоз по всей России.';\n$activePage = 'home';\n$extraStylesheet = 'assets/css/homepage-legacy.css';\nrequire APP_ROOT . '/views/header.php';\nrequire APP_ROOT . '/views/homepage-legacy-content.php';\nrequire APP_ROOT . '/views/homepage-legacy-scripts.php';\nrequire APP_ROOT . '/views/footer.php';\n"
+    },
+    "assets/event-6-hero-4k.png": {
+      "size": 11382517,
+      "error": null
+    },
+    "assets/prom-skupka-logo-47706179164-47707262061.png": {
+      "size": 833299,
+      "error": null
+    },
+    "assets/favicon.svg": {
+      "size": 371,
+      "text_excerpt": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"16\" fill=\"#073b70\"/><g stroke=\"#55c9f5\" stroke-width=\"4\" stroke-linecap=\"round\" fill=\"none\"><path d=\"M32 9v46M12 20l40 24M12 44l40-24M25 14l7 7 7-7M25 50l7-7 7 7\"/></g><path d=\"M43 7a27 27 0 0 1 14 23\" stroke=\"#ff9a19\" stroke-width=\"4\" stroke-linecap=\"round\" fill=\"none\"/></svg>"
+    },
+    "favicon.ico": {
+      "size": 63909,
+      "error": null
+    },
+    "assets/css/site.css": {
+      "size": 24688,
+      "text_excerpt": ":root{--navy:#073b70;--blue:#087fc3;--orange:#e78308;--ink:#16344d;--muted:#60778a;--pale:#f1f6fa;--line:#dce7ef;--white:#fff;--radius:18px;--shadow:0 12px 32px rgba(7,59,112,.09);--container:1160px}\n*{box-sizing:border-box}\nhtml{scroll-behavior:smooth}\nbody{margin:0;color:var(--ink);background:#fff;font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.6}\na{color:inherit}\nbutton,a{-webkit-tap-highlight-color:transparent}\nimg{max-width:100%;height:auto}\n.container{width:min(var(--container),calc(100% - 40px));margin-inline:auto}\n.skip-link{position:absolute;left:-9999px;top:8px;z-index:1000;padding:10px 14px;background:#fff;color:var(--navy)}\n.skip-link:focus{left:10px}\n.site-header{position:relative;z-index:20;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 4px 20px rgba(7,59,112,.04)}\n.header-row{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:84px}\n.brand{display:inline-flex;align-items:center;gap:11px;text-decoration:none;min-width:190px}\n.brand img{width:44px;height:44px;object-fit:contain}\n.brand-monogram{display:grid;place-items:center;flex:none;width:44px;height:44px;border-radius:13px;background:linear-gradient(145deg,var(--blue),var(--navy));color:#fff;font-weight:900;letter-spacing:-1px}\n.brand-copy{display:grid;line-height:1.15}\n.brand-copy strong{font-size:17px;font-weight:900;letter-spacing:.5px;color:var(--navy)}\n.brand-copy small{margin-top:5px;font-size:9px;font-weight:800;letter-spacing:1.35px;c"
+    }
+  },
+  "http": {
+    "/assets/event-6-hero-4k.png": {
+      "status": 200,
+      "content_type": "image/png",
+      "first_bytes": "89504e470d0a1a0a0000000d4948445200000f0000000870"
+    },
+    "/assets/prom-skupka-logo-47706179164-47707262061.png": {
+      "status": 200,
+      "content_type": "image/png",
+      "first_bytes": "89504e470d0a1a0a0000000d494844520000040000000400"
+    },
+    "/assets/favicon.svg": {
+      "status": 200,
+      "content_type": "image/svg+xml",
+      "first_bytes": "3c73766720786d6c6e733d22687474703a2f2f7777772e77"
+    },
+    "/favicon.ico": {
+      "status": 200,
+      "content_type": "image/x-icon",
+      "first_bytes": "000001000600101000000000200079020000660000002020"
+    },
+    "/assets/favicon-32-47707262061.png": {
+      "status": 200,
+      "content_type": "image/png",
+      "first_bytes": "89504e470d0a1a0a0000000d494844520000002000000020"
+    },
+    "/assets/apple-touch-icon-47707262061.png": {
+      "status": 200,
+      "content_type": "image/png",
+      "first_bytes": "89504e470d0a1a0a0000000d49484452000000b4000000b4"
+    }
+  }
+}
