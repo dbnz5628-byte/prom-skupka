@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "ea29b12bcc59a707d388703c5779a0b76cb47d4f",
+  "run_id": "47783932484",
+  "manifests": [
+    {
+      "path": "inbox/site-tree-inspect-20261207-geography.json",
+      "name": "Read-only document-root inventory to locate contact and geography templates",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 300,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}

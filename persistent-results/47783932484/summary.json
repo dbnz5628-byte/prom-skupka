@@ -1,0 +1,40 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-07T08:49:50.321682+00:00",
+  "finished_at_utc": "2026-12-07T08:49:50.375054+00:00",
+  "total_duration_seconds": 0.052,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "site-tree-read-20261207",
+      "name": "Inventory relevant site files without modifying them",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 240,
+      "duration_seconds": 0.043,
+      "started_at_utc": "2026-12-07T08:49:50.329506+00:00",
+      "finished_at_utc": "2026-12-07T08:49:50.373040+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\site-tree-read-20261207\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/site-tree-read-20261207/workspace",
+      "stdout": "tasks/site-tree-read-20261207/stdout.log",
+      "stderr": "tasks/site-tree-read-20261207/stderr.log",
+      "artifacts": [],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
