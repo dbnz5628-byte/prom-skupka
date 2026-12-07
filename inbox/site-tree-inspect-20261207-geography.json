@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Read-only document-root inventory to locate contact and geography templates",
+  "workers": 1,
+  "timeout_seconds": 300,
+  "tasks": [
+    {
+      "id": "site-tree-read-20261207",
+      "name": "Inventory relevant site files without modifying them",
+      "code": "import json, os\nfrom pathlib import Path\nfrom site_handler import SiteFilesApiClient\n\napi = SiteFilesApiClient.from_environment()\nroot = api.list_dir(\"\", limit=1000)\nitems = api.walk_all(\"\", limit=500, max_depth=5, max_entries=30000, include_hidden=False)\n\ndef entry_path(x):\n    return x.get(\"path\") or x.get(\"relative_path\") or x.get(\"name\") or \"\"\n\ndef entry_type(x):\n    return (x.get(\"type\") or x.get(\"kind\") or \"\").lower()\n\ndirs = []\nfiles = []\nfor item in items:\n    p = entry_path(item)\n    typ = entry_type(item)\n    if typ in (\"directory\", \"dir\", \"folder\") or item.get(\"is_dir\") is True:\n        dirs.append(p)\n    elif typ in (\"file\", \"\"):\n        files.append(p)\n\nkeywords = (\"contact\", \"geograph\", \"page\", \"city\", \"service-area\", \"content\", \"footer\", \"header\", \"index\")\ninteresting = sorted(p for p in files if p.lower().endswith((\".php\", \".css\", \".js\", \".json\")) and any(k in p.lower() for k in keywords))\ntop_dirs = sorted(p for p in dirs if p and p.count(\"/\") <= 1)\nresult = {\n    \"status\": \"success\",\n    \"root_listing_keys\": sorted(root.keys()),\n    \"root_listing_sample\": root.get(\"items\", [])[:80],\n    \"top_directories\": top_dirs[:250],\n    \"relevant_files\": interesting[:500],\n    \"walk_count\": len(items),\n    \"directory_count\": len(dirs),\n    \"file_count\": len(files)\n}\nout = Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"])\nout.mkdir(parents=True, exist_ok=True)\n(out / \"site-tree-summary.json\").write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding=\"utf-8\")\nprint(json.dumps(result, ensure_ascii=False, indent=2))\n",
+      "timeout_seconds": 240
+    }
+  ]
+}
