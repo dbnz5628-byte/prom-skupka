@@ -1,0 +1,1090 @@
+CITY_PAGES_AND_SHARED_SERVICE_AREA=SUCCESS
+{
+  "status": "city_pages_and_shared_service_area_deployed",
+  "site": "https://prom-skupka.ru/",
+  "handler_version": "2.5.0",
+  "site_files_api_reachable": true,
+  "database": {
+    "configured": false,
+    "checked": false,
+    "connected": null
+  },
+  "city_count": 76,
+  "city_groups": [
+    {
+      "group": "Крупные города",
+      "count": 19
+    },
+    {
+      "group": "Средние города",
+      "count": 19
+    },
+    {
+      "group": "Малые города",
+      "count": 38
+    }
+  ],
+  "city_pages": [
+    {
+      "name": "Балашиха",
+      "slug": "balashiha",
+      "path": "/balashiha/"
+    },
+    {
+      "name": "Химки",
+      "slug": "himki",
+      "path": "/himki/"
+    },
+    {
+      "name": "Подольск",
+      "slug": "podolsk",
+      "path": "/podolsk/"
+    },
+    {
+      "name": "Королёв",
+      "slug": "korolev",
+      "path": "/korolev/"
+    },
+    {
+      "name": "Люберцы",
+      "slug": "lyubertsy",
+      "path": "/lyubertsy/"
+    },
+    {
+      "name": "Мытищи",
+      "slug": "mytishchi",
+      "path": "/mytishchi/"
+    },
+    {
+      "name": "Электросталь",
+      "slug": "elektrostal",
+      "path": "/elektrostal/"
+    },
+    {
+      "name": "Коломна",
+      "slug": "kolomna",
+      "path": "/kolomna/"
+    },
+    {
+      "name": "Одинцово",
+      "slug": "odintsovo",
+      "path": "/odintsovo/"
+    },
+    {
+      "name": "Железнодорожный",
+      "slug": "zheleznodorozhnyy",
+      "path": "/zheleznodorozhnyy/"
+    },
+    {
+      "name": "Серпухов",
+      "slug": "serpuhov",
+      "path": "/serpuhov/"
+    },
+    {
+      "name": "Красногорск",
+      "slug": "krasnogorsk",
+      "path": "/krasnogorsk/"
+    },
+    {
+      "name": "Орехово-Зуево",
+      "slug": "orehovo-zuevo",
+      "path": "/orehovo-zuevo/"
+    },
+    {
+      "name": "Щёлково",
+      "slug": "shchelkovo",
+      "path": "/shchelkovo/"
+    },
+    {
+      "name": "Сергиев Посад",
+      "slug": "sergiev-posad",
+      "path": "/sergiev-posad/"
+    },
+    {
+      "name": "Жуковский",
+      "slug": "zhukovskiy",
+      "path": "/zhukovskiy/"
+    },
+    {
+      "name": "Пушкино",
+      "slug": "pushkino",
+      "path": "/pushkino/"
+    },
+    {
+      "name": "Ногинск",
+      "slug": "noginsk",
+      "path": "/noginsk/"
+    },
+    {
+      "name": "Домодедово",
+      "slug": "domodedovo",
+      "path": "/domodedovo/"
+    },
+    {
+      "name": "Раменское",
+      "slug": "ramenskoe",
+      "path": "/ramenskoe/"
+    },
+    {
+      "name": "Долгопрудный",
+      "slug": "dolgoprudnyy",
+      "path": "/dolgoprudnyy/"
+    },
+    {
+      "name": "Воскресенск",
+      "slug": "voskresensk",
+      "path": "/voskresensk/"
+    },
+    {
+      "name": "Реутов",
+      "slug": "reutov",
+      "path": "/reutov/"
+    },
+    {
+      "name": "Клин",
+      "slug": "klin",
+      "path": "/klin/"
+    },
+    {
+      "name": "Лобня",
+      "slug": "lobnya",
+      "path": "/lobnya/"
+    },
+    {
+      "name": "Дубна",
+      "slug": "dubna",
+      "path": "/dubna/"
+    },
+    {
+      "name": "Егорьевск",
+      "slug": "egorevsk",
+      "path": "/egorevsk/"
+    },
+    {
+      "name": "Ступино",
+      "slug": "stupino",
+      "path": "/stupino/"
+    },
+    {
+      "name": "Павловский Посад",
+      "slug": "pavlovskiy-posad",
+      "path": "/pavlovskiy-posad/"
+    },
+    {
+      "name": "Наро-Фоминск",
+      "slug": "naro-fominsk",
+      "path": "/naro-fominsk/"
+    },
+    {
+      "name": "Дмитров",
+      "slug": "dmitrov",
+      "path": "/dmitrov/"
+    },
+    {
+      "name": "Чехов",
+      "slug": "chehov",
+      "path": "/chehov/"
+    },
+    {
+      "name": "Ивантеевка",
+      "slug": "ivanteevka",
+      "path": "/ivanteevka/"
+    },
+    {
+      "name": "Видное",
+      "slug": "vidnoe",
+      "path": "/vidnoe/"
+    },
+    {
+      "name": "Климовск",
+      "slug": "klimovsk",
+      "path": "/klimovsk/"
+    },
+    {
+      "name": "Фрязино",
+      "slug": "fryazino",
+      "path": "/fryazino/"
+    },
+    {
+      "name": "Лыткарино",
+      "slug": "lytkarino",
+      "path": "/lytkarino/"
+    },
+    {
+      "name": "Солнечногорск",
+      "slug": "solnechnogorsk",
+      "path": "/solnechnogorsk/"
+    },
+    {
+      "name": "Дзержинский",
+      "slug": "dzerzhinskiy",
+      "path": "/dzerzhinskiy/"
+    },
+    {
+      "name": "Троицк",
+      "slug": "troitsk",
+      "path": "/troitsk/"
+    },
+    {
+      "name": "Кашира",
+      "slug": "kashira",
+      "path": "/kashira/"
+    },
+    {
+      "name": "Протвино",
+      "slug": "protvino",
+      "path": "/protvino/"
+    },
+    {
+      "name": "Краснознаменск",
+      "slug": "krasnoznamensk",
+      "path": "/krasnoznamensk/"
+    },
+    {
+      "name": "Котельники",
+      "slug": "kotelniki",
+      "path": "/kotelniki/"
+    },
+    {
+      "name": "Истра",
+      "slug": "istra",
+      "path": "/istra/"
+    },
+    {
+      "name": "Щербинка",
+      "slug": "shcherbinka",
+      "path": "/shcherbinka/"
+    },
+    {
+      "name": "Юбилейный",
+      "slug": "yubileynyy",
+      "path": "/yubileynyy/"
+    },
+    {
+      "name": "Шатура",
+      "slug": "shatura",
+      "path": "/shatura/"
+    },
+    {
+      "name": "Можайск",
+      "slug": "mozhaysk",
+      "path": "/mozhaysk/"
+    },
+    {
+      "name": "Ликино-Дулёво",
+      "slug": "likino-dulevo",
+      "path": "/likino-dulevo/"
+    },
+    {
+      "name": "Луховицы",
+      "slug": "luhovitsy",
+      "path": "/luhovitsy/"
+    },
+    {
+      "name": "Дедовск",
+      "slug": "dedovsk",
+      "path": "/dedovsk/"
+    },
+    {
+      "name": "Красноармейск",
+      "slug": "krasnoarmeysk",
+      "path": "/krasnoarmeysk/"
+    },
+    {
+      "name": "Озёры",
+      "slug": "ozery",
+      "path": "/ozery/"
+    },
+    {
+      "name": "Зарайск",
+      "slug": "zaraysk",
+      "path": "/zaraysk/"
+    },
+    {
+      "name": "Лосино-Петровский",
+      "slug": "losino-petrovskiy",
+      "path": "/losino-petrovskiy/"
+    },
+    {
+      "name": "Волоколамск",
+      "slug": "volokolamsk",
+      "path": "/volokolamsk/"
+    },
+    {
+      "name": "Электрогорск",
+      "slug": "elektrogorsk",
+      "path": "/elektrogorsk/"
+    },
+    {
+      "name": "Кубинка",
+      "slug": "kubinka",
+      "path": "/kubinka/"
+    },
+    {
+      "name": "Старая Купавна",
+      "slug": "staraya-kupavna",
+      "path": "/staraya-kupavna/"
+    },
+    {
+      "name": "Куровское",
+      "slug": "kurovskoe",
+      "path": "/kurovskoe/"
+    },
+    {
+      "name": "Хотьково",
+      "slug": "hotkovo",
+      "path": "/hotkovo/"
+    },
+    {
+      "name": "Бронницы",
+      "slug": "bronnitsy",
+      "path": "/bronnitsy/"
+    },
+    {
+      "name": "Черноголовка",
+      "slug": "chernogolovka",
+      "path": "/chernogolovka/"
+    },
+    {
+      "name": "Рошаль",
+      "slug": "roshal",
+      "path": "/roshal/"
+    },
+    {
+      "name": "Пущино",
+      "slug": "pushchino",
+      "path": "/pushchino/"
+    },
+    {
+      "name": "Электроугли",
+      "slug": "elektrougli",
+      "path": "/elektrougli/"
+    },
+    {
+      "name": "Апрелевка",
+      "slug": "aprelevka",
+      "path": "/aprelevka/"
+    },
+    {
+      "name": "Московский",
+      "slug": "moskovskiy",
+      "path": "/moskovskiy/"
+    },
+    {
+      "name": "Голицыно",
+      "slug": "golitsyno",
+      "path": "/golitsyno/"
+    },
+    {
+      "name": "Звенигород",
+      "slug": "zvenigorod",
+      "path": "/zvenigorod/"
+    },
+    {
+      "name": "Пересвет",
+      "slug": "peresvet",
+      "path": "/peresvet/"
+    },
+    {
+      "name": "Руза",
+      "slug": "ruza",
+      "path": "/ruza/"
+    },
+    {
+      "name": "Талдом",
+      "slug": "taldom",
+      "path": "/taldom/"
+    },
+    {
+      "name": "Краснозаводск",
+      "slug": "krasnozavodsk",
+      "path": "/krasnozavodsk/"
+    },
+    {
+      "name": "Яхрома",
+      "slug": "yahroma",
+      "path": "/yahroma/"
+    }
+  ],
+  "shared_component_path": "app/views/partials/service-area.php",
+  "shared_component_homepage_include": true,
+  "shared_component_geography_page_include": true,
+  "shared_component_city_page_include_count": 76,
+  "homepage_city_links": 76,
+  "homepage_original_section_count": 10,
+  "page_hero_background_image": "/assets/event-6-hero-4k.png",
+  "page_hero_routes": [
+    {
+      "path": "/services/",
+      "http": 200,
+      "backgroundImage": "linear-gradient(90deg, rgb(237, 247, 253) 0%, rgba(237, 247, 253, 0.98) 24%, rgba(237, 247, 253, 0.91) 39%, rgba(237, 247, 253, 0.72) 54%, rgba(237, 247, 253, 0.36) 70%, rgba(237, 247, 253, 0.1) 86%, rgba(237, 247, 253, 0) 100%), url(\"https://prom-skupka.ru/assets/event-6-hero-4k.png\")",
+      "height": 380
+    },
+    {
+      "path": "/about/",
+      "http": 200,
+      "backgroundImage": "linear-gradient(90deg, rgb(237, 247, 253) 0%, rgba(237, 247, 253, 0.98) 24%, rgba(237, 247, 253, 0.91) 39%, rgba(237, 247, 253, 0.72) 54%, rgba(237, 247, 253, 0.36) 70%, rgba(237, 247, 253, 0.1) 86%, rgba(237, 247, 253, 0) 100%), url(\"https://prom-skupka.ru/assets/event-6-hero-4k.png\")",
+      "height": 326
+    },
+    {
+      "path": "/equipment/",
+      "http": 200,
+      "backgroundImage": "linear-gradient(90deg, rgb(237, 247, 253) 0%, rgba(237, 247, 253, 0.98) 24%, rgba(237, 247, 253, 0.91) 39%, rgba(237, 247, 253, 0.72) 54%, rgba(237, 247, 253, 0.36) 70%, rgba(237, 247, 253, 0.1) 86%, rgba(237, 247, 253, 0) 100%), url(\"https://prom-skupka.ru/assets/event-6-hero-4k.png\")",
+      "height": 380
+    },
+    {
+      "path": "/prices/",
+      "http": 200,
+      "backgroundImage": "linear-gradient(90deg, rgb(237, 247, 253) 0%, rgba(237, 247, 253, 0.98) 24%, rgba(237, 247, 253, 0.91) 39%, rgba(237, 247, 253, 0.72) 54%, rgba(237, 247, 253, 0.36) 70%, rgba(237, 247, 253, 0.1) 86%, rgba(237, 247, 253, 0) 100%), url(\"https://prom-skupka.ru/assets/event-6-hero-4k.png\")",
+      "height": 326
+    },
+    {
+      "path": "/gallery/",
+      "http": 200,
+      "backgroundImage": "linear-gradient(90deg, rgb(237, 247, 253) 0%, rgba(237, 247, 253, 0.98) 24%, rgba(237, 247, 253, 0.91) 39%, rgba(237, 247, 253, 0.72) 54%, rgba(237, 247, 253, 0.36) 70%, rgba(237, 247, 253, 0.1) 86%, rgba(237, 247, 253, 0) 100%), url(\"https://prom-skupka.ru/assets/event-6-hero-4k.png\")",
+      "height": 380
+    },
+    {
+      "path": "/geography/",
+      "http": 200,
+      "backgroundImage": "linear-gradient(90deg, rgb(237, 247, 253) 0%, rgba(237, 247, 253, 0.98) 24%, rgba(237, 247, 253, 0.91) 39%, rgba(237, 247, 253, 0.72) 54%, rgba(237, 247, 253, 0.36) 70%, rgba(237, 247, 253, 0.1) 86%, rgba(237, 247, 253, 0) 100%), url(\"https://prom-skupka.ru/assets/event-6-hero-4k.png\")",
+      "height": 326
+    },
+    {
+      "path": "/contacts/",
+      "http": 200,
+      "backgroundImage": "linear-gradient(90deg, rgb(237, 247, 253) 0%, rgba(237, 247, 253, 0.98) 24%, rgba(237, 247, 253, 0.91) 39%, rgba(237, 247, 253, 0.72) 54%, rgba(237, 247, 253, 0.36) 70%, rgba(237, 247, 253, 0.1) 86%, rgba(237, 247, 253, 0) 100%), url(\"https://prom-skupka.ru/assets/event-6-hero-4k.png\")",
+      "height": 326
+    }
+  ],
+  "browser_qa": {
+    "page_hero_routes": [
+      {
+        "path": "/services/",
+        "http": 200,
+        "backgroundImage": "linear-gradient(90deg, rgb(237, 247, 253) 0%, rgba(237, 247, 253, 0.98) 24%, rgba(237, 247, 253, 0.91) 39%, rgba(237, 247, 253, 0.72) 54%, rgba(237, 247, 253, 0.36) 70%, rgba(237, 247, 253, 0.1) 86%, rgba(237, 247, 253, 0) 100%), url(\"https://prom-skupka.ru/assets/event-6-hero-4k.png\")",
+        "height": 380
+      },
+      {
+        "path": "/about/",
+        "http": 200,
+        "backgroundImage": "linear-gradient(90deg, rgb(237, 247, 253) 0%, rgba(237, 247, 253, 0.98) 24%, rgba(237, 247, 253, 0.91) 39%, rgba(237, 247, 253, 0.72) 54%, rgba(237, 247, 253, 0.36) 70%, rgba(237, 247, 253, 0.1) 86%, rgba(237, 247, 253, 0) 100%), url(\"https://prom-skupka.ru/assets/event-6-hero-4k.png\")",
+        "height": 326
+      },
+      {
+        "path": "/equipment/",
+        "http": 200,
+        "backgroundImage": "linear-gradient(90deg, rgb(237, 247, 253) 0%, rgba(237, 247, 253, 0.98) 24%, rgba(237, 247, 253, 0.91) 39%, rgba(237, 247, 253, 0.72) 54%, rgba(237, 247, 253, 0.36) 70%, rgba(237, 247, 253, 0.1) 86%, rgba(237, 247, 253, 0) 100%), url(\"https://prom-skupka.ru/assets/event-6-hero-4k.png\")",
+        "height": 380
+      },
+      {
+        "path": "/prices/",
+        "http": 200,
+        "backgroundImage": "linear-gradient(90deg, rgb(237, 247, 253) 0%, rgba(237, 247, 253, 0.98) 24%, rgba(237, 247, 253, 0.91) 39%, rgba(237, 247, 253, 0.72) 54%, rgba(237, 247, 253, 0.36) 70%, rgba(237, 247, 253, 0.1) 86%, rgba(237, 247, 253, 0) 100%), url(\"https://prom-skupka.ru/assets/event-6-hero-4k.png\")",
+        "height": 326
+      },
+      {
+        "path": "/gallery/",
+        "http": 200,
+        "backgroundImage": "linear-gradient(90deg, rgb(237, 247, 253) 0%, rgba(237, 247, 253, 0.98) 24%, rgba(237, 247, 253, 0.91) 39%, rgba(237, 247, 253, 0.72) 54%, rgba(237, 247, 253, 0.36) 70%, rgba(237, 247, 253, 0.1) 86%, rgba(237, 247, 253, 0) 100%), url(\"https://prom-skupka.ru/assets/event-6-hero-4k.png\")",
+        "height": 380
+      },
+      {
+        "path": "/geography/",
+        "http": 200,
+        "backgroundImage": "linear-gradient(90deg, rgb(237, 247, 253) 0%, rgba(237, 247, 253, 0.98) 24%, rgba(237, 247, 253, 0.91) 39%, rgba(237, 247, 253, 0.72) 54%, rgba(237, 247, 253, 0.36) 70%, rgba(237, 247, 253, 0.1) 86%, rgba(237, 247, 253, 0) 100%), url(\"https://prom-skupka.ru/assets/event-6-hero-4k.png\")",
+        "height": 326
+      },
+      {
+        "path": "/contacts/",
+        "http": 200,
+        "backgroundImage": "linear-gradient(90deg, rgb(237, 247, 253) 0%, rgba(237, 247, 253, 0.98) 24%, rgba(237, 247, 253, 0.91) 39%, rgba(237, 247, 253, 0.72) 54%, rgba(237, 247, 253, 0.36) 70%, rgba(237, 247, 253, 0.1) 86%, rgba(237, 247, 253, 0) 100%), url(\"https://prom-skupka.ru/assets/event-6-hero-4k.png\")",
+        "height": 326
+      }
+    ],
+    "city_pages": [
+      {
+        "slug": "balashiha",
+        "name": "Балашиха",
+        "http": 200
+      },
+      {
+        "slug": "himki",
+        "name": "Химки",
+        "http": 200
+      },
+      {
+        "slug": "podolsk",
+        "name": "Подольск",
+        "http": 200
+      },
+      {
+        "slug": "korolev",
+        "name": "Королёв",
+        "http": 200
+      },
+      {
+        "slug": "lyubertsy",
+        "name": "Люберцы",
+        "http": 200
+      },
+      {
+        "slug": "mytishchi",
+        "name": "Мытищи",
+        "http": 200
+      },
+      {
+        "slug": "elektrostal",
+        "name": "Электросталь",
+        "http": 200
+      },
+      {
+        "slug": "kolomna",
+        "name": "Коломна",
+        "http": 200
+      },
+      {
+        "slug": "odintsovo",
+        "name": "Одинцово",
+        "http": 200
+      },
+      {
+        "slug": "zheleznodorozhnyy",
+        "name": "Железнодорожный",
+        "http": 200
+      },
+      {
+        "slug": "serpuhov",
+        "name": "Серпухов",
+        "http": 200
+      },
+      {
+        "slug": "krasnogorsk",
+        "name": "Красногорск",
+        "http": 200
+      },
+      {
+        "slug": "orehovo-zuevo",
+        "name": "Орехово-Зуево",
+        "http": 200
+      },
+      {
+        "slug": "shchelkovo",
+        "name": "Щёлково",
+        "http": 200
+      },
+      {
+        "slug": "sergiev-posad",
+        "name": "Сергиев Посад",
+        "http": 200
+      },
+      {
+        "slug": "zhukovskiy",
+        "name": "Жуковский",
+        "http": 200
+      },
+      {
+        "slug": "pushkino",
+        "name": "Пушкино",
+        "http": 200
+      },
+      {
+        "slug": "noginsk",
+        "name": "Ногинск",
+        "http": 200
+      },
+      {
+        "slug": "domodedovo",
+        "name": "Домодедово",
+        "http": 200
+      },
+      {
+        "slug": "ramenskoe",
+        "name": "Раменское",
+        "http": 200
+      },
+      {
+        "slug": "dolgoprudnyy",
+        "name": "Долгопрудный",
+        "http": 200
+      },
+      {
+        "slug": "voskresensk",
+        "name": "Воскресенск",
+        "http": 200
+      },
+      {
+        "slug": "reutov",
+        "name": "Реутов",
+        "http": 200
+      },
+      {
+        "slug": "klin",
+        "name": "Клин",
+        "http": 200
+      },
+      {
+        "slug": "lobnya",
+        "name": "Лобня",
+        "http": 200
+      },
+      {
+        "slug": "dubna",
+        "name": "Дубна",
+        "http": 200
+      },
+      {
+        "slug": "egorevsk",
+        "name": "Егорьевск",
+        "http": 200
+      },
+      {
+        "slug": "stupino",
+        "name": "Ступино",
+        "http": 200
+      },
+      {
+        "slug": "pavlovskiy-posad",
+        "name": "Павловский Посад",
+        "http": 200
+      },
+      {
+        "slug": "naro-fominsk",
+        "name": "Наро-Фоминск",
+        "http": 200
+      },
+      {
+        "slug": "dmitrov",
+        "name": "Дмитров",
+        "http": 200
+      },
+      {
+        "slug": "chehov",
+        "name": "Чехов",
+        "http": 200
+      },
+      {
+        "slug": "ivanteevka",
+        "name": "Ивантеевка",
+        "http": 200
+      },
+      {
+        "slug": "vidnoe",
+        "name": "Видное",
+        "http": 200
+      },
+      {
+        "slug": "klimovsk",
+        "name": "Климовск",
+        "http": 200
+      },
+      {
+        "slug": "fryazino",
+        "name": "Фрязино",
+        "http": 200
+      },
+      {
+        "slug": "lytkarino",
+        "name": "Лыткарино",
+        "http": 200
+      },
+      {
+        "slug": "solnechnogorsk",
+        "name": "Солнечногорск",
+        "http": 200
+      },
+      {
+        "slug": "dzerzhinskiy",
+        "name": "Дзержинский",
+        "http": 200
+      },
+      {
+        "slug": "troitsk",
+        "name": "Троицк",
+        "http": 200
+      },
+      {
+        "slug": "kashira",
+        "name": "Кашира",
+        "http": 200
+      },
+      {
+        "slug": "protvino",
+        "name": "Протвино",
+        "http": 200
+      },
+      {
+        "slug": "krasnoznamensk",
+        "name": "Краснознаменск",
+        "http": 200
+      },
+      {
+        "slug": "kotelniki",
+        "name": "Котельники",
+        "http": 200
+      },
+      {
+        "slug": "istra",
+        "name": "Истра",
+        "http": 200
+      },
+      {
+        "slug": "shcherbinka",
+        "name": "Щербинка",
+        "http": 200
+      },
+      {
+        "slug": "yubileynyy",
+        "name": "Юбилейный",
+        "http": 200
+      },
+      {
+        "slug": "shatura",
+        "name": "Шатура",
+        "http": 200
+      },
+      {
+        "slug": "mozhaysk",
+        "name": "Можайск",
+        "http": 200
+      },
+      {
+        "slug": "likino-dulevo",
+        "name": "Ликино-Дулёво",
+        "http": 200
+      },
+      {
+        "slug": "luhovitsy",
+        "name": "Луховицы",
+        "http": 200
+      },
+      {
+        "slug": "dedovsk",
+        "name": "Дедовск",
+        "http": 200
+      },
+      {
+        "slug": "krasnoarmeysk",
+        "name": "Красноармейск",
+        "http": 200
+      },
+      {
+        "slug": "ozery",
+        "name": "Озёры",
+        "http": 200
+      },
+      {
+        "slug": "zaraysk",
+        "name": "Зарайск",
+        "http": 200
+      },
+      {
+        "slug": "losino-petrovskiy",
+        "name": "Лосино-Петровский",
+        "http": 200
+      },
+      {
+        "slug": "volokolamsk",
+        "name": "Волоколамск",
+        "http": 200
+      },
+      {
+        "slug": "elektrogorsk",
+        "name": "Электрогорск",
+        "http": 200
+      },
+      {
+        "slug": "kubinka",
+        "name": "Кубинка",
+        "http": 200
+      },
+      {
+        "slug": "staraya-kupavna",
+        "name": "Старая Купавна",
+        "http": 200
+      },
+      {
+        "slug": "kurovskoe",
+        "name": "Куровское",
+        "http": 200
+      },
+      {
+        "slug": "hotkovo",
+        "name": "Хотьково",
+        "http": 200
+      },
+      {
+        "slug": "bronnitsy",
+        "name": "Бронницы",
+        "http": 200
+      },
+      {
+        "slug": "chernogolovka",
+        "name": "Черноголовка",
+        "http": 200
+      },
+      {
+        "slug": "roshal",
+        "name": "Рошаль",
+        "http": 200
+      },
+      {
+        "slug": "pushchino",
+        "name": "Пущино",
+        "http": 200
+      },
+      {
+        "slug": "elektrougli",
+        "name": "Электроугли",
+        "http": 200
+      },
+      {
+        "slug": "aprelevka",
+        "name": "Апрелевка",
+        "http": 200
+      },
+      {
+        "slug": "moskovskiy",
+        "name": "Московский",
+        "http": 200
+      },
+      {
+        "slug": "golitsyno",
+        "name": "Голицыно",
+        "http": 200
+      },
+      {
+        "slug": "zvenigorod",
+        "name": "Звенигород",
+        "http": 200
+      },
+      {
+        "slug": "peresvet",
+        "name": "Пересвет",
+        "http": 200
+      },
+      {
+        "slug": "ruza",
+        "name": "Руза",
+        "http": 200
+      },
+      {
+        "slug": "taldom",
+        "name": "Талдом",
+        "http": 200
+      },
+      {
+        "slug": "krasnozavodsk",
+        "name": "Краснозаводск",
+        "http": 200
+      },
+      {
+        "slug": "yahroma",
+        "name": "Яхрома",
+        "http": 200
+      }
+    ],
+    "desktop_mobile": {
+      "mobile_samples": [
+        {
+          "path": "/services/",
+          "http": 200,
+          "width": 390,
+          "scrollWidth": 390,
+          "pageHero": true,
+          "pageHeroImage": "linear-gradient(90deg, rgb(237, 247, 253) 0%, rgba(237, 247, 253, 0.98) 24%, rgba(237, 247, 253, 0.91) 39%, rgba(237, 247, 253, 0.72) 54%, rgba(237, 247, 253, 0.36) 70%, rgba(237, 247, 253, 0.1) 86%, rgba(237, 247, 253, 0) 100%), url(\"https://prom-skupka.ru/assets/event-6-hero-4k.png\")",
+          "serviceArea": false,
+          "serviceAreaLinks": 0
+        },
+        {
+          "path": "/balashiha/",
+          "http": 200,
+          "width": 390,
+          "scrollWidth": 390,
+          "pageHero": true,
+          "pageHeroImage": "linear-gradient(90deg, rgb(237, 247, 253) 0%, rgba(237, 247, 253, 0.98) 24%, rgba(237, 247, 253, 0.91) 39%, rgba(237, 247, 253, 0.72) 54%, rgba(237, 247, 253, 0.36) 70%, rgba(237, 247, 253, 0.1) 86%, rgba(237, 247, 253, 0) 100%), url(\"https://prom-skupka.ru/assets/event-6-hero-4k.png\")",
+          "serviceArea": true,
+          "serviceAreaLinks": 76
+        },
+        {
+          "path": "/naro-fominsk/",
+          "http": 200,
+          "width": 390,
+          "scrollWidth": 390,
+          "pageHero": true,
+          "pageHeroImage": "linear-gradient(90deg, rgb(237, 247, 253) 0%, rgba(237, 247, 253, 0.98) 24%, rgba(237, 247, 253, 0.91) 39%, rgba(237, 247, 253, 0.72) 54%, rgba(237, 247, 253, 0.36) 70%, rgba(237, 247, 253, 0.1) 86%, rgba(237, 247, 253, 0) 100%), url(\"https://prom-skupka.ru/assets/event-6-hero-4k.png\")",
+          "serviceArea": true,
+          "serviceAreaLinks": 76
+        },
+        {
+          "path": "/likino-dulevo/",
+          "http": 200,
+          "width": 390,
+          "scrollWidth": 390,
+          "pageHero": true,
+          "pageHeroImage": "linear-gradient(90deg, rgb(237, 247, 253) 0%, rgba(237, 247, 253, 0.98) 24%, rgba(237, 247, 253, 0.91) 39%, rgba(237, 247, 253, 0.72) 54%, rgba(237, 247, 253, 0.36) 70%, rgba(237, 247, 253, 0.1) 86%, rgba(237, 247, 253, 0) 100%), url(\"https://prom-skupka.ru/assets/event-6-hero-4k.png\")",
+          "serviceArea": true,
+          "serviceAreaLinks": 76
+        }
+      ]
+    },
+    "home_navigation": {
+      "http": 200,
+      "sections": 10,
+      "service_area_count": 1,
+      "city_link_count": 76,
+      "hrefs_match_all_cities": true,
+      "first_city_click_url": "https://prom-skupka.ru/balashiha/",
+      "hero_background": "linear-gradient(90deg, rgb(237, 247, 253) 0%, rgba(237, 247, 253, 0.98) 24%, rgba(237, 247, 253, 0.91) 39%, rgba(237, 247, 253, 0.72) 54%, rgba(237, 247, 253, 0.36) 70%, rgba(237, 247, 253, 0.1) 86%, rgba(237, 247, 253, 0) 100%), url(\"https://prom-skupka.ru/assets/event-6-hero-4k.png\")",
+      "scroll_width": 1440,
+      "console_errors": [],
+      "bad_responses": []
+    }
+  },
+  "sitemap": {
+    "path": "sitemap.xml",
+    "url_count": 91,
+    "city_url_count": 76
+  },
+  "modified_files": {
+    "app/views/header.php": {
+      "original_sha256": "374b421658c0e19e6f695684bd968332aa0f22e9dbee8e8c146d61558a09d633",
+      "new_sha256": "c177782f0d4e738c51744e14ca4bbe8e6905f42a0d01e469b3ae7c95684aa95d"
+    },
+    "app/views/homepage-legacy-content.php": {
+      "original_sha256": "dd09e0d371437d5e4fdf1d3f069f781749e25e8d0e3feb349c660783ef9b4676",
+      "new_sha256": "eb08d40f5203da44e13655d3731a021b2cd456bb839c4013ad0cd34e0b1cc8dc"
+    },
+    "app/views/homepage-legacy-scripts.php": {
+      "original_sha256": "36a103c84d000b2a2a05853eb69db9dc7d424398663a973a7d63f63b62e39bda",
+      "new_sha256": "2617bc32f60f3a72919c5cd85246c6fbc4574d6f49d164688a6e2d7dd759d2ed"
+    },
+    "app/views/content-page.php": {
+      "original_sha256": "ad188cc95050fb3893f75bde5e2d79f6915ccbdb69df01a9df62b68a62713c27",
+      "new_sha256": "7809ab72a7f815f403f24845d23f868250bf7c559673484f39632e4739d73a95"
+    },
+    "assets/css/site.css": {
+      "original_sha256": "78466935debdfd9b6da02e600286d867e0389616af230842dd9ce364d62c86f1",
+      "new_sha256": "8908fbb1034507b514a610730f3b9c949b0dc7df55daaf808a6c0dabdec2ec50"
+    }
+  },
+  "new_shared_files": {
+    "app/config/cities.php": "df3c5d5545cf2afc7e808a60d8763fb0a45a7a651b079a61c4e958eac64be8bb",
+    "app/views/city-page.php": "bfa17c387c1aa881ac408d01d8e4e3236e6804ceeaaf12c3789ab08d92b2e91e",
+    "app/views/partials/service-area.php": "7571a739696497f0d52be126170b774bd34b5ffd7cdfa3b9a6e30a9c6c4f752c",
+    "sitemap.xml": "b3f09c13019ecf1801bcba38912f1d6b43e68ac4ca7571d6d433bf62cb4166d2"
+  },
+  "new_city_index_files": {
+    "balashiha/index.php": "6d5bcc2f03442d49574f1e68db443a801c3f3339272277392c3f991ceecc46ac",
+    "himki/index.php": "5cb1ce126b3f5f45e67cb902d434208c7b52cd9db51560603b982593cfbeb134",
+    "podolsk/index.php": "d6eb1c7189304300410ecd12f7181e11195441f3b34edb9b7cd9d4c08cab2de3",
+    "korolev/index.php": "89de97f9ea7a13b565f5b291a9fc7d23116183524382338c3855987b6039cd35",
+    "lyubertsy/index.php": "80b8671a0b2067cd5864ed66df5cdb66406f7860090716aaf1bd0f8a584fa435",
+    "mytishchi/index.php": "9b9fb71a4f291f76927d17fe72c9409caeb0f06a3d92ce938ced8fec3bc4d94b",
+    "elektrostal/index.php": "dbfeabab2c7f77bae31542abcb8f7bd304ab2ab24665d7e1e2e22a4865c3dc2a",
+    "kolomna/index.php": "0b07312b761eedafde535e0c8274413f2ab007714f9955462d9351dbe1c2b999",
+    "odintsovo/index.php": "804775496550b1ef45edac36143833256d7f8c77e5934886d2b04f936668e189",
+    "zheleznodorozhnyy/index.php": "5d3332a42717169405ded4f8189d23e1941a81dc893283474ecf711c19d83f1a",
+    "serpuhov/index.php": "f2f9e9b225ea297902a58e50dc3781b453302934cdae2f2bb188432e8f95150a",
+    "krasnogorsk/index.php": "6897b17cf1ad4893238fd57b4902083376a8e84da2233d3abf5addf3f9b06f66",
+    "orehovo-zuevo/index.php": "a0641c1d05253ab4735cb021aa74844e717e4306cef16d5b436d04ee4e2a1323",
+    "shchelkovo/index.php": "8d48aab44053ea0aa3e95357fae26db962f2deba329d9a94bb61c030dba58eec",
+    "sergiev-posad/index.php": "90a94cf0ade1ccd8715735c75e31b43e6bb08b1a2bf04fefafb88823a3bea3e4",
+    "zhukovskiy/index.php": "c10eeaccc09a120fa17441f7b65db2b3fb6118183d565373e5303257244dba1d",
+    "pushkino/index.php": "ef746d3ba61cc1454e22f7dbce909ffa4c1d46a4299cc97be834035ea1f334ca",
+    "noginsk/index.php": "60b92aafae954373b5c3f2ee2369f861e56512a9e57ed1ef7027cc845b824128",
+    "domodedovo/index.php": "a6d0de922bae760c92b4ead46a10ff095b9999302dad8674569c211c45bba26c",
+    "ramenskoe/index.php": "bcbd3799a7eed402d04539351cebf1882bf2afcc9892fee326288f63724077bb",
+    "dolgoprudnyy/index.php": "e74e138e7abd2250976e6784a8be43c398f7d6c4c9f2461b27c7021e457ebd5d",
+    "voskresensk/index.php": "4812dd3e06ea6f6242afddbd0006b68a0b083dae6ebe5f25982d32b29ec77445",
+    "reutov/index.php": "4528fe44d364d8dbc3e99ac25770a55a218914c21898312e7260ef5c7d50dfc7",
+    "klin/index.php": "b94cae72c3490ee979ec9ca62d42d5abefb68cb69d9c3f01099820b2f08a4306",
+    "lobnya/index.php": "8c27fd7da0f382073086aeec9cdf15170d929d1f086b1ae403f0178a901c0b10",
+    "dubna/index.php": "c6ef08c8f7f5f4272b1b64f23657c04c93dd209d021db8e2d61a761c17c07ff0",
+    "egorevsk/index.php": "b1b5e08d854feaa3a35c85de4ab50ae96f35055398ca8735b60a7aa3b69a0003",
+    "stupino/index.php": "83319fe88c43832e5bc72d2e1240d052b74dc04e6b45f1636aaa3c8083a9f84f",
+    "pavlovskiy-posad/index.php": "32dffb159eb400f6b22fb1d3b702879c10cb4383e4e664dc74df1559ee76a93d",
+    "naro-fominsk/index.php": "a1926289f30f389fe0cbcae7ed92b21476744d578a1949e3d0005d997b4f28f7",
+    "dmitrov/index.php": "795b088dda805068e7a0aad3a48c266a1b969d89e3f917b08f5af36eed68db75",
+    "chehov/index.php": "1a8c493eb666c4c2582a01c1d15e0f948fbe0d6d4e9078d8ad29171691ba888d",
+    "ivanteevka/index.php": "3405c9a663124d94241cd9fe1ff955e2bd471eb84d7b33976e14390a9bdf640a",
+    "vidnoe/index.php": "c5a05384206d15969df8c1643458c339b20949d02716ef76a58b0cbbedba0ef0",
+    "klimovsk/index.php": "16fac86eb436b409e5eba11c3ca01daceeda5ec9c77c866b387447c768fe4058",
+    "fryazino/index.php": "ace947320c4d98f2a9b646a166ad544ee683e760450f319c734a09afd1d20523",
+    "lytkarino/index.php": "9f3de48c576671185c580d7543895c6f5777549ef28e2ca8e3f4058ebe82077e",
+    "solnechnogorsk/index.php": "a8e95f65673b4d7e9a330b70920ee75f45f6cc152eed42e142700a4ec0e05a7d",
+    "dzerzhinskiy/index.php": "4f4b0a417c8ff53f2f2d7018107d3188d1fc532f7043803f1c53c67611910f23",
+    "troitsk/index.php": "0ee52d30b2c4be9b6783d5570e086d289cb8ecc3c7cde5a209ef243c37c1ade2",
+    "kashira/index.php": "a6b57aad54396bd612e0c6654d857851d14a426658c8be76af628efae3863077",
+    "protvino/index.php": "968ed2667003c885cd29320a1c64ea0fef81ec84e0ae255d43fa2c892c40313b",
+    "krasnoznamensk/index.php": "313b9d8267978301e7215cbeb15ba660aedb7d10f28024f4c458d3c812267532",
+    "kotelniki/index.php": "559b46c1d31f36e35d76e1c729a9e73258f9b44079fa8a81d53a7bd457563911",
+    "istra/index.php": "77453de1a6966be8fe9ba6fc95eb32bf6782b11ee1246edff6a9e93fb043f575",
+    "shcherbinka/index.php": "d89acb5eea68d514fce9b21d9ed058bf2b5c903cb26471be2558b3b5362bd36e",
+    "yubileynyy/index.php": "8dccf756cb367218db6d47909d4588871782062d2998a3e519f26c6bf7e21b6a",
+    "shatura/index.php": "6272561e075d9e50332559ba38a17097e91b3145f0175ff4ae327dc00e5b6265",
+    "mozhaysk/index.php": "c56567830a5ad4027c1deb4cde7086369f3016b6e7e924037970f05665884b39",
+    "likino-dulevo/index.php": "915bfbc16879cbd0721329c23f423c04124be160e476ec183edd077c1fa8230a",
+    "luhovitsy/index.php": "5f1ed1ed943efaec09c81cbff4ee1b4361d97ad1096773afe494489891111ac9",
+    "dedovsk/index.php": "a421bdc86be216cf440c65a3c2cc136466175c7dd30628203e947f147dc1d30b",
+    "krasnoarmeysk/index.php": "982dbb5c1dcd9ba0e63b096bea5346d0063b7ae12669d0f7c2cd9940daabe03f",
+    "ozery/index.php": "73a4e0a2d200ea9f890d27052bab4811ccc57b7c7c3cca4793ed3d4271267f53",
+    "zaraysk/index.php": "dc69b28490fe4c816fc51fe5e2d5991de4c13bcfc29a096b51bcb08578913ae2",
+    "losino-petrovskiy/index.php": "73f8dad83a89348f78259185954a80f70519a6d39041e006cdc6c1df91c48abb",
+    "volokolamsk/index.php": "76635dd643eaa9c5101ea11cc9a27f0591734a8f801c70a6c1bd5a7d697998a5",
+    "elektrogorsk/index.php": "63aa700c61a7f20665925d27654da6897012255341b4edc4c4f0639f92459f11",
+    "kubinka/index.php": "317aa0dd6602c27b88bf70104a8cd4dbe5901f9e2de7eee9c3e920c0f1459256",
+    "staraya-kupavna/index.php": "48ac8276ac8d85bdcabb6d443be593206be76e1ccf1f52210149e94945643428",
+    "kurovskoe/index.php": "5031cea5561ba642b97edc05d0858eefe1a7548977f6e16304c27b414783ef65",
+    "hotkovo/index.php": "613f4c3eccf39120503f0362fa934da26431b5dc5e5757d7fe5e422616f0dab2",
+    "bronnitsy/index.php": "cbf59fbdaaa36099c58457981c3f4279701738946476e394a8562dd51d453742",
+    "chernogolovka/index.php": "43cfe42956197847b61e196c32aabf9caa14c5e0a21d92d57b9f8c00c064bcca",
+    "roshal/index.php": "fb6fd68b58c276852fcc53a6063ff9f0c2e9bed19e315927a938f39b46c29b55",
+    "pushchino/index.php": "a3f17466eabcceb049ce55cf30bae30675c874b9c2d925b9a0a7f8737473a41c",
+    "elektrougli/index.php": "77ee71440e0abbdc5b528a7544fcaf4c8142a4381534a1705bd065713c9675eb",
+    "aprelevka/index.php": "3d61c75a169435324f3f0eb4d5b832f0bb5283600b62e78f72e986082f952645",
+    "moskovskiy/index.php": "06ab3cce48e439c71a8f9024bf0fe8d91b7d403b65e0d262d7659ca675b488ff",
+    "golitsyno/index.php": "e60aa22868892d4f6a110c58bd5451163a690d0b0703b637fb244d6a5832c7a9",
+    "zvenigorod/index.php": "25366514d3ee1e5b69290273a20f6b14dbc1216bd8ad4c0b84556729872244fd",
+    "peresvet/index.php": "87575f04a74eff03acac9e43a0ef781eff123535d49312ca40258eb857750ffd",
+    "ruza/index.php": "2b7b333c7c9e6ca67adf96f1bb8eb9176bc0ff78613f8c946b1590178c513b8b",
+    "taldom/index.php": "a55b103e8b64adfa827762a4cfe0527c2dae795e2922f2b5fd2caae23b78536a",
+    "krasnozavodsk/index.php": "7bfadb5e253d54769d2671a3a31a32d282862a4004b097c8b74b57a49bdad258",
+    "yahroma/index.php": "8d6fc0d1807ebd2b5b941a3388e7ede871e6d1ef31e1516df67ec8268d3d11b6"
+  },
+  "backups": {
+    "app/views/header.php": {
+      "path": "storage/backups/city-pages-shared-area-20261207/header.php",
+      "sha256": "374b421658c0e19e6f695684bd968332aa0f22e9dbee8e8c146d61558a09d633",
+      "bytes": 3162
+    },
+    "app/views/homepage-legacy-content.php": {
+      "path": "storage/backups/city-pages-shared-area-20261207/homepage-legacy-content.php",
+      "sha256": "dd09e0d371437d5e4fdf1d3f069f781749e25e8d0e3feb349c660783ef9b4676",
+      "bytes": 76230
+    },
+    "app/views/homepage-legacy-scripts.php": {
+      "path": "storage/backups/city-pages-shared-area-20261207/homepage-legacy-scripts.php",
+      "sha256": "36a103c84d000b2a2a05853eb69db9dc7d424398663a973a7d63f63b62e39bda",
+      "bytes": 12279
+    },
+    "app/views/content-page.php": {
+      "path": "storage/backups/city-pages-shared-area-20261207/content-page.php",
+      "sha256": "ad188cc95050fb3893f75bde5e2d79f6915ccbdb69df01a9df62b68a62713c27",
+      "bytes": 2801
+    },
+    "assets/css/site.css": {
+      "path": "storage/backups/city-pages-shared-area-20261207/site.css",
+      "sha256": "78466935debdfd9b6da02e600286d867e0389616af230842dd9ce364d62c86f1",
+      "bytes": 8104
+    }
+  },
+  "original_index_html_preserved": true,
+  "root_index_php_preserved": true,
+  "root_htaccess_preserved": true,
+  "protected_site_handler_unchanged": true,
+  "config_directory_modified": false,
+  "database_modified": false,
+  "credentials_emitted": false,
+  "rollback_performed": false
+}
