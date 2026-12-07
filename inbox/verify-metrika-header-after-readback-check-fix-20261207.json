@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Read back and verify Yandex Metrika script after initial validator count mismatch",
+  "workers": 1,
+  "timeout_seconds": 180,
+  "tasks": [
+    {
+      "id": "verify-metrika-readback",
+      "name": "Verify one script in head and noscript fallback after body; confirm original backup",
+      "code": "import os,sys,json,hashlib\nfrom pathlib import Path\nsys.path.insert(0,os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient\napi=SiteFilesApiClient.from_environment()\npath=\"app/views/header.php\"\nheader=api.read_bytes(path).decode(\"utf-8-sig\")\nbackup_path=\"storage/backups/yandex-metrika-114928292-20261207/header.php\"\nbackup=api.read_bytes(backup_path).decode(\"utf-8-sig\")\nchecks={\n \"counter_script_once\":header.count(\"<!-- Yandex.Metrika counter -->\")==1 and header.count(\"<!-- /Yandex.Metrika counter -->\")==1,\n \"js_src_once\":header.count(\"https://mc.yandex.ru/metrika/tag.js?id=114928292\")==1,\n \"init_once\":header.count(\"ym(114928292, 'init'\")==1,\n \"noscript_pixel_once\":header.count(\"https://mc.yandex.ru/watch/114928292\")==1,\n \"script_in_head\":header.index(\"<!-- Yandex.Metrika counter -->\")<header.index(\"</head>\"),\n \"noscript_after_body_before_header\":header.index(\"<body>\")<header.index(\"<noscript><div><img src=\")<header.index(\"<header\"),\n \"only_one_ym_init\":header.count(\"ym(114928292, 'init'\")==1,\n \"backup_is_original\": \"114928292\" not in backup and backup.count(\"</head>\")==1 and backup.count(\"<body>\")==1,\n}\nresult={\n \"status\":\"success\" if all(checks.values()) else \"failed\",\n \"file\":path,\"backup\":backup_path,\n \"checks\":checks,\"checks_passed\":sum(checks.values()),\"checks_total\":len(checks),\n \"counter_id_text_occurrences\":header.count(\"114928292\"),\n \"header_sha256\":hashlib.sha256(header.encode(\"utf-8\")).hexdigest(),\n \"backup_sha256\":hashlib.sha256(backup.encode(\"utf-8\")).hexdigest(),\n \"database_modified\":False\n}\nout=Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"]); out.mkdir(parents=True,exist_ok=True)\n(out/\"metrika-header-readback-verification.json\").write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding=\"utf-8\")\nprint(json.dumps(result,ensure_ascii=False,indent=2))\nif not all(checks.values()): raise RuntimeError(\"Metrika header read-back verification failed.\")\n",
+      "timeout_seconds": 150
+    }
+  ]
+}
