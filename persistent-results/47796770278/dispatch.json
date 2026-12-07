@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "60e3fef18583c7e232c059ec9165b411abed29e4",
+  "run_id": "47796770278",
+  "manifests": [
+    {
+      "path": "inbox/read-mail-handler-and-city-targets-20261207.json",
+      "name": "Inspect email form contract and Elektrostal target files before writing",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 180,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}

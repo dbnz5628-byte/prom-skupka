@@ -1,0 +1,40 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-07T10:07:02.432485+00:00",
+  "finished_at_utc": "2026-12-07T10:07:05.363331+00:00",
+  "total_duration_seconds": 2.932,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "inspect-mail-and-targets",
+      "name": "Read form handler contract and inspect target file existence/hashes",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 120,
+      "duration_seconds": 2.922,
+      "started_at_utc": "2026-12-07T10:07:02.439911+00:00",
+      "finished_at_utc": "2026-12-07T10:07:05.363331+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\inspect-mail-and-targets\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/inspect-mail-and-targets/workspace",
+      "stdout": "tasks/inspect-mail-and-targets/stdout.log",
+      "stderr": "tasks/inspect-mail-and-targets/stderr.log",
+      "artifacts": [],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
