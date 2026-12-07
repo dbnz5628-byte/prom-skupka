@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-07T09:56:06.568847+00:00",
+  "finished_at_utc": "2026-12-07T09:56:08.565035+00:00",
+  "total_duration_seconds": 1.995,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "site-handler-preflight",
+      "name": "Read-only Site Handler preflight",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 150,
+      "duration_seconds": 1.988,
+      "started_at_utc": "2026-12-07T09:56:06.574880+00:00",
+      "finished_at_utc": "2026-12-07T09:56:08.563024+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\prom-skupka\\prom-skupka\\sandbox\\tasks\\site_handler_preflight.py"
+      ],
+      "workspace": "tasks/site-handler-preflight/workspace",
+      "stdout": "tasks/site-handler-preflight/stdout.log",
+      "stderr": "tasks/site-handler-preflight/stderr.log",
+      "artifacts": [
+        "tasks/site-handler-preflight/artifacts/site-handler-preflight.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "8b88d57290e47f01e98647c2e986aa825799fbe8",
+  "run_id": "47794946815",
+  "manifests": [
+    {
+      "path": "inbox/site-preflight-elektrostal-20261207-1255.json",
+      "name": "Read-only Site Handler preflight before Elektrostal city page",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 180,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}
