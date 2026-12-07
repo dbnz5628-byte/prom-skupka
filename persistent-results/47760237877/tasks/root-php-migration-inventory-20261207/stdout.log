@@ -1,0 +1,303 @@
+{
+  "status": "success",
+  "root_items": [
+    {
+      "name": "assets",
+      "path": "assets",
+      "type": "directory"
+    },
+    {
+      "name": "cloud-agent",
+      "path": "cloud-agent",
+      "type": "directory"
+    },
+    {
+      "name": "config",
+      "path": "config",
+      "type": "directory"
+    },
+    {
+      "name": "favicon-47706996485.ico",
+      "path": "favicon-47706996485.ico",
+      "type": "file"
+    },
+    {
+      "name": "favicon-47707029716.ico",
+      "path": "favicon-47707029716.ico",
+      "type": "file"
+    },
+    {
+      "name": "favicon-47707130167.ico",
+      "path": "favicon-47707130167.ico",
+      "type": "file"
+    },
+    {
+      "name": "favicon-47707262061.ico",
+      "path": "favicon-47707262061.ico",
+      "type": "file"
+    },
+    {
+      "name": "index.html",
+      "path": "index.html",
+      "type": "file"
+    },
+    {
+      "name": "php-site-preview",
+      "path": "php-site-preview",
+      "type": "directory"
+    }
+  ],
+  "root_has_more": false,
+  "preview_file_count": 30,
+  "preview_directory_count": 33,
+  "preview_files": [
+    "php-site-preview/.htaccess",
+    "php-site-preview/index.php",
+    "php-site-preview/about/index.php",
+    "php-site-preview/app/.htaccess",
+    "php-site-preview/app/bootstrap.php",
+    "php-site-preview/contacts/index.php",
+    "php-site-preview/equipment/index.php",
+    "php-site-preview/gallery/index.php",
+    "php-site-preview/geography/index.php",
+    "php-site-preview/personal-data-consent/index.php",
+    "php-site-preview/prices/index.php",
+    "php-site-preview/privacy-policy/index.php",
+    "php-site-preview/services/index.php",
+    "php-site-preview/site-owner-info/index.php",
+    "php-site-preview/storage/.htaccess",
+    "php-site-preview/uploads/.htaccess",
+    "php-site-preview/app/config/pages.php",
+    "php-site-preview/app/config/site.php",
+    "php-site-preview/app/views/404.php",
+    "php-site-preview/app/views/content-page.php",
+    "php-site-preview/app/views/footer.php",
+    "php-site-preview/app/views/header.php",
+    "php-site-preview/assets/css/components.css",
+    "php-site-preview/assets/css/responsive.css",
+    "php-site-preview/assets/css/site.css",
+    "php-site-preview/assets/js/site.js",
+    "php-site-preview/equipment/compressors/index.php",
+    "php-site-preview/equipment/condensers/index.php",
+    "php-site-preview/equipment/evaporators/index.php",
+    "php-site-preview/equipment/refrigeration/index.php"
+  ],
+  "destination_root_collisions": [
+    "assets"
+  ],
+  "target_dir_inventory": {
+    "assets": [
+      {
+        "name": "apple-touch-icon-47707029716.png",
+        "path": "assets/apple-touch-icon-47707029716.png",
+        "type": "file"
+      },
+      {
+        "name": "apple-touch-icon-47707130167.png",
+        "path": "assets/apple-touch-icon-47707130167.png",
+        "type": "file"
+      },
+      {
+        "name": "apple-touch-icon-47707262061.png",
+        "path": "assets/apple-touch-icon-47707262061.png",
+        "type": "file"
+      },
+      {
+        "name": "brand",
+        "path": "assets/brand",
+        "type": "directory"
+      },
+      {
+        "name": "chiller-machines.jpg",
+        "path": "assets/chiller-machines.jpg",
+        "type": "file"
+      },
+      {
+        "name": "compressor-aggregates.jpg",
+        "path": "assets/compressor-aggregates.jpg",
+        "type": "file"
+      },
+      {
+        "name": "contact-ui",
+        "path": "assets/contact-ui",
+        "type": "directory"
+      },
+      {
+        "name": "equipment-01.jpg",
+        "path": "assets/equipment-01.jpg",
+        "type": "file"
+      },
+      {
+        "name": "equipment-02.jpg",
+        "path": "assets/equipment-02.jpg",
+        "type": "file"
+      },
+      {
+        "name": "equipment-03.jpg",
+        "path": "assets/equipment-03.jpg",
+        "type": "file"
+      },
+      {
+        "name": "equipment-04.jpg",
+        "path": "assets/equipment-04.jpg",
+        "type": "file"
+      },
+      {
+        "name": "equipment-05.jpg",
+        "path": "assets/equipment-05.jpg",
+        "type": "file"
+      },
+      {
+        "name": "equipment-06.jpg",
+        "path": "assets/equipment-06.jpg",
+        "type": "file"
+      },
+      {
+        "name": "equipment-gallery",
+        "path": "assets/equipment-gallery",
+        "type": "directory"
+      },
+      {
+        "name": "event-6-hero-4k.png",
+        "path": "assets/event-6-hero-4k.png",
+        "type": "file"
+      },
+      {
+        "name": "favicon-32-47707029716.png",
+        "path": "assets/favicon-32-47707029716.png",
+        "type": "file"
+      },
+      {
+        "name": "favicon-32-47707130167.png",
+        "path": "assets/favicon-32-47707130167.png",
+        "type": "file"
+      },
+      {
+        "name": "favicon-32-47707262061.png",
+        "path": "assets/favicon-32-47707262061.png",
+        "type": "file"
+      },
+      {
+        "name": "favicon.svg",
+        "path": "assets/favicon.svg",
+        "type": "file"
+      },
+      {
+        "name": "hero-industrial.jpg",
+        "path": "assets/hero-industrial.jpg",
+        "type": "file"
+      },
+      {
+        "name": "industrial-condensers.jpg",
+        "path": "assets/industrial-condensers.jpg",
+        "type": "file"
+      },
+      {
+        "name": "industrial-refrigeration-units.jpg",
+        "path": "assets/industrial-refrigeration-units.jpg",
+        "type": "file"
+      },
+      {
+        "name": "prom-skupka-logo-47706179164-47707029716.png",
+        "path": "assets/prom-skupka-logo-47706179164-47707029716.png",
+        "type": "file"
+      },
+      {
+        "name": "prom-skupka-logo-47706179164-47707130167.png",
+        "path": "assets/prom-skupka-logo-47706179164-47707130167.png",
+        "type": "file"
+      },
+      {
+        "name": "prom-skupka-logo-47706179164-47707262061.png",
+        "path": "assets/prom-skupka-logo-47706179164-47707262061.png",
+        "type": "file"
+      }
+    ],
+    "assets/css": {
+      "exists": false
+    },
+    "assets/js": {
+      "exists": false
+    },
+    "app": {
+      "exists": false
+    },
+    "about": {
+      "exists": false
+    },
+    "equipment": {
+      "exists": false
+    },
+    "services": {
+      "exists": false
+    },
+    "prices": {
+      "exists": false
+    },
+    "gallery": {
+      "exists": false
+    },
+    "geography": {
+      "exists": false
+    },
+    "contacts": {
+      "exists": false
+    },
+    "privacy-policy": {
+      "exists": false
+    },
+    "personal-data-consent": {
+      "exists": false
+    },
+    "site-owner-info": {
+      "exists": false
+    },
+    "storage": {
+      "exists": false
+    },
+    "uploads": {
+      "exists": false
+    }
+  },
+  "hashes": {
+    "index.html": {
+      "path": "index.html",
+      "size": 182418,
+      "sha256": "95fdf1f984e6a83fc219ea65fabd4833a4d97da837d6cd2a1511000ef78802e1"
+    },
+    "cloud-agent/updater.php": {
+      "path": "cloud-agent/updater.php",
+      "size": 53165,
+      "sha256": "d1243b87786200a5650504352db85b53a7480fcca4033d8f1a7a73a87a8b929b"
+    }
+  },
+  "capabilities": {
+    "pagination": true,
+    "recursive_inventory": true,
+    "inventory_snapshots": true,
+    "sha256": true,
+    "resumable_upload": true,
+    "backup_list_restore": true,
+    "zip_create": true,
+    "zip_list_test_extract": true,
+    "database": false,
+    "database_initialize": false,
+    "database_export": false,
+    "database_table_backups": false,
+    "database_write": false,
+    "database_group_restore": false,
+    "database_idempotency": false
+  },
+  "http": {
+    "https://prom-skupka.ru/": {
+      "status": 200,
+      "title": "Выкуп промышленного холодильного оборудования — prom-skupka"
+    },
+    "https://prom-skupka.ru/php-site-preview/": {
+      "status": 200,
+      "title": "Главная — PROM-SKUPKA"
+    }
+  },
+  "database_modified": false,
+  "site_files_modified": false
+}

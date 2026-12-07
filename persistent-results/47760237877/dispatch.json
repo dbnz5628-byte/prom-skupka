@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "f533994862f9e045a55c943fee75ee94ec14ca29",
+  "run_id": "47760237877",
+  "manifests": [
+    {
+      "path": "inbox/root-php-migration-inventory-20261207-01.json",
+      "name": "Read-only root migration inventory and route discovery",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 300,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}
