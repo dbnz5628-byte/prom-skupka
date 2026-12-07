@@ -1,0 +1,1660 @@
+{
+  "status": "read_only_audit_complete",
+  "handler_version": "2.5.0",
+  "site_files_api_reachable": true,
+  "available_features": [
+    "backup_list_restore",
+    "inventory_snapshots",
+    "pagination",
+    "recursive_inventory",
+    "resumable_upload",
+    "sha256",
+    "zip_create",
+    "zip_list_test_extract"
+  ],
+  "database": {
+    "configured": false,
+    "checked": false,
+    "connected": null,
+    "driver": null
+  },
+  "root_entries": [
+    {
+      "name": ".htaccess",
+      "type": "file",
+      "size": 42
+    },
+    {
+      "name": "about",
+      "type": "directory",
+      "size": null
+    },
+    {
+      "name": "app",
+      "type": "directory",
+      "size": null
+    },
+    {
+      "name": "assets",
+      "type": "directory",
+      "size": null
+    },
+    {
+      "name": "cloud-agent",
+      "type": "directory",
+      "size": null
+    },
+    {
+      "name": "config",
+      "type": "directory",
+      "size": null
+    },
+    {
+      "name": "contacts",
+      "type": "directory",
+      "size": null
+    },
+    {
+      "name": "equipment",
+      "type": "directory",
+      "size": null
+    },
+    {
+      "name": "favicon-47706996485.ico",
+      "type": "file",
+      "size": 63909
+    },
+    {
+      "name": "favicon-47707029716.ico",
+      "type": "file",
+      "size": 63909
+    },
+    {
+      "name": "favicon-47707130167.ico",
+      "type": "file",
+      "size": 63909
+    },
+    {
+      "name": "favicon-47707262061.ico",
+      "type": "file",
+      "size": 63909
+    },
+    {
+      "name": "favicon.ico",
+      "type": "file",
+      "size": 63909
+    },
+    {
+      "name": "gallery",
+      "type": "directory",
+      "size": null
+    },
+    {
+      "name": "geography",
+      "type": "directory",
+      "size": null
+    },
+    {
+      "name": "index.html",
+      "type": "file",
+      "size": 182418
+    },
+    {
+      "name": "index.php",
+      "type": "file",
+      "size": 771
+    },
+    {
+      "name": "personal-data-consent",
+      "type": "directory",
+      "size": null
+    },
+    {
+      "name": "php-site-preview",
+      "type": "directory",
+      "size": null
+    },
+    {
+      "name": "prices",
+      "type": "directory",
+      "size": null
+    },
+    {
+      "name": "privacy-policy",
+      "type": "directory",
+      "size": null
+    },
+    {
+      "name": "services",
+      "type": "directory",
+      "size": null
+    },
+    {
+      "name": "site-owner-info",
+      "type": "directory",
+      "size": null
+    },
+    {
+      "name": "storage",
+      "type": "directory",
+      "size": null
+    },
+    {
+      "name": "uploads",
+      "type": "directory",
+      "size": null
+    }
+  ],
+  "root_directories": {
+    "about": [
+      {
+        "name": "index.php",
+        "type": "file",
+        "size": 129
+      }
+    ],
+    "app": [
+      {
+        "name": ".htaccess",
+        "type": "file",
+        "size": 154
+      },
+      {
+        "name": "bootstrap.php",
+        "type": "file",
+        "size": 1633
+      },
+      {
+        "name": "config",
+        "type": "directory",
+        "size": null
+      },
+      {
+        "name": "views",
+        "type": "directory",
+        "size": null
+      }
+    ],
+    "contacts": [
+      {
+        "name": "index.php",
+        "type": "file",
+        "size": 132
+      }
+    ],
+    "equipment": [
+      {
+        "name": "compressors",
+        "type": "directory",
+        "size": null
+      },
+      {
+        "name": "condensers",
+        "type": "directory",
+        "size": null
+      },
+      {
+        "name": "evaporators",
+        "type": "directory",
+        "size": null
+      },
+      {
+        "name": "index.php",
+        "type": "file",
+        "size": 133
+      },
+      {
+        "name": "refrigeration",
+        "type": "directory",
+        "size": null
+      }
+    ],
+    "gallery": [
+      {
+        "name": "index.php",
+        "type": "file",
+        "size": 131
+      }
+    ],
+    "geography": [
+      {
+        "name": "index.php",
+        "type": "file",
+        "size": 133
+      }
+    ],
+    "personal-data-consent": [
+      {
+        "name": "index.php",
+        "type": "file",
+        "size": 145
+      }
+    ],
+    "prices": [
+      {
+        "name": "index.php",
+        "type": "file",
+        "size": 130
+      }
+    ],
+    "privacy-policy": [
+      {
+        "name": "index.php",
+        "type": "file",
+        "size": 138
+      }
+    ],
+    "services": [
+      {
+        "name": "index.php",
+        "type": "file",
+        "size": 132
+      }
+    ],
+    "site-owner-info": [
+      {
+        "name": "index.php",
+        "type": "file",
+        "size": 139
+      }
+    ],
+    "uploads": [
+      {
+        "name": ".htaccess",
+        "type": "file",
+        "size": 231
+      },
+      {
+        "name": "certificates",
+        "type": "directory",
+        "size": null
+      },
+      {
+        "name": "documents",
+        "type": "directory",
+        "size": null
+      },
+      {
+        "name": "equipment",
+        "type": "directory",
+        "size": null
+      },
+      {
+        "name": "gallery",
+        "type": "directory",
+        "size": null
+      }
+    ]
+  },
+  "sources": {
+    "index.php": {
+      "path": "index.php",
+      "bytes": 771,
+      "sha256": "54fa20d0c803995e6e9bb7d930d3be5c0be88b8416b9a7e1f76b8bffbef4f276",
+      "artifact": "index.php.txt",
+      "excerpt": "<?php\nrequire_once __DIR__ . '/app/bootstrap.php';\n$pageTitle = 'Выкуп промышленного холодильного оборудования';\n$fullPageTitle = 'Выкуп промышленного холодильного оборудования — prom-skupka';\n$pageDescription = 'Купим дорого промышленное холодильное оборудование. Выкуп, оценка, демонтаж, погрузка и вывоз по всей России.';\n$activePage = 'home';\n$extraStylesheet = 'assets/css/homepage-legacy.css';\nrequire APP_ROOT . '/views/header.php';\nrequire APP_ROOT . '/views/homepage-legacy-content.php';\nrequire APP_ROOT . '/views/homepage-legacy-scripts.php';\nrequire APP_ROOT . '/views/footer.php';\n"
+    },
+    "index.html": {
+      "path": "index.html",
+      "bytes": 182418,
+      "sha256": "95fdf1f984e6a83fc219ea65fabd4833a4d97da837d6cd2a1511000ef78802e1",
+      "artifact": "index.html.txt",
+      "excerpt": "<!doctype html>\n\n<html lang=\"ru\">\n\n<head>\n\n<meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta name=\"theme-color\" content=\"#073b70\">\n\n<title>Выкуп промышленного холодильного оборудования — prom-skupka</title>\n\n<meta name=\"description\" content=\"Выкуп промышленного холодильного оборудования: холодильных машин, установок, компрессорных агрегатов, конденсаторов и испарителей. Оценка, демонтаж и вывоз по всей России.\">\n\n<link rel=\"canonical\" href=\"https://prom-skupka.ru/\"><link rel=\"icon\" type=\"image/x-icon\" href=\"/favicon-47707262061.ico\"><link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/assets/favicon-32-47707262061.png\"><link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"/assets/apple-touch-icon-47707262061.png\">\n\n<meta property=\"og:type\" content=\"website\"><meta property=\"og:title\" content=\"Выкуп промышленного холодильного оборудования — prom-skupka\"><meta property=\"og:description\" content=\"Покупаем новое, б/у и неисправное промышленное холодильное оборудование.\"><meta property=\"og:url\" content=\"https://prom-skupka.ru/\">\n\n<style>\n\n:root{--navy:#073b70;--deep:#052d56;--blue:#087fc3;--pale:#edf7fd;--ink:#123b60;--muted:#58738a;--orange:#f28a0a;--line:#cfe5f3;--shadow:0 16px 42px rgba(7,59,112,.12);font-family:Inter,\"Segoe UI\",Arial,sans-serif;color-scheme:light}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:#f7fbfe;color:var(--ink);line-height:1.55}a{color:inherit}img{display:block;max-width:100%}.wrap{width:min(1180px,calc(100% - 40px));margin:auto}.header{position:sticky;top:0;z-index:10;background:#ffffffef;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}.head{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:22px}.brand{display:flex;align-items:center;gap:11px;text-decoration:none}.mark{width:48px;height:48px;display:grid;place-items:center;border-radius:15px;color:#fff;background:linear-gradient(145deg,#0b85c9,#064c88);font-size:30px}.brand b{display:block;color:var(--navy);font-size:24px;line-height:1.05;letter-spacing:-.7px}.brand b span{color:var(--orange)}.brand small{display:block;max-width:205px;margin-top:4px;color:#49677f;font-size:10px;font-weight:650;line-height:1.3}.nav{display:flex;gap:24px}.nav a,.mobile a{color:#244b6b;text-decoration:none;font-size:13px;font-weight:750}.nav a:hover,.mobile a:hover{color:var(--orange)}.phone{color:var(--navy);text-decoration:none;font-size:17px;font-weight:850;white-space:nowrap}.phone small{display:block;color:var(--muted);font-size:10px;text-align:right;text-transform:uppercase;letter-spacing:.5px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:12px 21px;border-radius:40px;text-decoration:none;font-size:14px;font-weight:800;transition:.18s}.btn:hover{transform:translateY(-2px)}.primary{color:#fff;background:linear-gradient(135deg,#ffad27,#ec7900);box-shadow:0 8px 20px #f28a0a40}.blue{color:#fff;background:linear-gradient(135deg,#0c9bd7,#0766ad)}.mobile{display:none}.hero{padding:48px 0;background-color:#edf7fd;background-image:linear-gradient(90deg,rgba(237,247,253,1) 0%,rgba(237,247,253,.98) 24%,rgba(237,247,253,.91) 39%,rgba(237,247,253,.72) 54%,rgba(237,247,253,.36) 70%,rgba(237,247,253,.10) 86%,rgba(237,247,253,0) 100%),url('/assets/event-6-hero-4k.png');background-size:cover,cover;background-position:center,right center;background-repeat:no-repeat}.hero-grid{display:grid;grid-template-columns:minmax(0,680px);gap:40px;align-items:center;min-height:440px}.kicker{margin:0 0 12px;color:#0877b8;font-size:11px;font-weight:850;letter-spacing:1.5px;text-transform:uppercase}.kicker:before{content:\"\";display:inline-block;width:25px;height:3px;margin:0 9px 3px 0;border-radius:4px;background:var(--orange)}h1{margin:0;color:var(--deep);font-size:clamp(38px,4.4vw,59px);line-height:1.04;letter-spacing:-1.9px}h1 em{color:var(--orange);font-style:normal}.lead{margin:20px 0 0;color:#42637d;font-size:17px}.checks{display:grid;grid-template-columns:1fr 1fr;gap:12px 16px;margin:23px 0;padding:0;list-style:none}.checks li{display:flex;gap:9px;color:#234e70;font-size:13px;font-weight:700}.tick{flex:none;width:20px;height:20px;display:grid;place-items:center;border-radius:50%;color:#fff;background:#0c9bd7;font-size:11px}.actions{display:flex;flex-wrap:wrap;gap:11px}.note{margin:14px 0 0;color:#6a8296;font-size:12px}.hero-photo{position:relative;margin:0;overflow:hidden;border:7px solid #ffffffdd;border-radius:28px 7px;box-shadow:0 22px 50px #05376030;background:#c8e3f3}.hero-photo img{width:100%;height:420px;object-fit:cover}.hero-photo figcaption{position:absolute;right:15px;bottom:15px;padding:10px 14px;border-radius:12px;color:#fff;background:#043057df;font-size:12px;font-weight:750}.benefits{padding:32px 0;background:#f7fbfe}.benefit-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;overflow:visible}.benefit{display:flex;align-items:center;gap:14px;min-height:98px;padding:18px 20px;border:1px solid #d5e8f4;border-radius:17px;background:#fff;box-shadow:0 10px 26px rgba(7,59,112,.07);transition:transform .2s,box-shadow .2s,border-color .2s}.benefit:hover{transform:translateY(-3px);border-color:#b8dcee;box-shadow:0 16px 32px rgba(7,59,112,.11)}.bi{width:48px;height:48px;flex:none;display:grid;place-items:center;border-radius:14px;color:#087fc3;background:linear-gradient(145deg,#eaf7ff,#dff1fc)}.bi svg{display:block;width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.benefit b{display:block;color:var(--navy);font-size:14px;line-height:1.25}.benefit small{display:block;margin-top:5px;color:#6b8498;font-size:11px;line-height:1.35}.section{padding:68px 0}.white{background:#fff}.heading{max-width:680px;margin:0 auto 32px;text-align:center}.heading .kicker{margin-bottom:8px;color:var(--orange)}h2{margin:0;color:var(--navy);font-size:clamp(28px,3vw,40px);line-height:1.15;letter-spacing:-.8px}.heading p:last-child{margin:12px 0 0;color:var(--muted);font-size:14px}.equipment-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;align-items:stretch}.equipment-card{display:flex;flex-direction:column;min-width:0;overflow:hidden;border:1px solid #d5e8f4;border-radius:20px;background:#fff;box-shadow:0 10px 28px rgba(7,59,112,.07);transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}.equipment-card:hover{transform:translateY(-5px);border-color:#b8dcee;box-shadow:0 20px 42px rgba(7,59,112,.14)}.equipment-photo{position:relative;overflow:hidden;aspect-ratio:1.5;background:#e8f3fa}.equipment-photo:after{content:\"\";position:absolute;inset:45% 0 0;background:linear-gradient(180deg,transparent,rgba(4,39,70,.34));pointer-events:none}.equipment-photo img{width:100%;height:100%;object-fit:cover;transition:transform .45s ease}.equipment-card:hover .equipment-photo img{transform:scale(1.055)}.equipment-number{position:absolute;top:15px;left:15px;z-index:1;display:grid;place-items:center;min-width:38px;height:30px;padding:0 9px;border:1px solid #ffffff80;border-radius:30px;color:#fff;background:#073b70c9;font-size:11px;font-weight:850;letter-spacing:.7px;backdrop-filter:blur(8px)}.equipment-card-body{display:flex;flex:1;flex-direction:column;padding:20px 20px 18px}.equipment-card h3{margin:0;color:var(--navy);font-size:18px;line-height:1.22;letter-spacing:-.25px}.equipment-card p{min-height:42px;margin:9px 0 0;color:#627c91;font-size:12px;line-height:1.55}.equipment-points{display:grid;gap:8px;margin:15px 0 17px;padding:0;list-style:none}.equipment-points li{display:flex;align-items:flex-start;gap:8px;color:#315773;font-size:11px;font-weight:700;line-height:1.35}.equipment-points svg{width:15px;height:15px;flex:none;margin-top:0;color:#087fc3;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}.equipment-actions{display:flex;align-items:center;justify-content:space-between;gap:9px;margin-top:auto;padding-top:15px;border-top:1px solid #e3eff7}.equipment-more,.equipment-offer{position:relative;isolation:isolate;display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:41px;padding:10px 11px;overflow:hidden;border-radius:30px;text-decoration:none;white-space:nowrap;font-size:11px;font-weight:850;line-height:1;transition:transform .18s ease,background .18s ease,border-color .18s ease,box-shadow .18s ease}.equipment-more{border:1px solid #cfe5f3;color:#075b91;background:#f2f9fd}.equipment-offer{border:1px solid #ec8b12;color:#fff;background:linear-gradient(135deg,#ffad27,#ec7900);box-shadow:0 6px 15px rgba(242,138,10,.23)}.equipment-more svg,.equipment-offer svg{position:relative;z-index:2;width:14px;height:14px;flex:none;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.equipment-more span,.equipment-offer span{position:relative;z-index:2}.equipment-more:after,.equipment-offer:after{content:\"\";position:absolute;z-index:1;top:-45%;left:-85%;width:43%;height:190%;transform:skewX(-23deg);background:linear-gradient(90deg,transparent,rgba(255,255,255,.8),transparent);transition:left .62s cubic-bezier(.2,.7,.25,1);pointer-events:none}.equipment-more:hover,.equipment-offer:hover{transform:translateY(-2px)}.equipment-more:hover{border-color:#8fc9e7;background:#e5f4fc;box-shadow:0 6px 14px rgba(7,59,112,.08)}.equipment-offer:hover{background:linear-gradient(135deg,#ffbb45,#f08308);box-shadow:0 9px 19px rgba(242,138,10,.34)}.equipment-more:hover:after,.equipment-offer:hover:after{left:145%}.equipment-more:focus-visible,.equipment-offer:focus-visible{outline:3px solid #5ec0ee;outline-offset:3px}.banner{padding:31px 0;color:#fff;background:linear-gradient(105deg,#ff9812,#f4a20d 34%,#0c91ca)}.banner-inner{display:flex;align-items:center;justify-content:space-between;gap:22px}.banner h2{color:#fff;font-size:clamp(23px,2.7vw,33px)}.banner p{margin:6px 0 0;color:#ffffffdf;font-size:13px}.banner .btn{color:var(--navy);background:#fff;white-space:nowrap}.process{background:#f1f8fd}.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;position:relative}.steps:before{content:\"\";position:absolute;top:29px;left:10%;right:10%;height:2px;background:linear-gradient(90deg,#7ec9ea,#ffb13b)}.step{position:relative;z-index:1;text-align:center;padding:0 7px}.num{width:60px;height:60px;display:grid;place-items:center;margin:0 auto 14px;border:6px solid #f1f8fd;border-radius:50%;color:#fff;background:linear-gradient(145deg,#18b0e5,#075da7);font-size:19px;font-weight:900}.step h3{margin:0;color:var(--navy);font-size:14px}.step p{margin:7px auto 0;max-width:170px;color:#688297;font-size:11px}.why-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:38px;align-items:center}.why-copy>p{max-width:590px;color:var(--muted);font-size:14px}.why-list{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:0;list-style:none}.why-list li{display:flex;gap:8px;color:#315773;font-size:12px;font-weight:700}.why-visual{min-height:280px;padding:28px;border-radius:25px 7px;color:#fff;background:radial-gradient(circle at 85% 12%,#54cdf777,transparent 30%),linear-gradient(135deg,#0a6fae,#052f5d 72%);box-shadow:var(--shadow)}.why-visual strong{display:block;color:#ffbd4d;font-size:54px;line-height:1}.why-visual h3{max-width:310px;margin:12px 0 0;font-size:24px;line-height:1.15}.why-visual p{max-width:315px;color:#d3eaf8;font-size:12px}.contacts{background:linear-gradient(#eef8fe,#e1f1fb)}.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:24px;align-items:stretch}.contact-copy>p{color:var(--muted);font-size:14px}.contact-pairs{display:grid;grid-template-columns:1fr 1fr;gap:10px}.contact-pair{display:flex;align-items:center;gap:10px;padding:13px;border:1px solid var(--line);border-radius:13px;background:#ffffffd9}.contact-pair i{font-style:normal;font-size:20px}.contact-pair small{display:block;color:#7990a2;font-size:9px;font-weight:800;text-transform:uppercase}.contact-pair "
+    },
+    ".htaccess": {
+      "path": ".htaccess",
+      "bytes": 42,
+      "sha256": "83182e2c69d8e9c8cb6fad08be5890461d894a4b16fd25c597f5f4adde38a8c1",
+      "artifact": ".htaccess.txt",
+      "excerpt": "Options -Indexes\nDirectoryIndex index.php\n"
+    },
+    "app/bootstrap.php": {
+      "path": "app/bootstrap.php",
+      "bytes": 1633,
+      "sha256": "61e52b107a7a67894a43b030cae54482ea02f9f302390e77e446361888f03401",
+      "artifact": "app__bootstrap.php.txt",
+      "excerpt": "<?php\ndeclare(strict_types=1);\n\n/*\n * PHP preview bootstrap.\n * Direct requests are blocked; pages include this file from within the preview.\n */\n$requestedScript = $_SERVER['SCRIPT_FILENAME'] ?? '';\nif ($requestedScript !== '' && realpath($requestedScript) === realpath(__FILE__)) {\n    http_response_code(404);\n    exit;\n}\n\nif (!defined('PROM_PREVIEW_BOOTSTRAPPED')) {\n    define('PROM_PREVIEW_BOOTSTRAPPED', true);\n}\nif (!defined('APP_ROOT')) {\n    define('APP_ROOT', __DIR__);\n}\nif (!defined('SITE_ROOT')) {\n    define('SITE_ROOT', dirname(__DIR__));\n}\n\n$siteConfig = require APP_ROOT . '/config/site.php';\nif (!defined('SITE_BASE_PATH')) {\n    define('SITE_BASE_PATH', (string) $siteConfig['base_path']);\n}\n\nfunction h(?string $value): string\n{\n    return htmlspecialchars($value ?? '', ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');\n}\n\nfunction preview_url(string $path = ''): string\n{\n    $path = ltrim($path, '/');\n    return SITE_BASE_PATH . ($path === '' ? '/' : '/' . $path);\n}\n\nfunction preview_navigation(): array\n{\n    return [\n        ['key' => 'home', 'label' => 'Главная', 'path' => ''],\n        ['key' => 'equipment', 'label' => 'Оборудование', 'path' => 'equipment/'],\n        ['key' => 'services', 'label' => 'Услуги', 'path' => 'services/'],\n        ['key' => 'prices', 'label' => 'Оценка и цены', 'path' => 'prices/'],\n        ['key' => 'gallery', 'label' => 'Галерея', 'path' => 'gallery/'],\n        ['key' => 'geography', 'label' => 'География', 'path' => 'geography/'],\n        ['key' => 'contacts', 'label' => 'Контакты', 'path' => 'contacts/'],\n    ];\n}\n"
+    },
+    "app/config/site.php": {
+      "path": "app/config/site.php",
+      "bytes": 552,
+      "sha256": "7c058d336fd0b5390aa078293723a0ec1622a01cc30d8c80d549906ae652c75f",
+      "artifact": "app__config__site.php.txt",
+      "excerpt": "<?php\ndeclare(strict_types=1);\n\nreturn [\n    'site_name' => 'PROM-SKUPKA',\n    'tagline' => 'Выкуп промышленного холодильного оборудования',\n    'base_path' => '',\n    'logo_url' => '/assets/prom-skupka-logo-47706179164-47707262061.png',\n    'phone_display' => '+7 (915) 292-55-64',\n    'phone_link' => '+79152925564',\n    'email' => 'zakaz@promskupka.ru',\n    'whatsapp_url' => 'https://wa.me/79152925564',\n    'max_url' => 'https://max.ru/',\n    'region' => 'Работаем по всей России',\n];\n"
+    },
+    "app/config/pages.php": {
+      "path": "app/config/pages.php",
+      "bytes": 19094,
+      "sha256": "df15fd8c42079615ac163c654b4c81339742e79ce75a3d3373cfa51fc6fb05d3",
+      "artifact": "app__config__pages.php.txt",
+      "excerpt": "<?php\ndeclare(strict_types=1);\n\nreturn [\n    'about' => [\n        'active' => 'about',\n        'eyebrow' => 'О КОМПАНИИ',\n        'title' => 'О компании PROM-SKUPKA',\n        'description' => 'Информация о направлении работы и подходе к выкупу промышленного холодильного оборудования.',\n        'lead' => 'PROM-SKUPKA занимается выкупом промышленного холодильного оборудования и помогает организовать связанные с этим работы.',\n        'intro' => 'Мы рассматриваем оборудование разных типов и состояний. Для предварительного обсуждения достаточно сообщить, что именно вы хотите продать, где оно находится и в каком состоянии.',\n        'cards' => [\n            ['title' => 'Выкуп оборудования', 'text' => 'Рассматриваем компрессорные агрегаты, испарители, конденсаторы и другие промышленные холодильные системы.', 'href' => 'equipment/'],\n            ['title' => 'Оценка по информации', 'text' => 'Изучаем описание, фотографии, модель, комплектность и состояние оборудования.', 'href' => 'prices/'],\n            ['title' => 'Работы на объекте', 'text' => 'При согласовании условий обсуждаем демонтаж, погрузку и вывоз.', 'href' => 'services/'],\n        ],\n        'notice' => '',\n    ],\n    'equipment' => [\n        'active' => 'equipment',\n        'eyebrow' => 'НАПРАВЛЕНИЯ ВЫКУПА',\n        'title' => 'Какое оборудование мы рассматриваем',\n        'description' => 'Каталог промышленного холодильного оборудования для предварительной оценки и выкупа.',\n        'lead' => 'На сайте будут отдельные страницы по основным категориям оборудования, его типам и характеристикам.',\n        'intro' => 'Отправьте фотографии и доступную информацию. Даже если вы не знаете точную модель, можно начать с общего описания и снимков шильдика.',\n        'cards' => [\n            ['title' => 'Компрессоры и агрегаты', 'text' => 'Компрессоры, компрессорные станции и агрегатные решения.', 'href' => 'equipment/compressors/'],\n            ['title' => 'Испарители', 'text' => 'Промышленные испарители и теплообменное оборудование.', 'href' => 'equipment/evaporators/'],\n            ['title' => 'Конденсаторы', 'text' => 'Воздушные и водяные конденсаторы.', 'href' => 'equipment/condensers/'],\n            ['title' => 'Холодильные системы', 'text' => 'Установки, узлы и комплектующие промышленного холода.', 'href' => 'equipment/refrigeration/'],\n        ],\n        'notice' => '',\n    ],\n    'compressors' => [\n        'active' => 'equipment',\n        'eyebrow' => 'ОБОРУДОВАНИЕ',\n        'title' => 'Выкуп компрессоров и компрессорных агрегатов',\n        'description' => 'Информация для владельцев промышленных компрессоров и холодильных агрегатов.',\n        'lead' => 'Рассматриваем промышленные компрессоры и компрессорные агрегаты различных производителей и конфигураций.',\n        'intro' => 'Для предварительной оценки полезно прислать фотографии компрессора, шильдика, комплектации и сообщить город, состояние и наличие документации.',\n        'cards' => [\n            ['title' => 'Что приложить', 'text' => 'Фотографии общего вида, маркировки, двигателя, автоматики и комплектации.', 'href' => 'contacts/'],\n            ['title' => 'Как проходит оценка', 'text' => 'Уточняем модель, комплектность, состояние и возможность осмотра.', 'href' => 'prices/'],\n        ],\n        'notice' => '',\n    ],\n    'evaporators' => [\n        'active' => 'equipment',\n        'eyebrow' => 'ОБОРУДОВАНИЕ',\n        'title' => 'Выкуп промышленных испарителей',\n        'description' => 'Информация о предварительной оценке промышленных испарителей.',\n        'lead' => 'Рассматриваем испарительное оборудование, используемое в промышленных холодильных системах.',\n        'intro' => 'При обращении укажите тип и модель, размеры, состояние, комплектность и местонахождение. Фотографии помогут быстрее разобраться в оборудовании.',\n        'cards' => [\n            ['title' => 'Фотографии', 'text' => 'Общий вид, маркировка и состояние теплообменной поверхности.', 'href' => 'contacts/'],\n            ['title' => 'Оценка', 'text' => 'Условия обсуждаются после уточнения характеристик и состояния.', 'href' => 'prices/'],\n        ],\n        'notice' => '',\n    ],\n    'condensers' => [\n        'active' => 'equipment',\n        'eyebrow' => 'ОБОРУДОВАНИЕ',\n        'title' => 'Выкуп промышленных конденсаторов',\n        'description' => 'Информация для владельцев промышленных холодильных конденсаторов.',\n        'lead' => 'Рассматриваем конденсаторы и теплообменное оборудование для промышленного холода.',\n        'intro' => 'Для обсуждения выкупа сообщите тип конденсатора, модель, габариты, состояние и город. Желательно приложить фотографии маркировки и оборудования целиком.',\n        'cards' => [\n            ['title' => 'Тип и характеристики', 'text' => 'Укажите исполнение, мощность и основные параметры, если они известны.', 'href' => 'contacts/'],\n            ['title' => 'Состояние', 'text' => 'Опишите, находится ли оборудование в эксплуатации и есть ли дефекты.', 'href' => 'contacts/'],\n        ],\n        'notice' => '',\n    ],\n    'refrigeration' => [\n        'active' => 'equipment',\n        'eyebrow' => 'ОБОРУДОВАНИЕ',\n        'title' => 'Выкуп промышленного холодильного оборудования',\n        'description' => 'Выкуп промышленных холодильных установок, узлов и комплектующих.',\n        'lead' => 'Рассматриваем отдельные узлы и комплексное промышленное холодильное оборудование.',\n        'intro' => 'Можно направить перечень оборудования, фотографии, маркировки и краткое описание объекта. Состав и условия работ обсуждаются индивидуально.',\n        'cards' => [\n            ['title' => 'Комплектные установки', 'text' => 'Опишите состав оборудования и его текущее состояние.', 'href' => 'contacts/'],\n            ['title' => 'Отдельные узлы', 'text' => 'Укажите, какие агрегаты и комплектующие доступны к продаже.', 'href' => 'contacts/'],\n        ],\n        'notice' => '',\n    ],\n    'services' => [\n        'active' => 'services',\n        'eyebrow' => 'НАШИ УСЛУГИ',\n        'title' => 'Работы с промышленным оборудованием',\n        'description' => 'Обсуждение демонтажа, погрузки и вывоза промышленного холодильного оборудования.',\n        'lead' => 'Помимо выкупа оборудования, обсуждаем организацию демонтажа, погрузки и вывоза.',\n        'intro' => 'Состав работ зависит от расположения оборудования, условий доступа, его массы и габаритов. Все детали согласовываются до начала работ.',\n        'cards' => [\n            ['title' => 'Демонтаж', 'text' => 'Обсуждение объёма и условий демонтажных работ на объекте.', 'href' => 'contacts/'],\n            ['title' => 'Погрузка', 'text' => 'Уточнение доступа, габаритов, массы и необходимых средств погрузки.', 'href' => 'contacts/'],\n            ['title' => 'Вывоз', 'text' => 'Согласование адреса, логистики и порядка вывоза оборудования.', 'href' => 'contacts/'],\n        ],\n        'notice' => '',\n    ],\n    'prices' => [\n        'active' => 'prices',\n        'eyebrow' => 'ОЦЕНКА ОБОРУДОВАНИЯ',\n        'title' => 'Как формируется оценка',\n        'description' => 'Какие данные нужны для предварительной оценки промышленного холодильного оборудования.',\n        'lead' => 'Стоимость зависит от типа оборудования, модели, состояния, комплектности, местонахождения и условий демонтажа и вывоза.',\n        'intro' => 'Чтобы начать обсуждение, отправьте фотографии, маркировку, описание состояния и город. После уточнения данных можно согласовать следующий шаг.',\n        'cards' => [\n            ['title' => 'Модель и маркировка', 'text' => 'Название производителя, модель и фотографии шильдика, если они доступны.', 'href' => 'contacts/'],\n            ['title' => 'Состояние и комплектность', 'text' => 'Работоспособность, наличие узлов, повреждений и документации.', 'href' => 'contacts/'],\n            ['title' => 'Местонахождение', 'text' => 'Город, адрес объекта и условия доступа к оборудованию.', 'href' => 'contacts/'],\n        ],\n        'notice' => '',\n    ],\n    'gallery' => [\n        'active' => 'gallery',\n        'eyebrow' => 'ФОТОГАЛЕРЕЯ',\n        'title' => 'Фотографии оборудования и работ',\n        'description' => 'Галерея фотографий оборудования и выполненных работ PROM-SKUPKA.',\n        'lead' => 'В этом разделе будут размещаться фотографии оборудования, объектов и выполненных работ.',\n        'intro' => 'Каталог фотографий подготовлен в структуре проекта. Сами изображения будут добавляться отдельно, с описаниями и понятной группировкой.',\n        'cards' => [\n            ['title' => 'Оборудование', 'text' => 'Фотографии компрессоров, испарителей, конденсаторов и холодильных систем.', 'href' => 'equipment/'],\n            ['title' => 'Объекты и работы', 'text' => 'Фотографии процесса демонтажа, погрузки и вывоза после согласования публикации.', 'href' => 'services/'],\n        ],\n        'notice' => 'Фотографии будут добавлены после отбора и проверки материалов. Пустые демонстрационные изображения не используются.',\n    ],\n    'geography' => [\n        'active' => 'geography',\n        'eyebrow' => 'ГЕОГРАФИЯ РАБОТЫ',\n        'title' => 'Работаем по всей России',\n        'description' => 'География рассмотрения заявок на выкуп промышленного холодильного оборудования.',\n        'lead' => 'Рассматриваем обращения из разных регионов России. Возможность выезда и логистику согласовываем по конкретному объекту.',\n        'intro' => 'В заявке укажите город, адрес или регион, а также тип и количество оборудования. Это поможет оценить возможные условия работы.',\n        'cards' => [\n            ['title' => 'Город и адрес', 'text' => 'Укажите местонахождение оборудования и контактное лицо на объекте.', 'href' => 'contacts/'],\n            ['title' => 'Условия доступа', 'text' => 'Сообщите о подъезде, этаже, проёмах и возможных ограничениях.', 'href' => 'contacts/'],\n        ],\n        'notice' => '',\n    ],\n    'contacts' => [\n        'active' => 'contacts',\n        'eyebrow' => 'СВЯЖИТЕСЬ С НАМИ',\n        'title' => 'Контакты и заявка на оценку',\n        'description' => 'Свяжитесь с PROM-SKUPKA по телефону, электронной почте или через мессенджеры.',\n        'lead' => 'Расскажите, какое оборудование хотите продать. Для начала обсуждения можно отправить фотографии и краткое описание.',\n        'intro' => 'Укажите тип оборудования, модель (если известна), состояние, город и удобный способ обратной связи.',\n        'cards' => [\n            ['title' => 'Телефон', 'text' => '+7 (915) 292-55-64', 'href' => 'contacts/'],\n            ['title' => 'Электронная почта', 'text' => 'zakaz@promskupka.ru', 'href' => 'contacts/'],\n            ['title' => 'Мессенджеры', 'text' => 'Связаться можно через WhatsApp или MAX.', 'href' => 'contacts/'],\n        ],\n        'notice' => 'Интерактивная форма отправки заявок будет подключена отдельным этапом после согласования способа приёма и хранения обращений. Сейчас доступны прямые контакты.',\n    ],\n    'privacy-policy' => [\n        'active' => 'legal',\n        'eyebrow' => 'ДОКУМЕНТЫ',\n        'title' => 'Политика обработки персональных данных',\n        'description' => 'Документ о порядке обработки персональных данных на сайте.',\n        'lead' => 'На этой странице будет опубликована утверждённая политика обработки персональных данных.',\n        'intro' => 'Текст документа необходимо подготовить с учётом фактических процессов обработки данных и реквизитов оператора.',\n        'cards' => [],\n        'notice' => 'Юридический текст пока не размещён. Эта страница является структурной заготовкой и не заменяет действующую политику.',\n    ],\n    'personal-data-consent' => [\n        'active' => 'legal',\n        'eyebrow' => 'ДОКУМЕНТЫ',\n        'title' => 'Согласие на обработку персональных данных',\n        'description' => 'Документ согласия на обработку персональных данных.',\n        'lead' => 'На этой странице будет опубликован текст согласия на обработку персональных данных.',\n        'intro' => 'Перед публикацией нужно согласовать формулировки, цели, перечень данных и порядок отзыва согласия.',\n        'cards' => [],\n        'notice' => 'Юр"
+    },
+    "app/views/header.php": {
+      "path": "app/views/header.php",
+      "bytes": 3162,
+      "sha256": "374b421658c0e19e6f695684bd968332aa0f22e9dbee8e8c146d61558a09d633",
+      "artifact": "app__views__header.php.txt",
+      "excerpt": "<?php\nif (!defined('PROM_PREVIEW_BOOTSTRAPPED')) {\n    http_response_code(404);\n    exit;\n}\nglobal $siteConfig;\n$pageTitle = isset($pageTitle) ? (string) $pageTitle : $siteConfig['site_name'];\n$pageDescription = isset($pageDescription) ? (string) $pageDescription : $siteConfig['tagline'];\n$activePage = isset($activePage) ? (string) $activePage : '';\n?>\n<!doctype html>\n<html lang=\"ru\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <meta name=\"robots\" content=\"index,follow\">\n  <meta name=\"description\" content=\"<?= h($pageDescription) ?>\">\n  <?php $documentTitle = isset($fullPageTitle) ? (string) $fullPageTitle : ($pageTitle . ' — ' . $siteConfig['site_name']); ?>\n  <title><?= h($documentTitle) ?></title>\n  <link rel=\"stylesheet\" href=\"<?= h(preview_url('assets/css/site.css')) ?>\">\n  <link rel=\"stylesheet\" href=\"<?= h(preview_url('assets/css/components.css')) ?>\">\n  <link rel=\"stylesheet\" href=\"<?= h(preview_url('assets/css/responsive.css')) ?>\">\n<?php if (!empty($extraStylesheet)): ?>\n  <link rel=\"stylesheet\" href=\"<?= h(preview_url((string) $extraStylesheet)) ?>\">\n  <?php endif; ?>\n</head>\n<body>\n<a class=\"skip-link\" href=\"#main\">Перейти к содержимому</a>\n<header class=\"site-header\">\n  <div class=\"container header-row\">\n    <a class=\"brand\" href=\"<?= h(preview_url()) ?>\" aria-label=\"PROM-SKUPKA — главная\">\n      <?php if (!empty($siteConfig['logo_url'])): ?>\n        <img src=\"<?= h($siteConfig['logo_url']) ?>\" alt=\"\" width=\"44\" height=\"44\">\n      <?php else: ?>\n        <span class=\"brand-monogram\" aria-hidden=\"true\">PS</span>\n      <?php endif; ?>\n      <span class=\"brand-copy\"><strong>PROM-SKUPKA</strong><small>ПРОМЫШЛЕННЫЙ ХОЛОД</small></span>\n    </a>\n    <nav class=\"desktop-nav\" aria-label=\"Основная навигация\">\n      <?php foreach (preview_navigation() as $item): ?>\n        <a class=\"<?= $activePage === $item['key'] ? 'is-active' : '' ?>\" href=\"<?= h(preview_url($item['path'])) ?>\"><?= h($item['label']) ?></a>\n      <?php endforeach; ?>\n    </nav>\n    <div class=\"header-actions\">\n      <a class=\"header-phone\" href=\"tel:<?= h($siteConfig['phone_link']) ?>\"><?= h($siteConfig['phone_display']) ?></a>\n      <button class=\"button button-primary header-contact\" type=\"button\" data-open-contact>Связаться</button>\n      <button class=\"menu-toggle\" type=\"button\" aria-expanded=\"false\" aria-controls=\"mobile-nav\" data-menu-toggle>\n        <span class=\"sr-only\">Открыть меню</span><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 6h16M4 12h16M4 18h16\"/></svg>\n      </button>\n    </div>\n  </div>\n  <nav class=\"mobile-nav container\" id=\"mobile-nav\" aria-label=\"Мобильная навигация\" hidden>\n    <?php foreach (preview_navigation() as $item): ?>\n      <a class=\"<?= $activePage === $item['key'] ? 'is-active' : '' ?>\" href=\"<?= h(preview_url($item['path'])) ?>\"><?= h($item['label']) ?></a>\n    <?php endforeach; ?>\n    <button class=\"button button-primary\" type=\"button\" data-open-contact>Связаться с нами</button>\n  </nav>\n</header>\n<main id=\"main\">\n"
+    },
+    "app/views/footer.php": {
+      "path": "app/views/footer.php",
+      "bytes": 3688,
+      "sha256": "bcd02707e19e5afac8278596d004b19de36efc8b738f309c558072514e21e271",
+      "artifact": "app__views__footer.php.txt",
+      "excerpt": "<?php\nif (!defined('PROM_PREVIEW_BOOTSTRAPPED')) {\n    http_response_code(404);\n    exit;\n}\nglobal $siteConfig;\n?>\n</main>\n<footer class=\"site-footer\">\n  <div class=\"container footer-grid\">\n    <div class=\"footer-brand-block\">\n      <a class=\"brand brand-footer\" href=\"<?= h(preview_url()) ?>\"><span class=\"brand-monogram\" aria-hidden=\"true\">PS</span><span class=\"brand-copy\"><strong>PROM-SKUPKA</strong><small>ПРОМЫШЛЕННЫЙ ХОЛОД</small></span></a>\n      <p>Выкуп промышленного холодильного оборудования, компрессорных агрегатов, испарителей и конденсаторов.</p>\n      <span class=\"footer-region\"><?= h($siteConfig['region']) ?></span>\n    </div>\n    <div>\n      <h2 class=\"footer-heading\">Навигация</h2>\n      <nav class=\"footer-nav\" aria-label=\"Навигация в подвале\">\n        <?php foreach (preview_navigation() as $item): ?>\n          <a href=\"<?= h(preview_url($item['path'])) ?>\"><?= h($item['label']) ?></a>\n        <?php endforeach; ?>\n      </nav>\n    </div>\n    <div>\n      <h2 class=\"footer-heading\">Контакты</h2>\n      <div class=\"footer-contact-list\">\n        <a href=\"tel:<?= h($siteConfig['phone_link']) ?>\"><?= h($siteConfig['phone_display']) ?></a>\n        <a href=\"mailto:<?= h($siteConfig['email']) ?>\"><?= h($siteConfig['email']) ?></a>\n        <a href=\"<?= h($siteConfig['whatsapp_url']) ?>\" target=\"_blank\" rel=\"noopener noreferrer\">WhatsApp</a>\n        <a href=\"<?= h($siteConfig['max_url']) ?>\" target=\"_blank\" rel=\"noopener noreferrer\">MAX</a>\n      </div>\n    </div>\n    <div>\n      <h2 class=\"footer-heading\">Документы</h2>\n      <nav class=\"footer-nav\" aria-label=\"Юридическая информация\">\n        <a href=\"<?= h(preview_url('privacy-policy/')) ?>\">Политика обработки персональных данных</a>\n        <a href=\"<?= h(preview_url('personal-data-consent/')) ?>\">Согласие на обработку персональных данных</a>\n        <a href=\"<?= h(preview_url('site-owner-info/')) ?>\">Сведения о владельце сайта</a>\n      </nav>\n    </div>\n  </div>\n  <div class=\"container footer-bottom\"><span>© <?= date('Y') ?> PROM-SKUPKA</span><a href=\"#main\">Наверх ↑</a></div>\n</footer>\n\n<div class=\"contact-overlay\" data-contact-overlay hidden></div>\n<aside class=\"contact-drawer\" id=\"contact-drawer\" aria-label=\"Контактная информация\" aria-hidden=\"true\" hidden>\n  <div class=\"drawer-header\"><div><span class=\"eyebrow\">PROM-SKUPKA</span><h2>Свяжитесь с нами</h2></div><button class=\"drawer-close\" type=\"button\" aria-label=\"Закрыть\" data-close-contact>×</button></div>\n  <p>Расскажите, какое оборудование хотите продать, и укажите его местонахождение.</p>\n  <a class=\"drawer-contact\" href=\"tel:<?= h($siteConfig['phone_link']) ?>\"><span>Телефон</span><strong><?= h($siteConfig['phone_display']) ?></strong></a>\n  <a class=\"drawer-contact\" href=\"mailto:<?= h($siteConfig['email']) ?>\"><span>Электронная почта</span><strong><?= h($siteConfig['email']) ?></strong></a>\n  <a class=\"button button-primary drawer-button\" href=\"<?= h($siteConfig['whatsapp_url']) ?>\" target=\"_blank\" rel=\"noopener noreferrer\">Написать в WhatsApp</a>\n  <a class=\"button button-secondary drawer-button\" href=\"<?= h($siteConfig['max_url']) ?>\" target=\"_blank\" rel=\"noopener noreferrer\">Открыть MAX</a>\n</aside>\n<script src=\"<?= h(preview_url('assets/js/site.js')) ?>\" defer></script>\n</body>\n</html>\n"
+    },
+    "app/views/homepage-legacy-content.php": {
+      "path": "app/views/homepage-legacy-content.php",
+      "bytes": 76230,
+      "sha256": "dd09e0d371437d5e4fdf1d3f069f781749e25e8d0e3feb349c660783ef9b4676",
+      "artifact": "app__views__homepage-legacy-content.php.txt",
+      "excerpt": "<div id=\"legacy-home-content\"><div id=\"legacy-home-main\">\n\n\n<section class=\"hero\"><div class=\"wrap hero-grid\"><div><p class=\"kicker\">Промышленное оборудование · Выкуп по России</p><h1>Купим <em>дорого</em> промышленное холодильное оборудование</h1><p class=\"lead\">Покупаем новое, бывшее в употреблении и неисправное оборудование. Организуем оценку, демонтаж, погрузку и вывоз.</p><ul class=\"checks\"><li><span class=\"tick\">✓</span> Новое, б/у и неисправное оборудование</li><li><span class=\"tick\">✓</span> Работаем по всей России</li><li><span class=\"tick\">✓</span> Согласуем стоимость заранее</li><li><span class=\"tick\">✓</span> Помогаем с демонтажем и вывозом</li></ul><div class=\"actions\"><a class=\"btn primary\" href=\"mailto:zakaz@promskupka.ru?subject=Оценка%20холодильного%20оборудования\">Оценить оборудование →</a><a class=\"btn blue\" href=\"tel:+79152925564\">☎ Позвонить нам</a></div><p class=\"note\">Для предварительной оценки отправьте фотографии и краткое описание оборудования.</p></div></div></section>\n\n<section class=\"benefits\" aria-label=\"Преимущества покупки и вывоза\"><div class=\"wrap benefit-grid\">\n\n<div class=\"benefit\"><span class=\"bi\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" focusable=\"false\"><rect x=\"3.25\" y=\"5.25\" width=\"17.5\" height=\"13.5\" rx=\"2.5\"></rect><path d=\"M7 9h.01M17 15h.01M12 8.2v7.6m2.1-5.8c0-1.1-.9-1.8-2.1-1.8s-2.1.7-2.1 1.8.9 1.5 2.1 1.5 2.1.4 2.1 1.5-.9 1.8-2.1 1.8-2.1-.7-2.1-1.8\"></path></svg></span><span><b>Выгодная цена</b><small>Оценка по состоянию</small></span></div>\n\n<div class=\"benefit\"><span class=\"bi\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" focusable=\"false\"><path d=\"M14.7 6.3a5 5 0 0 0-6.5 6.5L3.5 17.5a2 2 0 1 0 2.8 2.8l4.7-4.7a5 5 0 0 0 6.5-6.5l-3 3-2.5-2.5z\"></path></svg></span><span><b>Демонтаж</b><small>Помощь с разборкой</small></span></div>\n\n<div class=\"benefit\"><span class=\"bi\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" focusable=\"false\"><path d=\"M3 7.5h11.5v9H3z\"></path><path d=\"M14.5 10h3.2l3.3 3.2v3.3h-6.5z\"></path><circle cx=\"7\" cy=\"18\" r=\"1.7\"></circle><circle cx=\"17.5\" cy=\"18\" r=\"1.7\"></circle></svg></span><span><b>Самовывоз</b><small>По всей России</small></span></div>\n\n<div class=\"benefit\"><span class=\"bi\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" focusable=\"false\"><circle cx=\"12\" cy=\"12\" r=\"9\"></circle><path d=\"m8 12.2 2.5 2.5 5.5-5.5\"></path></svg></span><span><b>Оплата</b><small>После согласования</small></span></div>\n\n</div></section>\n\n<section class=\"section white\" id=\"equipment\"><div class=\"wrap\"><div class=\"heading\"><p class=\"kicker\">Выкуп промышленного оборудования по России</p><h2>Готовы дорого купить промышленное холодильное оборудование</h2><p>Выкупаем холодильные машины, установки и агрегаты в рабочем и неисправном состоянии. Осмотр в день обращения, демонтаж и самовывоз за наш счёт — работаем в любом городе России.</p></div><div class=\"equipment-grid\"><article class=\"equipment-card\"><div class=\"equipment-photo\"><img src=\"/assets/equipment-01.jpg\" alt=\"Промышленная холодильная машина — фотография со старого сайта\" width=\"500\" height=\"400\" loading=\"lazy\" decoding=\"async\"><span class=\"equipment-number\">01</span></div><div class=\"equipment-card-body\"><h3>Холодильная машина</h3><p>Промышленные холодильные машины в рабочем и неисправном состоянии.</p><ul class=\"equipment-points\"><li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M2.5 12s3.4-6 9.5-6 9.5 6 9.5 6-3.4 6-9.5 6-9.5-6-9.5-6z\"></path><circle cx=\"12\" cy=\"12\" r=\"2.6\"></circle></svg>Осмотр в день обращения</li><li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M3 7h11v10H3z\"></path><path d=\"M14 10h3.2l3.3 3.2V17H14z\"></path><circle cx=\"7\" cy=\"18\" r=\"1.6\"></circle><circle cx=\"17.5\" cy=\"18\" r=\"1.6\"></circle></svg>Демонтаж и самовывоз за наш счёт</li></ul><div class=\"equipment-actions\"><a class=\"equipment-more\" href=\"#contacts\"><span>Подробнее</span><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M4 5h16M4 12h10M4 19h7\"></path></svg></a><a class=\"equipment-offer\" href=\"mailto:zakaz@promskupka.ru?subject=Предложение%20по%20выкупу%20оборудования\"><span>Получить предложение</span><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 12h14\"></path><path d=\"m13 6 6 6-6 6\"></path></svg></a></div></div></article><article class=\"equipment-card\"><div class=\"equipment-photo\"><img src=\"/assets/equipment-02.jpg\" alt=\"Промышленная холодильная установка — фотография со старого сайта\" width=\"500\" height=\"400\" loading=\"lazy\" decoding=\"async\"><span class=\"equipment-number\">02</span></div><div class=\"equipment-card-body\"><h3>Холодильные установки</h3><p>Комплектные холодильные установки и системы промышленного охлаждения.</p><ul class=\"equipment-points\"><li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M2.5 12s3.4-6 9.5-6 9.5 6 9.5 6-3.4 6-9.5 6-9.5-6-9.5-6z\"></path><circle cx=\"12\" cy=\"12\" r=\"2.6\"></circle></svg>Осмотр в день обращения</li><li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M3 7h11v10H3z\"></path><path d=\"M14 10h3.2l3.3 3.2V17H14z\"></path><circle cx=\"7\" cy=\"18\" r=\"1.6\"></circle><circle cx=\"17.5\" cy=\"18\" r=\"1.6\"></circle></svg>Демонтаж и самовывоз за наш счёт</li></ul><div class=\"equipment-actions\"><a class=\"equipment-more\" href=\"#contacts\"><span>Подробнее</span><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M4 5h16M4 12h10M4 19h7\"></path></svg></a><a class=\"equipment-offer\" href=\"mailto:zakaz@promskupka.ru?subject=Предложение%20по%20выкупу%20оборудования\"><span>Получить предложение</span><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 12h14\"></path><path d=\"m13 6 6 6-6 6\"></path></svg></a></div></div></article><article class=\"equipment-card\"><div class=\"equipment-photo\"><img src=\"/assets/equipment-03.jpg\" alt=\"Компрессорная холодильная установка — фотография со старого сайта\" width=\"500\" height=\"400\" loading=\"lazy\" decoding=\"async\"><span class=\"equipment-number\">03</span></div><div class=\"equipment-card-body\"><h3>Компрессорные установки</h3><p>Компрессорные станции, блоки и оборудование холодильных контуров.</p><ul class=\"equipment-points\"><li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M2.5 12s3.4-6 9.5-6 9.5 6 9.5 6-3.4 6-9.5 6-9.5-6-9.5-6z\"></path><circle cx=\"12\" cy=\"12\" r=\"2.6\"></circle></svg>Осмотр в день обращения</li><li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M3 7h11v10H3z\"></path><path d=\"M14 10h3.2l3.3 3.2V17H14z\"></path><circle cx=\"7\" cy=\"18\" r=\"1.6\"></circle><circle cx=\"17.5\" cy=\"18\" r=\"1.6\"></circle></svg>Демонтаж и самовывоз за наш счёт</li></ul><div class=\"equipment-actions\"><a class=\"equipment-more\" href=\"#contacts\"><span>Подробнее</span><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M4 5h16M4 12h10M4 19h7\"></path></svg></a><a class=\"equipment-offer\" href=\"mailto:zakaz@promskupka.ru?subject=Предложение%20по%20выкупу%20оборудования\"><span>Получить предложение</span><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 12h14\"></path><path d=\"m13 6 6 6-6 6\"></path></svg></a></div></div></article><article class=\"equipment-card\"><div class=\"equipment-photo\"><img src=\"/assets/equipment-04.jpg\" alt=\"Холодильный агрегат — фотография со старого сайта\" width=\"500\" height=\"400\" loading=\"lazy\" decoding=\"async\"><span class=\"equipment-number\">04</span></div><div class=\"equipment-card-body\"><h3>Холодильные агрегаты</h3><p>Холодильные агрегаты различной мощности и комплектации.</p><ul class=\"equipment-points\"><li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M2.5 12s3.4-6 9.5-6 9.5 6 9.5 6-3.4 6-9.5 6-9.5-6-9.5-6z\"></path><circle cx=\"12\" cy=\"12\" r=\"2.6\"></circle></svg>Осмотр в день обращения</li><li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M3 7h11v10H3z\"></path><path d=\"M14 10h3.2l3.3 3.2V17H14z\"></path><circle cx=\"7\" cy=\"18\" r=\"1.6\"></circle><circle cx=\"17.5\" cy=\"18\" r=\"1.6\"></circle></svg>Демонтаж и самовывоз за наш счёт</li></ul><div class=\"equipment-actions\"><a class=\"equipment-more\" href=\"#contacts\"><span>Подробнее</span><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M4 5h16M4 12h10M4 19h7\"></path></svg></a><a class=\"equipment-offer\" href=\"mailto:zakaz@promskupka.ru?subject=Предложение%20по%20выкупу%20оборудования\"><span>Получить предложение</span><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 12h14\"></path><path d=\"m13 6 6 6-6 6\"></path></svg></a></div></div></article><article class=\"equipment-card\"><div class=\"equipment-photo\"><img src=\"/assets/equipment-05.jpg\" alt=\"Промышленный холодильный испаритель — фотография со старого сайта\" width=\"500\" height=\"400\" loading=\"lazy\" decoding=\"async\"><span class=\"equipment-number\">05</span></div><div class=\"equipment-card-body\"><h3>Холодильные испарители</h3><p>Промышленные испарители и теплообменное оборудование.</p><ul class=\"equipment-points\"><li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M2.5 12s3.4-6 9.5-6 9.5 6 9.5 6-3.4 6-9.5 6-9.5-6-9.5-6z\"></path><circle cx=\"12\" cy=\"12\" r=\"2.6\"></circle></svg>Осмотр в день обращения</li><li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M3 7h11v10H3z\"></path><path d=\"M14 10h3.2l3.3 3.2V17H14z\"></path><circle cx=\"7\" cy=\"18\" r=\"1.6\"></circle><circle cx=\"17.5\" cy=\"18\" r=\"1.6\"></circle></svg>Демонтаж и самовывоз за наш счёт</li></ul><div class=\"equipment-actions\"><a class=\"equipment-more\" href=\"#contacts\"><span>Подробнее</span><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M4 5h16M4 12h10M4 19h7\"></path></svg></a><a class=\"equipment-offer\" href=\"mailto:zakaz@promskupka.ru?subject=Предложение%20по%20выкупу%20оборудования\"><span>Получить предложение</span><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 12h14\"></path><path d=\"m13 6 6 6-6 6\"></path></svg></a></div></div></article><article class=\"equipment-card\"><div class=\"equipment-photo\"><img src=\"/assets/equipment-06.jpg\" alt=\"Промышленный компрессор — фотография со старого сайта\" width=\"500\" height=\"400\" loading=\"lazy\" decoding=\"async\"><span class=\"equipment-number\">06</span></div><div class=\"equipment-card-body\"><h3>Промышленные компрессоры</h3><p>Промышленные компрессоры для холодильных систем и установок.</p><ul class=\"equipment-points\"><li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M2.5 12s3.4-6 9.5-6 9.5 6 9.5 6-3.4 6-9.5 6-9.5-6-9.5-6z\"></path><circle cx=\"12\" cy=\"12\" r=\"2.6\"></circle></svg>Осмотр в день обращения</li><li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M3 7h11v10H3z\"></path><path d=\"M14 10h3.2l3.3 3.2V17H14z\"></path><circle cx=\"7\" cy=\"18\" r=\"1.6\"></circle><circle cx=\"17.5\" cy=\"18\" r=\"1.6\"></circle></svg>Демонтаж и самовывоз за наш счёт</li></ul><div class=\"equipment-actions\"><a class=\"equipment-more\" href=\"#contacts\"><span>Подробнее</span><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M4 5h16M4 12h10M4 19h7\"></path></svg></a><a class=\"equipment-offer\" href=\"mailto:zakaz@promskupka.ru?subject=Предложение%20по%20выкупу%20оборудования\"><span>Получить предложение</span><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 12h14\"></path><path d=\"m13 6 6 6-6 6\"></path></svg></a></div></div></article></div></div></section>\n\n<section class=\"banner\" aria-label=\"Предложение о выкупе промышленного оборудования\">\n\n<div class=\"wrap banner-inner\">\n\n  <div class=\"banner-copy\">\n\n    <p class=\"banner-kicker\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 2.8v18.4M4 7.4l16 9.2M4 16.6l16-9.2M7.4 4l9.2 16M16.6 4l-9.2 16\"></path></svg>Выкуп промышленного оборудования по всей России</p>\n\n    <h2>Продайте холодильное оборудование <span>выгодно — без хлопот с демонтажем и вывозом</span></h2>\n\n    <p class=\"banner-lead\">Оценим вашу технику, согласуем стоимость и организуем весь процесс: от демонтажа и погрузки до самовыв"
+    },
+    "app/views/homepage-legacy-scripts.php": {
+      "path": "app/views/homepage-legacy-scripts.php",
+      "bytes": 12279,
+      "sha256": "36a103c84d000b2a2a05853eb69db9dc7d424398663a973a7d63f63b62e39bda",
+      "artifact": "app__views__homepage-legacy-scripts.php.txt",
+      "excerpt": "<script>\n\n\n(function(){\n  'use strict';\n  var root=document.getElementById('equipment-gallery');\n  if(!root)return;\n  var viewport=root.querySelector('.gallery-viewport');\n  var track=root.querySelector('.gallery-track');\n  var slides=Array.prototype.slice.call(root.querySelectorAll('.gallery-slide'));\n  var prev=root.querySelector('.gallery-prev');\n  var next=root.querySelector('.gallery-next');\n  var counter=root.querySelector('.gallery-current');\n  var progress=root.querySelector('.gallery-progress-fill');\n  var current=0;\n  var visible=1;\n  var suppressClickUntil=0;\n\n  var modal=document.getElementById('gallery-lightbox');\n  var modalImage=modal.querySelector('.gallery-lightbox-image');\n  var modalCounter=modal.querySelector('.gallery-lightbox-counter');\n  var modalClose=modal.querySelector('.gallery-lightbox-close');\n  var modalPrev=modal.querySelector('.gallery-lightbox-prev');\n  var modalNext=modal.querySelector('.gallery-lightbox-next');\n  var modalStage=modal.querySelector('.gallery-lightbox-stage');\n  var modalIndex=0;\n  var returnFocus=null;\n  var previousOverflow='';\n\n  function visibleCount(){\n    if(window.matchMedia('(max-width: 620px)').matches)return 1;\n    if(window.matchMedia('(max-width: 900px)').matches)return 2;\n    return 3;\n  }\n  function gapSize(){\n    var value=parseFloat(window.getComputedStyle(track).columnGap||window.getComputedStyle(track).gap);\n    return Number.isFinite(value)?value:14;\n  }\n  function stepSize(){\n    var first=slides[0];\n    return first?first.getBoundingClientRect().width+gapSize():0;\n  }\n  function maxIndex(){return Math.max(0,slides.length-visible);}\n  function render(animate){\n    visible=visibleCount();\n    current=Math.max(0,Math.min(current,maxIndex()));\n    track.style.transition=animate===false?'none':'';\n    track.style.transform='translate3d('+(-current*stepSize())+'px,0,0)';\n    if(animate===false){\n      void track.offsetWidth;\n      track.style.transition='';\n    }\n    prev.disabled=current<=0;\n    next.disabled=current>=maxIndex();\n    counter.textContent=String(current+1).padStart(2,'0')+' / '+String(slides.length).padStart(2,'0');\n    progress.style.width=(Math.min(100,((current+visible)/slides.length)*100))+'%';\n    track.setAttribute('aria-label','Фотографии '+(current+1)+'–'+Math.min(slides.length,current+visible)+' из '+slides.length);\n  }\n  prev.addEventListener('click',function(){current--;render(true);});\n  next.addEventListener('click',function(){current++;render(true);});\n\n  slides.forEach(function(slide){\n    slide.addEventListener('click',function(event){\n      if(Date.now()<suppressClickUntil){event.preventDefault();event.stopPropagation();return;}\n      openModal(parseInt(slide.getAttribute('data-gallery-index'),10)||0);\n    });\n  });\n\n  var pointer=null,startX=0,startY=0,baseX=0,dragMoved=false,pointerCaptured=false;\n  viewport.addEventListener('pointerdown',function(event){\n    if(event.pointerType==='mouse'&&event.button!==0)return;\npointer=event.pointerId;startX=event.clientX;startY=event.clientY;\n    baseX=-current*stepSize();dragMoved=false;pointerCaptured=false;\n    track.style.transition='none';\n    viewport.classList.add('is-dragging');\n  });\n  viewport.addEventListener('pointermove',function(event){\n    if(pointer!==event.pointerId)return;\n    var dx=event.clientX-startX,dy=event.clientY-startY;\n    if(Math.abs(dx)>6&&Math.abs(dx)>Math.abs(dy)){\n      dragMoved=true;\n      if(!pointerCaptured){try{viewport.setPointerCapture(event.pointerId);pointerCaptured=true;}catch(ignore){}}\n      event.preventDefault();\n      track.style.transform='translate3d('+(baseX+dx)+'px,0,0)';\n    }\n  });\n  function finishMainDrag(event){\n    if(pointer!==event.pointerId)return;\n    var dx=event.clientX-startX,dy=event.clientY-startY;\n    if(dragMoved&&Math.abs(dx)>Math.abs(dy)){\n      var threshold=Math.max(42,stepSize()*0.16);\n      if(dx < -threshold)current++;\n      else if(dx > threshold)current--;\n      suppressClickUntil=Date.now()+350;\n    }\n    pointer=null;pointerCaptured=false;\n    viewport.classList.remove('is-dragging');\n    render(true);\n  }\n  viewport.addEventListener('pointerup',finishMainDrag);\n  viewport.addEventListener('pointercancel',finishMainDrag);\n\n  function modalRender(direction){\n    var slide=slides[modalIndex];\n    if(direction){\n      modalImage.style.transition='none';\n      modalImage.style.transform='translateX('+(direction>0?28:-28)+'px)';\n    }else{\n      modalImage.style.transition='';\n      modalImage.style.transform='translateX(0)';\n    }\n    modalImage.src=slide.getAttribute('data-full-src');\n    modalImage.alt=slide.querySelector('img').alt;\n    modalCounter.textContent=String(modalIndex+1).padStart(2,'0')+' / '+String(slides.length).padStart(2,'0');\n    if(direction){\n      window.requestAnimationFrame(function(){\n        modalImage.style.transition='transform .28s ease,opacity .28s ease';\n        modalImage.style.transform='translateX(0)';\n      });\n    }\n  }\n  function openModal(index){\n    modalIndex=Math.max(0,Math.min(slides.length-1,index));\n    returnFocus=document.activeElement;\n    previousOverflow=document.body.style.overflow;\n    document.body.style.overflow='hidden';\n    modal.hidden=false;\n    modalRender(0);\n    modalClose.focus();\n  }\n  function closeModal(){\n    modal.hidden=true;\n    document.body.style.overflow=previousOverflow;\n    modalImage.removeAttribute('src');\n    if(returnFocus&&typeof returnFocus.focus==='function')returnFocus.focus();\n  }\n  function modalMove(direction){\n    modalIndex=(modalIndex+direction+slides.length)%slides.length;\n    modalRender(direction);\n  }\n  modalClose.addEventListener('click',closeModal);\n  modalPrev.addEventListener('click',function(){modalMove(-1);});\n  modalNext.addEventListener('click',function(){modalMove(1);});\n  modal.addEventListener('click',function(event){if(event.target===modal)closeModal();});\n  document.addEventListener('keydown',function(event){\n    if(modal.hidden)return;\n    if(event.key==='Escape'){event.preventDefault();closeModal();}\n    else if(event.key==='ArrowLeft'){event.preventDefault();modalMove(-1);}\n    else if(event.key==='ArrowRight'){event.preventDefault();modalMove(1);}\n  });\n\n  var modalPointer=null,modalStartX=0,modalStartY=0,modalMoved=false;\n  modalStage.addEventListener('pointerdown',function(event){\n    if(event.target.closest('button'))return;\n    if(event.pointerType==='mouse'&&event.button!==0)return;\n    modalPointer=event.pointerId;modalStartX=event.clientX;modalStartY=event.clientY;modalMoved=false;\n    try{modalStage.setPointerCapture(event.pointerId);}catch(ignore){}\n  });\n  modalStage.addEventListener('pointermove',function(event){\n    if(modalPointer!==event.pointerId)return;\n    var dx=event.clientX-modalStartX,dy=event.clientY-modalStartY;\n    if(Math.abs(dx)>7&&Math.abs(dx)>Math.abs(dy)){\n      modalMoved=true;\n      event.preventDefault();\n      modalImage.style.transition='none';\n      modalImage.style.transform='translateX('+dx+'px)';\n    }\n  });\n  function finishModalDrag(event){\n    if(modalPointer!==event.pointerId)return;\n    var dx=event.clientX-modalStartX,dy=event.clientY-modalStartY;\n    if(modalMoved&&Math.abs(dx)>Math.abs(dy)&&Math.abs(dx)>55){\n      modalMove(dx<0?1:-1);\n    }else{\n      modalImage.style.transition='transform .28s ease';\n      modalImage.style.transform='translateX(0)';\n    }\n    modalPointer=null;\n  }\n  modalStage.addEventListener('pointerup',finishModalDrag);\n  modalStage.addEventListener('pointercancel',finishModalDrag);\n\n  document.querySelectorAll('.area-city-link').forEach(function(link){\n    link.addEventListener('click',function(event){event.preventDefault();});\n  });\n  window.addEventListener('resize',function(){render(false);});\n  render(false);\n})();\n\n\n</script>\n<script>\n\n(function(){\n  'use strict';\n  var overlay=document.getElementById('lead-modal-overlay');\n  if(!overlay)return;\n  var dialog=overlay.querySelector('.lead-modal-dialog');\n  var form=document.getElementById('lead-modal-form');\n  var closeButton=overlay.querySelector('.lead-modal-close');\n  var previousFocus=null;\n  var previousOverflow='';\n  var isClosing=false;\n\n  function openLeadModal(trigger){\n    if(!overlay.hidden||isClosing)return;\n    previousFocus=trigger||document.activeElement;\n    previousOverflow=document.body.style.overflow;\n    var mobileMenu=document.querySelector('.mobile');\n    if(mobileMenu&&mobileMenu.open)mobileMenu.open=false;\n    overlay.hidden=false;\n    overlay.setAttribute('aria-hidden','false');\n    document.body.style.overflow='hidden';\n    document.body.classList.add('lead-modal-open');\n    window.requestAnimationFrame(function(){\n      overlay.classList.add('is-open');\n      var nameField=overlay.querySelector('input[name=\"name\"]');\n      if(nameField)nameField.focus();\n    });\n  }\n\n  function closeLeadModal(){\n    if(overlay.hidden||isClosing)return;\n    isClosing=true;\n    overlay.classList.remove('is-open');\n    overlay.setAttribute('aria-hidden','true');\n    document.body.classList.remove('lead-modal-open');\n    document.body.style.overflow=previousOverflow;\n    window.setTimeout(function(){\n      overlay.hidden=true;\n      isClosing=false;\n      if(previousFocus&&typeof previousFocus.focus==='function'&&previousFocus.isConnected){\n        previousFocus.focus();\n      }\n    },240);\n  }\n\n  // Convert all lead/contact actions into the same accessible request dialog.\n  // Detail links, menu controls, gallery controls, social links and utility buttons remain untouched.\n  document.addEventListener('click',function(event){\n    var trigger=event.target&&event.target.closest\n      ?event.target.closest('a.btn,.equipment-offer,.banner-action,.nom-action,.area-bottom-button,.footer-offer-card > a,.drawer-main-cta,[data-open-contacts]:not(.header-contact-trigger)')\n      :null;\n    if(!trigger||trigger.closest('.equipment-more'))return;\n    event.preventDefault();\n    event.stopImmediatePropagation();\n    openLeadModal(trigger);\n  },true);\n\n  closeButton.addEventListener('click',closeLeadModal);\n  overlay.addEventListener('click',function(event){\n    if(event.target===overlay)closeLeadModal();\n  });\n\n  document.addEventListener('keydown',function(event){\n    if(overlay.hidden||!overlay.classList.contains('is-open'))return;\n    if(event.key==='Escape'){\n      event.preventDefault();\n      closeLeadModal();\n      return;\n    }\n    if(event.key==='Tab'){\n      var nodes=Array.prototype.slice.call(dialog.querySelectorAll(\n        'a[href],button:not([disabled]),input:not([disabled]),[tabindex]:not([tabindex=\"-1\"])'\n      )).filter(function(node){\n        return !node.hidden&&(node.offsetWidth||node.offsetHeight||node.getClientRects().length);\n      });\n      if(!nodes.length)return;\n      var first=nodes[0],last=nodes[nodes.length-1];\n      if(event.shiftKey&&document.activeElement===first){\n        event.preventDefault();last.focus();\n      }else if(!event.shiftKey&&document.activeElement===last){\n        event.preventDefault();first.focus();\n      }\n    }\n  });\n\n  form.addEventListener('submit',function(event){\n    event.preventDefault();\n    if(!form.reportValidity())return;\n    var fields=new FormData(form);\n    var name=String(fields.get('name')||'').trim();\n    var phone=String(fields.get('phone')||'').trim();\n    var phoneField=document.getElementById('lead-modal-phone');\n    var phoneDigits=phone.replace(/\\D/g,'');\n    if(phoneDigits.length<7||phoneDigits.length>15){\n      phoneField.setCustomValidity('Введите корректный номер телефона.');\n      phoneField.reportValidity();\n      return;\n    }\n    phoneField.setCustomValidity('');\n    var body=[\n      'Здравствуйте! Прошу связаться со мной по вопросу выкупа промышленного холодильного оборудования.',\n      '',\n      'Имя: '+name,\n      'Телефон: '+phone,\n      'Согласие на обработку персональных данных: да'\n    ].join('\\n');\n    var url='mailto:zakaz@promskupka.ru?subject='+\n      encodeURIComponent('Заявка на выкуп оборудования с сайта PROM-SKUPKA')+\n      '&body='+encodeUR"
+    },
+    "app/views/service-area.php": {
+      "path": "app/views/service-area.php",
+      "error": "SiteFileNotFoundError: Запрошенный файл или путь не найден."
+    },
+    "app/views/city-page.php": {
+      "path": "app/views/city-page.php",
+      "error": "SiteFileNotFoundError: Запрошенный файл или путь не найден."
+    },
+    "assets/css/site.css": {
+      "path": "assets/css/site.css",
+      "bytes": 8104,
+      "sha256": "78466935debdfd9b6da02e600286d867e0389616af230842dd9ce364d62c86f1",
+      "artifact": "assets__css__site.css.txt",
+      "excerpt": ":root{--navy:#073b70;--blue:#087fc3;--orange:#e78308;--ink:#16344d;--muted:#60778a;--pale:#f1f6fa;--line:#dce7ef;--white:#fff;--radius:18px;--shadow:0 12px 32px rgba(7,59,112,.09);--container:1160px}\n*{box-sizing:border-box}\nhtml{scroll-behavior:smooth}\nbody{margin:0;color:var(--ink);background:#fff;font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.6}\na{color:inherit}\nbutton,a{-webkit-tap-highlight-color:transparent}\nimg{max-width:100%;height:auto}\n.container{width:min(var(--container),calc(100% - 40px));margin-inline:auto}\n.skip-link{position:absolute;left:-9999px;top:8px;z-index:1000;padding:10px 14px;background:#fff;color:var(--navy)}\n.skip-link:focus{left:10px}\n.site-header{position:relative;z-index:20;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 4px 20px rgba(7,59,112,.04)}\n.header-row{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:84px}\n.brand{display:inline-flex;align-items:center;gap:11px;text-decoration:none;min-width:190px}\n.brand img{width:44px;height:44px;object-fit:contain}\n.brand-monogram{display:grid;place-items:center;flex:none;width:44px;height:44px;border-radius:13px;background:linear-gradient(145deg,var(--blue),var(--navy));color:#fff;font-weight:900;letter-spacing:-1px}\n.brand-copy{display:grid;line-height:1.15}\n.brand-copy strong{font-size:17px;font-weight:900;letter-spacing:.5px;color:var(--navy)}\n.brand-copy small{margin-top:5px;font-size:9px;font-weight:800;letter-spacing:1.35px;color:var(--muted)}\n.desktop-nav{display:flex;align-items:center;justify-content:center;gap:clamp(10px,1.35vw,22px)}\n.desktop-nav a,.mobile-nav a{font-size:13px;font-weight:750;text-decoration:none;color:#31516b;transition:color .18s ease}\n.desktop-nav a:hover,.desktop-nav a.is-active,.mobile-nav a.is-active{color:var(--blue)}\n.header-actions{display:flex;align-items:center;gap:12px}\n.header-phone{white-space:nowrap;color:var(--navy);font-size:14px;font-weight:900;text-decoration:none}\n.hero{position:relative;overflow:hidden;padding:76px 0 82px;background:radial-gradient(circle at 85% 12%,rgba(8,127,195,.13),transparent 30%),linear-gradient(125deg,#f5faff,#eaf5fb 62%,#f8fbfd)}\n.hero-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(280px,.75fr);gap:56px;align-items:center}\n.eyebrow{display:inline-block;color:var(--blue);font-size:11px;font-weight:900;letter-spacing:1.35px;text-transform:uppercase}\n.hero h1,.page-hero h1{max-width:760px;margin:14px 0 18px;color:var(--navy);font-size:clamp(36px,5vw,58px);line-height:1.08;letter-spacing:-1.6px}\n.hero-lead{max-width:700px;margin:0;color:#47637a;font-size:19px;line-height:1.55}\n.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}\n.button{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 20px;border:1px solid transparent;border-radius:12px;font:inherit;font-size:14px;font-weight:850;text-decoration:none;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease}\n.button:hover{transform:translateY(-2px)}\n.button-primary{background:linear-gradient(120deg,var(--blue),var(--navy));color:#fff;box-shadow:0 8px 18px rgba(8,127,195,.18)}\n.button-secondary{background:#fff;border-color:#cddfea;color:var(--navy)}\n.hero-points{display:grid;gap:8px;margin:28px 0 0;padding:0;list-style:none;color:#47637a;font-size:14px}\n.hero-points li:before{content:\"✓\";display:inline-grid;place-items:center;width:20px;height:20px;margin-right:9px;border-radius:50%;background:#d9eef9;color:var(--blue);font-weight:900}\n.hero-panel{padding:28px;border:1px solid #d5e7f2;border-radius:24px;background:rgba(255,255,255,.82);box-shadow:var(--shadow)}\n.panel-kicker{display:block;margin-bottom:18px;color:var(--muted);font-size:10px;font-weight:900;letter-spacing:1.3px}\n.panel-stat{display:flex;align-items:center;gap:18px;padding:17px 0;border-bottom:1px solid var(--line)}\n.panel-stat strong{color:var(--orange);font-size:26px;letter-spacing:-1px}\n.panel-stat span{color:var(--navy);font-size:16px;font-weight:800}\n.panel-note{padding-top:18px;color:var(--muted);font-size:13px}\n.section{padding:76px 0}\n.section-muted{background:var(--pale)}\n.section-heading{max-width:720px;margin-bottom:32px}\n.section-heading h2,.split-section h2,.cta-panel h2{margin:10px 0 12px;color:var(--navy);font-size:clamp(28px,3.8vw,40px);line-height:1.15;letter-spacing:-.7px}\n.section-heading p,.split-section>div>p,.cta-panel p{margin:0;color:var(--muted)}\n.card-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}\n.info-card{display:flex;flex-direction:column;min-height:220px;padding:23px;border:1px solid var(--line);border-radius:var(--radius);background:#fff;text-decoration:none;box-shadow:0 5px 16px rgba(7,59,112,.035);transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}\n.info-card:hover{transform:translateY(-4px);border-color:#b9d8eb;box-shadow:var(--shadow)}\n.card-number{color:var(--orange);font-size:12px;font-weight:900;letter-spacing:1px}\n.info-card h2,.info-card h3{margin:17px 0 8px;color:var(--navy);font-size:19px;line-height:1.25}\n.info-card p{margin:0 0 20px;color:var(--muted);font-size:14px}\n.card-link{margin-top:auto;color:var(--blue);font-size:13px;font-weight:900}\n.split-section{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:start}\n.steps{display:grid;gap:10px}\n.step{display:grid;grid-template-columns:48px 1fr;gap:17px;padding:17px 0;border-bottom:1px solid var(--line)}\n.step>b{display:grid;place-items:center;width:42px;height:42px;border-radius:13px;background:#fff;color:var(--orange);font-size:15px}\n.step h3{margin:0 0 4px;color:var(--navy);font-size:17px}\n.step p{margin:0;color:var(--muted);font-size:14px}\n.cta-panel{display:flex;align-items:center;justify-content:space-between;gap:28px;padding:34px;border:1px solid #d7e8f2;border-radius:24px;background:linear-gradient(125deg,#f3faff,#fff)}\n.page-hero{padding:54px 0 58px;background:linear-gradient(120deg,#f1f8fd,#f9fbfd)}\n.page-hero h1{font-size:clamp(34px,4.6vw,50px)}\n.breadcrumbs{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:24px;color:var(--muted);font-size:12px}\n.breadcrumbs a{color:var(--blue);text-decoration:none}\n.content-narrow{max-width:980px}\n.content-intro{max-width:850px;margin:0 0 28px;color:#47637a;font-size:18px;line-height:1.7}\n.content-card-grid{grid-template-columns:repeat(3,minmax(0,1fr))}\n.notice-panel{margin:24px 0;padding:20px 22px;border:1px solid #f0d7b4;border-left:4px solid var(--orange);border-radius:12px;background:#fffaf3}\n.notice-panel strong{color:var(--navy)}\n.notice-panel p{margin:6px 0 0;color:#6b5b48;font-size:14px}\n.contact-details{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:30px}\n.contact-details a{display:grid;gap:6px;padding:20px;border:1px solid var(--line);border-radius:14px;text-decoration:none;background:#fff}\n.contact-details span{color:var(--muted);font-size:12px}\n.contact-details strong{color:var(--navy);font-size:16px}\n.site-footer{padding:56px 0 18px;background:#062f58;color:#eaf4fb}\n.footer-grid{display:grid;grid-template-columns:1.3fr .8fr 1fr 1.2fr;gap:34px}\n.brand-footer .brand-copy strong{color:#fff}\n.brand-footer .brand-copy small{color:#b7d0e3}\n.footer-brand-block p{max-width:300px;color:#c2d7e7;font-size:13px}\n.footer-region{display:inline-block;color:#83c9ed;font-size:11px;font-weight:900;letter-spacing:.8px}\n.footer-heading{margin:5px 0 16px;color:#fff;font-size:12px;font-weight:900;letter-spacing:.9px;text-transform:uppercase}\n.footer-nav,.footer-contact-list{display:grid;gap:9px}\n.footer-nav a,.footer-contact-list a{color:#c8ddeb;font-size:13px;text-decoration:none}\n.footer-nav a:hover,.footer-contact-list a:hover{color:#fff}\n.footer-bottom{display:flex;justify-content:space-between;gap:20px;margin-top:42px;padding-top:16px;border-top:1px solid rgba(255,255,255,.16);color:#aac4d7;font-size:12px}\n.footer-bottom a{color:#fff;text-decoration:none}\n.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}\n"
+    },
+    "assets/css/components.css": {
+      "path": "assets/css/components.css",
+      "bytes": 1434,
+      "sha256": "58bd76143938508d94d26e1dcd626b5ae1c06b3e602894b1f50f646fc00fd4d7",
+      "artifact": "assets__css__components.css.txt",
+      "excerpt": ".menu-toggle{display:none;place-items:center;width:44px;height:44px;padding:0;border:1px solid #cfe2ee;border-radius:13px;background:#f4faff;color:var(--navy);cursor:pointer}\n.menu-toggle svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}\n.mobile-nav{display:none;padding:0 0 18px}\n.contact-overlay{position:fixed;inset:0;z-index:80;background:rgba(3,25,46,.45);backdrop-filter:blur(3px)}\n.contact-drawer{position:fixed;top:0;right:0;z-index:81;width:min(430px,100%);height:100dvh;overflow:auto;padding:30px;background:#fff;box-shadow:-18px 0 50px rgba(0,0,0,.18)}\n.contact-drawer[hidden],.contact-overlay[hidden]{display:none!important}\n.drawer-header{display:flex;align-items:flex-start;justify-content:space-between;gap:20px;margin-bottom:20px}\n.drawer-header h2{margin:5px 0 0;color:var(--navy);font-size:29px;line-height:1.15}\n.drawer-close{display:grid;place-items:center;width:42px;height:42px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--navy);font-size:27px;cursor:pointer}\n.contact-drawer>p{color:var(--muted);font-size:14px}\n.drawer-contact{display:grid;gap:4px;margin:13px 0;padding:16px;border:1px solid var(--line);border-radius:14px;text-decoration:none}\n.drawer-contact span{color:var(--muted);font-size:12px}\n.drawer-contact strong{color:var(--navy);font-size:17px}\n.drawer-button{width:100%;margin-top:12px}\nbody.drawer-open{overflow:hidden}\n"
+    },
+    "assets/css/responsive.css": {
+      "path": "assets/css/responsive.css",
+      "bytes": 1899,
+      "sha256": "deb26c1db7c4c0a81c64f8e6961983aab5c4f495a254b94dfa212c1a2ff96e11",
+      "artifact": "assets__css__responsive.css.txt",
+      "excerpt": "@media(max-width:1050px){\n  .desktop-nav{gap:10px}.desktop-nav a{font-size:12px}.header-phone{font-size:12px}.header-actions{gap:8px}\n  .card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}\n  .footer-grid{grid-template-columns:repeat(2,minmax(0,1fr))}\n}\n@media(max-width:780px){\n  .container{width:min(var(--container),calc(100% - 30px))}\n  .header-row{min-height:72px;gap:12px}\n  .desktop-nav{display:none}\n  .header-phone{display:none}\n  .header-contact{min-height:42px;padding:9px 13px;font-size:12px}\n  .menu-toggle{display:grid}\n  .mobile-nav:not([hidden]){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;padding-top:0}\n  .mobile-nav a{padding:10px 12px;border-radius:9px;background:#f3f8fc}\n  .mobile-nav .button{grid-column:1/-1;margin-top:7px}\n  .hero{padding:54px 0 58px}\n  .hero-grid{grid-template-columns:1fr;gap:30px}\n  .hero-panel{max-width:560px}\n  .split-section{grid-template-columns:1fr;gap:28px}\n  .cta-panel{align-items:flex-start;flex-direction:column}\n  .content-card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}\n  .contact-details{grid-template-columns:1fr}\n}\n@media(max-width:520px){\n  .brand{min-width:0;gap:8px}\n  .brand img,.brand-monogram{width:39px;height:39px}\n  .brand-copy strong{font-size:14px}\n  .brand-copy small{font-size:8px;letter-spacing:1px}\n  .header-actions{gap:7px}\n  .header-contact{width:42px;min-width:42px;padding:0;font-size:0}\n  .header-contact:after{content:\"+\";font-size:23px;line-height:1}\n  .hero h1,.page-hero h1{font-size:36px;letter-spacing:-1px}\n  .hero-lead{font-size:16px}\n  .hero-actions{display:grid}\n  .hero-actions .button{width:100%}\n  .section{padding:54px 0}\n  .card-grid,.content-card-grid{grid-template-columns:1fr}\n  .info-card{min-height:0}\n  .footer-grid{grid-template-columns:1fr;gap:25px}\n  .footer-bottom{flex-direction:column}\n  .page-hero{padding:38px 0 42px}\n  .contact-drawer{padding:22px}\n}\n"
+    },
+    "assets/css/homepage-legacy.css": {
+      "path": "assets/css/homepage-legacy.css",
+      "bytes": 104075,
+      "sha256": "470e6e94754b2defbb03161148a75d41f93073c343c9ac20bcf1c2a73150cf9d",
+      "artifact": "assets__css__homepage-legacy.css.txt",
+      "excerpt": "#legacy-home-content{--navy: #073b70; --deep: #052d56; --blue: #087fc3; --pale: #edf7fd; --ink: #123b60; --muted: #58738a; --orange: #f28a0a; --line: #cfe5f3; --shadow: 0 16px 42px rgba(7,59,112,.12); font-family: Inter, \"Segoe UI\", Arial, sans-serif; color-scheme: light;}\n#legacy-home-content, #legacy-home-content *{box-sizing: border-box;}\n#legacy-home-content{scroll-behavior: smooth; scroll-padding-top: 90px;}\n#legacy-home-content{margin: 0px; background: rgb(247, 251, 254); color: var(--ink); line-height: 1.55;}\n#legacy-home-content a{color: inherit;}\n#legacy-home-content img{display: block; max-width: 100%;}\n#legacy-home-content .wrap{width: min(1180px, 100% - 40px); margin: auto;}\n#legacy-home-content .header{position: sticky; top: 0px; z-index: 10; background: rgba(255, 255, 255, 0.937); border-bottom: 1px solid var(--line); backdrop-filter: blur(12px);}\n#legacy-home-content .head{min-height: 82px; display: flex; align-items: center; justify-content: space-between; gap: 22px;}\n#legacy-home-content .brand{display: flex; align-items: center; gap: 11px; text-decoration: none;}\n#legacy-home-content .mark{width: 48px; height: 48px; display: grid; place-items: center; border-radius: 15px; color: rgb(255, 255, 255); background: linear-gradient(145deg, rgb(11, 133, 201), rgb(6, 76, 136)); font-size: 30px;}\n#legacy-home-content .brand b{display: block; color: var(--navy); font-size: 24px; line-height: 1.05; letter-spacing: -0.7px;}\n#legacy-home-content .brand b span{color: var(--orange);}\n#legacy-home-content .brand small{display: block; max-width: 205px; margin-top: 4px; color: rgb(73, 103, 127); font-size: 10px; font-weight: 650; line-height: 1.3;}\n#legacy-home-content .nav{display: flex; gap: 24px;}\n#legacy-home-content .nav a, #legacy-home-content .mobile a{color: rgb(36, 75, 107); text-decoration: none; font-size: 13px; font-weight: 750;}\n#legacy-home-content .nav a:hover, #legacy-home-content .mobile a:hover{color: var(--orange);}\n#legacy-home-content .phone{color: var(--navy); text-decoration: none; font-size: 17px; font-weight: 850; white-space: nowrap;}\n#legacy-home-content .phone small{display: block; color: var(--muted); font-size: 10px; text-align: right; text-transform: uppercase; letter-spacing: 0.5px;}\n#legacy-home-content .btn{display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-height: 48px; padding: 12px 21px; border-radius: 40px; text-decoration: none; font-size: 14px; font-weight: 800; transition: 0.18s;}\n#legacy-home-content .btn:hover{transform: translateY(-2px);}\n#legacy-home-content .primary{color: rgb(255, 255, 255); background: linear-gradient(135deg, rgb(255, 173, 39), rgb(236, 121, 0)); box-shadow: rgba(242, 138, 10, 0.25) 0px 8px 20px;}\n#legacy-home-content .blue{color: rgb(255, 255, 255); background: linear-gradient(135deg, rgb(12, 155, 215), rgb(7, 102, 173));}\n#legacy-home-content .mobile{display: none;}\n#legacy-home-content .hero{padding: 48px 0px; background-color: rgb(237, 247, 253); background-image: linear-gradient(90deg, rgb(237, 247, 253) 0%, rgba(237, 247, 253, 0.98) 24%, rgba(237, 247, 253, 0.91) 39%, rgba(237, 247, 253, 0.72) 54%, rgba(237, 247, 253, 0.36) 70%, rgba(237, 247, 253, 0.1) 86%, rgba(237, 247, 253, 0) 100%), url(\"/assets/event-6-hero-4k.png\"); background-size: cover, cover; background-position: center center, right center; background-repeat: no-repeat;}\n#legacy-home-content .hero-grid{display: grid; grid-template-columns: minmax(0px, 680px); gap: 40px; align-items: center; min-height: 440px;}\n#legacy-home-content .kicker{margin: 0px 0px 12px; color: rgb(8, 119, 184); font-size: 11px; font-weight: 850; letter-spacing: 1.5px; text-transform: uppercase;}\n#legacy-home-content .kicker::before{content: \"\"; display: inline-block; width: 25px; height: 3px; margin: 0px 9px 3px 0px; border-radius: 4px; background: var(--orange);}\n#legacy-home-content h1{margin: 0px; color: var(--deep); font-size: clamp(38px, 4.4vw, 59px); line-height: 1.04; letter-spacing: -1.9px;}\n#legacy-home-content h1 em{color: var(--orange); font-style: normal;}\n#legacy-home-content .lead{margin: 20px 0px 0px; color: rgb(66, 99, 125); font-size: 17px;}\n#legacy-home-content .checks{display: grid; grid-template-columns: 1fr 1fr; gap: 12px 16px; margin: 23px 0px; padding: 0px; list-style: none;}\n#legacy-home-content .checks li{display: flex; gap: 9px; color: rgb(35, 78, 112); font-size: 13px; font-weight: 700;}\n#legacy-home-content .tick{flex: 0 0 auto; width: 20px; height: 20px; display: grid; place-items: center; border-radius: 50%; color: rgb(255, 255, 255); background: rgb(12, 155, 215); font-size: 11px;}\n#legacy-home-content .actions{display: flex; flex-wrap: wrap; gap: 11px;}\n#legacy-home-content .note{margin: 14px 0px 0px; color: rgb(106, 130, 150); font-size: 12px;}\n#legacy-home-content .hero-photo{position: relative; margin: 0px; overflow: hidden; border: 7px solid rgba(255, 255, 255, 0.867); border-radius: 28px 7px; box-shadow: rgba(5, 55, 96, 0.19) 0px 22px 50px; background: rgb(200, 227, 243);}\n#legacy-home-content .hero-photo img{width: 100%; height: 420px; object-fit: cover;}\n#legacy-home-content .hero-photo figcaption{position: absolute; right: 15px; bottom: 15px; padding: 10px 14px; border-radius: 12px; color: rgb(255, 255, 255); background: rgba(4, 48, 87, 0.875); font-size: 12px; font-weight: 750;}\n#legacy-home-content .benefits{padding: 32px 0px; background: rgb(247, 251, 254);}\n#legacy-home-content .benefit-grid{display: grid; grid-template-columns: repeat(4, minmax(0px, 1fr)); gap: 16px; overflow: visible;}\n#legacy-home-content .benefit{display: flex; align-items: center; gap: 14px; min-height: 98px; padding: 18px 20px; border: 1px solid rgb(213, 232, 244); border-radius: 17px; background: rgb(255, 255, 255); box-shadow: rgba(7, 59, 112, 0.07) 0px 10px 26px; transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;}\n#legacy-home-content .benefit:hover{transform: translateY(-3px); border-color: rgb(184, 220, 238); box-shadow: rgba(7, 59, 112, 0.11) 0px 16px 32px;}\n#legacy-home-content .bi{width: 48px; height: 48px; flex: 0 0 auto; display: grid; place-items: center; border-radius: 14px; color: rgb(8, 127, 195); background: linear-gradient(145deg, rgb(234, 247, 255), rgb(223, 241, 252));}\n#legacy-home-content .bi svg{display: block; width: 24px; height: 24px; stroke: currentcolor; fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round;}\n#legacy-home-content .benefit b{display: block; color: var(--navy); font-size: 14px; line-height: 1.25;}\n#legacy-home-content .benefit small{display: block; margin-top: 5px; color: rgb(107, 132, 152); font-size: 11px; line-height: 1.35;}\n#legacy-home-content .section{padding: 68px 0px;}\n#legacy-home-content .white{background: rgb(255, 255, 255);}\n#legacy-home-content .heading{max-width: 680px; margin: 0px auto 32px; text-align: center;}\n#legacy-home-content .heading .kicker{margin-bottom: 8px; color: var(--orange);}\n#legacy-home-content h2{margin: 0px; color: var(--navy); font-size: clamp(28px, 3vw, 40px); line-height: 1.15; letter-spacing: -0.8px;}\n#legacy-home-content .heading p:last-child{margin: 12px 0px 0px; color: var(--muted); font-size: 14px;}\n#legacy-home-content .equipment-grid{display: grid; grid-template-columns: repeat(3, minmax(0px, 1fr)); gap: 22px; align-items: stretch;}\n#legacy-home-content .equipment-card{display: flex; flex-direction: column; min-width: 0px; overflow: hidden; border: 1px solid rgb(213, 232, 244); border-radius: 20px; background: rgb(255, 255, 255); box-shadow: rgba(7, 59, 112, 0.07) 0px 10px 28px; transition: transform 0.22s, box-shadow 0.22s, border-color 0.22s;}\n#legacy-home-content .equipment-card:hover{transform: translateY(-5px); border-color: rgb(184, 220, 238); box-shadow: rgba(7, 59, 112, 0.14) 0px 20px 42px;}\n#legacy-home-content .equipment-photo{position: relative; overflow: hidden; aspect-ratio: 1.5 / 1; background: rgb(232, 243, 250);}\n#legacy-home-content .equipment-photo::after{content: \"\"; position: absolute; inset: 45% 0px 0px; background: linear-gradient(transparent, rgba(4, 39, 70, 0.34)); pointer-events: none;}\n#legacy-home-content .equipment-photo img{width: 100%; height: 100%; object-fit: cover; transition: transform 0.45s;}\n#legacy-home-content .equipment-card:hover .equipment-photo img{transform: scale(1.055);}\n#legacy-home-content .equipment-number{position: absolute; top: 15px; left: 15px; z-index: 1; display: grid; place-items: center; min-width: 38px; height: 30px; padding: 0px 9px; border: 1px solid rgba(255, 255, 255, 0.5); border-radius: 30px; color: rgb(255, 255, 255); background: rgba(7, 59, 112, 0.79); font-size: 11px; font-weight: 850; letter-spacing: 0.7px; backdrop-filter: blur(8px);}\n#legacy-home-content .equipment-card-body{display: flex; flex: 1 1 0%; flex-direction: column; padding: 20px 20px 18px;}\n#legacy-home-content .equipment-card h3{margin: 0px; color: var(--navy); font-size: 18px; line-height: 1.22; letter-spacing: -0.25px;}\n#legacy-home-content .equipment-card p{min-height: 42px; margin: 9px 0px 0px; color: rgb(98, 124, 145); font-size: 12px; line-height: 1.55;}\n#legacy-home-content .equipment-points{display: grid; gap: 8px; margin: 15px 0px 17px; padding: 0px; list-style: none;}\n#legacy-home-content .equipment-points li{display: flex; align-items: flex-start; gap: 8px; color: rgb(49, 87, 115); font-size: 11px; font-weight: 700; line-height: 1.35;}\n#legacy-home-content .equipment-points svg{width: 15px; height: 15px; flex: 0 0 auto; margin-top: 0px; color: rgb(8, 127, 195); stroke: currentcolor; fill: none; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round;}\n#legacy-home-content .equipment-actions{display: flex; align-items: center; justify-content: space-between; gap: 9px; margin-top: auto; padding-top: 15px; border-top: 1px solid rgb(227, 239, 247);}\n#legacy-home-content .equipment-more, #legacy-home-content .equipment-offer{position: relative; isolation: isolate; display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 41px; padding: 10px 11px; overflow: hidden; border-radius: 30px; text-decoration: none; white-space: nowrap; font-size: 11px; font-weight: 850; line-height: 1; transition: transform 0.18s, background 0.18s, border-color 0.18s, box-shadow 0.18s;}\n#legacy-home-content .equipment-more{border: 1px solid rgb(207, 229, 243); color: rgb(7, 91, 145); background: rgb(242, 249, 253);}\n#legacy-home-content .equipment-offer{border: 1px solid rgb(236, 139, 18); color: rgb(255, 255, 255); background: linear-gradient(135deg, rgb(255, 173, 39), rgb(236, 121, 0)); box-shadow: rgba(242, 138, 10, 0.23) 0px 6px 15px;}\n#legacy-home-content .equipment-more svg, #legacy-home-content .equipment-offer svg{position: relative; z-index: 2; width: 14px; height: 14px; flex: 0 0 auto; stroke: currentcolor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round;}\n#legacy-home-content .equipment-more span, #legacy-home-content .equipment-offer span{position: relative; z-index: 2;}\n#legacy-home-content .equipment-more::after, #legacy-home-content .equipment-offer::after{content: \"\"; position: absolute; z-index: 1; top: -45%; left: -85%; width: 43%; height: 190%; transform: skewX(-23deg); background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.8), transparent); transition: left 0.62s cubic-bezier(0.2, 0.7, 0.25, 1); pointer-events: none;}\n#legacy-home-content .equipment-more:hover, #legacy-home-content .equipment-offer:hover{transform: translateY(-2px);}\n#legacy-home-content .equipment-more:hover{border-color: rgb(143, 201, 231); background: rgb(229, 244, 252); box-shadow: rgba(7, 59, 112, 0.08) 0px 6px 14px;}\n#legacy-home-content .equipment-offer:hover{background: linear-gradient(135deg, rgb(255, 187, 69), rgb(240, 131, 8)); box-shadow: rgba(242, 138, 10, 0.34) 0px 9px 19px;}\n#legacy-home-content .equipment-more:hover::after, #legacy-home-content .equipment-offer:hover::after{left: 145%;}\n#legacy-home-cont"
+    },
+    "assets/js/site.js": {
+      "path": "assets/js/site.js",
+      "bytes": 1821,
+      "sha256": "66df36591ab5d9eda731907efbfa343e123696fe0d513b6f31f0a4c88785ea3c",
+      "artifact": "assets__js__site.js.txt",
+      "excerpt": "(function () {\n  'use strict';\n  const menuButton = document.querySelector('[data-menu-toggle]');\n  const mobileNav = document.getElementById('mobile-nav');\n  if (menuButton && mobileNav) {\n    menuButton.addEventListener('click', function () {\n      const isExpanded = menuButton.getAttribute('aria-expanded') === 'true';\n      menuButton.setAttribute('aria-expanded', String(!isExpanded));\n      mobileNav.hidden = isExpanded;\n    });\n    mobileNav.addEventListener('click', function (event) {\n      if (event.target.closest('a')) {\n        mobileNav.hidden = true;\n        menuButton.setAttribute('aria-expanded', 'false');\n      }\n    });\n  }\n\n  const drawer = document.getElementById('contact-drawer');\n  const overlay = document.querySelector('[data-contact-overlay]');\n  const openButtons = document.querySelectorAll('[data-open-contact]');\n  const closeButtons = document.querySelectorAll('[data-close-contact]');\n  function openDrawer() {\n    if (!drawer || !overlay) return;\n    drawer.hidden = false;\n    overlay.hidden = false;\n    drawer.setAttribute('aria-hidden', 'false');\n    document.body.classList.add('drawer-open');\n    const close = drawer.querySelector('[data-close-contact]');\n    if (close) close.focus();\n  }\n  function closeDrawer() {\n    if (!drawer || !overlay) return;\n    drawer.hidden = true;\n    overlay.hidden = true;\n    drawer.setAttribute('aria-hidden', 'true');\n    document.body.classList.remove('drawer-open');\n  }\n  openButtons.forEach(function (button) { button.addEventListener('click', openDrawer); });\n  closeButtons.forEach(function (button) { button.addEventListener('click', closeDrawer); });\n  if (overlay) overlay.addEventListener('click', closeDrawer);\n  document.addEventListener('keydown', function (event) {\n    if (event.key === 'Escape') closeDrawer();\n  });\n})();\n"
+    },
+    "services/index.php": {
+      "path": "services/index.php",
+      "bytes": 132,
+      "sha256": "0f3d70326fed51caf932aa21c62abe94f4ee54b786c4000ab9970296dffb42c3",
+      "artifact": "services__index.php.txt",
+      "excerpt": "<?php\nrequire_once dirname(__DIR__, 1) . '/app/bootstrap.php';\n$pageKey = 'services';\nrequire APP_ROOT . '/views/content-page.php';\n"
+    },
+    "about/index.php": {
+      "path": "about/index.php",
+      "bytes": 129,
+      "sha256": "ec7e44518a040456ba0f5a79a7448d12aed18021bfa0c271c147359fab604f8b",
+      "artifact": "about__index.php.txt",
+      "excerpt": "<?php\nrequire_once dirname(__DIR__, 1) . '/app/bootstrap.php';\n$pageKey = 'about';\nrequire APP_ROOT . '/views/content-page.php';\n"
+    },
+    "equipment/index.php": {
+      "path": "equipment/index.php",
+      "bytes": 133,
+      "sha256": "08636eebb05268b690ca4f2a15fca3c62020880ce895e37db0218a311d2d9881",
+      "artifact": "equipment__index.php.txt",
+      "excerpt": "<?php\nrequire_once dirname(__DIR__, 1) . '/app/bootstrap.php';\n$pageKey = 'equipment';\nrequire APP_ROOT . '/views/content-page.php';\n"
+    },
+    "prices/index.php": {
+      "path": "prices/index.php",
+      "bytes": 130,
+      "sha256": "e6fc20a0df9c2758aa0dde0f3a307bc67195a58d28c1c93aac5922a11db6c70f",
+      "artifact": "prices__index.php.txt",
+      "excerpt": "<?php\nrequire_once dirname(__DIR__, 1) . '/app/bootstrap.php';\n$pageKey = 'prices';\nrequire APP_ROOT . '/views/content-page.php';\n"
+    },
+    "gallery/index.php": {
+      "path": "gallery/index.php",
+      "bytes": 131,
+      "sha256": "f790bff12e7779063211fb2a0a92be9411eaaa78364f2cdb607c056ecebb8021",
+      "artifact": "gallery__index.php.txt",
+      "excerpt": "<?php\nrequire_once dirname(__DIR__, 1) . '/app/bootstrap.php';\n$pageKey = 'gallery';\nrequire APP_ROOT . '/views/content-page.php';\n"
+    },
+    "geography/index.php": {
+      "path": "geography/index.php",
+      "bytes": 133,
+      "sha256": "6fda1acd7ab34cd51da05024f0dc9c28680b934ce99d872cab3d30056cbd23dc",
+      "artifact": "geography__index.php.txt",
+      "excerpt": "<?php\nrequire_once dirname(__DIR__, 1) . '/app/bootstrap.php';\n$pageKey = 'geography';\nrequire APP_ROOT . '/views/content-page.php';\n"
+    },
+    "contacts/index.php": {
+      "path": "contacts/index.php",
+      "bytes": 132,
+      "sha256": "3e303bf89d0939eb10e172c6b30a4324fac93ad440ca0056e53b2aead766f37c",
+      "artifact": "contacts__index.php.txt",
+      "excerpt": "<?php\nrequire_once dirname(__DIR__, 1) . '/app/bootstrap.php';\n$pageKey = 'contacts';\nrequire APP_ROOT . '/views/content-page.php';\n"
+    }
+  },
+  "browser": {
+    "/": {
+      "http": 200,
+      "state": {
+        "title": "Выкуп промышленного холодильного оборудования — prom-skupka",
+        "h1": [
+          "Купим дорого промышленное холодильное оборудование"
+        ],
+        "h2": [
+          "Готовы дорого купить промышленное холодильное оборудование",
+          "Продайте холодильное оборудование выгодно — без хлопот с демонтажем и вывозом",
+          "Примеры выкупаемого оборудования",
+          "Номенклатуры и серии",
+          "Работаем в городах Московской области",
+          "Как мы работаем",
+          "Покупаем оборудование в разном состоянии",
+          "Обсудим выкуп вашего оборудования",
+          "Узнайте стоимость вашего оборудования"
+        ],
+        "pageHero": [],
+        "hero": [
+          {
+            "tag": "section",
+            "id": "",
+            "classes": "hero",
+            "text": "ПРОМЫШЛЕННОЕ ОБОРУДОВАНИЕ · ВЫКУП ПО РОССИИ Купим дорого промышленное холодильное оборудование Покупаем новое, бывшее в употреблении и неисправное оборудование. Организуем оценку, демонтаж, погрузку и вывоз. ✓ Новое, б/у и неисправное оборудование ✓ Работаем по всей России ✓ Согласуем стоимость заранее ✓ Помогаем с демонтажем и вывозом Оценить оборудование → ☎ Позвонить нам Для предварительной оценки отправьте фотографии и краткое описание оборудования.",
+            "width": 1440,
+            "height": 622,
+            "backgroundImage": "linear-gradient(90deg, rgb(237, 247, 253) 0%, rgba(237, 247, 253, 0.98) 24%, rgba(237, 247, 253, 0.91) 39%, rgba(237, 247, 253, 0.72) 54%, rgba(237, 247, 253, 0.36) 70%, rgba(237, 247, 253, 0.1) 86%, rgba(237, 247, 253, 0) 100%), url(\"https://prom-skupka.ru/assets/event-6-hero-4k.png\")",
+            "backgroundColor": "rgb(237, 247, 253)",
+            "backgroundPosition": "50% 50%, 100% 50%",
+            "backgroundSize": "cover, cover",
+            "backgroundRepeat": "no-repeat, no-repeat",
+            "position": "relative",
+            "before": "none",
+            "after": "none"
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "classes": "wrap hero-grid",
+            "text": "ПРОМЫШЛЕННОЕ ОБОРУДОВАНИЕ · ВЫКУП ПО РОССИИ Купим дорого промышленное холодильное оборудование Покупаем новое, бывшее в употреблении и неисправное оборудование. Организуем оценку, демонтаж, погрузку и вывоз. ✓ Новое, б/у и неисправное оборудование ✓ Работаем по всей России ✓ Согласуем стоимость заранее ✓ Помогаем с демонтажем и вывозом Оценить оборудование → ☎ Позвонить нам Для предварительной оценки отправьте фотографии и краткое описание оборудования.",
+            "width": 1180,
+            "height": 526,
+            "backgroundImage": "none",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundPosition": "0% 0%",
+            "backgroundSize": "auto",
+            "backgroundRepeat": "repeat",
+            "position": "static",
+            "before": "none",
+            "after": "none"
+          }
+        ],
+        "serviceArea": [
+          {
+            "tag": "section",
+            "id": "geography",
+            "classes": "service-area",
+            "text": "ГЕОГРАФИЯ ВЫЕЗДОВ · МОСКОВСКАЯ ОБЛАСТЬ Работаем в городах Московской области Выезжаем для осмотра и оценки промышленного холодильного оборудования. Принимаем заявки по всем городам ниже — предварительную оценку можно начать по фотографиям и маркировке. 76 городов в перечне Выезд на объект Оценка по фото СХЕМА ВЫЕЗДОВ МОСКОВСКАЯ ОБЛАСТЬ Маршруты выезда Города региона Выезд и осмотр Согласуем выезд на объект и осмотр оборудования. Предварительная оценка Уточним модель и состояние по фото и заводск",
+            "width": 1440,
+            "height": 1798,
+            "backgroundImage": "radial-gradient(at 82% 8%, rgba(28, 145, 194, 0.24), rgba(0, 0, 0, 0) 34%), radial-gradient(at 8% 92%, rgba(11, 94, 151, 0.27), rgba(0, 0, 0, 0) 38%), linear-gradient(132deg, rgb(4, 29, 53) 0%, rgb(7, 59, 112) 54%, rgb(6, 76, 115) 100%)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundPosition": "0% 0%, 0% 0%, 0% 0%",
+            "backgroundSize": "auto, auto, auto",
+            "backgroundRepeat": "repeat, repeat, repeat",
+            "position": "relative",
+            "before": "\"\"",
+            "after": "\"\""
+          }
+        ],
+        "geographyLinks": [
+          {
+            "text": "Балашиха",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Химки",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Подольск",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Королёв",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Люберцы",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Мытищи",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Электросталь",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Коломна",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Одинцово",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Железнодорожный",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Серпухов",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Красногорск",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Орехово-Зуево",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Щёлково",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Сергиев Посад",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Жуковский",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Пушкино",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Ногинск",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Домодедово",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Раменское",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Долгопрудный",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Воскресенск",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Реутов",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Клин",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Лобня",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Дубна",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Егорьевск",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Ступино",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Павловский Посад",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Наро-Фоминск",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Дмитров",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Чехов",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Ивантеевка",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Видное",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Климовск",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Фрязино",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Лыткарино",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Солнечногорск",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Дзержинский",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Троицк",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Кашира",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Протвино",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Краснознаменск",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Котельники",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Истра",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Щербинка",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Юбилейный",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Шатура",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Можайск",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Ликино-Дулёво",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Луховицы",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Дедовск",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Красноармейск",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Озёры",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Зарайск",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Лосино-Петровский",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Волоколамск",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Электрогорск",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Кубинка",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Старая Купавна",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Куровское",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Хотьково",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Бронницы",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Черноголовка",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Рошаль",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Пущино",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Электроугли",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Апрелевка",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Московский",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Голицыно",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Звенигород",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Пересвет",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Руза",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Талдом",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Краснозаводск",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Яхрома",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Оценить оборудование",
+            "href": "mailto:zakaz@promskupka.ru?subject=Оценка%20холодильного%20оборудования%20в%20Московской%20области&body=Здравствуйте!%20Прошу%20оценить%20оборудование.%0AГород:%20%0AМодель:%20%0AСостояние:%20%0AФотографии%20и%20дополнительная%20информация:%20",
+            "className": "area-bottom-button"
+          }
+        ],
+        "mainChildren": [
+          {
+            "tag": "div",
+            "id": "legacy-home-content",
+            "classes": "",
+            "text": "ПРОМЫШЛЕННОЕ ОБОРУДОВАНИЕ · ВЫКУП ПО РОССИИ Купим дорого промышленное холодильное оборудование Покупаем новое, бывшее в употреблении и неисправное оборудование. Организуем оценку, демонтаж, погрузку и вывоз. ✓ Новое, б/у и неисправное оборудование ✓ Работаем по всей России ✓ Согласуем стоимость заранее ✓ Помогаем с демонтажем и вывозом Оценить оборудование → ☎ Позвонить нам Для предварительной оценки отправьте фотографии и краткое описание оборудования. Выгодная цена Оценка по состоянию Демонтаж",
+            "width": 1440,
+            "height": 7757,
+            "backgroundImage": "none",
+            "backgroundColor": "rgb(247, 251, 254)",
+            "backgroundPosition": "0% 0%",
+            "backgroundSize": "auto",
+            "backgroundRepeat": "repeat",
+            "position": "static",
+            "before": "none",
+            "after": "none"
+          },
+          {
+            "tag": "script",
+            "id": "",
+            "classes": "",
+            "text": "(function(){ 'use strict'; var root=document.getElementById('equipment-gallery'); if(!root)return; var viewport=root.querySelector('.gallery-viewport'); var track=root.querySelector('.gallery-track'); var slides=Array.prototype.slice.call(root.querySelectorAll('.gallery-slide')); var prev=root.querySelector('.gallery-prev'); var next=root.querySelector('.gallery-next'); var counter=root.querySelector('.gallery-current'); var progress=root.querySelector('.gallery-progress-fill'); var current=0; v",
+            "width": 0,
+            "height": 0,
+            "backgroundImage": "none",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundPosition": "0% 0%",
+            "backgroundSize": "auto",
+            "backgroundRepeat": "repeat",
+            "position": "static",
+            "before": "none",
+            "after": "none"
+          },
+          {
+            "tag": "script",
+            "id": "",
+            "classes": "",
+            "text": "(function(){ 'use strict'; var overlay=document.getElementById('lead-modal-overlay'); if(!overlay)return; var dialog=overlay.querySelector('.lead-modal-dialog'); var form=document.getElementById('lead-modal-form'); var closeButton=overlay.querySelector('.lead-modal-close'); var previousFocus=null; var previousOverflow=''; var isClosing=false; function openLeadModal(trigger){ if(!overlay.hidden||isClosing)return; previousFocus=trigger||document.activeElement; previousOverflow=document.body.style.",
+            "width": 0,
+            "height": 0,
+            "backgroundImage": "none",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundPosition": "0% 0%",
+            "backgroundSize": "auto",
+            "backgroundRepeat": "repeat",
+            "position": "static",
+            "before": "none",
+            "after": "none"
+          }
+        ],
+        "header": true,
+        "footer": true,
+        "stylesheetLinks": [
+          "https://prom-skupka.ru/assets/css/site.css",
+          "https://prom-skupka.ru/assets/css/components.css",
+          "https://prom-skupka.ru/assets/css/responsive.css",
+          "https://prom-skupka.ru/assets/css/homepage-legacy.css"
+        ],
+        "bodyScrollWidth": 1440,
+        "viewportWidth": 1440
+      },
+      "bad_responses": [],
+      "console_errors": []
+    },
+    "/services/": {
+      "http": 200,
+      "state": {
+        "title": "Работы с промышленным оборудованием — PROM-SKUPKA",
+        "h1": [
+          "Работы с промышленным оборудованием"
+        ],
+        "h2": [
+          "Демонтаж",
+          "Погрузка",
+          "Вывоз",
+          "Обсудим ваше оборудование"
+        ],
+        "pageHero": [
+          {
+            "tag": "section",
+            "id": "",
+            "classes": "page-hero",
+            "text": "Главная / Работы с промышленным оборудованием НАШИ УСЛУГИ Работы с промышленным оборудованием Помимо выкупа оборудования, обсуждаем организацию демонтажа, погрузки и вывоза.",
+            "width": 1440,
+            "height": 380,
+            "backgroundImage": "linear-gradient(120deg, rgb(241, 248, 253), rgb(249, 251, 253))",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundPosition": "0% 0%",
+            "backgroundSize": "auto",
+            "backgroundRepeat": "repeat",
+            "position": "static",
+            "before": "none",
+            "after": "none"
+          }
+        ],
+        "hero": [],
+        "serviceArea": [],
+        "geographyLinks": [],
+        "mainChildren": [
+          {
+            "tag": "section",
+            "id": "",
+            "classes": "page-hero",
+            "text": "Главная / Работы с промышленным оборудованием НАШИ УСЛУГИ Работы с промышленным оборудованием Помимо выкупа оборудования, обсуждаем организацию демонтажа, погрузки и вывоза.",
+            "width": 1440,
+            "height": 380,
+            "backgroundImage": "linear-gradient(120deg, rgb(241, 248, 253), rgb(249, 251, 253))",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundPosition": "0% 0%",
+            "backgroundSize": "auto",
+            "backgroundRepeat": "repeat",
+            "position": "static",
+            "before": "none",
+            "after": "none"
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "classes": "section",
+            "text": "Состав работ зависит от расположения оборудования, условий доступа, его массы и габаритов. Все детали согласовываются до начала работ. 01 Демонтаж Обсуждение объёма и условий демонтажных работ на объекте. Подробнее → 02 Погрузка Уточнение доступа, габаритов, массы и необходимых средств погрузки. Подробнее → 03 Вывоз Согласование адреса, логистики и порядка вывоза оборудования. Подробнее →",
+            "width": 1440,
+            "height": 461,
+            "backgroundImage": "none",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundPosition": "0% 0%",
+            "backgroundSize": "auto",
+            "backgroundRepeat": "repeat",
+            "position": "static",
+            "before": "none",
+            "after": "none"
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "classes": "section section-muted",
+            "text": "PROM-SKUPKA Обсудим ваше оборудование Отправьте описание и фотографии или свяжитесь с нами удобным способом. Связаться с нами",
+            "width": 1440,
+            "height": 341,
+            "backgroundImage": "none",
+            "backgroundColor": "rgb(241, 246, 250)",
+            "backgroundPosition": "0% 0%",
+            "backgroundSize": "auto",
+            "backgroundRepeat": "repeat",
+            "position": "static",
+            "before": "none",
+            "after": "none"
+          }
+        ],
+        "header": true,
+        "footer": true,
+        "stylesheetLinks": [
+          "https://prom-skupka.ru/assets/css/site.css",
+          "https://prom-skupka.ru/assets/css/components.css",
+          "https://prom-skupka.ru/assets/css/responsive.css"
+        ],
+        "bodyScrollWidth": 1440,
+        "viewportWidth": 1440
+      },
+      "bad_responses": [],
+      "console_errors": []
+    },
+    "/about/": {
+      "http": 200,
+      "state": {
+        "title": "О компании PROM-SKUPKA — PROM-SKUPKA",
+        "h1": [
+          "О компании PROM-SKUPKA"
+        ],
+        "h2": [
+          "Выкуп оборудования",
+          "Оценка по информации",
+          "Работы на объекте",
+          "Обсудим ваше оборудование"
+        ],
+        "pageHero": [
+          {
+            "tag": "section",
+            "id": "",
+            "classes": "page-hero",
+            "text": "Главная / О компании PROM-SKUPKA О КОМПАНИИ О компании PROM-SKUPKA PROM-SKUPKA занимается выкупом промышленного холодильного оборудования и помогает организовать связанные с этим работы.",
+            "width": 1440,
+            "height": 326,
+            "backgroundImage": "linear-gradient(120deg, rgb(241, 248, 253), rgb(249, 251, 253))",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundPosition": "0% 0%",
+            "backgroundSize": "auto",
+            "backgroundRepeat": "repeat",
+            "position": "static",
+            "before": "none",
+            "after": "none"
+          }
+        ],
+        "hero": [],
+        "serviceArea": [],
+        "geographyLinks": [],
+        "mainChildren": [
+          {
+            "tag": "section",
+            "id": "",
+            "classes": "page-hero",
+            "text": "Главная / О компании PROM-SKUPKA О КОМПАНИИ О компании PROM-SKUPKA PROM-SKUPKA занимается выкупом промышленного холодильного оборудования и помогает организовать связанные с этим работы.",
+            "width": 1440,
+            "height": 326,
+            "backgroundImage": "linear-gradient(120deg, rgb(241, 248, 253), rgb(249, 251, 253))",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundPosition": "0% 0%",
+            "backgroundSize": "auto",
+            "backgroundRepeat": "repeat",
+            "position": "static",
+            "before": "none",
+            "after": "none"
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "classes": "section",
+            "text": "Мы рассматриваем оборудование разных типов и состояний. Для предварительного обсуждения достаточно сообщить, что именно вы хотите продать, где оно находится и в каком состоянии. 01 Выкуп оборудования Рассматриваем компрессорные агрегаты, испарители, конденсаторы и другие промышленные холодильные системы. Подробнее → 02 Оценка по информации Изучаем описание, фотографии, модель, комплектность и состояние оборудования. Подробнее → 03 Работы на объекте При согласовании условий обсуждаем демонтаж, по",
+            "width": 1440,
+            "height": 487,
+            "backgroundImage": "none",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundPosition": "0% 0%",
+            "backgroundSize": "auto",
+            "backgroundRepeat": "repeat",
+            "position": "static",
+            "before": "none",
+            "after": "none"
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "classes": "section section-muted",
+            "text": "PROM-SKUPKA Обсудим ваше оборудование Отправьте описание и фотографии или свяжитесь с нами удобным способом. Связаться с нами",
+            "width": 1440,
+            "height": 341,
+            "backgroundImage": "none",
+            "backgroundColor": "rgb(241, 246, 250)",
+            "backgroundPosition": "0% 0%",
+            "backgroundSize": "auto",
+            "backgroundRepeat": "repeat",
+            "position": "static",
+            "before": "none",
+            "after": "none"
+          }
+        ],
+        "header": true,
+        "footer": true,
+        "stylesheetLinks": [
+          "https://prom-skupka.ru/assets/css/site.css",
+          "https://prom-skupka.ru/assets/css/components.css",
+          "https://prom-skupka.ru/assets/css/responsive.css"
+        ],
+        "bodyScrollWidth": 1440,
+        "viewportWidth": 1440
+      },
+      "bad_responses": [],
+      "console_errors": []
+    },
+    "/equipment/": {
+      "http": 200,
+      "state": {
+        "title": "Какое оборудование мы рассматриваем — PROM-SKUPKA",
+        "h1": [
+          "Какое оборудование мы рассматриваем"
+        ],
+        "h2": [
+          "Компрессоры и агрегаты",
+          "Испарители",
+          "Конденсаторы",
+          "Холодильные системы",
+          "Обсудим ваше оборудование"
+        ],
+        "pageHero": [
+          {
+            "tag": "section",
+            "id": "",
+            "classes": "page-hero",
+            "text": "Главная / Какое оборудование мы рассматриваем НАПРАВЛЕНИЯ ВЫКУПА Какое оборудование мы рассматриваем На сайте будут отдельные страницы по основным категориям оборудования, его типам и характеристикам.",
+            "width": 1440,
+            "height": 380,
+            "backgroundImage": "linear-gradient(120deg, rgb(241, 248, 253), rgb(249, 251, 253))",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundPosition": "0% 0%",
+            "backgroundSize": "auto",
+            "backgroundRepeat": "repeat",
+            "position": "static",
+            "before": "none",
+            "after": "none"
+          }
+        ],
+        "hero": [],
+        "serviceArea": [],
+        "geographyLinks": [],
+        "mainChildren": [
+          {
+            "tag": "section",
+            "id": "",
+            "classes": "page-hero",
+            "text": "Главная / Какое оборудование мы рассматриваем НАПРАВЛЕНИЯ ВЫКУПА Какое оборудование мы рассматриваем На сайте будут отдельные страницы по основным категориям оборудования, его типам и характеристикам.",
+            "width": 1440,
+            "height": 380,
+            "backgroundImage": "linear-gradient(120deg, rgb(241, 248, 253), rgb(249, 251, 253))",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundPosition": "0% 0%",
+            "backgroundSize": "auto",
+            "backgroundRepeat": "repeat",
+            "position": "static",
+            "before": "none",
+            "after": "none"
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "classes": "section",
+            "text": "Отправьте фотографии и доступную информацию. Даже если вы не знаете точную модель, можно начать с общего описания и снимков шильдика. 01 Компрессоры и агрегаты Компрессоры, компрессорные станции и агрегатные решения. Подробнее → 02 Испарители Промышленные испарители и теплообменное оборудование. Подробнее → 03 Конденсаторы Воздушные и водяные конденсаторы. Подробнее → 04 Холодильные системы Установки, узлы и комплектующие промышленного холода. Подробнее →",
+            "width": 1440,
+            "height": 699,
+            "backgroundImage": "none",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundPosition": "0% 0%",
+            "backgroundSize": "auto",
+            "backgroundRepeat": "repeat",
+            "position": "static",
+            "before": "none",
+            "after": "none"
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "classes": "section section-muted",
+            "text": "PROM-SKUPKA Обсудим ваше оборудование Отправьте описание и фотографии или свяжитесь с нами удобным способом. Связаться с нами",
+            "width": 1440,
+            "height": 341,
+            "backgroundImage": "none",
+            "backgroundColor": "rgb(241, 246, 250)",
+            "backgroundPosition": "0% 0%",
+            "backgroundSize": "auto",
+            "backgroundRepeat": "repeat",
+            "position": "static",
+            "before": "none",
+            "after": "none"
+          }
+        ],
+        "header": true,
+        "footer": true,
+        "stylesheetLinks": [
+          "https://prom-skupka.ru/assets/css/site.css",
+          "https://prom-skupka.ru/assets/css/components.css",
+          "https://prom-skupka.ru/assets/css/responsive.css"
+        ],
+        "bodyScrollWidth": 1440,
+        "viewportWidth": 1440
+      },
+      "bad_responses": [],
+      "console_errors": []
+    },
+    "/prices/": {
+      "http": 200,
+      "state": {
+        "title": "Как формируется оценка — PROM-SKUPKA",
+        "h1": [
+          "Как формируется оценка"
+        ],
+        "h2": [
+          "Модель и маркировка",
+          "Состояние и комплектность",
+          "Местонахождение",
+          "Обсудим ваше оборудование"
+        ],
+        "pageHero": [
+          {
+            "tag": "section",
+            "id": "",
+            "classes": "page-hero",
+            "text": "Главная / Как формируется оценка ОЦЕНКА ОБОРУДОВАНИЯ Как формируется оценка Стоимость зависит от типа оборудования, модели, состояния, комплектности, местонахождения и условий демонтажа и вывоза.",
+            "width": 1440,
+            "height": 326,
+            "backgroundImage": "linear-gradient(120deg, rgb(241, 248, 253), rgb(249, 251, 253))",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundPosition": "0% 0%",
+            "backgroundSize": "auto",
+            "backgroundRepeat": "repeat",
+            "position": "static",
+            "before": "none",
+            "after": "none"
+          }
+        ],
+        "hero": [],
+        "serviceArea": [],
+        "geographyLinks": [],
+        "mainChildren": [
+          {
+            "tag": "section",
+            "id": "",
+            "classes": "page-hero",
+            "text": "Главная / Как формируется оценка ОЦЕНКА ОБОРУДОВАНИЯ Как формируется оценка Стоимость зависит от типа оборудования, модели, состояния, комплектности, местонахождения и условий демонтажа и вывоза.",
+            "width": 1440,
+            "height": 326,
+            "backgroundImage": "linear-gradient(120deg, rgb(241, 248, 253), rgb(249, 251, 253))",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundPosition": "0% 0%",
+            "backgroundSize": "auto",
+            "backgroundRepeat": "repeat",
+            "position": "static",
+            "before": "none",
+            "after": "none"
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "classes": "section",
+            "text": "Чтобы начать обсуждение, отправьте фотографии, маркировку, описание состояния и город. После уточнения данных можно согласовать следующий шаг. 01 Модель и маркировка Название производителя, модель и фотографии шильдика, если они доступны. Подробнее → 02 Состояние и комплектность Работоспособность, наличие узлов, повреждений и документации. Подробнее → 03 Местонахождение Город, адрес объекта и условия доступа к оборудованию. Подробнее →",
+            "width": 1440,
+            "height": 465,
+            "backgroundImage": "none",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundPosition": "0% 0%",
+            "backgroundSize": "auto",
+            "backgroundRepeat": "repeat",
+            "position": "static",
+            "before": "none",
+            "after": "none"
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "classes": "section section-muted",
+            "text": "PROM-SKUPKA Обсудим ваше оборудование Отправьте описание и фотографии или свяжитесь с нами удобным способом. Связаться с нами",
+            "width": 1440,
+            "height": 341,
+            "backgroundImage": "none",
+            "backgroundColor": "rgb(241, 246, 250)",
+            "backgroundPosition": "0% 0%",
+            "backgroundSize": "auto",
+            "backgroundRepeat": "repeat",
+            "position": "static",
+            "before": "none",
+            "after": "none"
+          }
+        ],
+        "header": true,
+        "footer": true,
+        "stylesheetLinks": [
+          "https://prom-skupka.ru/assets/css/site.css",
+          "https://prom-skupka.ru/assets/css/components.css",
+          "https://prom-skupka.ru/assets/css/responsive.css"
+        ],
+        "bodyScrollWidth": 1440,
+        "viewportWidth": 1440
+      },
+      "bad_responses": [],
+      "console_errors": []
+    },
+    "/gallery/": {
+      "http": 200,
+      "state": {
+        "title": "Фотографии оборудования и работ — PROM-SKUPKA",
+        "h1": [
+          "Фотографии оборудования и работ"
+        ],
+        "h2": [
+          "Оборудование",
+          "Объекты и работы",
+          "Обсудим ваше оборудование"
+        ],
+        "pageHero": [
+          {
+            "tag": "section",
+            "id": "",
+            "classes": "page-hero",
+            "text": "Главная / Фотографии оборудования и работ ФОТОГАЛЕРЕЯ Фотографии оборудования и работ В этом разделе будут размещаться фотографии оборудования, объектов и выполненных работ.",
+            "width": 1440,
+            "height": 380,
+            "backgroundImage": "linear-gradient(120deg, rgb(241, 248, 253), rgb(249, 251, 253))",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundPosition": "0% 0%",
+            "backgroundSize": "auto",
+            "backgroundRepeat": "repeat",
+            "position": "static",
+            "before": "none",
+            "after": "none"
+          }
+        ],
+        "hero": [],
+        "serviceArea": [],
+        "geographyLinks": [],
+        "mainChildren": [
+          {
+            "tag": "section",
+            "id": "",
+            "classes": "page-hero",
+            "text": "Главная / Фотографии оборудования и работ ФОТОГАЛЕРЕЯ Фотографии оборудования и работ В этом разделе будут размещаться фотографии оборудования, объектов и выполненных работ.",
+            "width": 1440,
+            "height": 380,
+            "backgroundImage": "linear-gradient(120deg, rgb(241, 248, 253), rgb(249, 251, 253))",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundPosition": "0% 0%",
+            "backgroundSize": "auto",
+            "backgroundRepeat": "repeat",
+            "position": "static",
+            "before": "none",
+            "after": "none"
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "classes": "section",
+            "text": "Каталог фотографий подготовлен в структуре проекта. Сами изображения будут добавляться отдельно, с описаниями и понятной группировкой. Информация Фотографии будут добавлены после отбора и проверки материалов. Пустые демонстрационные изображения не используются. 01 Оборудование Фотографии компрессоров, испарителей, конденсаторов и холодильных систем. Подробнее → 02 Объекты и работы Фотографии процесса демонтажа, погрузки и вывоза после согласования публикации. Подробнее →",
+            "width": 1440,
+            "height": 585,
+            "backgroundImage": "none",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundPosition": "0% 0%",
+            "backgroundSize": "auto",
+            "backgroundRepeat": "repeat",
+            "position": "static",
+            "before": "none",
+            "after": "none"
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "classes": "section section-muted",
+            "text": "PROM-SKUPKA Обсудим ваше оборудование Отправьте описание и фотографии или свяжитесь с нами удобным способом. Связаться с нами",
+            "width": 1440,
+            "height": 341,
+            "backgroundImage": "none",
+            "backgroundColor": "rgb(241, 246, 250)",
+            "backgroundPosition": "0% 0%",
+            "backgroundSize": "auto",
+            "backgroundRepeat": "repeat",
+            "position": "static",
+            "before": "none",
+            "after": "none"
+          }
+        ],
+        "header": true,
+        "footer": true,
+        "stylesheetLinks": [
+          "https://prom-skupka.ru/assets/css/site.css",
+          "https://prom-skupka.ru/assets/css/components.css",
+          "https://prom-skupka.ru/assets/css/responsive.css"
+        ],
+        "bodyScrollWidth": 1440,
+        "viewportWidth": 1440
+      },
+      "bad_responses": [],
+      "console_errors": []
+    },
+    "/geography/": {
+      "http": 200,
+      "state": {
+        "title": "Работаем по всей России — PROM-SKUPKA",
+        "h1": [
+          "Работаем по всей России"
+        ],
+        "h2": [
+          "Город и адрес",
+          "Условия доступа",
+          "Обсудим ваше оборудование"
+        ],
+        "pageHero": [
+          {
+            "tag": "section",
+            "id": "",
+            "classes": "page-hero",
+            "text": "Главная / Работаем по всей России ГЕОГРАФИЯ РАБОТЫ Работаем по всей России Рассматриваем обращения из разных регионов России. Возможность выезда и логистику согласовываем по конкретному объекту.",
+            "width": 1440,
+            "height": 326,
+            "backgroundImage": "linear-gradient(120deg, rgb(241, 248, 253), rgb(249, 251, 253))",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundPosition": "0% 0%",
+            "backgroundSize": "auto",
+            "backgroundRepeat": "repeat",
+            "position": "static",
+            "before": "none",
+            "after": "none"
+          }
+        ],
+        "hero": [],
+        "serviceArea": [],
+        "geographyLinks": [],
+        "mainChildren": [
+          {
+            "tag": "section",
+            "id": "",
+            "classes": "page-hero",
+            "text": "Главная / Работаем по всей России ГЕОГРАФИЯ РАБОТЫ Работаем по всей России Рассматриваем обращения из разных регионов России. Возможность выезда и логистику согласовываем по конкретному объекту.",
+            "width": 1440,
+            "height": 326,
+            "backgroundImage": "linear-gradient(120deg, rgb(241, 248, 253), rgb(249, 251, 253))",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundPosition": "0% 0%",
+            "backgroundSize": "auto",
+            "backgroundRepeat": "repeat",
+            "position": "static",
+            "before": "none",
+            "after": "none"
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "classes": "section",
+            "text": "В заявке укажите город, адрес или регион, а также тип и количество оборудования. Это поможет оценить возможные условия работы. 01 Город и адрес Укажите местонахождение оборудования и контактное лицо на объекте. Подробнее → 02 Условия доступа Сообщите о подъезде, этаже, проёмах и возможных ограничениях. Подробнее →",
+            "width": 1440,
+            "height": 465,
+            "backgroundImage": "none",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundPosition": "0% 0%",
+            "backgroundSize": "auto",
+            "backgroundRepeat": "repeat",
+            "position": "static",
+            "before": "none",
+            "after": "none"
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "classes": "section section-muted",
+            "text": "PROM-SKUPKA Обсудим ваше оборудование Отправьте описание и фотографии или свяжитесь с нами удобным способом. Связаться с нами",
+            "width": 1440,
+            "height": 341,
+            "backgroundImage": "none",
+            "backgroundColor": "rgb(241, 246, 250)",
+            "backgroundPosition": "0% 0%",
+            "backgroundSize": "auto",
+            "backgroundRepeat": "repeat",
+            "position": "static",
+            "before": "none",
+            "after": "none"
+          }
+        ],
+        "header": true,
+        "footer": true,
+        "stylesheetLinks": [
+          "https://prom-skupka.ru/assets/css/site.css",
+          "https://prom-skupka.ru/assets/css/components.css",
+          "https://prom-skupka.ru/assets/css/responsive.css"
+        ],
+        "bodyScrollWidth": 1440,
+        "viewportWidth": 1440
+      },
+      "bad_responses": [],
+      "console_errors": []
+    },
+    "/contacts/": {
+      "http": 200,
+      "state": {
+        "title": "Контакты и заявка на оценку — PROM-SKUPKA",
+        "h1": [
+          "Контакты и заявка на оценку"
+        ],
+        "h2": [
+          "Телефон",
+          "Электронная почта",
+          "Мессенджеры",
+          "Обсудим ваше оборудование"
+        ],
+        "pageHero": [
+          {
+            "tag": "section",
+            "id": "",
+            "classes": "page-hero",
+            "text": "Главная / Контакты и заявка на оценку СВЯЖИТЕСЬ С НАМИ Контакты и заявка на оценку Расскажите, какое оборудование хотите продать. Для начала обсуждения можно отправить фотографии и краткое описание.",
+            "width": 1440,
+            "height": 326,
+            "backgroundImage": "linear-gradient(120deg, rgb(241, 248, 253), rgb(249, 251, 253))",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundPosition": "0% 0%",
+            "backgroundSize": "auto",
+            "backgroundRepeat": "repeat",
+            "position": "static",
+            "before": "none",
+            "after": "none"
+          }
+        ],
+        "hero": [],
+        "serviceArea": [],
+        "geographyLinks": [],
+        "mainChildren": [
+          {
+            "tag": "section",
+            "id": "",
+            "classes": "page-hero",
+            "text": "Главная / Контакты и заявка на оценку СВЯЖИТЕСЬ С НАМИ Контакты и заявка на оценку Расскажите, какое оборудование хотите продать. Для начала обсуждения можно отправить фотографии и краткое описание.",
+            "width": 1440,
+            "height": 326,
+            "backgroundImage": "linear-gradient(120deg, rgb(241, 248, 253), rgb(249, 251, 253))",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundPosition": "0% 0%",
+            "backgroundSize": "auto",
+            "backgroundRepeat": "repeat",
+            "position": "static",
+            "before": "none",
+            "after": "none"
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "classes": "section",
+            "text": "Укажите тип оборудования, модель (если известна), состояние, город и удобный способ обратной связи. Информация Интерактивная форма отправки заявок будет подключена отдельным этапом после согласования способа приёма и хранения обращений. Сейчас доступны прямые контакты. 01 Телефон +7 (915) 292-55-64 Подробнее → 02 Электронная почта zakaz@promskupka.ru Подробнее → 03 Мессенджеры Связаться можно через WhatsApp или MAX. Подробнее → Телефон +7 (915) 292-55-64 Электронная почта zakaz@promskupka.ru Мес",
+            "width": 1440,
+            "height": 726,
+            "backgroundImage": "none",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundPosition": "0% 0%",
+            "backgroundSize": "auto",
+            "backgroundRepeat": "repeat",
+            "position": "static",
+            "before": "none",
+            "after": "none"
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "classes": "section section-muted",
+            "text": "PROM-SKUPKA Обсудим ваше оборудование Отправьте описание и фотографии или свяжитесь с нами удобным способом. Связаться с нами",
+            "width": 1440,
+            "height": 341,
+            "backgroundImage": "none",
+            "backgroundColor": "rgb(241, 246, 250)",
+            "backgroundPosition": "0% 0%",
+            "backgroundSize": "auto",
+            "backgroundRepeat": "repeat",
+            "position": "static",
+            "before": "none",
+            "after": "none"
+          }
+        ],
+        "header": true,
+        "footer": true,
+        "stylesheetLinks": [
+          "https://prom-skupka.ru/assets/css/site.css",
+          "https://prom-skupka.ru/assets/css/components.css",
+          "https://prom-skupka.ru/assets/css/responsive.css"
+        ],
+        "bodyScrollWidth": 1440,
+        "viewportWidth": 1440
+      },
+      "bad_responses": [],
+      "console_errors": []
+    }
+  },
+  "home_city_link_count_in_excerpt": 0,
+  "home_city_link_samples": [],
+  "credentials_emitted": false,
+  "site_files_modified": false,
+  "database_modified": false
+}

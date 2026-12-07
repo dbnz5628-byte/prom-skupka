@@ -1,0 +1,15 @@
+.menu-toggle{display:none;place-items:center;width:44px;height:44px;padding:0;border:1px solid #cfe2ee;border-radius:13px;background:#f4faff;color:var(--navy);cursor:pointer}
+.menu-toggle svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+.mobile-nav{display:none;padding:0 0 18px}
+.contact-overlay{position:fixed;inset:0;z-index:80;background:rgba(3,25,46,.45);backdrop-filter:blur(3px)}
+.contact-drawer{position:fixed;top:0;right:0;z-index:81;width:min(430px,100%);height:100dvh;overflow:auto;padding:30px;background:#fff;box-shadow:-18px 0 50px rgba(0,0,0,.18)}
+.contact-drawer[hidden],.contact-overlay[hidden]{display:none!important}
+.drawer-header{display:flex;align-items:flex-start;justify-content:space-between;gap:20px;margin-bottom:20px}
+.drawer-header h2{margin:5px 0 0;color:var(--navy);font-size:29px;line-height:1.15}
+.drawer-close{display:grid;place-items:center;width:42px;height:42px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--navy);font-size:27px;cursor:pointer}
+.contact-drawer>p{color:var(--muted);font-size:14px}
+.drawer-contact{display:grid;gap:4px;margin:13px 0;padding:16px;border:1px solid var(--line);border-radius:14px;text-decoration:none}
+.drawer-contact span{color:var(--muted);font-size:12px}
+.drawer-contact strong{color:var(--navy);font-size:17px}
+.drawer-button{width:100%;margin-top:12px}
+body.drawer-open{overflow:hidden}

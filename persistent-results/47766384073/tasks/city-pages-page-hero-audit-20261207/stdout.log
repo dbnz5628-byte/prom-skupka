@@ -1,0 +1,1517 @@
+CITY_PAGE_PAGE_HERO_AUDIT=SUCCESS
+{
+  "status": "read_only_audit_complete",
+  "handler_version": "2.5.0",
+  "site_files_api_reachable": true,
+  "available_features": [
+    "backup_list_restore",
+    "inventory_snapshots",
+    "pagination",
+    "recursive_inventory",
+    "resumable_upload",
+    "sha256",
+    "zip_create",
+    "zip_list_test_extract"
+  ],
+  "database": {
+    "configured": false,
+    "checked": false,
+    "connected": null,
+    "driver": null
+  },
+  "root_entries": [
+    {
+      "name": ".htaccess",
+      "type": "file",
+      "size": 42
+    },
+    {
+      "name": "about",
+      "type": "directory",
+      "size": null
+    },
+    {
+      "name": "app",
+      "type": "directory",
+      "size": null
+    },
+    {
+      "name": "assets",
+      "type": "directory",
+      "size": null
+    },
+    {
+      "name": "cloud-agent",
+      "type": "directory",
+      "size": null
+    },
+    {
+      "name": "config",
+      "type": "directory",
+      "size": null
+    },
+    {
+      "name": "contacts",
+      "type": "directory",
+      "size": null
+    },
+    {
+      "name": "equipment",
+      "type": "directory",
+      "size": null
+    },
+    {
+      "name": "favicon-47706996485.ico",
+      "type": "file",
+      "size": 63909
+    },
+    {
+      "name": "favicon-47707029716.ico",
+      "type": "file",
+      "size": 63909
+    },
+    {
+      "name": "favicon-47707130167.ico",
+      "type": "file",
+      "size": 63909
+    },
+    {
+      "name": "favicon-47707262061.ico",
+      "type": "file",
+      "size": 63909
+    },
+    {
+      "name": "favicon.ico",
+      "type": "file",
+      "size": 63909
+    },
+    {
+      "name": "gallery",
+      "type": "directory",
+      "size": null
+    },
+    {
+      "name": "geography",
+      "type": "directory",
+      "size": null
+    },
+    {
+      "name": "index.html",
+      "type": "file",
+      "size": 182418
+    },
+    {
+      "name": "index.php",
+      "type": "file",
+      "size": 771
+    },
+    {
+      "name": "personal-data-consent",
+      "type": "directory",
+      "size": null
+    },
+    {
+      "name": "php-site-preview",
+      "type": "directory",
+      "size": null
+    },
+    {
+      "name": "prices",
+      "type": "directory",
+      "size": null
+    },
+    {
+      "name": "privacy-policy",
+      "type": "directory",
+      "size": null
+    },
+    {
+      "name": "services",
+      "type": "directory",
+      "size": null
+    },
+    {
+      "name": "site-owner-info",
+      "type": "directory",
+      "size": null
+    },
+    {
+      "name": "storage",
+      "type": "directory",
+      "size": null
+    },
+    {
+      "name": "uploads",
+      "type": "directory",
+      "size": null
+    }
+  ],
+  "browser": {
+    "/": {
+      "http": 200,
+      "state": {
+        "title": "Выкуп промышленного холодильного оборудования — prom-skupka",
+        "h1": [
+          "Купим дорого промышленное холодильное оборудование"
+        ],
+        "h2": [
+          "Готовы дорого купить промышленное холодильное оборудование",
+          "Продайте холодильное оборудование выгодно — без хлопот с демонтажем и вывозом",
+          "Примеры выкупаемого оборудования",
+          "Номенклатуры и серии",
+          "Работаем в городах Московской области",
+          "Как мы работаем",
+          "Покупаем оборудование в разном состоянии",
+          "Обсудим выкуп вашего оборудования",
+          "Узнайте стоимость вашего оборудования"
+        ],
+        "pageHero": [],
+        "hero": [
+          {
+            "tag": "section",
+            "id": "",
+            "classes": "hero",
+            "text": "ПРОМЫШЛЕННОЕ ОБОРУДОВАНИЕ · ВЫКУП ПО РОССИИ Купим дорого промышленное холодильное оборудование Покупаем новое, бывшее в употреблении и неисправное оборудование. Организуем оценку, демонтаж, погрузку и вывоз. ✓ Новое, б/у и неисправное оборудование ✓ Работаем по всей России ✓ Согласуем стоимость заранее ✓ Помогаем с демонтажем и вывозом Оценить оборудование → ☎ Позвонить нам Для предварительной оценки отправьте фотографии и краткое описание оборудования.",
+            "width": 1440,
+            "height": 622,
+            "backgroundImage": "linear-gradient(90deg, rgb(237, 247, 253) 0%, rgba(237, 247, 253, 0.98) 24%, rgba(237, 247, 253, 0.91) 39%, rgba(237, 247, 253, 0.72) 54%, rgba(237, 247, 253, 0.36) 70%, rgba(237, 247, 253, 0.1) 86%, rgba(237, 247, 253, 0) 100%), url(\"https://prom-skupka.ru/assets/event-6-hero-4k.png\")",
+            "backgroundColor": "rgb(237, 247, 253)",
+            "backgroundPosition": "50% 50%, 100% 50%",
+            "backgroundSize": "cover, cover",
+            "backgroundRepeat": "no-repeat, no-repeat",
+            "position": "relative",
+            "before": "none",
+            "after": "none"
+          },
+          {
+            "tag": "div",
+            "id": "",
+            "classes": "wrap hero-grid",
+            "text": "ПРОМЫШЛЕННОЕ ОБОРУДОВАНИЕ · ВЫКУП ПО РОССИИ Купим дорого промышленное холодильное оборудование Покупаем новое, бывшее в употреблении и неисправное оборудование. Организуем оценку, демонтаж, погрузку и вывоз. ✓ Новое, б/у и неисправное оборудование ✓ Работаем по всей России ✓ Согласуем стоимость заранее ✓ Помогаем с демонтажем и вывозом Оценить оборудование → ☎ Позвонить нам Для предварительной оценки отправьте фотографии и краткое описание оборудования.",
+            "width": 1180,
+            "height": 526,
+            "backgroundImage": "none",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundPosition": "0% 0%",
+            "backgroundSize": "auto",
+            "backgroundRepeat": "repeat",
+            "position": "static",
+            "before": "none",
+            "after": "none"
+          }
+        ],
+        "serviceArea": [
+          {
+            "tag": "section",
+            "id": "geography",
+            "classes": "service-area",
+            "text": "ГЕОГРАФИЯ ВЫЕЗДОВ · МОСКОВСКАЯ ОБЛАСТЬ Работаем в городах Московской области Выезжаем для осмотра и оценки промышленного холодильного оборудования. Принимаем заявки по всем городам ниже — предварительную оценку можно начать по фотографиям и маркировке. 76 городов в перечне Выезд на объект Оценка по фото СХЕМА ВЫЕЗДОВ МОСКОВСКАЯ ОБЛАСТЬ Маршруты выезда Города региона Выезд и осмотр Согласуем выезд на объект и осмотр оборудования. Предварительная оценка Уточним модель и состояние по фото и заводск",
+            "width": 1440,
+            "height": 1798,
+            "backgroundImage": "radial-gradient(at 82% 8%, rgba(28, 145, 194, 0.24), rgba(0, 0, 0, 0) 34%), radial-gradient(at 8% 92%, rgba(11, 94, 151, 0.27), rgba(0, 0, 0, 0) 38%), linear-gradient(132deg, rgb(4, 29, 53) 0%, rgb(7, 59, 112) 54%, rgb(6, 76, 115) 100%)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundPosition": "0% 0%, 0% 0%, 0% 0%",
+            "backgroundSize": "auto, auto, auto",
+            "backgroundRepeat": "repeat, repeat, repeat",
+            "position": "relative",
+            "before": "\"\"",
+            "after": "\"\""
+          }
+        ],
+        "geographyLinks": [
+          {
+            "text": "Балашиха",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Химки",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Подольск",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Королёв",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Люберцы",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Мытищи",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Электросталь",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Коломна",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Одинцово",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Железнодорожный",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Серпухов",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Красногорск",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Орехово-Зуево",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Щёлково",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Сергиев Посад",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Жуковский",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Пушкино",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Ногинск",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Домодедово",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Раменское",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Долгопрудный",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Воскресенск",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Реутов",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Клин",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Лобня",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Дубна",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Егорьевск",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Ступино",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Павловский Посад",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Наро-Фоминск",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Дмитров",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Чехов",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Ивантеевка",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Видное",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Климовск",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Фрязино",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Лыткарино",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Солнечногорск",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Дзержинский",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Троицк",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Кашира",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Протвино",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Краснознаменск",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Котельники",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Истра",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Щербинка",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Юбилейный",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Шатура",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Можайск",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Ликино-Дулёво",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Луховицы",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Дедовск",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Красноармейск",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Озёры",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Зарайск",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Лосино-Петровский",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Волоколамск",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Электрогорск",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Кубинка",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Старая Купавна",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Куровское",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Хотьково",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Бронницы",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Черноголовка",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Рошаль",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Пущино",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Электроугли",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Апрелевка",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Московский",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Голицыно",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Звенигород",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Пересвет",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Руза",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Талдом",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Краснозаводск",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Яхрома",
+            "href": "#geography",
+            "className": "area-city-link"
+          },
+          {
+            "text": "Оценить оборудование",
+            "href": "mailto:zakaz@promskupka.ru?subject=Оценка%20холодильного%20оборудования%20в%20Московской%20области&body=Здравствуйте!%20Прошу%20оценить%20оборудование.%0AГород:%20%0AМодель:%20%0AСостояние:%20%0AФотографии%20и%20дополнительная%20информация:%20",
+            "className": "area-bottom-button"
+          }
+        ],
+        "mainChildren": [
+          {
+            "tag": "div",
+            "id": "legacy-home-content",
+            "classes": "",
+            "text": "ПРОМЫШЛЕННОЕ ОБОРУДОВАНИЕ · ВЫКУП ПО РОССИИ Купим дорого промышленное холодильное оборудование Покупаем новое, бывшее в употреблении и неисправное оборудование. Организуем оценку, демонтаж, погрузку и вывоз. ✓ Новое, б/у и неисправное оборудование ✓ Работаем по всей России ✓ Согласуем стоимость заранее ✓ Помогаем с демонтажем и вывозом Оценить оборудование → ☎ Позвонить нам Для предварительной оценки отправьте фотографии и краткое описание оборудования. Выгодная цена Оценка по состоянию Демонтаж",
+            "width": 1440,
+            "height": 7757,
+            "backgroundImage": "none",
+            "backgroundColor": "rgb(247, 251, 254)",
+            "backgroundPosition": "0% 0%",
+            "backgroundSize": "auto",
+            "backgroundRepeat": "repeat",
+            "position": "static",
+            "before": "none",
+            "after": "none"
+          },
+          {
+            "tag": "script",
+            "id": "",
+            "classes": "",
+            "text": "(function(){ 'use strict'; var root=document.getElementById('equipment-gallery'); if(!root)return; var viewport=root.querySelector('.gallery-viewport'); var track=root.querySelector('.gallery-track'); var slides=Array.prototype.slice.call(root.querySelectorAll('.gallery-slide')); var prev=root.querySelector('.gallery-prev'); var next=root.querySelector('.gallery-next'); var counter=root.querySelector('.gallery-current'); var progress=root.querySelector('.gallery-progress-fill'); var current=0; v",
+            "width": 0,
+            "height": 0,
+            "backgroundImage": "none",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundPosition": "0% 0%",
+            "backgroundSize": "auto",
+            "backgroundRepeat": "repeat",
+            "position": "static",
+            "before": "none",
+            "after": "none"
+          },
+          {
+            "tag": "script",
+            "id": "",
+            "classes": "",
+            "text": "(function(){ 'use strict'; var overlay=document.getElementById('lead-modal-overlay'); if(!overlay)return; var dialog=overlay.querySelector('.lead-modal-dialog'); var form=document.getElementById('lead-modal-form'); var closeButton=overlay.querySelector('.lead-modal-close'); var previousFocus=null; var previousOverflow=''; var isClosing=false; function openLeadModal(trigger){ if(!overlay.hidden||isClosing)return; previousFocus=trigger||document.activeElement; previousOverflow=document.body.style.",
+            "width": 0,
+            "height": 0,
+            "backgroundImage": "none",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundPosition": "0% 0%",
+            "backgroundSize": "auto",
+            "backgroundRepeat": "repeat",
+            "position": "static",
+            "before": "none",
+            "after": "none"
+          }
+        ],
+        "header": true,
+        "footer": true,
+        "stylesheetLinks": [
+          "https://prom-skupka.ru/assets/css/site.css",
+          "https://prom-skupka.ru/assets/css/components.css",
+          "https://prom-skupka.ru/assets/css/responsive.css",
+          "https://prom-skupka.ru/assets/css/homepage-legacy.css"
+        ],
+        "bodyScrollWidth": 1440,
+        "viewportWidth": 1440
+      },
+      "bad_responses": [],
+      "console_errors": []
+    },
+    "/services/": {
+      "http": 200,
+      "state": {
+        "title": "Работы с промышленным оборудованием — PROM-SKUPKA",
+        "h1": [
+          "Работы с промышленным оборудованием"
+        ],
+        "h2": [
+          "Демонтаж",
+          "Погрузка",
+          "Вывоз",
+          "Обсудим ваше оборудование"
+        ],
+        "pageHero": [
+          {
+            "tag": "section",
+            "id": "",
+            "classes": "page-hero",
+            "text": "Главная / Работы с промышленным оборудованием НАШИ УСЛУГИ Работы с промышленным оборудованием Помимо выкупа оборудования, обсуждаем организацию демонтажа, погрузки и вывоза.",
+            "width": 1440,
+            "height": 380,
+            "backgroundImage": "linear-gradient(120deg, rgb(241, 248, 253), rgb(249, 251, 253))",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundPosition": "0% 0%",
+            "backgroundSize": "auto",
+            "backgroundRepeat": "repeat",
+            "position": "static",
+            "before": "none",
+            "after": "none"
+          }
+        ],
+        "hero": [],
+        "serviceArea": [],
+        "geographyLinks": [],
+        "mainChildren": [
+          {
+            "tag": "section",
+            "id": "",
+            "classes": "page-hero",
+            "text": "Главная / Работы с промышленным оборудованием НАШИ УСЛУГИ Работы с промышленным оборудованием Помимо выкупа оборудования, обсуждаем организацию демонтажа, погрузки и вывоза.",
+            "width": 1440,
+            "height": 380,
+            "backgroundImage": "linear-gradient(120deg, rgb(241, 248, 253), rgb(249, 251, 253))",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundPosition": "0% 0%",
+            "backgroundSize": "auto",
+            "backgroundRepeat": "repeat",
+            "position": "static",
+            "before": "none",
+            "after": "none"
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "classes": "section",
+            "text": "Состав работ зависит от расположения оборудования, условий доступа, его массы и габаритов. Все детали согласовываются до начала работ. 01 Демонтаж Обсуждение объёма и условий демонтажных работ на объекте. Подробнее → 02 Погрузка Уточнение доступа, габаритов, массы и необходимых средств погрузки. Подробнее → 03 Вывоз Согласование адреса, логистики и порядка вывоза оборудования. Подробнее →",
+            "width": 1440,
+            "height": 461,
+            "backgroundImage": "none",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundPosition": "0% 0%",
+            "backgroundSize": "auto",
+            "backgroundRepeat": "repeat",
+            "position": "static",
+            "before": "none",
+            "after": "none"
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "classes": "section section-muted",
+            "text": "PROM-SKUPKA Обсудим ваше оборудование Отправьте описание и фотографии или свяжитесь с нами удобным способом. Связаться с нами",
+            "width": 1440,
+            "height": 341,
+            "backgroundImage": "none",
+            "backgroundColor": "rgb(241, 246, 250)",
+            "backgroundPosition": "0% 0%",
+            "backgroundSize": "auto",
+            "backgroundRepeat": "repeat",
+            "position": "static",
+            "before": "none",
+            "after": "none"
+          }
+        ],
+        "header": true,
+        "footer": true,
+        "stylesheetLinks": [
+          "https://prom-skupka.ru/assets/css/site.css",
+          "https://prom-skupka.ru/assets/css/components.css",
+          "https://prom-skupka.ru/assets/css/responsive.css"
+        ],
+        "bodyScrollWidth": 1440,
+        "viewportWidth": 1440
+      },
+      "bad_responses": [],
+      "console_errors": []
+    },
+    "/about/": {
+      "http": 200,
+      "state": {
+        "title": "О компании PROM-SKUPKA — PROM-SKUPKA",
+        "h1": [
+          "О компании PROM-SKUPKA"
+        ],
+        "h2": [
+          "Выкуп оборудования",
+          "Оценка по информации",
+          "Работы на объекте",
+          "Обсудим ваше оборудование"
+        ],
+        "pageHero": [
+          {
+            "tag": "section",
+            "id": "",
+            "classes": "page-hero",
+            "text": "Главная / О компании PROM-SKUPKA О КОМПАНИИ О компании PROM-SKUPKA PROM-SKUPKA занимается выкупом промышленного холодильного оборудования и помогает организовать связанные с этим работы.",
+            "width": 1440,
+            "height": 326,
+            "backgroundImage": "linear-gradient(120deg, rgb(241, 248, 253), rgb(249, 251, 253))",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundPosition": "0% 0%",
+            "backgroundSize": "auto",
+            "backgroundRepeat": "repeat",
+            "position": "static",
+            "before": "none",
+            "after": "none"
+          }
+        ],
+        "hero": [],
+        "serviceArea": [],
+        "geographyLinks": [],
+        "mainChildren": [
+          {
+            "tag": "section",
+            "id": "",
+            "classes": "page-hero",
+            "text": "Главная / О компании PROM-SKUPKA О КОМПАНИИ О компании PROM-SKUPKA PROM-SKUPKA занимается выкупом промышленного холодильного оборудования и помогает организовать связанные с этим работы.",
+            "width": 1440,
+            "height": 326,
+            "backgroundImage": "linear-gradient(120deg, rgb(241, 248, 253), rgb(249, 251, 253))",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundPosition": "0% 0%",
+            "backgroundSize": "auto",
+            "backgroundRepeat": "repeat",
+            "position": "static",
+            "before": "none",
+            "after": "none"
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "classes": "section",
+            "text": "Мы рассматриваем оборудование разных типов и состояний. Для предварительного обсуждения достаточно сообщить, что именно вы хотите продать, где оно находится и в каком состоянии. 01 Выкуп оборудования Рассматриваем компрессорные агрегаты, испарители, конденсаторы и другие промышленные холодильные системы. Подробнее → 02 Оценка по информации Изучаем описание, фотографии, модель, комплектность и состояние оборудования. Подробнее → 03 Работы на объекте При согласовании условий обсуждаем демонтаж, по",
+            "width": 1440,
+            "height": 487,
+            "backgroundImage": "none",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundPosition": "0% 0%",
+            "backgroundSize": "auto",
+            "backgroundRepeat": "repeat",
+            "position": "static",
+            "before": "none",
+            "after": "none"
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "classes": "section section-muted",
+            "text": "PROM-SKUPKA Обсудим ваше оборудование Отправьте описание и фотографии или свяжитесь с нами удобным способом. Связаться с нами",
+            "width": 1440,
+            "height": 341,
+            "backgroundImage": "none",
+            "backgroundColor": "rgb(241, 246, 250)",
+            "backgroundPosition": "0% 0%",
+            "backgroundSize": "auto",
+            "backgroundRepeat": "repeat",
+            "position": "static",
+            "before": "none",
+            "after": "none"
+          }
+        ],
+        "header": true,
+        "footer": true,
+        "stylesheetLinks": [
+          "https://prom-skupka.ru/assets/css/site.css",
+          "https://prom-skupka.ru/assets/css/components.css",
+          "https://prom-skupka.ru/assets/css/responsive.css"
+        ],
+        "bodyScrollWidth": 1440,
+        "viewportWidth": 1440
+      },
+      "bad_responses": [],
+      "console_errors": []
+    },
+    "/equipment/": {
+      "http": 200,
+      "state": {
+        "title": "Какое оборудование мы рассматриваем — PROM-SKUPKA",
+        "h1": [
+          "Какое оборудование мы рассматриваем"
+        ],
+        "h2": [
+          "Компрессоры и агрегаты",
+          "Испарители",
+          "Конденсаторы",
+          "Холодильные системы",
+          "Обсудим ваше оборудование"
+        ],
+        "pageHero": [
+          {
+            "tag": "section",
+            "id": "",
+            "classes": "page-hero",
+            "text": "Главная / Какое оборудование мы рассматриваем НАПРАВЛЕНИЯ ВЫКУПА Какое оборудование мы рассматриваем На сайте будут отдельные страницы по основным категориям оборудования, его типам и характеристикам.",
+            "width": 1440,
+            "height": 380,
+            "backgroundImage": "linear-gradient(120deg, rgb(241, 248, 253), rgb(249, 251, 253))",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundPosition": "0% 0%",
+            "backgroundSize": "auto",
+            "backgroundRepeat": "repeat",
+            "position": "static",
+            "before": "none",
+            "after": "none"
+          }
+        ],
+        "hero": [],
+        "serviceArea": [],
+        "geographyLinks": [],
+        "mainChildren": [
+          {
+            "tag": "section",
+            "id": "",
+            "classes": "page-hero",
+            "text": "Главная / Какое оборудование мы рассматриваем НАПРАВЛЕНИЯ ВЫКУПА Какое оборудование мы рассматриваем На сайте будут отдельные страницы по основным категориям оборудования, его типам и характеристикам.",
+            "width": 1440,
+            "height": 380,
+            "backgroundImage": "linear-gradient(120deg, rgb(241, 248, 253), rgb(249, 251, 253))",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundPosition": "0% 0%",
+            "backgroundSize": "auto",
+            "backgroundRepeat": "repeat",
+            "position": "static",
+            "before": "none",
+            "after": "none"
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "classes": "section",
+            "text": "Отправьте фотографии и доступную информацию. Даже если вы не знаете точную модель, можно начать с общего описания и снимков шильдика. 01 Компрессоры и агрегаты Компрессоры, компрессорные станции и агрегатные решения. Подробнее → 02 Испарители Промышленные испарители и теплообменное оборудование. Подробнее → 03 Конденсаторы Воздушные и водяные конденсаторы. Подробнее → 04 Холодильные системы Установки, узлы и комплектующие промышленного холода. Подробнее →",
+            "width": 1440,
+            "height": 699,
+            "backgroundImage": "none",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundPosition": "0% 0%",
+            "backgroundSize": "auto",
+            "backgroundRepeat": "repeat",
+            "position": "static",
+            "before": "none",
+            "after": "none"
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "classes": "section section-muted",
+            "text": "PROM-SKUPKA Обсудим ваше оборудование Отправьте описание и фотографии или свяжитесь с нами удобным способом. Связаться с нами",
+            "width": 1440,
+            "height": 341,
+            "backgroundImage": "none",
+            "backgroundColor": "rgb(241, 246, 250)",
+            "backgroundPosition": "0% 0%",
+            "backgroundSize": "auto",
+            "backgroundRepeat": "repeat",
+            "position": "static",
+            "before": "none",
+            "after": "none"
+          }
+        ],
+        "header": true,
+        "footer": true,
+        "stylesheetLinks": [
+          "https://prom-skupka.ru/assets/css/site.css",
+          "https://prom-skupka.ru/assets/css/components.css",
+          "https://prom-skupka.ru/assets/css/responsive.css"
+        ],
+        "bodyScrollWidth": 1440,
+        "viewportWidth": 1440
+      },
+      "bad_responses": [],
+      "console_errors": []
+    },
+    "/prices/": {
+      "http": 200,
+      "state": {
+        "title": "Как формируется оценка — PROM-SKUPKA",
+        "h1": [
+          "Как формируется оценка"
+        ],
+        "h2": [
+          "Модель и маркировка",
+          "Состояние и комплектность",
+          "Местонахождение",
+          "Обсудим ваше оборудование"
+        ],
+        "pageHero": [
+          {
+            "tag": "section",
+            "id": "",
+            "classes": "page-hero",
+            "text": "Главная / Как формируется оценка ОЦЕНКА ОБОРУДОВАНИЯ Как формируется оценка Стоимость зависит от типа оборудования, модели, состояния, комплектности, местонахождения и условий демонтажа и вывоза.",
+            "width": 1440,
+            "height": 326,
+            "backgroundImage": "linear-gradient(120deg, rgb(241, 248, 253), rgb(249, 251, 253))",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundPosition": "0% 0%",
+            "backgroundSize": "auto",
+            "backgroundRepeat": "repeat",
+            "position": "static",
+            "before": "none",
+            "after": "none"
+          }
+        ],
+        "hero": [],
+        "serviceArea": [],
+        "geographyLinks": [],
+        "mainChildren": [
+          {
+            "tag": "section",
+            "id": "",
+            "classes": "page-hero",
+            "text": "Главная / Как формируется оценка ОЦЕНКА ОБОРУДОВАНИЯ Как формируется оценка Стоимость зависит от типа оборудования, модели, состояния, комплектности, местонахождения и условий демонтажа и вывоза.",
+            "width": 1440,
+            "height": 326,
+            "backgroundImage": "linear-gradient(120deg, rgb(241, 248, 253), rgb(249, 251, 253))",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundPosition": "0% 0%",
+            "backgroundSize": "auto",
+            "backgroundRepeat": "repeat",
+            "position": "static",
+            "before": "none",
+            "after": "none"
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "classes": "section",
+            "text": "Чтобы начать обсуждение, отправьте фотографии, маркировку, описание состояния и город. После уточнения данных можно согласовать следующий шаг. 01 Модель и маркировка Название производителя, модель и фотографии шильдика, если они доступны. Подробнее → 02 Состояние и комплектность Работоспособность, наличие узлов, повреждений и документации. Подробнее → 03 Местонахождение Город, адрес объекта и условия доступа к оборудованию. Подробнее →",
+            "width": 1440,
+            "height": 465,
+            "backgroundImage": "none",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundPosition": "0% 0%",
+            "backgroundSize": "auto",
+            "backgroundRepeat": "repeat",
+            "position": "static",
+            "before": "none",
+            "after": "none"
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "classes": "section section-muted",
+            "text": "PROM-SKUPKA Обсудим ваше оборудование Отправьте описание и фотографии или свяжитесь с нами удобным способом. Связаться с нами",
+            "width": 1440,
+            "height": 341,
+            "backgroundImage": "none",
+            "backgroundColor": "rgb(241, 246, 250)",
+            "backgroundPosition": "0% 0%",
+            "backgroundSize": "auto",
+            "backgroundRepeat": "repeat",
+            "position": "static",
+            "before": "none",
+            "after": "none"
+          }
+        ],
+        "header": true,
+        "footer": true,
+        "stylesheetLinks": [
+          "https://prom-skupka.ru/assets/css/site.css",
+          "https://prom-skupka.ru/assets/css/components.css",
+          "https://prom-skupka.ru/assets/css/responsive.css"
+        ],
+        "bodyScrollWidth": 1440,
+        "viewportWidth": 1440
+      },
+      "bad_responses": [],
+      "console_errors": []
+    },
+    "/gallery/": {
+      "http": 200,
+      "state": {
+        "title": "Фотографии оборудования и работ — PROM-SKUPKA",
+        "h1": [
+          "Фотографии оборудования и работ"
+        ],
+        "h2": [
+          "Оборудование",
+          "Объекты и работы",
+          "Обсудим ваше оборудование"
+        ],
+        "pageHero": [
+          {
+            "tag": "section",
+            "id": "",
+            "classes": "page-hero",
+            "text": "Главная / Фотографии оборудования и работ ФОТОГАЛЕРЕЯ Фотографии оборудования и работ В этом разделе будут размещаться фотографии оборудования, объектов и выполненных работ.",
+            "width": 1440,
+            "height": 380,
+            "backgroundImage": "linear-gradient(120deg, rgb(241, 248, 253), rgb(249, 251, 253))",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundPosition": "0% 0%",
+            "backgroundSize": "auto",
+            "backgroundRepeat": "repeat",
+            "position": "static",
+            "before": "none",
+            "after": "none"
+          }
+        ],
+        "hero": [],
+        "serviceArea": [],
+        "geographyLinks": [],
+        "mainChildren": [
+          {
+            "tag": "section",
+            "id": "",
+            "classes": "page-hero",
+            "text": "Главная / Фотографии оборудования и работ ФОТОГАЛЕРЕЯ Фотографии оборудования и работ В этом разделе будут размещаться фотографии оборудования, объектов и выполненных работ.",
+            "width": 1440,
+            "height": 380,
+            "backgroundImage": "linear-gradient(120deg, rgb(241, 248, 253), rgb(249, 251, 253))",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundPosition": "0% 0%",
+            "backgroundSize": "auto",
+            "backgroundRepeat": "repeat",
+            "position": "static",
+            "before": "none",
+            "after": "none"
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "classes": "section",
+            "text": "Каталог фотографий подготовлен в структуре проекта. Сами изображения будут добавляться отдельно, с описаниями и понятной группировкой. Информация Фотографии будут добавлены после отбора и проверки материалов. Пустые демонстрационные изображения не используются. 01 Оборудование Фотографии компрессоров, испарителей, конденсаторов и холодильных систем. Подробнее → 02 Объекты и работы Фотографии процесса демонтажа, погрузки и вывоза после согласования публикации. Подробнее →",
+            "width": 1440,
+            "height": 585,
+            "backgroundImage": "none",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundPosition": "0% 0%",
+            "backgroundSize": "auto",
+            "backgroundRepeat": "repeat",
+            "position": "static",
+            "before": "none",
+            "after": "none"
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "classes": "section section-muted",
+            "text": "PROM-SKUPKA Обсудим ваше оборудование Отправьте описание и фотографии или свяжитесь с нами удобным способом. Связаться с нами",
+            "width": 1440,
+            "height": 341,
+            "backgroundImage": "none",
+            "backgroundColor": "rgb(241, 246, 250)",
+            "backgroundPosition": "0% 0%",
+            "backgroundSize": "auto",
+            "backgroundRepeat": "repeat",
+            "position": "static",
+            "before": "none",
+            "after": "none"
+          }
+        ],
+        "header": true,
+        "footer": true,
+        "stylesheetLinks": [
+          "https://prom-skupka.ru/assets/css/site.css",
+          "https://prom-skupka.ru/assets/css/components.css",
+          "https://prom-skupka.ru/assets/css/responsive.css"
+        ],
+        "bodyScrollWidth": 1440,
+        "viewportWidth": 1440
+      },
+      "bad_responses": [],
+      "console_errors": []
+    },
+    "/geography/": {
+      "http": 200,
+      "state": {
+        "title": "Работаем по всей России — PROM-SKUPKA",
+        "h1": [
+          "Работаем по всей России"
+        ],
+        "h2": [
+          "Город и адрес",
+          "Условия доступа",
+          "Обсудим ваше оборудование"
+        ],
+        "pageHero": [
+          {
+            "tag": "section",
+            "id": "",
+            "classes": "page-hero",
+            "text": "Главная / Работаем по всей России ГЕОГРАФИЯ РАБОТЫ Работаем по всей России Рассматриваем обращения из разных регионов России. Возможность выезда и логистику согласовываем по конкретному объекту.",
+            "width": 1440,
+            "height": 326,
+            "backgroundImage": "linear-gradient(120deg, rgb(241, 248, 253), rgb(249, 251, 253))",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundPosition": "0% 0%",
+            "backgroundSize": "auto",
+            "backgroundRepeat": "repeat",
+            "position": "static",
+            "before": "none",
+            "after": "none"
+          }
+        ],
+        "hero": [],
+        "serviceArea": [],
+        "geographyLinks": [],
+        "mainChildren": [
+          {
+            "tag": "section",
+            "id": "",
+            "classes": "page-hero",
+            "text": "Главная / Работаем по всей России ГЕОГРАФИЯ РАБОТЫ Работаем по всей России Рассматриваем обращения из разных регионов России. Возможность выезда и логистику согласовываем по конкретному объекту.",
+            "width": 1440,
+            "height": 326,
+            "backgroundImage": "linear-gradient(120deg, rgb(241, 248, 253), rgb(249, 251, 253))",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundPosition": "0% 0%",
+            "backgroundSize": "auto",
+            "backgroundRepeat": "repeat",
+            "position": "static",
+            "before": "none",
+            "after": "none"
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "classes": "section",
+            "text": "В заявке укажите город, адрес или регион, а также тип и количество оборудования. Это поможет оценить возможные условия работы. 01 Город и адрес Укажите местонахождение оборудования и контактное лицо на объекте. Подробнее → 02 Условия доступа Сообщите о подъезде, этаже, проёмах и возможных ограничениях. Подробнее →",
+            "width": 1440,
+            "height": 465,
+            "backgroundImage": "none",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundPosition": "0% 0%",
+            "backgroundSize": "auto",
+            "backgroundRepeat": "repeat",
+            "position": "static",
+            "before": "none",
+            "after": "none"
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "classes": "section section-muted",
+            "text": "PROM-SKUPKA Обсудим ваше оборудование Отправьте описание и фотографии или свяжитесь с нами удобным способом. Связаться с нами",
+            "width": 1440,
+            "height": 341,
+            "backgroundImage": "none",
+            "backgroundColor": "rgb(241, 246, 250)",
+            "backgroundPosition": "0% 0%",
+            "backgroundSize": "auto",
+            "backgroundRepeat": "repeat",
+            "position": "static",
+            "before": "none",
+            "after": "none"
+          }
+        ],
+        "header": true,
+        "footer": true,
+        "stylesheetLinks": [
+          "https://prom-skupka.ru/assets/css/site.css",
+          "https://prom-skupka.ru/assets/css/components.css",
+          "https://prom-skupka.ru/assets/css/responsive.css"
+        ],
+        "bodyScrollWidth": 1440,
+        "viewportWidth": 1440
+      },
+      "bad_responses": [],
+      "console_errors": []
+    },
+    "/contacts/": {
+      "http": 200,
+      "state": {
+        "title": "Контакты и заявка на оценку — PROM-SKUPKA",
+        "h1": [
+          "Контакты и заявка на оценку"
+        ],
+        "h2": [
+          "Телефон",
+          "Электронная почта",
+          "Мессенджеры",
+          "Обсудим ваше оборудование"
+        ],
+        "pageHero": [
+          {
+            "tag": "section",
+            "id": "",
+            "classes": "page-hero",
+            "text": "Главная / Контакты и заявка на оценку СВЯЖИТЕСЬ С НАМИ Контакты и заявка на оценку Расскажите, какое оборудование хотите продать. Для начала обсуждения можно отправить фотографии и краткое описание.",
+            "width": 1440,
+            "height": 326,
+            "backgroundImage": "linear-gradient(120deg, rgb(241, 248, 253), rgb(249, 251, 253))",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundPosition": "0% 0%",
+            "backgroundSize": "auto",
+            "backgroundRepeat": "repeat",
+            "position": "static",
+            "before": "none",
+            "after": "none"
+          }
+        ],
+        "hero": [],
+        "serviceArea": [],
+        "geographyLinks": [],
+        "mainChildren": [
+          {
+            "tag": "section",
+            "id": "",
+            "classes": "page-hero",
+            "text": "Главная / Контакты и заявка на оценку СВЯЖИТЕСЬ С НАМИ Контакты и заявка на оценку Расскажите, какое оборудование хотите продать. Для начала обсуждения можно отправить фотографии и краткое описание.",
+            "width": 1440,
+            "height": 326,
+            "backgroundImage": "linear-gradient(120deg, rgb(241, 248, 253), rgb(249, 251, 253))",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundPosition": "0% 0%",
+            "backgroundSize": "auto",
+            "backgroundRepeat": "repeat",
+            "position": "static",
+            "before": "none",
+            "after": "none"
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "classes": "section",
+            "text": "Укажите тип оборудования, модель (если известна), состояние, город и удобный способ обратной связи. Информация Интерактивная форма отправки заявок будет подключена отдельным этапом после согласования способа приёма и хранения обращений. Сейчас доступны прямые контакты. 01 Телефон +7 (915) 292-55-64 Подробнее → 02 Электронная почта zakaz@promskupka.ru Подробнее → 03 Мессенджеры Связаться можно через WhatsApp или MAX. Подробнее → Телефон +7 (915) 292-55-64 Электронная почта zakaz@promskupka.ru Мес",
+            "width": 1440,
+            "height": 726,
+            "backgroundImage": "none",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundPosition": "0% 0%",
+            "backgroundSize": "auto",
+            "backgroundRepeat": "repeat",
+            "position": "static",
+            "before": "none",
+            "after": "none"
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "classes": "section section-muted",
+            "text": "PROM-SKUPKA Обсудим ваше оборудование Отправьте описание и фотографии или свяжитесь с нами удобным способом. Связаться с нами",
+            "width": 1440,
+            "height": 341,
+            "backgroundImage": "none",
+            "backgroundColor": "rgb(241, 246, 250)",
+            "backgroundPosition": "0% 0%",
+            "backgroundSize": "auto",
+            "backgroundRepeat": "repeat",
+            "position": "static",
+            "before": "none",
+            "after": "none"
+          }
+        ],
+        "header": true,
+        "footer": true,
+        "stylesheetLinks": [
+          "https://prom-skupka.ru/assets/css/site.css",
+          "https://prom-skupka.ru/assets/css/components.css",
+          "https://prom-skupka.ru/assets/css/responsive.css"
+        ],
+        "bodyScrollWidth": 1440,
+        "viewportWidth": 1440
+      },
+      "bad_responses": [],
+      "console_errors": []
+    }
+  },
+  "home_city_link_count_in_excerpt": 0,
+  "home_city_link_samples": [],
+  "credentials_emitted": false,
+  "site_files_modified": false,
+  "database_modified": false,
+  "source_metadata": [
+    {
+      "path": "index.php",
+      "bytes": 771,
+      "sha256": "54fa20d0c803995e6e9bb7d930d3be5c0be88b8416b9a7e1f76b8bffbef4f276",
+      "artifact": "index.php.txt"
+    },
+    {
+      "path": "index.html",
+      "bytes": 182418,
+      "sha256": "95fdf1f984e6a83fc219ea65fabd4833a4d97da837d6cd2a1511000ef78802e1",
+      "artifact": "index.html.txt"
+    },
+    {
+      "path": ".htaccess",
+      "bytes": 42,
+      "sha256": "83182e2c69d8e9c8cb6fad08be5890461d894a4b16fd25c597f5f4adde38a8c1",
+      "artifact": ".htaccess.txt"
+    },
+    {
+      "path": "app/bootstrap.php",
+      "bytes": 1633,
+      "sha256": "61e52b107a7a67894a43b030cae54482ea02f9f302390e77e446361888f03401",
+      "artifact": "app__bootstrap.php.txt"
+    },
+    {
+      "path": "app/config/site.php",
+      "bytes": 552,
+      "sha256": "7c058d336fd0b5390aa078293723a0ec1622a01cc30d8c80d549906ae652c75f",
+      "artifact": "app__config__site.php.txt"
+    },
+    {
+      "path": "app/config/pages.php",
+      "bytes": 19094,
+      "sha256": "df15fd8c42079615ac163c654b4c81339742e79ce75a3d3373cfa51fc6fb05d3",
+      "artifact": "app__config__pages.php.txt"
+    },
+    {
+      "path": "app/views/header.php",
+      "bytes": 3162,
+      "sha256": "374b421658c0e19e6f695684bd968332aa0f22e9dbee8e8c146d61558a09d633",
+      "artifact": "app__views__header.php.txt"
+    },
+    {
+      "path": "app/views/footer.php",
+      "bytes": 3688,
+      "sha256": "bcd02707e19e5afac8278596d004b19de36efc8b738f309c558072514e21e271",
+      "artifact": "app__views__footer.php.txt"
+    },
+    {
+      "path": "app/views/homepage-legacy-content.php",
+      "bytes": 76230,
+      "sha256": "dd09e0d371437d5e4fdf1d3f069f781749e25e8d0e3feb349c660783ef9b4676",
+      "artifact": "app__views__homepage-legacy-content.php.txt"
+    },
+    {
+      "path": "app/views/homepage-legacy-scripts.php",
+      "bytes": 12279,
+      "sha256": "36a103c84d000b2a2a05853eb69db9dc7d424398663a973a7d63f63b62e39bda",
+      "artifact": "app__views__homepage-legacy-scripts.php.txt"
+    },
+    {
+      "path": "app/views/service-area.php",
+      "error": "SiteFileNotFoundError: Запрошенный файл или путь не найден."
+    },
+    {
+      "path": "app/views/city-page.php",
+      "error": "SiteFileNotFoundError: Запрошенный файл или путь не найден."
+    },
+    {
+      "path": "assets/css/site.css",
+      "bytes": 8104,
+      "sha256": "78466935debdfd9b6da02e600286d867e0389616af230842dd9ce364d62c86f1",
+      "artifact": "assets__css__site.css.txt"
+    },
+    {
+      "path": "assets/css/components.css",
+      "bytes": 1434,
+      "sha256": "58bd76143938508d94d26e1dcd626b5ae1c06b3e602894b1f50f646fc00fd4d7",
+      "artifact": "assets__css__components.css.txt"
+    },
+    {
+      "path": "assets/css/responsive.css",
+      "bytes": 1899,
+      "sha256": "deb26c1db7c4c0a81c64f8e6961983aab5c4f495a254b94dfa212c1a2ff96e11",
+      "artifact": "assets__css__responsive.css.txt"
+    },
+    {
+      "path": "assets/css/homepage-legacy.css",
+      "bytes": 104075,
+      "sha256": "470e6e94754b2defbb03161148a75d41f93073c343c9ac20bcf1c2a73150cf9d",
+      "artifact": "assets__css__homepage-legacy.css.txt"
+    },
+    {
+      "path": "assets/js/site.js",
+      "bytes": 1821,
+      "sha256": "66df36591ab5d9eda731907efbfa343e123696fe0d513b6f31f0a4c88785ea3c",
+      "artifact": "assets__js__site.js.txt"
+    },
+    {
+      "path": "services/index.php",
+      "bytes": 132,
+      "sha256": "0f3d70326fed51caf932aa21c62abe94f4ee54b786c4000ab9970296dffb42c3",
+      "artifact": "services__index.php.txt"
+    },
+    {
+      "path": "about/index.php",
+      "bytes": 129,
+      "sha256": "ec7e44518a040456ba0f5a79a7448d12aed18021bfa0c271c147359fab604f8b",
+      "artifact": "about__index.php.txt"
+    },
+    {
+      "path": "equipment/index.php",
+      "bytes": 133,
+      "sha256": "08636eebb05268b690ca4f2a15fca3c62020880ce895e37db0218a311d2d9881",
+      "artifact": "equipment__index.php.txt"
+    },
+    {
+      "path": "prices/index.php",
+      "bytes": 130,
+      "sha256": "e6fc20a0df9c2758aa0dde0f3a307bc67195a58d28c1c93aac5922a11db6c70f",
+      "artifact": "prices__index.php.txt"
+    },
+    {
+      "path": "gallery/index.php",
+      "bytes": 131,
+      "sha256": "f790bff12e7779063211fb2a0a92be9411eaaa78364f2cdb607c056ecebb8021",
+      "artifact": "gallery__index.php.txt"
+    },
+    {
+      "path": "geography/index.php",
+      "bytes": 133,
+      "sha256": "6fda1acd7ab34cd51da05024f0dc9c28680b934ce99d872cab3d30056cbd23dc",
+      "artifact": "geography__index.php.txt"
+    },
+    {
+      "path": "contacts/index.php",
+      "bytes": 132,
+      "sha256": "3e303bf89d0939eb10e172c6b30a4324fac93ad440ca0056e53b2aead766f37c",
+      "artifact": "contacts__index.php.txt"
+    }
+  ],
+  "top_level_dirs": [
+    "about",
+    "app",
+    "assets",
+    "cloud-agent",
+    "config",
+    "contacts",
+    "equipment",
+    "gallery",
+    "geography",
+    "personal-data-consent",
+    "php-site-preview",
+    "prices",
+    "privacy-policy",
+    "services",
+    "site-owner-info",
+    "storage",
+    "uploads"
+  ]
+}

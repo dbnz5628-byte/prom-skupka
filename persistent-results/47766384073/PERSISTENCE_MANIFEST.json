@@ -1,0 +1,170 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnz5628-byte/prom-skupka",
+  "run_id": "47766384073",
+  "run_attempt": 1,
+  "source_commit": "30fe907726c224d5237205f5bf505a9bb8e22fc2",
+  "results_branch": "sandbox-results/run-47766384073-attempt-1",
+  "published_at_utc": "2026-12-07T06:47:20.472293+00:00",
+  "persisted_file_count": 30,
+  "persisted_bytes": 665681,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 544,
+      "sha256": "7bb482c2aaf887cf160c047a39abae37e0de1afc80fabaab533aff349ca35050"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 3507,
+      "sha256": "d2faae778069a07f5fa12893f3e82e2e8a570775e6ec091680cdfc11ec1ea9db"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 2622,
+      "sha256": "08b889037cdf344b279e4fa9e061ac8e09793fbb0423182a7419890e0b2cb417"
+    },
+    {
+      "path": "tasks/city-pages-page-hero-audit-20261207/artifacts/.htaccess.txt",
+      "size_bytes": 44,
+      "sha256": "2b3582ea962ef872f3642f22dd816e1c7949c9d9e70ddfd0446ec24ee6bf35b5"
+    },
+    {
+      "path": "tasks/city-pages-page-hero-audit-20261207/artifacts/about__index.php.txt",
+      "size_bytes": 133,
+      "sha256": "ad32f4c8ae28a4a6cc1d9598b9e2245290c7399bae4a73f4ffdb2f768d1b6113"
+    },
+    {
+      "path": "tasks/city-pages-page-hero-audit-20261207/artifacts/app__bootstrap.php.txt",
+      "size_bytes": 1684,
+      "sha256": "d5693e5caf9e1aa6e3eb480f694d17a215cd980802c698a7cc9496ef5df120e9"
+    },
+    {
+      "path": "tasks/city-pages-page-hero-audit-20261207/artifacts/app__config__pages.php.txt",
+      "size_bytes": 19278,
+      "sha256": "ca4ec26837b2cf45ae02120e6003735d0521a16f320c90d08531f48643c0777d"
+    },
+    {
+      "path": "tasks/city-pages-page-hero-audit-20261207/artifacts/app__config__site.php.txt",
+      "size_bytes": 567,
+      "sha256": "10cb6d187e99b505de540f22868f4de890070d6dddb5a1aa1300b94df040d829"
+    },
+    {
+      "path": "tasks/city-pages-page-hero-audit-20261207/artifacts/app__views__footer.php.txt",
+      "size_bytes": 3744,
+      "sha256": "10e1ac8c93e2ac6398ae1346bb1e0f4d27112e069e2c6bb8f249510a22e1296c"
+    },
+    {
+      "path": "tasks/city-pages-page-hero-audit-20261207/artifacts/app__views__header.php.txt",
+      "size_bytes": 3221,
+      "sha256": "065d6ead46b1b0df8a52beae5a946eaac8b862e103b3b189a8050bf8e46db06b"
+    },
+    {
+      "path": "tasks/city-pages-page-hero-audit-20261207/artifacts/app__views__homepage-legacy-content.php.txt",
+      "size_bytes": 76580,
+      "sha256": "ca7a8d9a76bc1bb291f791e996346932b0c94e2b1a40bc4decf0d96ead710efd"
+    },
+    {
+      "path": "tasks/city-pages-page-hero-audit-20261207/artifacts/app__views__homepage-legacy-scripts.php.txt",
+      "size_bytes": 12585,
+      "sha256": "fabc5dde8a499785d4418f01040fd928fec5094015a559c4ad0541425f721197"
+    },
+    {
+      "path": "tasks/city-pages-page-hero-audit-20261207/artifacts/assets__css__components.css.txt",
+      "size_bytes": 1449,
+      "sha256": "56a070e89ae0bc7759c745ba81e16e4ac69fc81b4279439c7d5c4885ca72997f"
+    },
+    {
+      "path": "tasks/city-pages-page-hero-audit-20261207/artifacts/assets__css__homepage-legacy.css.txt",
+      "size_bytes": 104776,
+      "sha256": "a897694ad92d1b86444958784cc1255ca9770144707e5ddb5d2a0a94f1a22c80"
+    },
+    {
+      "path": "tasks/city-pages-page-hero-audit-20261207/artifacts/assets__css__responsive.css.txt",
+      "size_bytes": 1942,
+      "sha256": "df5505beedfda7599a4d9693f93fae15677d37d73b130b5d85840318ae6d3e5f"
+    },
+    {
+      "path": "tasks/city-pages-page-hero-audit-20261207/artifacts/assets__css__site.css.txt",
+      "size_bytes": 8191,
+      "sha256": "e3517ebc300ed35d0495e8e1a516dab0b354c4c49e0a0773163664e9ac4ea50a"
+    },
+    {
+      "path": "tasks/city-pages-page-hero-audit-20261207/artifacts/assets__js__site.js.txt",
+      "size_bytes": 1866,
+      "sha256": "53f1c7fdacd27bfab05679fe96158b4d1fc2438622b807d935ff1fb7d5cfaebb"
+    },
+    {
+      "path": "tasks/city-pages-page-hero-audit-20261207/artifacts/city-pages-and-page-hero-readonly-audit.json",
+      "size_bytes": 162686,
+      "sha256": "3978ef1d7f74c677a4bc67425c70f483820a47603ce43b69b38202c8bd516b90"
+    },
+    {
+      "path": "tasks/city-pages-page-hero-audit-20261207/artifacts/contacts__index.php.txt",
+      "size_bytes": 136,
+      "sha256": "c410ed4fda2dc5d37daf7b9f0438af7eac9cd944c66a5d24d368923cff36458e"
+    },
+    {
+      "path": "tasks/city-pages-page-hero-audit-20261207/artifacts/equipment__index.php.txt",
+      "size_bytes": 137,
+      "sha256": "5b5d6751e64e86a76f8d245cade85966bc1079e5d378b72f1864dd993fc4dc32"
+    },
+    {
+      "path": "tasks/city-pages-page-hero-audit-20261207/artifacts/gallery__index.php.txt",
+      "size_bytes": 135,
+      "sha256": "9882b0e40f6c57cf272e2373ac336ab694702c3ef77f2ab97ca01d1c31d4e06a"
+    },
+    {
+      "path": "tasks/city-pages-page-hero-audit-20261207/artifacts/geography__index.php.txt",
+      "size_bytes": 137,
+      "sha256": "a3190077d87dc0b49e6b2c8b05bd7c5e9c4057bd21ad14acfd6db6a18bdb728a"
+    },
+    {
+      "path": "tasks/city-pages-page-hero-audit-20261207/artifacts/index.html.txt",
+      "size_bytes": 184377,
+      "sha256": "180bafa9840abe3ba74db0ebb3cb034fb6cbbbcaca7fa7ec31bd694a1509e0da"
+    },
+    {
+      "path": "tasks/city-pages-page-hero-audit-20261207/artifacts/index.php.txt",
+      "size_bytes": 782,
+      "sha256": "305151e64b01ab7cf487ff16b0857190269e6b9f9c62716cf3c95b1871eba35c"
+    },
+    {
+      "path": "tasks/city-pages-page-hero-audit-20261207/artifacts/prices__index.php.txt",
+      "size_bytes": 134,
+      "sha256": "663ee42d8cc185f260a7ed2af5b1d6aaabcf0ced780c1b19abd22dfdc226e999"
+    },
+    {
+      "path": "tasks/city-pages-page-hero-audit-20261207/artifacts/services__index.php.txt",
+      "size_bytes": 136,
+      "sha256": "2f421530c6abc6e7d5c5826784f2578df410d79a0188f5bd85edfd4768f1be3d"
+    },
+    {
+      "path": "tasks/city-pages-page-hero-audit-20261207/result.json",
+      "size_bytes": 2915,
+      "sha256": "4a76ca4fd4e9613be32c73782cc3cdf5012904bb8f41ebdcf5a41ecc96265ae3"
+    },
+    {
+      "path": "tasks/city-pages-page-hero-audit-20261207/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/city-pages-page-hero-audit-20261207/stdout.log",
+      "size_bytes": 64421,
+      "sha256": "4ff893fb5259cb7d071ab609f95b96814b05a6aba23b49716a679dde0e77221a"
+    },
+    {
+      "path": "tasks/city-pages-page-hero-audit-20261207/workspace/_cloud_task.py",
+      "size_bytes": 6952,
+      "sha256": "9032a7c8d9817edc762ae509336c9ae51e937b015b2613b16b1ff44358e90902"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47766384073"
+}

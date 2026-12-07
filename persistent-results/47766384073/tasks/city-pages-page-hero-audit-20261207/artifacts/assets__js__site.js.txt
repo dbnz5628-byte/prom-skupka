@@ -1,0 +1,45 @@
+(function () {
+  'use strict';
+  const menuButton = document.querySelector('[data-menu-toggle]');
+  const mobileNav = document.getElementById('mobile-nav');
+  if (menuButton && mobileNav) {
+    menuButton.addEventListener('click', function () {
+      const isExpanded = menuButton.getAttribute('aria-expanded') === 'true';
+      menuButton.setAttribute('aria-expanded', String(!isExpanded));
+      mobileNav.hidden = isExpanded;
+    });
+    mobileNav.addEventListener('click', function (event) {
+      if (event.target.closest('a')) {
+        mobileNav.hidden = true;
+        menuButton.setAttribute('aria-expanded', 'false');
+      }
+    });
+  }
+
+  const drawer = document.getElementById('contact-drawer');
+  const overlay = document.querySelector('[data-contact-overlay]');
+  const openButtons = document.querySelectorAll('[data-open-contact]');
+  const closeButtons = document.querySelectorAll('[data-close-contact]');
+  function openDrawer() {
+    if (!drawer || !overlay) return;
+    drawer.hidden = false;
+    overlay.hidden = false;
+    drawer.setAttribute('aria-hidden', 'false');
+    document.body.classList.add('drawer-open');
+    const close = drawer.querySelector('[data-close-contact]');
+    if (close) close.focus();
+  }
+  function closeDrawer() {
+    if (!drawer || !overlay) return;
+    drawer.hidden = true;
+    overlay.hidden = true;
+    drawer.setAttribute('aria-hidden', 'true');
+    document.body.classList.remove('drawer-open');
+  }
+  openButtons.forEach(function (button) { button.addEventListener('click', openDrawer); });
+  closeButtons.forEach(function (button) { button.addEventListener('click', closeDrawer); });
+  if (overlay) overlay.addEventListener('click', closeDrawer);
+  document.addEventListener('keydown', function (event) {
+    if (event.key === 'Escape') closeDrawer();
+  });
+})();

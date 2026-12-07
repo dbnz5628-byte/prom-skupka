@@ -1,0 +1,4 @@
+<?php
+require_once dirname(__DIR__, 1) . '/app/bootstrap.php';
+$pageKey = 'services';
+require APP_ROOT . '/views/content-page.php';

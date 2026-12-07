@@ -1,0 +1,64 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-07T06:46:31.113714+00:00",
+  "finished_at_utc": "2026-12-07T06:47:19.035763+00:00",
+  "total_duration_seconds": 47.921,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "city-pages-page-hero-audit-20261207",
+      "name": "Inventory current live site, city block, page-hero markup and reusable hero background on all major routes",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 900,
+      "duration_seconds": 47.907,
+      "started_at_utc": "2026-12-07T06:46:31.123530+00:00",
+      "finished_at_utc": "2026-12-07T06:47:19.034278+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\city-pages-page-hero-audit-20261207\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/city-pages-page-hero-audit-20261207/workspace",
+      "stdout": "tasks/city-pages-page-hero-audit-20261207/stdout.log",
+      "stderr": "tasks/city-pages-page-hero-audit-20261207/stderr.log",
+      "artifacts": [
+        "tasks/city-pages-page-hero-audit-20261207/artifacts/.htaccess.txt",
+        "tasks/city-pages-page-hero-audit-20261207/artifacts/about__index.php.txt",
+        "tasks/city-pages-page-hero-audit-20261207/artifacts/app__bootstrap.php.txt",
+        "tasks/city-pages-page-hero-audit-20261207/artifacts/app__config__pages.php.txt",
+        "tasks/city-pages-page-hero-audit-20261207/artifacts/app__config__site.php.txt",
+        "tasks/city-pages-page-hero-audit-20261207/artifacts/app__views__footer.php.txt",
+        "tasks/city-pages-page-hero-audit-20261207/artifacts/app__views__header.php.txt",
+        "tasks/city-pages-page-hero-audit-20261207/artifacts/app__views__homepage-legacy-content.php.txt",
+        "tasks/city-pages-page-hero-audit-20261207/artifacts/app__views__homepage-legacy-scripts.php.txt",
+        "tasks/city-pages-page-hero-audit-20261207/artifacts/assets__css__components.css.txt",
+        "tasks/city-pages-page-hero-audit-20261207/artifacts/assets__css__homepage-legacy.css.txt",
+        "tasks/city-pages-page-hero-audit-20261207/artifacts/assets__css__responsive.css.txt",
+        "tasks/city-pages-page-hero-audit-20261207/artifacts/assets__css__site.css.txt",
+        "tasks/city-pages-page-hero-audit-20261207/artifacts/assets__js__site.js.txt",
+        "tasks/city-pages-page-hero-audit-20261207/artifacts/city-pages-and-page-hero-readonly-audit.json",
+        "tasks/city-pages-page-hero-audit-20261207/artifacts/contacts__index.php.txt",
+        "tasks/city-pages-page-hero-audit-20261207/artifacts/equipment__index.php.txt",
+        "tasks/city-pages-page-hero-audit-20261207/artifacts/gallery__index.php.txt",
+        "tasks/city-pages-page-hero-audit-20261207/artifacts/geography__index.php.txt",
+        "tasks/city-pages-page-hero-audit-20261207/artifacts/index.html.txt",
+        "tasks/city-pages-page-hero-audit-20261207/artifacts/index.php.txt",
+        "tasks/city-pages-page-hero-audit-20261207/artifacts/prices__index.php.txt",
+        "tasks/city-pages-page-hero-audit-20261207/artifacts/services__index.php.txt"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
