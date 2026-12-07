@@ -1,0 +1,24 @@
+{
+  "id": "central-mailer-and-forms-20261207",
+  "name": "Safely deploy one PHP mail() endpoint for every form, set primary mailbox, add /contacts/ form and thank-you page, and make all equipment CTAs open the shared modal",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 16.03,
+  "started_at_utc": "2026-12-07T08:16:42.496667+00:00",
+  "finished_at_utc": "2026-12-07T08:16:58.525710+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\central-mailer-and-forms-20261207\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/central-mailer-and-forms-20261207/workspace",
+  "stdout": "tasks/central-mailer-and-forms-20261207/stdout.log",
+  "stderr": "tasks/central-mailer-and-forms-20261207/stderr.log",
+  "artifacts": [
+    "tasks/central-mailer-and-forms-20261207/artifacts/central-mail-forms-deployment-report.json"
+  ],
+  "error": "Task process exited with code 1."
+}

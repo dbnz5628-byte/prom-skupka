@@ -1,0 +1,16 @@
+CENTRAL_PHP_MAILER_AND_FORMS=FAILED
+{
+  "status": "failed_rolled_back",
+  "error_type": "RuntimeError",
+  "error": "Expected one legacy mailto banner CTA; found 12",
+  "backup_paths": {},
+  "rollback": {
+    "attempted": false,
+    "restored_existing_files": [],
+    "deleted_new_files": [],
+    "removed_directories": [],
+    "errors": []
+  },
+  "database_modified": false,
+  "credentials_emitted": false
+}
