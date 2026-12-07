@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Complete city template initialization for related page links",
+  "workers": 1,
+  "timeout_seconds": 180,
+  "tasks": [
+    {
+      "id": "fix-city-related-links",
+      "name": "Initialize related city data and validate the 75-city profile JSON",
+      "code": "import os,sys,json,hashlib\nfrom pathlib import Path\nsys.path.insert(0,os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient\napi=SiteFilesApiClient.from_environment()\npath=\"app/views/city-page.php\"\ntext=api.read_bytes(path).decode(\"utf-8-sig\")\nmarker=\"$citySeo = $citySeoCatalog[$citySlug];\\n\"\naddition=\"$citySeo = $citySeoCatalog[$citySlug];\\n$relatedCities = is_array($citySeo['related_cities'] ?? null) ? $citySeo['related_cities'] : [];\\n\"\nif text.count(marker)!=1:\n raise RuntimeError(\"Could not locate exact city SEO profile assignment.\")\nif \"$relatedCities =\" not in text:\n backup=\"storage/backups/city-pages-expansion-20261207/city-page-after-initial-build.php\"\n api.copy(path,backup,create_parents=True)\n text=text.replace(marker,addition,1)\n api.write_bytes(path,text.encode(\"utf-8\"))\nwritten=api.read_bytes(path)\ndata=json.loads(api.read_bytes(\"app/config/city-seo-content.json\").decode(\"utf-8-sig\"))\nif len(data)!=75 or \"$relatedCities =\" not in written.decode(\"utf-8\"):\n raise RuntimeError(\"City content or related links initialization failed read-back.\")\nreport={\n \"status\":\"success\",\"city_records\":len(data),\"related_cities_initialized\":True,\n \"backup\":\"storage/backups/city-pages-expansion-20261207/city-page-after-initial-build.php\",\n \"template_sha256\":hashlib.sha256(written).hexdigest(),\n \"content_sha256\":hashlib.sha256(api.read_bytes(\"app/config/city-seo-content.json\")).hexdigest()\n}\nout=Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"]); out.mkdir(parents=True,exist_ok=True)\n(out/\"city-template-related-link-fix.json\").write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding=\"utf-8\")\nprint(json.dumps(report,ensure_ascii=False,indent=2))\n",
+      "timeout_seconds": 150
+    }
+  ]
+}
