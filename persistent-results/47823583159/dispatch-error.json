@@ -1,0 +1,7 @@
+{
+  "status": "failed",
+  "error_type": "ValueError",
+  "error": "Task seo-core-metadata-html-sitemap-deploy-20261207-01 contains invalid inline Python: unexpected character after line continuation character (<task:seo-core-metadata-html-sitemap-deploy-20261207-01>, line 459)",
+  "source_commit": "8b9e18cc1c8916aa74eb18a6d4a023a0c7957f2e",
+  "run_id": "47823583159"
+}
