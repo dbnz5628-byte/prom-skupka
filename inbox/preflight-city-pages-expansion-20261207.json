@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Read-only Site Handler preflight before rebuilding remaining city landing pages",
+  "workers": 1,
+  "timeout_seconds": 180,
+  "tasks": [
+    {
+      "id": "site-handler-preflight",
+      "name": "Verify Site Handler and site file access (read-only)",
+      "script": "sandbox/tasks/site_handler_preflight.py",
+      "timeout_seconds": 150
+    }
+  ]
+}
