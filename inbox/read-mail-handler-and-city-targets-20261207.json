@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Inspect email form contract and Elektrostal target files before writing",
+  "workers": 1,
+  "timeout_seconds": 150,
+  "tasks": [
+    {
+      "id": "inspect-mail-and-targets",
+      "name": "Read form handler contract and inspect target file existence/hashes",
+      "code": "from __future__ import annotations\nimport json, os, sys\nfrom pathlib import Path\nsys.path.insert(0, os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient\napi=SiteFilesApiClient.from_environment()\nresult={}\nfor path in [\"send-mail.php\",\"app/bootstrap.php\",\"assets/css/responsive.css\"]:\n    raw=api.read_bytes(path).decode(\"utf-8-sig\",errors=\"replace\")\n    if path==\"send-mail.php\":\n        lines=raw.splitlines()\n        hits=[i for i,line in enumerate(lines) if any(s in line.lower() for s in [\"form_type\",\"equipment_quote\",\"consent\",\"attachments\",\"company_website\",\"source_page\",\"city\",\"model\",\"condition\"])]\n        keep=set()\n        for i in hits:\n            keep.update(range(max(0,i-3),min(len(lines),i+5)))\n        raw=\"\\n\".join(f\"{i+1}: {lines[i]}\" for i in sorted(keep))\n    elif path==\"app/bootstrap.php\":\n        lines=raw.splitlines()\n        hits=[i for i,line in enumerate(lines) if \"function h\" in line or \"function preview_url\" in line or \"PROM_PREVIEW_BOOTSTRAPPED\" in line]\n        keep=set()\n        for i in hits:\n            keep.update(range(max(0,i-3),min(len(lines),i+12)))\n        raw=\"\\n\".join(f\"{i+1}: {lines[i]}\" for i in sorted(keep))\n    else:\n        raw=raw[:10000]\n    result[path]=raw\nresult[\"target_file_exists\"]={\n  \"city_template\":api.exists(\"app/views/city-pages/elektrostal.php\"),\n  \"city_stylesheet\":api.exists(\"assets/css/elektrostal-city.css\"),\n  \"city_index\":api.exists(\"elektrostal/index.php\"),\n}\nresult[\"city_index_sha256\"]=api.hash(\"elektrostal/index.php\")\nout=Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"]); out.mkdir(parents=True,exist_ok=True)\n(out/\"mail-handler-and-target-check.json\").write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding=\"utf-8\")\nfor k,v in result.items():\n print(\"\\\\n### \"+k+\"\\\\n\"+(json.dumps(v,ensure_ascii=False,indent=2) if isinstance(v,dict) else v))\nprint(\"TASK_FINISHED\")\n",
+      "timeout_seconds": 120
+    }
+  ]
+}
