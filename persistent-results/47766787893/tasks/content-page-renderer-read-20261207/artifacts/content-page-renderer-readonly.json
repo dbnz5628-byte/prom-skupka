@@ -1,0 +1,37 @@
+{
+  "app/views/content-page.php": {
+    "bytes": 2801,
+    "sha256": "ad188cc95050fb3893f75bde5e2d79f6915ccbdb69df01a9df62b68a62713c27",
+    "artifact": "app__views__content-page.php.txt"
+  },
+  "app/views/header.php": {
+    "bytes": 3162,
+    "sha256": "374b421658c0e19e6f695684bd968332aa0f22e9dbee8e8c146d61558a09d633",
+    "artifact": "app__views__header.php.txt"
+  },
+  "app/views/footer.php": {
+    "bytes": 3688,
+    "sha256": "bcd02707e19e5afac8278596d004b19de36efc8b738f309c558072514e21e271",
+    "artifact": "app__views__footer.php.txt"
+  },
+  "app/bootstrap.php": {
+    "bytes": 1633,
+    "sha256": "61e52b107a7a67894a43b030cae54482ea02f9f302390e77e446361888f03401",
+    "artifact": "app__bootstrap.php.txt"
+  },
+  "app/config/pages.php": {
+    "bytes": 19094,
+    "sha256": "df15fd8c42079615ac163c654b4c81339742e79ce75a3d3373cfa51fc6fb05d3",
+    "artifact": "app__config__pages.php.txt"
+  },
+  "app/views/homepage-legacy-content.php": {
+    "bytes": 76230,
+    "sha256": "dd09e0d371437d5e4fdf1d3f069f781749e25e8d0e3feb349c660783ef9b4676",
+    "artifact": "app__views__homepage-legacy-content.php.txt"
+  },
+  "app/views/homepage-legacy-scripts.php": {
+    "bytes": 12279,
+    "sha256": "36a103c84d000b2a2a05853eb69db9dc7d424398663a973a7d63f63b62e39bda",
+    "artifact": "app__views__homepage-legacy-scripts.php.txt"
+  }
+}

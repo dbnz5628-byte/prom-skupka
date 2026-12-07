@@ -1,0 +1,31 @@
+{
+  "id": "content-page-renderer-read-20261207",
+  "name": "Read exact shared content-page template and current integration points; no writes",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 300,
+  "duration_seconds": 3.907,
+  "started_at_utc": "2026-12-07T06:49:25.469307+00:00",
+  "finished_at_utc": "2026-12-07T06:49:29.376621+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\content-page-renderer-read-20261207\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/content-page-renderer-read-20261207/workspace",
+  "stdout": "tasks/content-page-renderer-read-20261207/stdout.log",
+  "stderr": "tasks/content-page-renderer-read-20261207/stderr.log",
+  "artifacts": [
+    "tasks/content-page-renderer-read-20261207/artifacts/app__bootstrap.php.txt",
+    "tasks/content-page-renderer-read-20261207/artifacts/app__config__pages.php.txt",
+    "tasks/content-page-renderer-read-20261207/artifacts/app__views__content-page.php.txt",
+    "tasks/content-page-renderer-read-20261207/artifacts/app__views__footer.php.txt",
+    "tasks/content-page-renderer-read-20261207/artifacts/app__views__header.php.txt",
+    "tasks/content-page-renderer-read-20261207/artifacts/app__views__homepage-legacy-content.php.txt",
+    "tasks/content-page-renderer-read-20261207/artifacts/app__views__homepage-legacy-scripts.php.txt",
+    "tasks/content-page-renderer-read-20261207/artifacts/content-page-renderer-readonly.json"
+  ],
+  "error": null
+}

@@ -1,0 +1,59 @@
+<?php
+if (!defined('PROM_PREVIEW_BOOTSTRAPPED')) {
+    http_response_code(404);
+    exit;
+}
+$pageCatalog = require APP_ROOT . '/config/pages.php';
+if (!isset($pageKey, $pageCatalog[$pageKey])) {
+    http_response_code(404);
+    require APP_ROOT . '/views/404.php';
+    exit;
+}
+$page = $pageCatalog[$pageKey];
+$pageTitle = $page['title'];
+$pageDescription = $page['description'];
+$activePage = $page['active'];
+require APP_ROOT . '/views/header.php';
+?>
+<section class="page-hero">
+  <div class="container">
+    <div class="breadcrumbs"><a href="<?= h(preview_url()) ?>">Главная</a><span aria-hidden="true">/</span><span><?= h($page['title']) ?></span></div>
+    <span class="eyebrow"><?= h($page['eyebrow']) ?></span>
+    <h1><?= h($page['title']) ?></h1>
+    <p class="hero-lead"><?= h($page['lead']) ?></p>
+  </div>
+</section>
+<section class="section">
+  <div class="container content-narrow">
+    <p class="content-intro"><?= h($page['intro']) ?></p>
+    <?php if (!empty($page['notice'])): ?>
+      <div class="notice-panel"><strong>Информация</strong><p><?= h($page['notice']) ?></p></div>
+    <?php endif; ?>
+    <?php if (!empty($page['cards'])): ?>
+      <div class="card-grid content-card-grid">
+        <?php foreach ($page['cards'] as $index => $card): ?>
+          <a class="info-card" href="<?= h(preview_url($card['href'])) ?>">
+            <span class="card-number"><?= h(str_pad((string) ($index + 1), 2, '0', STR_PAD_LEFT)) ?></span>
+            <h2><?= h($card['title']) ?></h2>
+            <p><?= h($card['text']) ?></p>
+            <span class="card-link">Подробнее →</span>
+          </a>
+        <?php endforeach; ?>
+      </div>
+    <?php endif; ?>
+    <?php if ($pageKey === 'contacts'): ?>
+      <div class="contact-details">
+        <a href="tel:<?= h($siteConfig['phone_link']) ?>"><span>Телефон</span><strong><?= h($siteConfig['phone_display']) ?></strong></a>
+        <a href="mailto:<?= h($siteConfig['email']) ?>"><span>Электронная почта</span><strong><?= h($siteConfig['email']) ?></strong></a>
+        <a href="<?= h($siteConfig['whatsapp_url']) ?>" target="_blank" rel="noopener noreferrer"><span>Мессенджер</span><strong>WhatsApp</strong></a>
+      </div>
+    <?php endif; ?>
+  </div>
+</section>
+<section class="section section-muted">
+  <div class="container cta-panel">
+    <div><span class="eyebrow">PROM-SKUPKA</span><h2>Обсудим ваше оборудование</h2><p>Отправьте описание и фотографии или свяжитесь с нами удобным способом.</p></div>
+    <button class="button button-primary" type="button" data-open-contact>Связаться с нами</button>
+  </div>
+</section>
+<?php require APP_ROOT . '/views/footer.php'; ?>
