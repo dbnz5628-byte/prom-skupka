@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Inspect every city route and shared page template without writing site files",
+  "workers": 1,
+  "timeout_seconds": 300,
+  "tasks": [
+    {
+      "id": "inspect-city-architecture",
+      "name": "Inventory city pages, templates, city catalogue and routes",
+      "code": "import os,sys,json,re\nfrom pathlib import Path\nsys.path.insert(0,os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient\napi=SiteFilesApiClient.from_environment()\nout=Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"]); out.mkdir(parents=True,exist_ok=True)\npaths=[\"\",\"app\",\"app/views\",\"app/views/city-pages\",\"app/config\",\"app/controllers\",\"balashiha\",\"noginsk\",\"podolsk\",\"elektrostal\",\"geography\",\"config\"]\nlisting={}\nfor path in paths:\n    try:\n        listing[path]=api.list_dir(path,limit=500)\n    except Exception as e:\n        listing[path]={\"error\":type(e).__name__+\": \"+str(e)}\ncandidate_files=[\n \"app/config/cities.php\",\"app/views/city-pages/default.php\",\"app/views/city-pages/city.php\",\n \"app/views/city-pages/generic.php\",\"app/views/city-pages/index.php\",\n \"app/views/city-pages/elektrostal.php\",\"app/views/content-page.php\",\n \"app/views/partials/service-area.php\",\"app/views/header.php\",\n \"index.php\",\"balashiha/index.php\",\"noginsk/index.php\",\"podolsk/index.php\",\n \"elektrostal/index.php\",\"geography/index.php\",\"config/cities.php\"\n]\nfiles={}\nfor path in candidate_files:\n    try:\n        b=api.read_bytes(path)\n        s=b.decode(\"utf-8-sig\")\n        files[path]={\"bytes\":len(b),\"text\":s}\n        (out/(path.replace(\"/\",\"__\")+\".txt\")).write_text(s,encoding=\"utf-8\")\n    except Exception as e:\n        files[path]={\"error\":type(e).__name__+\": \"+str(e)}\nreport={\"listing\":listing,\"files\":files}\n(out/\"city-pages-architecture.json\").write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding=\"utf-8\")\n# Print inventories, city count and files content summaries only.\nfor path,data in listing.items():\n    items=data.get(\"items\",[]) if isinstance(data,dict) else []\n    print(\"DIR\",path,\"total\",data.get(\"total\"),\"items\",[(x.get(\"name\"),x.get(\"type\")) for x in items[:300]])\nfor path,data in files.items():\n    if \"text\" in data:\n        print(\"\\nFILE\",path,\"bytes\",data[\"bytes\"],\"\\n\",data[\"text\"][:15000])\n    else:\n        print(\"FILE\",path,\"ERROR\",data[\"error\"])\n",
+      "timeout_seconds": 270
+    }
+  ]
+}
