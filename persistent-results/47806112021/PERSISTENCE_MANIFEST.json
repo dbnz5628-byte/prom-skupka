@@ -1,0 +1,115 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnz5628-byte/prom-skupka",
+  "run_id": "47806112021",
+  "run_attempt": 1,
+  "source_commit": "bd3c655444b8c4d78d75378a7623ff2e510c2bfb",
+  "results_branch": "sandbox-results/run-47806112021-attempt-1",
+  "published_at_utc": "2026-12-07T11:03:32.757090+00:00",
+  "persisted_file_count": 19,
+  "persisted_bytes": 286830,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 542,
+      "sha256": "b68a1a3ed62d0d3cd571ee83904793853a98c16c8109b3dbd088ca9d56428a2f"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 2305,
+      "sha256": "024ac6ac828bc57c346c800a4e8b2f419a507472d8c80f2d03c57b242b9ff94f"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1551,
+      "sha256": "96310ca79cdec73d96d42cc791aad3c4a0afd841964f39d25b62c0b787b7a30a"
+    },
+    {
+      "path": "tasks/inspect-city-architecture/artifacts/app__config__cities.php.txt",
+      "size_bytes": 11588,
+      "sha256": "1c3aed01626596ae82930c2614cfbcd1387cb4e63e7783844945bd32a3a75cbc"
+    },
+    {
+      "path": "tasks/inspect-city-architecture/artifacts/app__views__city-pages__elektrostal.php.txt",
+      "size_bytes": 36789,
+      "sha256": "37210b760f9137144dbe4d2b306142d9238dd3f0890cfe7580ebd27c20757ce8"
+    },
+    {
+      "path": "tasks/inspect-city-architecture/artifacts/app__views__content-page.php.txt",
+      "size_bytes": 8076,
+      "sha256": "00b71b0399f88080cf53dd69dd491ee2cf75d78867b2ba0e634a3cce0cf5dbdc"
+    },
+    {
+      "path": "tasks/inspect-city-architecture/artifacts/app__views__header.php.txt",
+      "size_bytes": 4772,
+      "sha256": "340ffd913eec898095237f03b69a9461e434d8f3e48c411e2c744b1c1a26e5ce"
+    },
+    {
+      "path": "tasks/inspect-city-architecture/artifacts/app__views__partials__service-area.php.txt",
+      "size_bytes": 27709,
+      "sha256": "03d1a4dcae5c4025b2edf87aaf1780a4f4c8961fe939ee25c96c3d1dc8d81c55"
+    },
+    {
+      "path": "tasks/inspect-city-architecture/artifacts/balashiha__index.php.txt",
+      "size_bytes": 158,
+      "sha256": "ec9a34e79a00cee52f9577d77f083ff83c9dd9cc6b138af6b8a01da1a7a2a0b0"
+    },
+    {
+      "path": "tasks/inspect-city-architecture/artifacts/city-pages-architecture.json",
+      "size_bytes": 120896,
+      "sha256": "6f504e6802adf1e386161139e33744c29b6e43031f7289071c9f6ea087efaf5f"
+    },
+    {
+      "path": "tasks/inspect-city-architecture/artifacts/elektrostal__index.php.txt",
+      "size_bytes": 173,
+      "sha256": "400ddc21811fb509f511ad7eb87e9199efd9cc5151db8ae910662d4521cfd057"
+    },
+    {
+      "path": "tasks/inspect-city-architecture/artifacts/geography__index.php.txt",
+      "size_bytes": 137,
+      "sha256": "a3190077d87dc0b49e6b2c8b05bd7c5e9c4057bd21ad14acfd6db6a18bdb728a"
+    },
+    {
+      "path": "tasks/inspect-city-architecture/artifacts/index.php.txt",
+      "size_bytes": 782,
+      "sha256": "305151e64b01ab7cf487ff16b0857190269e6b9f9c62716cf3c95b1871eba35c"
+    },
+    {
+      "path": "tasks/inspect-city-architecture/artifacts/noginsk__index.php.txt",
+      "size_bytes": 156,
+      "sha256": "1dbade1491715c9d35357aab4dabd63a09d3e55a8213b222f360fc0021bb6ba7"
+    },
+    {
+      "path": "tasks/inspect-city-architecture/artifacts/podolsk__index.php.txt",
+      "size_bytes": 156,
+      "sha256": "ae7080afe2015b98e1207ea7f15c0657eaae710597066fb6b7f0b1b3aaea228c"
+    },
+    {
+      "path": "tasks/inspect-city-architecture/result.json",
+      "size_bytes": 1757,
+      "sha256": "fa987471902432516de4b6fdde3c726f9eac61969b3c172ae3af0765f21280ef"
+    },
+    {
+      "path": "tasks/inspect-city-architecture/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/inspect-city-architecture/stdout.log",
+      "size_bytes": 67246,
+      "sha256": "7296123e5e8e00d23d657991790031bbd83706c1424ef7db8f15220d397089e6"
+    },
+    {
+      "path": "tasks/inspect-city-architecture/workspace/_cloud_task.py",
+      "size_bytes": 2037,
+      "sha256": "21ebaef957e3b10bd4afde4442ad7cfa32a6ed9ad9d18a985716a652982e600d"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47806112021"
+}

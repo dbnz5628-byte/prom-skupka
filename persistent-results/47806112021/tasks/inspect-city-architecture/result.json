@@ -1,0 +1,35 @@
+{
+  "id": "inspect-city-architecture",
+  "name": "Inventory city pages, templates, city catalogue and routes",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 270,
+  "duration_seconds": 17.533,
+  "started_at_utc": "2026-12-07T11:03:13.946716+00:00",
+  "finished_at_utc": "2026-12-07T11:03:31.480140+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\inspect-city-architecture\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/inspect-city-architecture/workspace",
+  "stdout": "tasks/inspect-city-architecture/stdout.log",
+  "stderr": "tasks/inspect-city-architecture/stderr.log",
+  "artifacts": [
+    "tasks/inspect-city-architecture/artifacts/app__config__cities.php.txt",
+    "tasks/inspect-city-architecture/artifacts/app__views__city-pages__elektrostal.php.txt",
+    "tasks/inspect-city-architecture/artifacts/app__views__content-page.php.txt",
+    "tasks/inspect-city-architecture/artifacts/app__views__header.php.txt",
+    "tasks/inspect-city-architecture/artifacts/app__views__partials__service-area.php.txt",
+    "tasks/inspect-city-architecture/artifacts/balashiha__index.php.txt",
+    "tasks/inspect-city-architecture/artifacts/city-pages-architecture.json",
+    "tasks/inspect-city-architecture/artifacts/elektrostal__index.php.txt",
+    "tasks/inspect-city-architecture/artifacts/geography__index.php.txt",
+    "tasks/inspect-city-architecture/artifacts/index.php.txt",
+    "tasks/inspect-city-architecture/artifacts/noginsk__index.php.txt",
+    "tasks/inspect-city-architecture/artifacts/podolsk__index.php.txt"
+  ],
+  "error": null
+}

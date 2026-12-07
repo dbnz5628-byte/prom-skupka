@@ -1,0 +1,109 @@
+<?php
+if (!defined('PROM_PREVIEW_BOOTSTRAPPED')) {
+    http_response_code(404);
+    exit;
+}
+$pageCatalog = require APP_ROOT . '/config/pages.php';
+if (!isset($pageKey, $pageCatalog[$pageKey])) {
+    http_response_code(404);
+    require APP_ROOT . '/views/404.php';
+    exit;
+}
+$page = $pageCatalog[$pageKey];
+$pageTitle = $page['title'];
+$pageDescription = $page['description'];
+$activePage = $page['active'];
+$extraStylesheet = 'assets/css/homepage-legacy.css';
+require APP_ROOT . '/views/header.php';
+?>
+<section class="page-hero">
+  <div class="container">
+    <div class="breadcrumbs"><a href="<?= h(preview_url()) ?>">Главная</a><span aria-hidden="true">/</span><span><?= h($page['title']) ?></span></div>
+    <span class="eyebrow"><?= h($page['eyebrow']) ?></span>
+    <h1><?= h($page['title']) ?></h1>
+    <p class="hero-lead"><?= h($page['lead']) ?></p>
+  </div>
+</section>
+
+<?php if ($pageKey === 'geography'): ?>
+  <?php require APP_ROOT . '/views/partials/geography-content.php'; ?>
+<?php elseif ($pageKey === 'gallery'): ?>
+  <?php require APP_ROOT . '/views/partials/gallery-content.php'; ?>
+<?php elseif ($pageKey === 'prices'): ?>
+  <?php require APP_ROOT . '/views/partials/prices-content.php'; ?>
+<?php elseif ($pageKey === 'services'): ?>
+  <?php require APP_ROOT . '/views/partials/services-content.php'; ?>
+<?php elseif ($pageKey === 'equipment'): ?>
+  <?php require APP_ROOT . '/views/partials/equipment-index-content.php'; ?>
+<?php elseif (in_array($pageKey, ['chillers', 'refrigeration-units', 'compressor-units', 'refrigeration-aggregates', 'evaporators', 'compressors'], true)): ?>
+  <?php require APP_ROOT . '/views/partials/equipment-detail.php'; ?>
+<?php else: ?>
+  <section class="section">
+    <div class="container content-narrow">
+      <p class="content-intro"><?= h($page['intro']) ?></p>
+      <?php if (!empty($page['notice'])): ?>
+        <div class="notice-panel"><strong>Информация</strong><p><?= h($page['notice']) ?></p></div>
+      <?php endif; ?>
+      <?php if (!empty($page['cards']) && $pageKey !== 'contacts'): ?>
+        <div class="card-grid content-card-grid">
+          <?php foreach ($page['cards'] as $index => $card): ?>
+            <a class="info-card" href="<?= h(preview_url($card['href'])) ?>">
+              <span class="card-number"><?= h(str_pad((string) ($index + 1), 2, '0', STR_PAD_LEFT)) ?></span>
+              <h2><?= h($card['title']) ?></h2>
+              <p><?= h($card['text']) ?></p>
+              <span class="card-link">Подробнее →</span>
+            </a>
+          <?php endforeach; ?>
+        </div>
+      <?php endif; ?>
+
+      <?php if ($pageKey === 'contacts'): ?>
+        <div class="contact-details">
+          <a href="tel:<?= h($siteConfig['phone_link']) ?>"><span>Телефон</span><strong><?= h($siteConfig['phone_display']) ?></strong></a>
+          <a href="mailto:<?= h($siteConfig['email']) ?>"><span>Электронная почта</span><strong><?= h($siteConfig['email']) ?></strong></a>
+          <a href="<?= h($siteConfig['whatsapp_url']) ?>" target="_blank" rel="noopener noreferrer"><span>Мессенджер</span><strong>WhatsApp</strong></a>
+        </div>
+        <section class="site-contact-form-panel" id="contact-form" aria-labelledby="contact-form-title">
+          <h2 id="contact-form-title">Отправить заявку</h2>
+          <p>Заполните форму и приложите фотографии. Заявка поступит менеджерам PROM-SKUPKA.</p>
+          <?php if (!empty($_GET['form_error'])): ?>
+            <p class="site-form-error" role="alert">Не удалось отправить заявку. Проверьте заполнение полей и попробуйте ещё раз. Также можно связаться с нами по телефону.</p>
+          <?php endif; ?>
+          <form class="site-contact-form" action="<?= h(preview_url('send-mail.php')) ?>" method="post" enctype="multipart/form-data">
+            <input type="hidden" name="form_type" value="contact">
+            <input type="hidden" name="source_page" value="/contacts/">
+            <div class="site-honeypot" aria-hidden="true"><label>Не заполняйте это поле<input type="text" name="company_website" value="" tabindex="-1" autocomplete="off"></label></div>
+            <div class="site-quote-grid">
+              <label class="site-quote-field">Ваше имя<input type="text" name="name" autocomplete="name" minlength="2" maxlength="80" placeholder="Как к вам обращаться" required></label>
+              <label class="site-quote-field">Номер телефона<input type="tel" name="phone" autocomplete="tel" inputmode="tel" minlength="7" maxlength="24" placeholder="+7 (___) ___-__-__" required></label>
+              <label class="site-quote-field">Электронная почта<input type="email" name="email" autocomplete="email" maxlength="180" placeholder="name@example.com"></label>
+              <label class="site-quote-field">Город<input type="text" name="city" maxlength="120" placeholder="Где находится оборудование"></label>
+              <label class="site-quote-field">Оборудование и модель<input type="text" name="model" maxlength="180" placeholder="Производитель, тип и модель"></label>
+              <label class="site-quote-field">Состояние
+                <select name="condition"><option value="">Выберите состояние</option><option value="Рабочее">Рабочее</option><option value="Неисправное">Неисправное</option><option value="Не подключено / неизвестно">Не подключено / неизвестно</option><option value="Новое">Новое</option></select>
+              </label>
+            </div>
+            <label class="site-quote-field">Дополнительная информация<textarea name="message" rows="4" maxlength="5000" placeholder="Опишите оборудование, количество, комплектность и условия на объекте"></textarea></label>
+            <label class="site-quote-field site-quote-upload">Фотографии и документы<input type="file" name="attachments[]" accept=".jpg,.jpeg,.png,.webp,.pdf,image/jpeg,image/png,image/webp,application/pdf" multiple><small>До 5 файлов JPG, PNG, WEBP или PDF. Общий размер — до 8 МБ.</small></label>
+            <label class="site-quote-consent"><input type="checkbox" name="consent" value="yes" required><span>Соглашаюсь на обработку персональных данных в соответствии с <a href="<?= h(preview_url('privacy-policy/')) ?>" target="_blank" rel="noopener noreferrer">политикой обработки персональных данных</a>.</span></label>
+            <button class="site-quote-submit" type="submit"><span>Отправить заявку</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></button>
+          </form>
+        </section>
+      <?php endif; ?>
+    </div>
+  </section>
+  <section class="section section-muted">
+    <div class="container cta-panel">
+      <div><span class="eyebrow">PROM-SKUPKA</span><h2>Обсудим ваше оборудование</h2><p>Отправьте описание и фотографии или свяжитесь с нами удобным способом.</p></div>
+      <button class="button button-primary" type="button" data-open-quote>Связаться с нами</button>
+    </div>
+  </section>
+<?php endif; ?>
+
+<?php if ($pageKey !== 'geography'): ?>
+  <div id="legacy-home-content">
+    <?php require APP_ROOT . '/views/partials/service-area.php'; ?>
+  </div>
+<?php endif; ?>
+
+<?php require APP_ROOT . '/views/footer.php'; ?>

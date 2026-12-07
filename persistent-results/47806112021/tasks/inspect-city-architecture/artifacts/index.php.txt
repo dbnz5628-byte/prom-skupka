@@ -1,0 +1,11 @@
+<?php
+require_once __DIR__ . '/app/bootstrap.php';
+$pageTitle = 'Выкуп промышленного холодильного оборудования';
+$fullPageTitle = 'Выкуп промышленного холодильного оборудования — prom-skupka';
+$pageDescription = 'Купим дорого промышленное холодильное оборудование. Выкуп, оценка, демонтаж, погрузка и вывоз по всей России.';
+$activePage = 'home';
+$extraStylesheet = 'assets/css/homepage-legacy.css';
+require APP_ROOT . '/views/header.php';
+require APP_ROOT . '/views/homepage-legacy-content.php';
+require APP_ROOT . '/views/homepage-legacy-scripts.php';
+require APP_ROOT . '/views/footer.php';

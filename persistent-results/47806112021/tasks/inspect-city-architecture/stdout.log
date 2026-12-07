@@ -1,0 +1,1150 @@
+DIR  total 105 items [('.htaccess', 'file'), ('about', 'directory'), ('app', 'directory'), ('aprelevka', 'directory'), ('assets', 'directory'), ('balashiha', 'directory'), ('bronnitsy', 'directory'), ('chehov', 'directory'), ('chernogolovka', 'directory'), ('cloud-agent', 'directory'), ('config', 'directory'), ('contacts', 'directory'), ('dedovsk', 'directory'), ('dmitrov', 'directory'), ('dolgoprudnyy', 'directory'), ('domodedovo', 'directory'), ('dubna', 'directory'), ('dzerzhinskiy', 'directory'), ('egorevsk', 'directory'), ('elektrogorsk', 'directory'), ('elektrostal', 'directory'), ('elektrougli', 'directory'), ('equipment', 'directory'), ('favicon-47706996485.ico', 'file'), ('favicon-47707029716.ico', 'file'), ('favicon-47707130167.ico', 'file'), ('favicon-47707262061.ico', 'file'), ('favicon.ico', 'file'), ('fryazino', 'directory'), ('gallery', 'directory'), ('geography', 'directory'), ('golitsyno', 'directory'), ('himki', 'directory'), ('hotkovo', 'directory'), ('index.html', 'file'), ('index.php', 'file'), ('istra', 'directory'), ('ivanteevka', 'directory'), ('kashira', 'directory'), ('klimovsk', 'directory'), ('klin', 'directory'), ('kolomna', 'directory'), ('korolev', 'directory'), ('kotelniki', 'directory'), ('krasnoarmeysk', 'directory'), ('krasnogorsk', 'directory'), ('krasnozavodsk', 'directory'), ('krasnoznamensk', 'directory'), ('kubinka', 'directory'), ('kurovskoe', 'directory'), ('likino-dulevo', 'directory'), ('lobnya', 'directory'), ('losino-petrovskiy', 'directory'), ('luhovitsy', 'directory'), ('lytkarino', 'directory'), ('lyubertsy', 'directory'), ('moskovskiy', 'directory'), ('mozhaysk', 'directory'), ('mytishchi', 'directory'), ('naro-fominsk', 'directory'), ('noginsk', 'directory'), ('odintsovo', 'directory'), ('orehovo-zuevo', 'directory'), ('ozery', 'directory'), ('pavlovskiy-posad', 'directory'), ('peresvet', 'directory'), ('personal-data-consent', 'directory'), ('php-site-preview', 'directory'), ('podolsk', 'directory'), ('prices', 'directory'), ('privacy-policy', 'directory'), ('protvino', 'directory'), ('pushchino', 'directory'), ('pushkino', 'directory'), ('ramenskoe', 'directory'), ('reutov', 'directory'), ('robots.txt', 'file'), ('roshal', 'directory'), ('ruza', 'directory'), ('send-mail.php', 'file'), ('sergiev-posad', 'directory'), ('serpuhov', 'directory'), ('services', 'directory'), ('shatura', 'directory'), ('shchelkovo', 'directory'), ('shcherbinka', 'directory'), ('site-owner-info', 'directory'), ('sitemap.xml', 'file'), ('solnechnogorsk', 'directory'), ('staraya-kupavna', 'directory'), ('storage', 'directory'), ('stupino', 'directory'), ('taldom', 'directory'), ('thank-you', 'directory'), ('troitsk', 'directory'), ('uploads', 'directory'), ('vidnoe', 'directory'), ('volokolamsk', 'directory'), ('voskresensk', 'directory'), ('yahroma', 'directory'), ('yubileynyy', 'directory'), ('zaraysk', 'directory'), ('zheleznodorozhnyy', 'directory'), ('zhukovskiy', 'directory'), ('zvenigorod', 'directory')]
+DIR app total 4 items [('.htaccess', 'file'), ('bootstrap.php', 'file'), ('config', 'directory'), ('views', 'directory')]
+DIR app/views total 9 items [('404.php', 'file'), ('city-page.php', 'file'), ('city-pages', 'directory'), ('content-page.php', 'file'), ('footer.php', 'file'), ('header.php', 'file'), ('homepage-legacy-content.php', 'file'), ('homepage-legacy-scripts.php', 'file'), ('partials', 'directory')]
+DIR app/views/city-pages total 1 items [('elektrostal.php', 'file')]
+DIR app/config total 3 items [('cities.php', 'file'), ('pages.php', 'file'), ('site.php', 'file')]
+DIR app/controllers total None items []
+DIR balashiha total 1 items [('index.php', 'file')]
+DIR noginsk total 1 items [('index.php', 'file')]
+DIR podolsk total 1 items [('index.php', 'file')]
+DIR elektrostal total 1 items [('index.php', 'file')]
+DIR geography total 1 items [('index.php', 'file')]
+DIR config total 1 items [('.htaccess', 'file')]
+
+FILE app/config/cities.php bytes 11203 
+ <?php
+declare(strict_types=1);
+
+return [
+    "balashiha" => [
+        'slug' => "balashiha",
+        'name' => "Балашиха",
+        'group' => "Крупные города",
+    ],
+    "himki" => [
+        'slug' => "himki",
+        'name' => "Химки",
+        'group' => "Крупные города",
+    ],
+    "podolsk" => [
+        'slug' => "podolsk",
+        'name' => "Подольск",
+        'group' => "Крупные города",
+    ],
+    "korolev" => [
+        'slug' => "korolev",
+        'name' => "Королёв",
+        'group' => "Крупные города",
+    ],
+    "lyubertsy" => [
+        'slug' => "lyubertsy",
+        'name' => "Люберцы",
+        'group' => "Крупные города",
+    ],
+    "mytishchi" => [
+        'slug' => "mytishchi",
+        'name' => "Мытищи",
+        'group' => "Крупные города",
+    ],
+    "elektrostal" => [
+        'slug' => "elektrostal",
+        'name' => "Электросталь",
+        'group' => "Крупные города",
+    ],
+    "kolomna" => [
+        'slug' => "kolomna",
+        'name' => "Коломна",
+        'group' => "Крупные города",
+    ],
+    "odintsovo" => [
+        'slug' => "odintsovo",
+        'name' => "Одинцово",
+        'group' => "Крупные города",
+    ],
+    "zheleznodorozhnyy" => [
+        'slug' => "zheleznodorozhnyy",
+        'name' => "Железнодорожный",
+        'group' => "Крупные города",
+    ],
+    "serpuhov" => [
+        'slug' => "serpuhov",
+        'name' => "Серпухов",
+        'group' => "Крупные города",
+    ],
+    "krasnogorsk" => [
+        'slug' => "krasnogorsk",
+        'name' => "Красногорск",
+        'group' => "Крупные города",
+    ],
+    "orehovo-zuevo" => [
+        'slug' => "orehovo-zuevo",
+        'name' => "Орехово-Зуево",
+        'group' => "Крупные города",
+    ],
+    "shchelkovo" => [
+        'slug' => "shchelkovo",
+        'name' => "Щёлково",
+        'group' => "Крупные города",
+    ],
+    "sergiev-posad" => [
+        'slug' => "sergiev-posad",
+        'name' => "Сергиев Посад",
+        'group' => "Крупные города",
+    ],
+    "zhukovskiy" => [
+        'slug' => "zhukovskiy",
+        'name' => "Жуковский",
+        'group' => "Крупные города",
+    ],
+    "pushkino" => [
+        'slug' => "pushkino",
+        'name' => "Пушкино",
+        'group' => "Крупные города",
+    ],
+    "noginsk" => [
+        'slug' => "noginsk",
+        'name' => "Ногинск",
+        'group' => "Крупные города",
+    ],
+    "domodedovo" => [
+        'slug' => "domodedovo",
+        'name' => "Домодедово",
+        'group' => "Крупные города",
+    ],
+    "ramenskoe" => [
+        'slug' => "ramenskoe",
+        'name' => "Раменское",
+        'group' => "Средние города",
+    ],
+    "dolgoprudnyy" => [
+        'slug' => "dolgoprudnyy",
+        'name' => "Долгопрудный",
+        'group' => "Средние города",
+    ],
+    "voskresensk" => [
+        'slug' => "voskresensk",
+        'name' => "Воскресенск",
+        'group' => "Средние города",
+    ],
+    "reutov" => [
+        'slug' => "reutov",
+        'name' => "Реутов",
+        'group' => "Средние города",
+    ],
+    "klin" => [
+        'slug' => "klin",
+        'name' => "Клин",
+        'group' => "Средние города",
+    ],
+    "lobnya" => [
+        'slug' => "lobnya",
+        'name' => "Лобня",
+        'group' => "Средние города",
+    ],
+    "dubna" => [
+        'slug' => "dubna",
+        'name' => "Дубна",
+        'group' => "Средние города",
+    ],
+    "egorevsk" => [
+        'slug' => "egorevsk",
+        'name' => "Егорьевск",
+        'group' => "Средние города",
+    ],
+    "stupino" => [
+        'slug' => "stupino",
+        'name' => "Ступино",
+        'group' => "Средние города",
+    ],
+    "pavlovskiy-posad" => [
+        'slug' => "pavlovskiy-posad",
+        'name' => "Павловский Посад",
+        'group' => "Средние города",
+    ],
+    "naro-fominsk" => [
+        'slug' => "naro-fominsk",
+        'name' => "Наро-Фоминск",
+        'group' => "Средние города",
+    ],
+    "dmitrov" => [
+        'slug' => "dmitrov",
+        'name' => "Дмитров",
+        'group' => "Средние города",
+    ],
+    "chehov" => [
+        'slug' => "chehov",
+        'name' => "Чехов",
+        'group' => "Средние города",
+    ],
+    "ivanteevka" => [
+        'slug' => "ivanteevka",
+        'name' => "Ивантеевка",
+        'group' => "Средние города",
+    ],
+    "vidnoe" => [
+        'slug' => "vidnoe",
+        'name' => "Видное",
+        'group' => "Средние города",
+    ],
+    "klimovsk" => [
+        'slug' => "klimovsk",
+        'name' => "Климовск",
+        'group' => "Средние города",
+    ],
+    "fryazino" => [
+        'slug' => "fryazino",
+        'name' => "Фрязино",
+        'group' => "Средние города",
+    ],
+    "lytkarino" => [
+        'slug' => "lytkarino",
+        'name' => "Лыткарино",
+        'group' => "Средние города",
+    ],
+    "solnechnogorsk" => [
+        'slug' => "solnechnogorsk",
+        'name' => "Солнечногорск",
+        'group' => "Средние города",
+    ],
+    "dzerzhinskiy" => [
+        'slug' => "dzerzhinskiy",
+        'name' => "Дзержинский",
+        'group' => "Малые города",
+    ],
+    "troitsk" => [
+        'slug' => "troitsk",
+        'name' => "Троицк",
+        'group' => "Малые города",
+    ],
+    "kashira" => [
+        'slug' => "kashira",
+        'name' => "Кашира",
+        'group' => "Малые города",
+    ],
+    "protvino" => [
+        'slug' => "protvino",
+        'name' => "Протвино",
+        'group' => "Малые города",
+    ],
+    "krasnoznamensk" => [
+        'slug' => "krasnoznamensk",
+        'name' => "Краснознаменск",
+        'group' => "Малые города",
+    ],
+    "kotelniki" => [
+        'slug' => "kotelniki",
+        'name' => "Котельники",
+        'group' => "Малые города",
+    ],
+    "istra" => [
+        'slug' => "istra",
+        'name' => "Истра",
+        'group' => "Малые города",
+    ],
+    "shcherbinka" => [
+        'slug' => "shcherbinka",
+        'name' => "Щербинка",
+        'group' => "Малые города",
+    ],
+    "yubileynyy" => [
+        'slug' => "yubileynyy",
+        'name' => "Юбилейный",
+        'group' => "Малые города",
+    ],
+    "shatura" => [
+        'slug' => "shatura",
+        'name' => "Шатура",
+        'group' => "Малые города",
+    ],
+    "mozhaysk" => [
+        'slug' => "mozhaysk",
+        'name' => "Можайск",
+        'group' => "Малые города",
+    ],
+    "likino-dulevo" => [
+        'slug' => "likino-dulevo",
+        'name' => "Ликино-Дулёво",
+        'group' => "Малые города",
+    ],
+    "luhovitsy" => [
+        'slug' => "luhovitsy",
+        'name' => "Луховицы",
+        'group' => "Малые города",
+    ],
+    "dedovsk" => [
+        'slug' => "dedovsk",
+        'name' => "Дедовск",
+        'group' => "Малые города",
+    ],
+    "krasnoarmeysk" => [
+        'slug' => "krasnoarmeysk",
+        'name' => "Красноармейск",
+        'group' => "Малые города",
+    ],
+    "ozery" => [
+        'slug' => "ozery",
+        'name' => "Озёры",
+        'group' => "Малые города",
+    ],
+    "zaraysk" => [
+        'slug' => "zaraysk",
+        'name' => "Зарайск",
+        'group' => "Малые города",
+    ],
+    "losino-petrovskiy" => [
+        'slug' => "losino-petrovskiy",
+        'name' => "Лосино-Петровский",
+        'group' => "Малые города",
+    ],
+    "volokolamsk" => [
+        'slug' => "volokolamsk",
+        'name' => "Волоколамск",
+        'group' => "Малые города",
+    ],
+    "elektrogorsk" => [
+        'slug' => "elektrogorsk",
+        'name' => "Электрогорск",
+        'group' => "Малые города",
+    ],
+    "kubinka" => [
+        'slug' => "kubinka",
+        'name' => "Кубинка",
+        'group' => "Малые города",
+    ],
+    "staraya-kupavna" => [
+        'slug' => "staraya-kupavna",
+        'name' => "Старая Купавна",
+        'group' => "Малые города",
+    ],
+    "kurovskoe" => [
+        'slug' => "kurovskoe",
+        'name' => "Куровское",
+        'group' => "Малые города",
+    ],
+    "hotkovo" => [
+        'slug' => "hotkovo",
+        'name' => "Хотьково",
+        'group' => "Малые города",
+    ],
+    "bronnitsy" => [
+        'slug' => "bronnitsy",
+        'name' => "Бронницы",
+        'group' => "Малые города",
+    ],
+    "chernogolovka" => [
+        'slug' => "chernogolovka",
+        'name' => "Черноголовка",
+        'group' => "Малые города",
+    ],
+    "roshal" => [
+        'slug' => "roshal",
+        'name' => "Рошаль",
+        'group' => "Малые города",
+    ],
+    "pushchino" => [
+        'slug' => "pushchino",
+        'name' => "Пущино",
+        'group' => "Малые города",
+    ],
+    "elektrougli" => [
+        'slug' => "elektrougli",
+        'name' => "Электроугли",
+        'group' => "Малые города",
+    ],
+    "aprelevka" => [
+        'slug' => "aprelevka",
+        'name' => "Апрелевка",
+        'group' => "Малые города",
+    ],
+    "moskovskiy" => [
+        'slug' => "moskovskiy",
+        'name' => "Московский",
+        'group' => "Малые города",
+    ],
+    "golitsyno" => [
+        'slug' => "golitsyno",
+        'name' => "Голицыно",
+        'group' => "Малые города",
+    ],
+    "zvenigorod" => [
+        'slug' => "zvenigorod",
+        'name' => "Звенигород",
+        'group' => "Малые города",
+    ],
+    "peresvet" => [
+        'slug' => "peresvet",
+        'name' => "Пересвет",
+        'group' => "Малые города",
+    ],
+    "ruza" => [
+        'slug' => "ruza",
+        'name' => "Руза",
+        'group' => "Малые города",
+    ],
+    "taldom" => [
+        'slug' => "taldom",
+        'name' => "Талдом",
+        'group' => "Малые города",
+    ],
+    "krasnozavodsk" => [
+        'slug' => "krasnozavodsk",
+        'name' => "Краснозаводск",
+        'group' => "Малые города",
+    ],
+    "yahroma" => [
+        'slug' => "yahroma",
+        'name' => "Яхрома",
+        'group' => "Малые города",
+    ],
+];
+
+FILE app/views/city-pages/default.php ERROR SiteFileNotFoundError: Запрошенный файл или путь не найден.
+FILE app/views/city-pages/city.php ERROR SiteFileNotFoundError: Запрошенный файл или путь не найден.
+FILE app/views/city-pages/generic.php ERROR SiteFileNotFoundError: Запрошенный файл или путь не найден.
+FILE app/views/city-pages/index.php ERROR SiteFileNotFoundError: Запрошенный файл или путь не найден.
+
+FILE app/views/city-pages/elektrostal.php bytes 36221 
+ <?php
+declare(strict_types=1);
+
+if (!defined('PROM_PREVIEW_BOOTSTRAPPED')) {
+    http_response_code(404);
+    exit;
+}
+
+$cityCatalog = require APP_ROOT . '/config/cities.php';
+if (!isset($cityCatalog['elektrostal'])) {
+    http_response_code(404);
+    require APP_ROOT . '/views/404.php';
+    exit;
+}
+
+$activeCity = $cityCatalog['elektrostal'];
+$cityName = (string) $activeCity['name'];
+$pageTitle = 'Выкуп промышленного холодильного оборудования в Электростали';
+$fullPageTitle = $pageTitle . ' | PROM-SKUPKA';
+$pageDescription = 'Выкуп промышленного холодильного оборудования в Электростали: чиллеры, установки и компрессоры. Оценка по фото, демонтаж и вывоз по согласованию.';
+$canonicalUrl = 'https://prom-skupka.ru/elektrostal/';
+$activePage = 'geography';
+$extraStylesheet = 'assets/css/elektrostal-city.css';
+$socialTitle = $fullPageTitle;
+$socialDescription = $pageDescription;
+$socialUrl = $canonicalUrl;
+$socialImage = 'https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg';
+$socialImageAlt = 'Промышленная холодильная машина — пример оборудования PROM-SKUPKA';
+
+$equipmentItems = [
+    [
+        'number' => '01',
+        'title' => 'Холодильные машины и чиллеры',
+        'description' => 'Промышленные чиллеры для охлаждения воды и технологических контуров, холодильные машины и установки в сборе.',
+        'href' => 'equipment/chillers/',
+        'link' => 'Подробнее о выкупе холодильных машин',
+        'icon' => '<path d="M12 3v18M4.5 7.5l15 9M4.5 16.5l15-9M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/><circle cx="12" cy="12" r="8"/>',
+    ],
+    [
+        'number' => '02',
+        'title' => 'Холодильные установки',
+        'description' => 'Стационарные промышленные системы, установки охлаждения технологических линий, складов и производственных помещений.',
+        'href' => 'equipment/refrigeration-units/',
+        'link' => 'Подробнее о холодильных установках',
+        'icon' => '<rect x="4" y="5" width="16" height="14" rx="2"/><path d="M8 9h8M8 13h8M8 16h3M17 3v2M7 3v2"/>',
+    ],
+    [
+        'number' => '03',
+        'title' => 'Компрессорные установки',
+        'description' => 'Компрессорные станции, блоки и узлы в сборе, в том числе оборудование, снятое с действующей или остановленной системы.',
+        'href' => 'equipment/compressor-units/',
+        'link' => 'Подробнее о компрессорных установках',
+        'icon' => '<path d="M4 8h4l2-3h5l2 3h3v9h-3l-2 2h-5l-2-2H4z"/><circle cx="12" cy="12.5" r="3"/><path d="M2 11v4M22 11v4"/>',
+    ],
+    [
+        'number' => '04',
+        'title' => 'Холодильные агрегаты',
+        'description' => 'Компрессорно-конденсаторные агрегаты, агрегаты в раме, комплектные узлы с автоматикой и обвязкой.',
+        'href' => 'equipment/refrigeration-aggregates/',
+        'link' => 'Подробнее о холодильных агрегатах',
+        'icon' => '<rect x="3" y="6" width="18" height="12" rx="2"/><path d="M7 10h4v4H7zM14 9h4M14 12h4M14 15h4"/>',
+    ],
+    [
+        'number' => '05',
+        'title' => 'Промышленные испарители',
+        'description' => 'Воздухоохладители, промышленные испарители и теплообменные узлы, работающие в составе холодильного контура.',
+        'href' => 'equipment/evaporators/',
+        'link' => 'Подробнее о выкупе испарителей',
+        'icon' => '<path d="M5 5h14v14H5zM8 8v8M11 8v8M14 8v8M17 8v8M3 9h2M19 15h2"/>',
+    ],
+    [
+        'number' => '06',
+        'title' => 'Промышленные компрессоры',
+        'description' => 'Холодильные компрессоры, компрессорные модули и крупные узлы. Рассматриваем модели и состояние по маркировке и фото.',
+        'href' => 'equipment/compressors/',
+        'link' => 'Подробнее о выкупе компрессоров',
+        'icon' => '<circle cx="12" cy="12" r="8"/><path d="M12 4v4M12 16v4M4 12h4M16 12h4M8 8l2 2M14 14l2 2"/>',
+    ],
+];
+
+$galleryCaptions = [
+    'Промышленная холодильная машина',
+    'Холодильная установка в сборе',
+    'Компрессорная установка',
+    'Промышленный холодильный агрегат',
+    'Испаритель холодильной системы',
+    'Холодильный компрессор',
+    'Узлы промышленного холодильного оборудования',
+    'Холодильное оборудование на объекте',
+];
+
+$galleryItems = [];
+for ($i = 1; $i <= 8; $i++) {
+    $number = str_pad((string) $i, 2, '0', STR_PAD_LEFT);
+    $galleryItems[] = [
+        'index' => $i - 1,
+        'preview' => 'assets/equipment-gallery/equipment-' . $number . '-preview.jpg',
+        'full' => 'assets/equipment-gallery/equipment-' . $number . '-full.jpg',
+        'caption' => $galleryCaptions[$i - 1],
+    ];
+}
+
+$faqItems = [
+    [
+        'question' => 'Какое холодильное оборудование можно продать в Электростали?',
+        'answer' => 'Рассматриваем промышленные холодильные машины и чиллеры, холодильные установки, компрессорные станции, агрегаты, компрессоры, испарители и конденсаторы. Можно предложить как отдельную крупную единицу, так и комплектную систему.',
+    ],
+    [
+        'question' => 'Вы рассматриваете неисправное или давно не работающее оборудование?',
+        'answer' => 'Да, можно прислать предложение по неработающей, остановленной или частично разобранной технике. Для предварительного решения важны производитель, модель, комплектность, фотографии и описание известного состояния.',
+    ],
+    [
+        'question' => 'Нужно ли заранее демонтировать оборудование?',
+        'answer' => 'Не начинайте демонтаж до согласования. Сначала оценим состав оборудования и условия доступа, затем отдельно обсудим возможность осмотра, демонтажа, погрузки и вывоза с объекта в Электростали.',
+    ],
+    [
+        'question' => 'Что отправить для предварительной оценки?',
+        'answer' => 'Понадобятся фотографии оборудования целиком, шильдика или маркировки, компрессорной части и основных узлов. Полезно указать производителя, модель, количество, состояние и где именно находится оборудование.',
+    ],
+    [
+        'question' => 'Можно ли предложить один агрегат, а не всю холодильную систему?',
+        'answer' => 'Да. Принимаем на рассмотрение отдельные промышленные агрегаты и компрессоры, а также комплектные холодильные системы. Решение зависит от типа, модели, состояния и возможности дальнейшего использования или реализации.',
+    ],
+];
+
+$faqSchema = [
+    '@context' => 'https://schema.org',
+    '@type' => 'FAQPage',
+    'mainEntity' => array_map(
+        static fn(array $item): array => [
+            '@type' => 'Question',
+            'name' => $item['question'],
+            'acceptedAnswer' => [
+                '@type' => 'Answer',
+                'text' => $item['answer'],
+            ],
+        ],
+        $faqItems
+    ),
+];
+
+
+$citySeoSchema = [
+    '@context' => 'https://schema.org',
+    '@graph' => [
+        [
+            '@type' => 'Organization',
+            '@id' => 'https://prom-skupka.ru/#organization',
+            'name' => 'PROM-SKUPKA',
+            'url' => 'https://prom-skupka.ru/',
+            'telephone' => '+7 915 292-55-64',
+        ],
+        [
+            '@type' => 'Service',
+            '@id' => $canonicalUrl . '#service',
+            'name' => $pageTitle,
+            'serviceType' => 'Выкуп промышленного холодильного оборудования',
+            'description' => $pageDescription,
+            'url' => $canonicalUrl,
+            'provider' => [
+                '@id' => 'https://prom-skupka.ru/#organization',
+            ],
+            'areaServed' => [
+                '@type' => 'City',
+                'name' => 'Электросталь',
+                'containedInPlace' => [
+                    '@type' => 'AdministrativeArea',
+                    'name' => 'Московская область',
+                    'containedInPlace' => [
+                        '@type' => 'Country',
+                        'name' => 'Россия',
+                    ],
+                ],
+            ],
+            'mainEntityOfPage' => [
+                '@id' => $canonicalUrl . '#webpage',
+            ],
+        ],
+        [
+            '@type' => 'WebPage',
+            '@id' => $canonicalUrl . '#webpage',
+            'url' => $canonicalUrl,
+            'name' => $fullPageTitle,
+            'description' => $pageDescription,
+            'inLanguage' => 'ru-RU',
+            'mainEntity' => [
+                '@id' => $canonicalUrl . '#service',
+            ],
+            'breadcrumb' => [
+                '@id' => $canonicalUrl . '#breadcrumb',
+            ],
+        ],
+        [
+            '@type' => 'BreadcrumbList',
+            '@id' => $canonicalUrl . '#breadcrumb',
+            'itemListElement' => [
+                [
+                    '@type' => 'ListItem',
+                    'position' => 1,
+                    'name' => 'Главная',
+                    'item' => 'https://prom-skupka.ru/',
+                ],
+                [
+                    '@type' => 'ListItem',
+                    'position' => 2,
+                    'name' => 'География выкупа',
+                    'item' => 'https://prom-skupka.ru/geography/',
+                ],
+                [
+                    '@type' => 'ListItem',
+                    'position' => 3,
+                    'name' => 'Электросталь',
+                    'item' => $canonicalUrl,
+                ],
+            ],
+        ],
+    ],
+];
+
+require APP_ROOT . '/views/header.php';
+?>
+<script type="application/ld+json"><?= json_encode($faqSchema, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT) ?></script>
+<script type="application/ld+json"><?= json_encode($citySeoSchema, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT) ?></script>
+
+<div class="elektrostal-page">
+  <section class="page-hero electro-hero">
+    <div class="container electro-hero-inner">
+      <nav class="breadcrumbs electro-breadcrumbs" aria-label="Хлебные крошки">
+        <a href="<?= h(preview_url()) ?>">Главная</a>
+        <span aria-hidden="true">/</span>
+        <a href="<?= h(preview_url('geography/')) ?>">География выкупа</a>
+        <span aria-hidden="true">/</span>
+        <span>Электросталь</span>
+      </nav>
+
+      <span class="eyebrow electro-hero-kicker">ВЫКУП ПРОМЫШЛЕННОГО ХОЛОДА · ЭЛЕКТРОСТАЛЬ</span>
+      <h1>Выкуп промышленного холодильного оборудования в Электростали</h1>
+      <p class="hero-lead electro-hero-lead">
+        Покупаем холодильные машины, чиллеры, промышленные установки, компрессорные агрегаты и испарители.
+        Рассматриваем оборудование предприятий, складов и коммерческих объектов в Электростали.
+        Начать оценку можно дистанционно — по фото, маркировке и описанию.
+      </p>
+
+      <div class="hero-actions electro-hero-actions">
+        <a class="button button-primary" href="#city-valuation-form">Оценить оборудование</a>
+        <a class="button button-secondary electro-hero-phone" href="tel:<?= h($siteConfig['phone_link']) ?>">
+          <?= h($siteConfig['phone_display']) ?>
+        </a>
+      </div>
+
+      <div class="electro-hero-points" aria-label="Условия обращения">
+        <span><i aria-hidden="true">✓</i> Рабочее, б/у и неисправное</span>
+        <span><i aria-hidden="true">✓</i> Предварительная оценка по фото</span>
+        <span><i aria-hidden="true">✓</i> Демонтаж и вывоз — по согласованию</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="electro-intro section">
+    <div class="container electro-two-column">
+      <div class="electro-intro-copy">
+        <span class="eyebrow">ПРОМЫШЛЕННОЕ ОБОРУДОВАНИЕ В ЭЛЕКТРОСТАЛИ</span>
+        <h2>Выкуп холодильного оборудования у предприятий и организаций Электростали</h2>
+        <p>
+          Электросталь — промышленный город. Поэтому на этой странице мы отдельно собрали предложение
+          для производственных площадок, ремонтных подразделений, складов, торговых и других коммерческих
+          объектов, где используется промышленный холод.
+        </p>
+        <p>
+          Если предприятие меняет технологическую линию, модернизирует холодильный контур, освобождает
+          помещение или выводит из эксплуатации старую установку, предложите оборудование к выкупу.
+          Рассматриваем отдельные крупные агрегаты и системы в сборе — от работающих до остановленных
+          и требующих ремонта.
+        </p>
+        <p>
+          Для первого разговора не нужно готовить сложную документацию: достаточно нескольких фотографий,
+          шильдика с моделью и краткого описания. После уточнения характеристик обсудим возможную оценку
+          и дальнейшие действия по объекту в Электростали.
+        </p>
+      </div>
+
+      <aside class="electro-intro-panel">
+        <span class="electro-panel-label">ЧТО ВАЖНО ДЛЯ ОЦЕНКИ</span>
+        <div class="electro-panel-item">
+          <span class="electro-panel-number">01</span>
+          <div><strong>Тип и модель</strong><small>Производитель, маркировка, год выпуска — если известен</small></div>
+        </div>
+        <div class="electro-panel-item">
+          <span class="electro-panel-number">02</span>
+          <div><strong>Состояние и комплектность</strong><small>Работает ли установка, что входит в комплект, есть ли автоматика</small></div>
+        </div>
+        <div class="electro-panel-item">
+          <span class="electro-panel-number">03</span>
+          <div><strong>Условия на объекте</strong><small>Количество, габариты, доступ для осмотра и возможной погрузки</small></div>
+        </div>
+        <a class="electro-panel-link" href="<?= h(preview_url('prices/')) ?>">Как формируется оценка <span aria-hidden="true">→</span></a>
+      </aside>
+    </div>
+  </section>
+
+  <section class="electro-equipment section section-muted" id="equipment">
+    <div class="container">
+      <div class="section-heading electro-section-heading">
+        <span class="eyebrow">ЧТО МЫ ПОКУПАЕМ</span>
+        <h2>Какое промышленное холодильное оборудование принимаем к рассмотрению в Электростали</h2>
+        <p>
+          Основной профиль — оборудование промышленного и коммерческого холода. Ниже перечислены
+          категории, по которым можно отправить предложение. Окончательное решение принимаем после
+          уточнения модели, состояния и комплектности.
+        </p>
+      </div>
+
+      <div class="electro-equipment-grid">
+        <?php foreach ($equipmentItems as $item): ?>
+          <article class="electro-equipment-card">
+            <div class="electro-equipment-card-top">
+              <span class="electro-equipment-number"><?= h($item['number']) ?></span>
+              <svg class="electro-equipment-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><?= $item['icon'] ?></svg>
+            </div>
+            <h3><?= h($item['title']) ?></h3>
+            <p><?= h($item['description']) ?></p>
+            <a href="<?= h(preview_url($item['href'])) ?>"><?= h($item['link']) ?><span aria-hidden="true"> ↗</span></a>
+          </article>
+        <?php endforeach; ?>
+      </div>
+
+      <div class="electro-equipment-note">
+        <svg viewBox="0 0 24 24" fill="none" stroke="curr
+
+FILE app/views/content-page.php bytes 7967 
+ <?php
+if (!defined('PROM_PREVIEW_BOOTSTRAPPED')) {
+    http_response_code(404);
+    exit;
+}
+$pageCatalog = require APP_ROOT . '/config/pages.php';
+if (!isset($pageKey, $pageCatalog[$pageKey])) {
+    http_response_code(404);
+    require APP_ROOT . '/views/404.php';
+    exit;
+}
+$page = $pageCatalog[$pageKey];
+$pageTitle = $page['title'];
+$pageDescription = $page['description'];
+$activePage = $page['active'];
+$extraStylesheet = 'assets/css/homepage-legacy.css';
+require APP_ROOT . '/views/header.php';
+?>
+<section class="page-hero">
+  <div class="container">
+    <div class="breadcrumbs"><a href="<?= h(preview_url()) ?>">Главная</a><span aria-hidden="true">/</span><span><?= h($page['title']) ?></span></div>
+    <span class="eyebrow"><?= h($page['eyebrow']) ?></span>
+    <h1><?= h($page['title']) ?></h1>
+    <p class="hero-lead"><?= h($page['lead']) ?></p>
+  </div>
+</section>
+
+<?php if ($pageKey === 'geography'): ?>
+  <?php require APP_ROOT . '/views/partials/geography-content.php'; ?>
+<?php elseif ($pageKey === 'gallery'): ?>
+  <?php require APP_ROOT . '/views/partials/gallery-content.php'; ?>
+<?php elseif ($pageKey === 'prices'): ?>
+  <?php require APP_ROOT . '/views/partials/prices-content.php'; ?>
+<?php elseif ($pageKey === 'services'): ?>
+  <?php require APP_ROOT . '/views/partials/services-content.php'; ?>
+<?php elseif ($pageKey === 'equipment'): ?>
+  <?php require APP_ROOT . '/views/partials/equipment-index-content.php'; ?>
+<?php elseif (in_array($pageKey, ['chillers', 'refrigeration-units', 'compressor-units', 'refrigeration-aggregates', 'evaporators', 'compressors'], true)): ?>
+  <?php require APP_ROOT . '/views/partials/equipment-detail.php'; ?>
+<?php else: ?>
+  <section class="section">
+    <div class="container content-narrow">
+      <p class="content-intro"><?= h($page['intro']) ?></p>
+      <?php if (!empty($page['notice'])): ?>
+        <div class="notice-panel"><strong>Информация</strong><p><?= h($page['notice']) ?></p></div>
+      <?php endif; ?>
+      <?php if (!empty($page['cards']) && $pageKey !== 'contacts'): ?>
+        <div class="card-grid content-card-grid">
+          <?php foreach ($page['cards'] as $index => $card): ?>
+            <a class="info-card" href="<?= h(preview_url($card['href'])) ?>">
+              <span class="card-number"><?= h(str_pad((string) ($index + 1), 2, '0', STR_PAD_LEFT)) ?></span>
+              <h2><?= h($card['title']) ?></h2>
+              <p><?= h($card['text']) ?></p>
+              <span class="card-link">Подробнее →</span>
+            </a>
+          <?php endforeach; ?>
+        </div>
+      <?php endif; ?>
+
+      <?php if ($pageKey === 'contacts'): ?>
+        <div class="contact-details">
+          <a href="tel:<?= h($siteConfig['phone_link']) ?>"><span>Телефон</span><strong><?= h($siteConfig['phone_display']) ?></strong></a>
+          <a href="mailto:<?= h($siteConfig['email']) ?>"><span>Электронная почта</span><strong><?= h($siteConfig['email']) ?></strong></a>
+          <a href="<?= h($siteConfig['whatsapp_url']) ?>" target="_blank" rel="noopener noreferrer"><span>Мессенджер</span><strong>WhatsApp</strong></a>
+        </div>
+        <section class="site-contact-form-panel" id="contact-form" aria-labelledby="contact-form-title">
+          <h2 id="contact-form-title">Отправить заявку</h2>
+          <p>Заполните форму и приложите фотографии. Заявка поступит менеджерам PROM-SKUPKA.</p>
+          <?php if (!empty($_GET['form_error'])): ?>
+            <p class="site-form-error" role="alert">Не удалось отправить заявку. Проверьте заполнение полей и попробуйте ещё раз. Также можно связаться с нами по телефону.</p>
+          <?php endif; ?>
+          <form class="site-contact-form" action="<?= h(preview_url('send-mail.php')) ?>" method="post" enctype="multipart/form-data">
+            <input type="hidden" name="form_type" value="contact">
+            <input type="hidden" name="source_page" value="/contacts/">
+            <div class="site-honeypot" aria-hidden="true"><label>Не заполняйте это поле<input type="text" name="company_website" value="" tabindex="-1" autocomplete="off"></label></div>
+            <div class="site-quote-grid">
+              <label class="site-quote-field">Ваше имя<input type="text" name="name" autocomplete="name" minlength="2" maxlength="80" placeholder="Как к вам обращаться" required></label>
+              <label class="site-quote-field">Номер телефона<input type="tel" name="phone" autocomplete="tel" inputmode="tel" minlength="7" maxlength="24" placeholder="+7 (___) ___-__-__" required></label>
+              <label class="site-quote-field">Электронная почта<input type="email" name="email" autocomplete="email" maxlength="180" placeholder="name@example.com"></label>
+              <label class="site-quote-field">Город<input type="text" name="city" maxlength="120" placeholder="Где находится оборудование"></label>
+              <label class="site-quote-field">Оборудование и модель<input type="text" name="model" maxlength="180" placeholder="Производитель, тип и модель"></label>
+              <label class="site-quote-field">Состояние
+                <select name="condition"><option value="">Выберите состояние</option><option value="Рабочее">Рабочее</option><option value="Неисправное">Неисправное</option><option value="Не подключено / неизвестно">Не подключено / неизвестно</option><option value="Новое">Новое</option></select>
+              </label>
+            </div>
+            <label class="site-quote-field">Дополнительная информация<textarea name="message" rows="4" maxlength="5000" placeholder="Опишите оборудование, количество, комплектность и условия на объекте"></textarea></label>
+            <label class="site-quote-field site-quote-upload">Фотографии и документы<input type="file" name="attachments[]" accept=".jpg,.jpeg,.png,.webp,.pdf,image/jpeg,image/png,image/webp,application/pdf" multiple><small>До 5 файлов JPG, PNG, WEBP или PDF. Общий размер — до 8 МБ.</small></label>
+            <label class="site-quote-consent"><input type="checkbox" name="consent" value="yes" required><span>Соглашаюсь на обработку персональных данных в соответствии с <a href="<?= h(preview_url('privacy-policy/')) ?>" target="_blank" rel="noopener noreferrer">политикой обработки персональных данных</a>.</span></label>
+            <button class="site-quote-submit" type="submit"><span>Отправить заявку</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></button>
+          </form>
+        </section>
+      <?php endif; ?>
+    </div>
+  </section>
+  <section class="section section-muted">
+    <div class="container cta-panel">
+      <div><span class="eyebrow">PROM-SKUPKA</span><h2>Обсудим ваше оборудование</h2><p>Отправьте описание и фотографии или свяжитесь с нами удобным способом.</p></div>
+      <button class="button button-primary" type="button" data-open-quote>Связаться с нами</button>
+    </div>
+  </section>
+<?php endif; ?>
+
+<?php if ($pageKey !== 'geography'): ?>
+  <div id="legacy-home-content">
+    <?php require APP_ROOT . '/views/partials/service-area.php'; ?>
+  </div>
+<?php endif; ?>
+
+<?php require APP_ROOT . '/views/footer.php'; ?>
+
+
+FILE app/views/partials/service-area.php bytes 27530 
+ 
+<section class="service-area" id="geography" aria-labelledby="area-title">
+
+  <div class="area-background-grid" aria-hidden="true"></div>
+
+  <div class="wrap area-wrap">
+
+    <div class="area-top">
+
+      <div class="area-intro">
+
+        <p class="area-kicker"><span class="area-kicker-dot"></span> География выездов · Московская область</p>
+
+        <h2 id="area-title">Работаем в городах Московской области</h2>
+
+        <p class="area-lead">Выезжаем для осмотра и оценки промышленного холодильного оборудования. Принимаем заявки по всем городам ниже — предварительную оценку можно начать по фотографиям и маркировке.</p>
+
+        <div class="area-facts">
+
+          <div class="area-fact area-fact-main"><strong>76</strong><span>городов в перечне</span></div>
+
+          <div class="area-fact"><span class="area-fact-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"></path><circle cx="12" cy="10" r="2.5"></circle></svg></span><span>Выезд<br>на объект</span></div>
+
+          <div class="area-fact"><span class="area-fact-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4z"></path><path d="m7 15 3-3 2 2 3-4 2 2"></path><circle cx="9" cy="9" r="1"></circle></svg></span><span>Оценка<br>по фото</span></div>
+
+        </div>
+
+      </div>
+
+      <div class="area-map-visual" aria-label="Схематичная карта маршрутов выезда по Московской области">
+
+        <div class="area-map-topline"><span>СХЕМА ВЫЕЗДОВ</span><span class="area-map-region"><i></i> МОСКОВСКАЯ ОБЛАСТЬ</span></div>
+
+        <svg class="area-map-svg" viewBox="0 0 560 310" role="img" aria-hidden="true">
+
+          <defs>
+
+            <pattern id="area-map-dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1" fill="#9bd8f5" opacity=".27"></circle></pattern>
+
+            <linearGradient id="area-route" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#60d5f4"></stop><stop offset="1" stop-color="#ffb448"></stop></linearGradient>
+
+            <filter id="area-glow"><feGaussianBlur stdDeviation="4" result="blur"></feGaussianBlur><feMerge><feMergeNode in="blur"></feMergeNode><feMergeNode in="SourceGraphic"></feMergeNode></feMerge></filter>
+
+          </defs>
+
+          <rect x="0" y="0" width="560" height="310" rx="18" fill="url(#area-map-dots)"></rect>
+
+          <g fill="none" stroke="#75b9de" stroke-width="1.2" opacity=".22">
+
+            <path d="M-20 92C63 28 126 36 183 74s98 39 150 7 110-49 247-12"></path>
+
+            <path d="M-12 139c67-36 128-34 180 2s96 53 157 27 131-61 248-24"></path>
+
+            <path d="M-18 205c71-54 140-53 207-7s101 57 164 30 125-40 224-8"></path>
+
+            <path d="M45 328c44-76 91-107 149-97s103 61 164 36 93-71 167-83"></path>
+
+            <path d="M100-20c-5 72 24 112 83 145s85 77 82 206"></path>
+
+            <path d="M320-16c-29 69-16 121 34 157s66 87 57 191"></path>
+
+          </g>
+
+          <g fill="none" stroke="url(#area-route)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" filter="url(#area-glow)" opacity=".92">
+
+            <path d="M64 226C102 199 119 165 166 157s73 31 117 11 67-70 118-63 66 40 104 8"></path>
+
+            <path d="M91 68c36 36 56 52 102 53s72 47 110 75 82 19 113 48 65 23 98 7"></path>
+
+            <path d="M170 273c35-45 67-55 106-39s65 6 90-26 52-45 105-43"></path>
+
+          </g>
+
+          <g fill="#0c4770" stroke="#79d8f2" stroke-width="2">
+
+            <circle cx="64" cy="226" r="7"></circle><circle cx="166" cy="157" r="6"></circle>
+
+            <circle cx="283" cy="168" r="7"></circle><circle cx="401" cy="105" r="7"></circle>
+
+            <circle cx="505" cy="113" r="6"></circle><circle cx="91" cy="68" r="6"></circle>
+
+            <circle cx="303" cy="196" r="6"></circle><circle cx="416" cy="244" r="7"></circle>
+
+            <circle cx="170" cy="273" r="5"></circle><circle cx="471" cy="165" r="5"></circle>
+
+          </g>
+
+          <g fill="#fff" opacity=".9">
+
+            <circle cx="64" cy="226" r="2.2"></circle><circle cx="166" cy="157" r="2"></circle>
+
+            <circle cx="283" cy="168" r="2.2"></circle><circle cx="401" cy="105" r="2.2"></circle>
+
+            <circle cx="505" cy="113" r="2"></circle><circle cx="91" cy="68" r="2"></circle>
+
+            <circle cx="303" cy="196" r="2"></circle><circle cx="416" cy="244" r="2.2"></circle>
+
+            <circle cx="170" cy="273" r="1.8"></circle><circle cx="471" cy="165" r="1.8"></circle>
+
+          </g>
+
+          <g fill="none" stroke="#ffb448" stroke-width="1.5" opacity=".82">
+
+            <circle cx="283" cy="168" r="17"></circle><circle cx="401" cy="105" r="17"></circle><circle cx="64" cy="226" r="15"></circle>
+
+          </g>
+
+        </svg>
+
+        <div class="area-map-legend"><span><i class="area-legend-route"></i> Маршруты выезда</span><span><i class="area-legend-point"></i> Города региона</span></div>
+
+      </div>
+
+    </div>
+
+
+
+    <div class="area-service-grid" aria-label="Услуги при работе в городах Московской области">
+
+      <article class="area-service-card">
+
+        <span class="area-service-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"></path><circle cx="12" cy="10" r="2.5"></circle></svg></span>
+
+        <span><strong>Выезд и осмотр</strong><small>Согласуем выезд на объект и осмотр оборудования.</small></span>
+
+      </article>
+
+      <article class="area-service-card">
+
+        <span class="area-service-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4z"></path><path d="m7 15 3-3 2 2 3-4 2 2"></path><circle cx="9" cy="9" r="1"></circle></svg></span>
+
+        <span><strong>Предварительная оценка</strong><small>Уточним модель и состояние по фото и заводской табличке.</small></span>
+
+      </article>
+
+      <article class="area-service-card">
+
+        <span class="area-service-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h11v10H3z"></path><path d="M14 10h3.5l3.5 3.5V17h-7z"></path><circle cx="7" cy="18" r="1.6"></circle><circle cx="18" cy="18" r="1.6"></circle></svg></span>
+
+        <span><strong>Демонтаж и вывоз</strong><small>Обсудим порядок работ, погрузку и логистику заранее.</small></span>
+
+      </article>
+
+    </div>
+
+
+
+    <div class="area-cities-panel">
+
+      <div class="area-cities-heading">
+
+        <div><p class="area-cities-kicker">ОХВАТ РЕГИОНА</p><h3>Города, в которых мы работаем</h3></div>
+
+        <p>Найдите свой город в списке и отправьте заявку на оценку оборудования.</p>
+
+      </div>
+
+      <div class="area-city-groups">
+
+        <article class="area-city-group"><div class="area-city-group-head"><div><span class="area-group-number">01</span><h4>Крупные города</h4></div><span class="area-city-count">19 городов</span></div><ul class="area-city-list"><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Балашиха" href="/balashiha/" <?= (($activeCity['slug'] ?? '') === 'balashiha') ? 'aria-current="page"' : '' ?>>Балашиха</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Химки" href="/himki/" <?= (($activeCity['slug'] ?? '') === 'himki') ? 'aria-current="page"' : '' ?>>Химки</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Подольск" href="/podolsk/" <?= (($activeCity['slug'] ?? '') === 'podolsk') ? 'aria-current="page"' : '' ?>>Подольск</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Королёв" href="/korolev/" <?= (($activeCity['slug'] ?? '') === 'korolev') ? 'aria-current="page"' : '' ?>>Королёв</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Люберцы" href="/lyubertsy/" <?= (($activeCity['slug'] ?? '') === 'lyubertsy') ? 'aria-current="page"' : '' ?>>Люберцы</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Мытищи" href="/mytishchi/" <?= (($activeCity['slug'] ?? '') === 'mytishchi') ? 'aria-current="page"' : '' ?>>Мытищи</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Электросталь" href="/elektrostal/" <?= (($activeCity['slug'] ?? '') === 'elektrostal') ? 'aria-current="page"' : '' ?>>Электросталь</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Коломна" href="/kolomna/" <?= (($activeCity['slug'] ?? '') === 'kolomna') ? 'aria-current="page"' : '' ?>>Коломна</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Одинцово" href="/odintsovo/" <?= (($activeCity['slug'] ?? '') === 'odintsovo') ? 'aria-current="page"' : '' ?>>Одинцово</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Железнодорожный" href="/zheleznodorozhnyy/" <?= (($activeCity['slug'] ?? '') === 'zheleznodorozhnyy') ? 'aria-current="page"' : '' ?>>Железнодорожный</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Серпухов" href="/serpuhov/" <?= (($activeCity['slug'] ?? '') === 'serpuhov') ? 'aria-current="page"' : '' ?>>Серпухов</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Красногорск" href="/krasnogorsk/" <?= (($activeCity['slug'] ?? '') === 'krasnogorsk') ? 'aria-current="page"' : '' ?>>Красногорск</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Орехово-Зуево" href="/orehovo-zuevo/" <?= (($activeCity['slug'] ?? '') === 'orehovo-zuevo') ? 'aria-current="page"' : '' ?>>Орехово-Зуево</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Щёлково" href="/shchelkovo/" <?= (($activeCity['slug'] ?? '') === 'shchelkovo') ? 'aria-current="page"' : '' ?>>Щёлково</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Сергиев Посад" href="/sergiev-posad/" <?= (($activeCity['slug'] ?? '') === 'sergiev-posad') ? 'aria-current="page"' : '' ?>>Сергиев Посад</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Жуковский" href="/zhukovskiy/" <?= (($activeCity['slug'] ?? '') === 'zhukovskiy') ? 'aria-current="page"' : '' ?>>Жуковский</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Пушкино" href="/pushkino/" <?= (($activeCity['slug'] ?? '') === 'pushkino') ? 'aria-current="page"' : '' ?>>Пушкино</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Ногинск" href="/noginsk/" <?= (($activeCity['slug'] ?? '') === 'noginsk') ? 'aria-current="page"' : '' ?>>Ногинск</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Домодедово" href="/domodedovo/" <?= (($activeCity['slug'] ?? '') === 'domodedovo') ? 'aria-current="page"' : '' ?>>Домодедово</a></li></ul></article><article class="area-city-group"><div class="area-city-group-head"><div><span class="area-group-number">02</span><h4>Средние города</h4></div><span class="area-city-count">19 городов</span></div><ul class="area-city-list"><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Раменское" href="/ramenskoe/" <?= (($activeCity['slug'] ?? '') === 'ramenskoe') ? 'aria-current="page"' : '' ?>>Раменское</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Долгопрудный" href="/dolgoprudnyy/" <?= (($activeCity['slug'] ?? '') === 'dolgoprudnyy') ? 'aria-current="page"' : '' ?>>Долгопрудный</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Воскресенск" href="/voskresensk/" <?= (($activeCity['slug'] ?? '') === 'voskresensk') ? 'aria-current="page"' : '' ?>>Воскресенск</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Реутов" href="/reutov/" <?= (($activeCity['slug'] ?? '') === 'reutov') ? 'aria-current="page"' : '' ?>>Реутов</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Клин" href="/klin/" <?= (($activeCity['slug'] ?? '') === 'klin') ? 'aria-current="page"' : '' ?>>Клин</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Лобня" href="/lobnya/" <?= (($activeCity['slug'] ?? '') === 'lobnya') ? 'aria-current="page"' : '' ?>>Лобня</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Дубна" href="/dubna/" <?= (($activeCity['slug'] ?? '') === 'dubna') ? 'aria-current="page"' : '' ?>>Дубна</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Егорьевск" href="/egorevsk/" <?= (($activeCity['slug'] ?? '') === 'egorevsk') ? 'aria-current="page"' : '' ?>>Егорьевск</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Ступино" href="/stupino/" <?= (($activeCity['slug'] ?? '') === 'stupino') ? 'aria-current="page"' : '' ?>>Ступино</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Павловский Посад" href="/pavlovskiy-posad/" <?= (($activeCity['slug'] ?? '') === 'pavlovskiy-posad') ? 'aria-current="page"' : '' ?>>Павловский Посад</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Наро-Фоминск" href="/naro-fominsk/" <?= (($activeCity['slug'] ?? '') === 'naro-fominsk') ? 'aria-current="page"' : '' ?>>Наро-Фоминск</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Дмитров" href="/dmitrov/" <?= (($activeCity['slug'] ?? '') === 'dmitrov') ? 'aria-current="page"' : '' ?>>Дмитров</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Чехов" href="/chehov/" <?= (($activeCity['slug'] ?? '') === 'chehov') ? 'aria-current="page"' : '' ?>>Чехов</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Ивантеевка" href="/ivanteevka/" <?= (($activeCity['slug'] ?? '') === 'ivanteevka') ? 'aria-current="page"' : '' ?>>Ивантеевка</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Видное" href="/vidnoe/" <?= (($activeCity['slug'] ?? '') === 'vidnoe') ? 'aria-current="page"' : '' ?>>Видное</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Климовск" href="/klimovsk/" <?= (($activeCity['slug'] ?? '') === 'klimovsk') ? 'aria-current="page"' : '' ?>>Климовск</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Фрязино" hr
+
+FILE app/views/header.php bytes 4687 
+ <?php
+if (!defined('PROM_PREVIEW_BOOTSTRAPPED')) {
+    http_response_code(404);
+    exit;
+}
+global $siteConfig;
+$pageTitle = isset($pageTitle) ? (string) $pageTitle : $siteConfig['site_name'];
+$pageDescription = isset($pageDescription) ? (string) $pageDescription : $siteConfig['tagline'];
+$socialTitle = isset($socialTitle) ? (string) $socialTitle : '';
+$socialDescription = isset($socialDescription) ? (string) $socialDescription : '';
+$socialUrl = isset($socialUrl) ? (string) $socialUrl : '';
+$socialImage = isset($socialImage) ? (string) $socialImage : '';
+$socialImageAlt = isset($socialImageAlt) ? (string) $socialImageAlt : '';
+
+$activePage = isset($activePage) ? (string) $activePage : '';
+?>
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index,follow">
+  <meta name="description" content="<?= h($pageDescription) ?>">
+  <?php $documentTitle = isset($fullPageTitle) ? (string) $fullPageTitle : ($pageTitle . ' — ' . $siteConfig['site_name']); ?>
+  <title><?= h($documentTitle) ?></title>
+<?php if (!empty($canonicalUrl)): ?>
+  <link rel="canonical" href="<?= h($canonicalUrl) ?>">
+<?php endif; ?>
+<?php if ($socialTitle !== '' && $socialDescription !== '' && $socialUrl !== '' && $socialImage !== ''): ?>
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="PROM-SKUPKA">
+  <meta property="og:title" content="<?= h($socialTitle) ?>">
+  <meta property="og:description" content="<?= h($socialDescription) ?>">
+  <meta property="og:url" content="<?= h($socialUrl) ?>">
+  <meta property="og:image" content="<?= h($socialImage) ?>">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:alt" content="<?= h($socialImageAlt) ?>">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="<?= h($socialTitle) ?>">
+  <meta name="twitter:description" content="<?= h($socialDescription) ?>">
+  <meta name="twitter:image" content="<?= h($socialImage) ?>">
+  <meta name="twitter:image:alt" content="<?= h($socialImageAlt) ?>">
+<?php endif; ?>
+  <link rel="stylesheet" href="<?= h(preview_url('assets/css/site.css')) ?>">
+  <link rel="stylesheet" href="<?= h(preview_url('assets/css/components.css')) ?>">
+  <link rel="stylesheet" href="<?= h(preview_url('assets/css/responsive.css')) ?>">
+  <link rel="stylesheet" href="<?= h(preview_url('assets/css/site-expansion.css')) ?>">
+<?php if (!empty($extraStylesheet)): ?>
+  <link rel="stylesheet" href="<?= h(preview_url((string) $extraStylesheet)) ?>">
+  <?php endif; ?>
+</head>
+<body>
+<a class="skip-link" href="#main">Перейти к содержимому</a>
+<header class="site-header">
+  <div class="container header-row">
+    <a class="brand" href="<?= h(preview_url()) ?>" aria-label="PROM-SKUPKA — главная">
+      <?php if (!empty($siteConfig['logo_url'])): ?>
+        <img src="<?= h($siteConfig['logo_url']) ?>" alt="" width="44" height="44">
+      <?php else: ?>
+        <span class="brand-monogram" aria-hidden="true">PS</span>
+      <?php endif; ?>
+      <span class="brand-copy"><strong>PROM-SKUPKA</strong><small>ПРОМЫШЛЕННЫЙ ХОЛОД</small></span>
+    </a>
+    <nav class="desktop-nav" aria-label="Основная навигация">
+      <?php foreach (preview_navigation() as $item): ?>
+        <a class="<?= $activePage === $item['key'] ? 'is-active' : '' ?>" href="<?= h(preview_url($item['path'])) ?>"><?= h($item['label']) ?></a>
+      <?php endforeach; ?>
+    </nav>
+    <div class="header-actions">
+      <a class="header-phone" href="tel:<?= h($siteConfig['phone_link']) ?>"><?= h($siteConfig['phone_display']) ?></a>
+      <button class="button button-primary header-contact" type="button" data-open-contact>Связаться</button>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" data-menu-toggle>
+        <span class="sr-only">Открыть меню</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav class="mobile-nav container" id="mobile-nav" aria-label="Мобильная навигация" hidden>
+    <?php foreach (preview_navigation() as $item): ?>
+      <a class="<?= $activePage === $item['key'] ? 'is-active' : '' ?>" href="<?= h(preview_url($item['path'])) ?>"><?= h($item['label']) ?></a>
+    <?php endforeach; ?>
+    <button class="button button-primary" type="button" data-open-contact>Связаться с нами</button>
+  </nav>
+</header>
+<main id="main">
+
+
+FILE index.php bytes 771 
+ <?php
+require_once __DIR__ . '/app/bootstrap.php';
+$pageTitle = 'Выкуп промышленного холодильного оборудования';
+$fullPageTitle = 'Выкуп промышленного холодильного оборудования — prom-skupka';
+$pageDescription = 'Купим дорого промышленное холодильное оборудование. Выкуп, оценка, демонтаж, погрузка и вывоз по всей России.';
+$activePage = 'home';
+$extraStylesheet = 'assets/css/homepage-legacy.css';
+require APP_ROOT . '/views/header.php';
+require APP_ROOT . '/views/homepage-legacy-content.php';
+require APP_ROOT . '/views/homepage-legacy-scripts.php';
+require APP_ROOT . '/views/footer.php';
+
+
+FILE balashiha/index.php bytes 153 
+ <?php
+declare(strict_types=1);
+$citySlug = "balashiha";
+require_once dirname(__DIR__) . '/app/bootstrap.php';
+require APP_ROOT . '/views/city-page.php';
+
+
+FILE noginsk/index.php bytes 151 
+ <?php
+declare(strict_types=1);
+$citySlug = "noginsk";
+require_once dirname(__DIR__) . '/app/bootstrap.php';
+require APP_ROOT . '/views/city-page.php';
+
+
+FILE podolsk/index.php bytes 151 
+ <?php
+declare(strict_types=1);
+$citySlug = "podolsk";
+require_once dirname(__DIR__) . '/app/bootstrap.php';
+require APP_ROOT . '/views/city-page.php';
+
+
+FILE elektrostal/index.php bytes 168 
+ <?php
+declare(strict_types=1);
+$citySlug = 'elektrostal';
+require_once dirname(__DIR__) . '/app/bootstrap.php';
+require APP_ROOT . '/views/city-pages/elektrostal.php';
+
+
+FILE geography/index.php bytes 133 
+ <?php
+require_once dirname(__DIR__, 1) . '/app/bootstrap.php';
+$pageKey = 'geography';
+require APP_ROOT . '/views/content-page.php';
+
+FILE config/cities.php ERROR SiteFileNotFoundError: Запрошенный файл или путь не найден.

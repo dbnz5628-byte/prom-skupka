@@ -1,0 +1,180 @@
+
+<section class="service-area" id="geography" aria-labelledby="area-title">
+
+  <div class="area-background-grid" aria-hidden="true"></div>
+
+  <div class="wrap area-wrap">
+
+    <div class="area-top">
+
+      <div class="area-intro">
+
+        <p class="area-kicker"><span class="area-kicker-dot"></span> География выездов · Московская область</p>
+
+        <h2 id="area-title">Работаем в городах Московской области</h2>
+
+        <p class="area-lead">Выезжаем для осмотра и оценки промышленного холодильного оборудования. Принимаем заявки по всем городам ниже — предварительную оценку можно начать по фотографиям и маркировке.</p>
+
+        <div class="area-facts">
+
+          <div class="area-fact area-fact-main"><strong>76</strong><span>городов в перечне</span></div>
+
+          <div class="area-fact"><span class="area-fact-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"></path><circle cx="12" cy="10" r="2.5"></circle></svg></span><span>Выезд<br>на объект</span></div>
+
+          <div class="area-fact"><span class="area-fact-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4z"></path><path d="m7 15 3-3 2 2 3-4 2 2"></path><circle cx="9" cy="9" r="1"></circle></svg></span><span>Оценка<br>по фото</span></div>
+
+        </div>
+
+      </div>
+
+      <div class="area-map-visual" aria-label="Схематичная карта маршрутов выезда по Московской области">
+
+        <div class="area-map-topline"><span>СХЕМА ВЫЕЗДОВ</span><span class="area-map-region"><i></i> МОСКОВСКАЯ ОБЛАСТЬ</span></div>
+
+        <svg class="area-map-svg" viewBox="0 0 560 310" role="img" aria-hidden="true">
+
+          <defs>
+
+            <pattern id="area-map-dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1" fill="#9bd8f5" opacity=".27"></circle></pattern>
+
+            <linearGradient id="area-route" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#60d5f4"></stop><stop offset="1" stop-color="#ffb448"></stop></linearGradient>
+
+            <filter id="area-glow"><feGaussianBlur stdDeviation="4" result="blur"></feGaussianBlur><feMerge><feMergeNode in="blur"></feMergeNode><feMergeNode in="SourceGraphic"></feMergeNode></feMerge></filter>
+
+          </defs>
+
+          <rect x="0" y="0" width="560" height="310" rx="18" fill="url(#area-map-dots)"></rect>
+
+          <g fill="none" stroke="#75b9de" stroke-width="1.2" opacity=".22">
+
+            <path d="M-20 92C63 28 126 36 183 74s98 39 150 7 110-49 247-12"></path>
+
+            <path d="M-12 139c67-36 128-34 180 2s96 53 157 27 131-61 248-24"></path>
+
+            <path d="M-18 205c71-54 140-53 207-7s101 57 164 30 125-40 224-8"></path>
+
+            <path d="M45 328c44-76 91-107 149-97s103 61 164 36 93-71 167-83"></path>
+
+            <path d="M100-20c-5 72 24 112 83 145s85 77 82 206"></path>
+
+            <path d="M320-16c-29 69-16 121 34 157s66 87 57 191"></path>
+
+          </g>
+
+          <g fill="none" stroke="url(#area-route)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" filter="url(#area-glow)" opacity=".92">
+
+            <path d="M64 226C102 199 119 165 166 157s73 31 117 11 67-70 118-63 66 40 104 8"></path>
+
+            <path d="M91 68c36 36 56 52 102 53s72 47 110 75 82 19 113 48 65 23 98 7"></path>
+
+            <path d="M170 273c35-45 67-55 106-39s65 6 90-26 52-45 105-43"></path>
+
+          </g>
+
+          <g fill="#0c4770" stroke="#79d8f2" stroke-width="2">
+
+            <circle cx="64" cy="226" r="7"></circle><circle cx="166" cy="157" r="6"></circle>
+
+            <circle cx="283" cy="168" r="7"></circle><circle cx="401" cy="105" r="7"></circle>
+
+            <circle cx="505" cy="113" r="6"></circle><circle cx="91" cy="68" r="6"></circle>
+
+            <circle cx="303" cy="196" r="6"></circle><circle cx="416" cy="244" r="7"></circle>
+
+            <circle cx="170" cy="273" r="5"></circle><circle cx="471" cy="165" r="5"></circle>
+
+          </g>
+
+          <g fill="#fff" opacity=".9">
+
+            <circle cx="64" cy="226" r="2.2"></circle><circle cx="166" cy="157" r="2"></circle>
+
+            <circle cx="283" cy="168" r="2.2"></circle><circle cx="401" cy="105" r="2.2"></circle>
+
+            <circle cx="505" cy="113" r="2"></circle><circle cx="91" cy="68" r="2"></circle>
+
+            <circle cx="303" cy="196" r="2"></circle><circle cx="416" cy="244" r="2.2"></circle>
+
+            <circle cx="170" cy="273" r="1.8"></circle><circle cx="471" cy="165" r="1.8"></circle>
+
+          </g>
+
+          <g fill="none" stroke="#ffb448" stroke-width="1.5" opacity=".82">
+
+            <circle cx="283" cy="168" r="17"></circle><circle cx="401" cy="105" r="17"></circle><circle cx="64" cy="226" r="15"></circle>
+
+          </g>
+
+        </svg>
+
+        <div class="area-map-legend"><span><i class="area-legend-route"></i> Маршруты выезда</span><span><i class="area-legend-point"></i> Города региона</span></div>
+
+      </div>
+
+    </div>
+
+
+
+    <div class="area-service-grid" aria-label="Услуги при работе в городах Московской области">
+
+      <article class="area-service-card">
+
+        <span class="area-service-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"></path><circle cx="12" cy="10" r="2.5"></circle></svg></span>
+
+        <span><strong>Выезд и осмотр</strong><small>Согласуем выезд на объект и осмотр оборудования.</small></span>
+
+      </article>
+
+      <article class="area-service-card">
+
+        <span class="area-service-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4z"></path><path d="m7 15 3-3 2 2 3-4 2 2"></path><circle cx="9" cy="9" r="1"></circle></svg></span>
+
+        <span><strong>Предварительная оценка</strong><small>Уточним модель и состояние по фото и заводской табличке.</small></span>
+
+      </article>
+
+      <article class="area-service-card">
+
+        <span class="area-service-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h11v10H3z"></path><path d="M14 10h3.5l3.5 3.5V17h-7z"></path><circle cx="7" cy="18" r="1.6"></circle><circle cx="18" cy="18" r="1.6"></circle></svg></span>
+
+        <span><strong>Демонтаж и вывоз</strong><small>Обсудим порядок работ, погрузку и логистику заранее.</small></span>
+
+      </article>
+
+    </div>
+
+
+
+    <div class="area-cities-panel">
+
+      <div class="area-cities-heading">
+
+        <div><p class="area-cities-kicker">ОХВАТ РЕГИОНА</p><h3>Города, в которых мы работаем</h3></div>
+
+        <p>Найдите свой город в списке и отправьте заявку на оценку оборудования.</p>
+
+      </div>
+
+      <div class="area-city-groups">
+
+        <article class="area-city-group"><div class="area-city-group-head"><div><span class="area-group-number">01</span><h4>Крупные города</h4></div><span class="area-city-count">19 городов</span></div><ul class="area-city-list"><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Балашиха" href="/balashiha/" <?= (($activeCity['slug'] ?? '') === 'balashiha') ? 'aria-current="page"' : '' ?>>Балашиха</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Химки" href="/himki/" <?= (($activeCity['slug'] ?? '') === 'himki') ? 'aria-current="page"' : '' ?>>Химки</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Подольск" href="/podolsk/" <?= (($activeCity['slug'] ?? '') === 'podolsk') ? 'aria-current="page"' : '' ?>>Подольск</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Королёв" href="/korolev/" <?= (($activeCity['slug'] ?? '') === 'korolev') ? 'aria-current="page"' : '' ?>>Королёв</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Люберцы" href="/lyubertsy/" <?= (($activeCity['slug'] ?? '') === 'lyubertsy') ? 'aria-current="page"' : '' ?>>Люберцы</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Мытищи" href="/mytishchi/" <?= (($activeCity['slug'] ?? '') === 'mytishchi') ? 'aria-current="page"' : '' ?>>Мытищи</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Электросталь" href="/elektrostal/" <?= (($activeCity['slug'] ?? '') === 'elektrostal') ? 'aria-current="page"' : '' ?>>Электросталь</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Коломна" href="/kolomna/" <?= (($activeCity['slug'] ?? '') === 'kolomna') ? 'aria-current="page"' : '' ?>>Коломна</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Одинцово" href="/odintsovo/" <?= (($activeCity['slug'] ?? '') === 'odintsovo') ? 'aria-current="page"' : '' ?>>Одинцово</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Железнодорожный" href="/zheleznodorozhnyy/" <?= (($activeCity['slug'] ?? '') === 'zheleznodorozhnyy') ? 'aria-current="page"' : '' ?>>Железнодорожный</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Серпухов" href="/serpuhov/" <?= (($activeCity['slug'] ?? '') === 'serpuhov') ? 'aria-current="page"' : '' ?>>Серпухов</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Красногорск" href="/krasnogorsk/" <?= (($activeCity['slug'] ?? '') === 'krasnogorsk') ? 'aria-current="page"' : '' ?>>Красногорск</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Орехово-Зуево" href="/orehovo-zuevo/" <?= (($activeCity['slug'] ?? '') === 'orehovo-zuevo') ? 'aria-current="page"' : '' ?>>Орехово-Зуево</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Щёлково" href="/shchelkovo/" <?= (($activeCity['slug'] ?? '') === 'shchelkovo') ? 'aria-current="page"' : '' ?>>Щёлково</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Сергиев Посад" href="/sergiev-posad/" <?= (($activeCity['slug'] ?? '') === 'sergiev-posad') ? 'aria-current="page"' : '' ?>>Сергиев Посад</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Жуковский" href="/zhukovskiy/" <?= (($activeCity['slug'] ?? '') === 'zhukovskiy') ? 'aria-current="page"' : '' ?>>Жуковский</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Пушкино" href="/pushkino/" <?= (($activeCity['slug'] ?? '') === 'pushkino') ? 'aria-current="page"' : '' ?>>Пушкино</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Ногинск" href="/noginsk/" <?= (($activeCity['slug'] ?? '') === 'noginsk') ? 'aria-current="page"' : '' ?>>Ногинск</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Домодедово" href="/domodedovo/" <?= (($activeCity['slug'] ?? '') === 'domodedovo') ? 'aria-current="page"' : '' ?>>Домодедово</a></li></ul></article><article class="area-city-group"><div class="area-city-group-head"><div><span class="area-group-number">02</span><h4>Средние города</h4></div><span class="area-city-count">19 городов</span></div><ul class="area-city-list"><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Раменское" href="/ramenskoe/" <?= (($activeCity['slug'] ?? '') === 'ramenskoe') ? 'aria-current="page"' : '' ?>>Раменское</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Долгопрудный" href="/dolgoprudnyy/" <?= (($activeCity['slug'] ?? '') === 'dolgoprudnyy') ? 'aria-current="page"' : '' ?>>Долгопрудный</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Воскресенск" href="/voskresensk/" <?= (($activeCity['slug'] ?? '') === 'voskresensk') ? 'aria-current="page"' : '' ?>>Воскресенск</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Реутов" href="/reutov/" <?= (($activeCity['slug'] ?? '') === 'reutov') ? 'aria-current="page"' : '' ?>>Реутов</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Клин" href="/klin/" <?= (($activeCity['slug'] ?? '') === 'klin') ? 'aria-current="page"' : '' ?>>Клин</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Лобня" href="/lobnya/" <?= (($activeCity['slug'] ?? '') === 'lobnya') ? 'aria-current="page"' : '' ?>>Лобня</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Дубна" href="/dubna/" <?= (($activeCity['slug'] ?? '') === 'dubna') ? 'aria-current="page"' : '' ?>>Дубна</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Егорьевск" href="/egorevsk/" <?= (($activeCity['slug'] ?? '') === 'egorevsk') ? 'aria-current="page"' : '' ?>>Егорьевск</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Ступино" href="/stupino/" <?= (($activeCity['slug'] ?? '') === 'stupino') ? 'aria-current="page"' : '' ?>>Ступино</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Павловский Посад" href="/pavlovskiy-posad/" <?= (($activeCity['slug'] ?? '') === 'pavlovskiy-posad') ? 'aria-current="page"' : '' ?>>Павловский Посад</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Наро-Фоминск" href="/naro-fominsk/" <?= (($activeCity['slug'] ?? '') === 'naro-fominsk') ? 'aria-current="page"' : '' ?>>Наро-Фоминск</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Дмитров" href="/dmitrov/" <?= (($activeCity['slug'] ?? '') === 'dmitrov') ? 'aria-current="page"' : '' ?>>Дмитров</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Чехов" href="/chehov/" <?= (($activeCity['slug'] ?? '') === 'chehov') ? 'aria-current="page"' : '' ?>>Чехов</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Ивантеевка" href="/ivanteevka/" <?= (($activeCity['slug'] ?? '') === 'ivanteevka') ? 'aria-current="page"' : '' ?>>Ивантеевка</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Видное" href="/vidnoe/" <?= (($activeCity['slug'] ?? '') === 'vidnoe') ? 'aria-current="page"' : '' ?>>Видное</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Климовск" href="/klimovsk/" <?= (($activeCity['slug'] ?? '') === 'klimovsk') ? 'aria-current="page"' : '' ?>>Климовск</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Фрязино" href="/fryazino/" <?= (($activeCity['slug'] ?? '') === 'fryazino') ? 'aria-current="page"' : '' ?>>Фрязино</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Лыткарино" href="/lytkarino/" <?= (($activeCity['slug'] ?? '') === 'lytkarino') ? 'aria-current="page"' : '' ?>>Лыткарино</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Солнечногорск" href="/solnechnogorsk/" <?= (($activeCity['slug'] ?? '') === 'solnechnogorsk') ? 'aria-current="page"' : '' ?>>Солнечногорск</a></li></ul></article><article class="area-city-group area-city-group-wide"><div class="area-city-group-head"><div><span class="area-group-number">03</span><h4>Малые города</h4></div><span class="area-city-count">38 городов</span></div><ul class="area-city-list area-city-list-wide"><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Дзержинский" href="/dzerzhinskiy/" <?= (($activeCity['slug'] ?? '') === 'dzerzhinskiy') ? 'aria-current="page"' : '' ?>>Дзержинский</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Троицк" href="/troitsk/" <?= (($activeCity['slug'] ?? '') === 'troitsk') ? 'aria-current="page"' : '' ?>>Троицк</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Кашира" href="/kashira/" <?= (($activeCity['slug'] ?? '') === 'kashira') ? 'aria-current="page"' : '' ?>>Кашира</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Протвино" href="/protvino/" <?= (($activeCity['slug'] ?? '') === 'protvino') ? 'aria-current="page"' : '' ?>>Протвино</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Краснознаменск" href="/krasnoznamensk/" <?= (($activeCity['slug'] ?? '') === 'krasnoznamensk') ? 'aria-current="page"' : '' ?>>Краснознаменск</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Котельники" href="/kotelniki/" <?= (($activeCity['slug'] ?? '') === 'kotelniki') ? 'aria-current="page"' : '' ?>>Котельники</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Истра" href="/istra/" <?= (($activeCity['slug'] ?? '') === 'istra') ? 'aria-current="page"' : '' ?>>Истра</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Щербинка" href="/shcherbinka/" <?= (($activeCity['slug'] ?? '') === 'shcherbinka') ? 'aria-current="page"' : '' ?>>Щербинка</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Юбилейный" href="/yubileynyy/" <?= (($activeCity['slug'] ?? '') === 'yubileynyy') ? 'aria-current="page"' : '' ?>>Юбилейный</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Шатура" href="/shatura/" <?= (($activeCity['slug'] ?? '') === 'shatura') ? 'aria-current="page"' : '' ?>>Шатура</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Можайск" href="/mozhaysk/" <?= (($activeCity['slug'] ?? '') === 'mozhaysk') ? 'aria-current="page"' : '' ?>>Можайск</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Ликино-Дулёво" href="/likino-dulevo/" <?= (($activeCity['slug'] ?? '') === 'likino-dulevo') ? 'aria-current="page"' : '' ?>>Ликино-Дулёво</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Луховицы" href="/luhovitsy/" <?= (($activeCity['slug'] ?? '') === 'luhovitsy') ? 'aria-current="page"' : '' ?>>Луховицы</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Дедовск" href="/dedovsk/" <?= (($activeCity['slug'] ?? '') === 'dedovsk') ? 'aria-current="page"' : '' ?>>Дедовск</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Красноармейск" href="/krasnoarmeysk/" <?= (($activeCity['slug'] ?? '') === 'krasnoarmeysk') ? 'aria-current="page"' : '' ?>>Красноармейск</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Озёры" href="/ozery/" <?= (($activeCity['slug'] ?? '') === 'ozery') ? 'aria-current="page"' : '' ?>>Озёры</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Зарайск" href="/zaraysk/" <?= (($activeCity['slug'] ?? '') === 'zaraysk') ? 'aria-current="page"' : '' ?>>Зарайск</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Лосино-Петровский" href="/losino-petrovskiy/" <?= (($activeCity['slug'] ?? '') === 'losino-petrovskiy') ? 'aria-current="page"' : '' ?>>Лосино-Петровский</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Волоколамск" href="/volokolamsk/" <?= (($activeCity['slug'] ?? '') === 'volokolamsk') ? 'aria-current="page"' : '' ?>>Волоколамск</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Электрогорск" href="/elektrogorsk/" <?= (($activeCity['slug'] ?? '') === 'elektrogorsk') ? 'aria-current="page"' : '' ?>>Электрогорск</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Кубинка" href="/kubinka/" <?= (($activeCity['slug'] ?? '') === 'kubinka') ? 'aria-current="page"' : '' ?>>Кубинка</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Старая Купавна" href="/staraya-kupavna/" <?= (($activeCity['slug'] ?? '') === 'staraya-kupavna') ? 'aria-current="page"' : '' ?>>Старая Купавна</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Куровское" href="/kurovskoe/" <?= (($activeCity['slug'] ?? '') === 'kurovskoe') ? 'aria-current="page"' : '' ?>>Куровское</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Хотьково" href="/hotkovo/" <?= (($activeCity['slug'] ?? '') === 'hotkovo') ? 'aria-current="page"' : '' ?>>Хотьково</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Бронницы" href="/bronnitsy/" <?= (($activeCity['slug'] ?? '') === 'bronnitsy') ? 'aria-current="page"' : '' ?>>Бронницы</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Черноголовка" href="/chernogolovka/" <?= (($activeCity['slug'] ?? '') === 'chernogolovka') ? 'aria-current="page"' : '' ?>>Черноголовка</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Рошаль" href="/roshal/" <?= (($activeCity['slug'] ?? '') === 'roshal') ? 'aria-current="page"' : '' ?>>Рошаль</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Пущино" href="/pushchino/" <?= (($activeCity['slug'] ?? '') === 'pushchino') ? 'aria-current="page"' : '' ?>>Пущино</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Электроугли" href="/elektrougli/" <?= (($activeCity['slug'] ?? '') === 'elektrougli') ? 'aria-current="page"' : '' ?>>Электроугли</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Апрелевка" href="/aprelevka/" <?= (($activeCity['slug'] ?? '') === 'aprelevka') ? 'aria-current="page"' : '' ?>>Апрелевка</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Московский" href="/moskovskiy/" <?= (($activeCity['slug'] ?? '') === 'moskovskiy') ? 'aria-current="page"' : '' ?>>Московский</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Голицыно" href="/golitsyno/" <?= (($activeCity['slug'] ?? '') === 'golitsyno') ? 'aria-current="page"' : '' ?>>Голицыно</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Звенигород" href="/zvenigorod/" <?= (($activeCity['slug'] ?? '') === 'zvenigorod') ? 'aria-current="page"' : '' ?>>Звенигород</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Пересвет" href="/peresvet/" <?= (($activeCity['slug'] ?? '') === 'peresvet') ? 'aria-current="page"' : '' ?>>Пересвет</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Руза" href="/ruza/" <?= (($activeCity['slug'] ?? '') === 'ruza') ? 'aria-current="page"' : '' ?>>Руза</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Талдом" href="/taldom/" <?= (($activeCity['slug'] ?? '') === 'taldom') ? 'aria-current="page"' : '' ?>>Талдом</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Краснозаводск" href="/krasnozavodsk/" <?= (($activeCity['slug'] ?? '') === 'krasnozavodsk') ? 'aria-current="page"' : '' ?>>Краснозаводск</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Яхрома" href="/yahroma/" <?= (($activeCity['slug'] ?? '') === 'yahroma') ? 'aria-current="page"' : '' ?>>Яхрома</a></li></ul></article>
+
+      </div>
+
+      <div class="area-bottom-cta">
+
+        <div class="area-bottom-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4z"></path><path d="m4 7 8 6 8-6"></path></svg></div>
+
+        <div class="area-bottom-copy"><span>ЕСТЬ ОБОРУДОВАНИЕ В ОДНОМ ИЗ ЭТИХ ГОРОДОВ?</span><h4>Отправьте город и фотографии — начнём с оценки</h4><p>Уточним модель, состояние и согласуем дальнейшие действия и выезд.</p></div>
+
+        <a class="area-bottom-button" href="#site-quote-modal" data-open-quote>Оценить оборудование<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15"></path><path d="m13 6 6 6-6 6"></path></svg></a>
+
+      </div>
+
+      <p class="area-footnote">Выезд, осмотр, условия демонтажа и вывоза согласуем индивидуально до начала работ.</p>
+
+    </div>
+
+  </div>
+
+</section>
