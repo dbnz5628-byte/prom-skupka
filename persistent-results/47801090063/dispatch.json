@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "e5891d34920c0ddbd412a00a26ee3193c3ab2d68",
+  "run_id": "47801090063",
+  "manifests": [
+    {
+      "path": "inbox/fix-elektrostal-submit-and-add-city-area-20261207.json",
+      "name": "Fix Elektrostal quote button height and connect regional city directory",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 480,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
