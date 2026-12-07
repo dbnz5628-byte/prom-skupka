@@ -1,0 +1,7 @@
+{
+  "status": "failed",
+  "error_type": "ValueError",
+  "error": "Task root-homepage-integration-deploy-20261207 contains invalid inline Python: bytes can only contain ASCII literal characters (<task:root-homepage-integration-deploy-20261207>, line 117)",
+  "source_commit": "4e68d0cbeed8e1639a69256f145251203fa34ca3",
+  "run_id": "47764783126"
+}
