@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "cbab1e66acc587920474729ce900794d5ba5e151",
+  "run_id": "47768773677",
+  "manifests": [
+    {
+      "path": "inbox/city-pages-shared-area-page-hero-deploy-20261207-05.json",
+      "name": "Retry deployment with safe storage parent inventory before backup directory creation",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1800,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
