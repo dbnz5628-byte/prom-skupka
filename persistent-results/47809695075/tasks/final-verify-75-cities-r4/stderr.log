@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "D:\a\prom-skupka\prom-skupka\cloud-sandbox-output\tasks\final-verify-75-cities-r4\workspace\_cloud_task.py", line 77, in <module>
+    related_match=re.search(r'<nav class="electro-nearby-links"[^>]*>(.*?)</nav>',res["text"],re.S)
+                  ^^
+NameError: name 're' is not defined. Did you mean: 'r'? Or did you forget to import 're'?

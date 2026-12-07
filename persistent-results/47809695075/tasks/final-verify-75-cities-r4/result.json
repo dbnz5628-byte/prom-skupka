@@ -1,0 +1,22 @@
+{
+  "id": "final-verify-75-cities-r4",
+  "name": "Audit all 75 city SEO pages and six related links per page",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 440,
+  "duration_seconds": 11.037,
+  "started_at_utc": "2026-12-07T11:24:26.481383+00:00",
+  "finished_at_utc": "2026-12-07T11:24:37.519394+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\final-verify-75-cities-r4\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/final-verify-75-cities-r4/workspace",
+  "stdout": "tasks/final-verify-75-cities-r4/stdout.log",
+  "stderr": "tasks/final-verify-75-cities-r4/stderr.log",
+  "artifacts": [],
+  "error": "Task process exited with code 1."
+}
