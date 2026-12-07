@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Inspect city renderer and available social/favicon image assets",
+  "workers": 1,
+  "timeout_seconds": 300,
+  "tasks": [
+    {
+      "id": "seo-city-template-assets-20261207-01",
+      "name": "Read city page templates and confirm suitable public image assets",
+      "code": "from __future__ import annotations\nimport json, os, sys, urllib.request, urllib.error\nfrom pathlib import Path\nsys.path.insert(0, os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient\napi=SiteFilesApiClient.from_environment()\npaths=[\n \"app/views/city-page.php\",\"app/views/city-pages/elektrostal.php\",\n \"app/views/header.php\",\"app/views/footer.php\",\"app/views/content-page.php\",\n \"index.php\",\"assets/event-6-hero-4k.png\",\"assets/prom-skupka-logo-47706179164-47707262061.png\",\n \"assets/favicon.svg\",\"favicon.ico\",\"assets/css/site.css\"\n]\nout={}\nfor p in paths:\n try:\n  b=api.read_bytes(p)\n  if p.lower().endswith((\".php\",\".css\",\".svg\")):\n   out[p]={\"size\":len(b),\"text\":b.decode(\"utf-8-sig\",errors=\"replace\")[:50000]}\n  else:\n   out[p]={\"size\":len(b),\"signature_hex\":b[:24].hex()}\n except Exception as e: out[p]={\"error\":type(e).__name__+\": \"+str(e)[:250]}\nhttp={}\nfor p in [\"/assets/event-6-hero-4k.png\",\"/assets/prom-skupka-logo-47706179164-47707262061.png\",\"/assets/favicon.svg\",\"/favicon.ico\",\"/assets/favicon-32-47707262061.png\",\"/assets/apple-touch-icon-47707262061.png\"]:\n try:\n  req=urllib.request.Request(\"https://prom-skupka.ru\"+p,headers={\"User-Agent\":\"PromSkupka-SEO-Audit/1.0\"})\n  with urllib.request.urlopen(req,timeout=20) as r:\n   b=r.read(128)\n   http[p]={\"status\":r.status,\"content_type\":r.headers.get(\"Content-Type\"),\"first_bytes\":b[:24].hex()}\n except urllib.error.HTTPError as e: http[p]={\"status\":e.code,\"content_type\":e.headers.get(\"Content-Type\")}\n except Exception as e: http[p]={\"error\":type(e).__name__+\": \"+str(e)[:200]}\nart=Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"]); art.mkdir(parents=True,exist_ok=True)\n(art/\"seo-city-template-and-assets.json\").write_text(json.dumps({\"files\":out,\"http\":http},ensure_ascii=False,indent=2),encoding=\"utf-8\")\nprint(json.dumps({\"files\":{p:({\"size\":v.get(\"size\"),\"error\":v.get(\"error\")} if \"text\" not in v else {\"size\":v[\"size\"],\"text_excerpt\":v[\"text\"][:1500]}) for p,v in out.items()},\"http\":http},ensure_ascii=False,indent=2))\n",
+      "timeout_seconds": 250
+    }
+  ]
+}
