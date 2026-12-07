@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Read-only check that dotfiles and backup/config paths are not public",
+  "workers": 1,
+  "timeout_seconds": 180,
+  "tasks": [
+    {
+      "id": "seo-check-hidden-config-exposure-20261207-01",
+      "name": "Verify .htaccess0 and backup/config paths are denied from public HTTP",
+      "code": "from __future__ import annotations\nimport json, os, urllib.request, urllib.error\nfrom pathlib import Path\nBASE=\"https://prom-skupka.ru\"\npaths=[\n \"/.htaccess0\",\n \"/.htaccess\",\n \"/storage/backups/\",\n \"/storage/backups/seo-technical-files-20261207/root-htaccess-before-canonical-redirects.bak\",\n \"/config/\",\n \"/app/config/\",\n \"/php-site-preview/\",\n]\nclass NoRedirect(urllib.request.HTTPRedirectHandler):\n    def redirect_request(self,req,fp,code,msg,headers,newurl): return None\nopener=urllib.request.build_opener(NoRedirect)\nresults={}\nfor path in paths:\n    url=BASE+path\n    req=urllib.request.Request(url,headers={\"User-Agent\":\"PromSkupka-PrivatePath-Audit/1.0\"})\n    try:\n        with opener.open(req,timeout=20) as r:\n            body=r.read(1200)\n            results[path]={\"status\":r.status,\"content_type\":r.headers.get(\"Content-Type\"),\n                           \"body_bytes_sampled\":len(body),\"location\":r.headers.get(\"Location\")}\n    except urllib.error.HTTPError as e:\n        body=e.read(1200)\n        results[path]={\"status\":e.code,\"content_type\":e.headers.get(\"Content-Type\"),\n                       \"body_bytes_sampled\":len(body),\"location\":e.headers.get(\"Location\")}\n    except Exception as e:\n        results[path]={\"error\":type(e).__name__+\": \"+str(e)[:200]}\nsummary={\"paths\":results,\"database_modified\":False,\"site_files_modified\":False}\nout=Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"]); out.mkdir(parents=True,exist_ok=True)\n(out/\"private-config-public-access-check.json\").write_text(json.dumps(summary,ensure_ascii=False,indent=2),encoding=\"utf-8\")\nprint(json.dumps(summary,ensure_ascii=False,indent=2))\n",
+      "timeout_seconds": 120
+    }
+  ]
+}
