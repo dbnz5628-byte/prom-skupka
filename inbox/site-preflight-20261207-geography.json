@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Read-only Cloud Sandbox and Site Handler preflight before contacts/geography redesign",
+  "workers": 1,
+  "timeout_seconds": 300,
+  "tasks": [
+    {
+      "id": "site-handler-preflight-20261207",
+      "name": "Read-only Site Handler connectivity and capabilities check",
+      "script": "sandbox/tasks/site_handler_preflight.py",
+      "timeout_seconds": 240
+    }
+  ]
+}
