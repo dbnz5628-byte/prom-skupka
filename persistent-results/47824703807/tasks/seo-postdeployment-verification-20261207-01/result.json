@@ -1,0 +1,22 @@
+{
+  "id": "seo-postdeployment-verification-20261207-01",
+  "name": "Verify live canonical metadata, JSON-LD, Open Graph, sitemap.html, favicons, Yandex tag and mobile rendering",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 840,
+  "duration_seconds": 12.762,
+  "started_at_utc": "2026-12-07T12:53:49.454965+00:00",
+  "finished_at_utc": "2026-12-07T12:54:02.216789+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\seo-postdeployment-verification-20261207-01\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/seo-postdeployment-verification-20261207-01/workspace",
+  "stdout": "tasks/seo-postdeployment-verification-20261207-01/stdout.log",
+  "stderr": "tasks/seo-postdeployment-verification-20261207-01/stderr.log",
+  "artifacts": [],
+  "error": "Task process exited with code 1."
+}

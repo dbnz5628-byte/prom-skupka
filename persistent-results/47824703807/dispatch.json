@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "a7f54eee262d3157c22a8811e127b241cc7f8492",
+  "run_id": "47824703807",
+  "manifests": [
+    {
+      "path": "inbox/seo-postdeployment-verification-20261207-01.json",
+      "name": "Verify published SEO metadata, HTML sitemap, all sitemap pages and responsive layout",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 900,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
