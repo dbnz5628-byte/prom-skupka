@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "D:\a\prom-skupka\prom-skupka\cloud-sandbox-output\tasks\apply-elektrostal-seo\workspace\_cloud_task.py", line 208, in <module>
+    "social_tags_are_opt_in": "$socialTitle !== ''" in written_header and "$socialImage !== ''" in written_header,
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: a bytes-like object is required, not 'str'

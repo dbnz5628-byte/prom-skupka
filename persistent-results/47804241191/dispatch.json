@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "98ae6fde71eac4388cdfec5a0ba0b96fac9734fa",
+  "run_id": "47804241191",
+  "manifests": [
+    {
+      "path": "inbox/update-elektrostal-seo-and-remove-cta-20261207.json",
+      "name": "Remove Elektrostal CTA and strengthen city-specific SEO",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 300,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
