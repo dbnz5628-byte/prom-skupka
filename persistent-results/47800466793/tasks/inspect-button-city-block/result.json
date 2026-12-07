@@ -1,0 +1,24 @@
+{
+  "id": "inspect-button-city-block",
+  "name": "Measure button and inspect shared cities block in desktop and mobile Edge",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 160,
+  "duration_seconds": 12.843,
+  "started_at_utc": "2026-12-07T10:28:42.504895+00:00",
+  "finished_at_utc": "2026-12-07T10:28:55.346784+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\inspect-button-city-block\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/inspect-button-city-block/workspace",
+  "stdout": "tasks/inspect-button-city-block/stdout.log",
+  "stderr": "tasks/inspect-button-city-block/stderr.log",
+  "artifacts": [
+    "tasks/inspect-button-city-block/artifacts/button-and-city-block-inspection.json"
+  ],
+  "error": null
+}

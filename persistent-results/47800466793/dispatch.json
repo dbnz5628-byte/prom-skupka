@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "a63408bab8bcbf082863f8c7461342b2cb386a9b",
+  "run_id": "47800466793",
+  "manifests": [
+    {
+      "path": "inbox/inspect-elektrostal-button-and-city-block-20261207.json",
+      "name": "Inspect live button dimensions and existing shared city block",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 180,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}
