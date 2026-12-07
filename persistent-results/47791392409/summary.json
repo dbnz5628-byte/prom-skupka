@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-07T09:35:13.292215+00:00",
+  "finished_at_utc": "2026-12-07T09:35:29.896443+00:00",
+  "total_duration_seconds": 16.605,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "restore-content-page-20261207",
+      "name": "Restore verified production content-page.php backup and run route smoke tests",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 260,
+      "duration_seconds": 16.595,
+      "started_at_utc": "2026-12-07T09:35:13.300266+00:00",
+      "finished_at_utc": "2026-12-07T09:35:29.895922+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\restore-content-page-20261207\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/restore-content-page-20261207/workspace",
+      "stdout": "tasks/restore-content-page-20261207/stdout.log",
+      "stderr": "tasks/restore-content-page-20261207/stderr.log",
+      "artifacts": [
+        "tasks/restore-content-page-20261207/artifacts/content-page-recovery-report.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

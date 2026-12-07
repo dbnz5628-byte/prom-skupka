@@ -1,0 +1,52 @@
+CONTENT_PAGE_RECOVERY=SUCCESS
+{
+  "status": "success",
+  "restored_file": "app/views/content-page.php",
+  "backup_source": "storage/backups/site-expansion-20261207-r3/app-views-content-page.php.bak",
+  "sha256": "4d1e712c1297e2baefe06de51bddb215dcf3b09fdb7f3cd10ee15cef3fdcc4ee",
+  "php_lint": {
+    "available": true,
+    "returncode": 0,
+    "stdout": "No syntax errors detected in C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\tmptdhybngt\\content-page.php\n",
+    "stderr": ""
+  },
+  "browser_checks": {
+    "/": {
+      "http": 200,
+      "h1": "Купим дорого промышленное холодильное оборудование"
+    },
+    "/about/": {
+      "http": 200,
+      "h1": "О компании PROM-SKUPKA"
+    },
+    "/contacts/": {
+      "http": 200,
+      "h1": "Контакты и заявка на оценку"
+    },
+    "/geography/": {
+      "http": 200,
+      "h1": "Работаем по всей России"
+    },
+    "/services/": {
+      "http": 200,
+      "h1": "Работы с промышленным оборудованием"
+    },
+    "/equipment/": {
+      "http": 200,
+      "h1": "Какое оборудование мы рассматриваем"
+    },
+    "/gallery/": {
+      "http": 200,
+      "h1": "Фотографии оборудования и работ"
+    },
+    "/prices/": {
+      "http": 200,
+      "h1": "Как формируется оценка"
+    },
+    "/balashiha/": {
+      "http": 200,
+      "h1": "Выкуп промышленного холодильного оборудования в Балашиха"
+    }
+  },
+  "database_modified": false
+}
