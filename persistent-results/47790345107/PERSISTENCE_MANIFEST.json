@@ -1,0 +1,55 @@
+{
+  "status": "published",
+  "execution_status": "failed",
+  "execute_step_outcome": "failure",
+  "repository": "dbnz5628-byte/prom-skupka",
+  "run_id": "47790345107",
+  "run_attempt": 1,
+  "source_commit": "e925a7d709f3cfa97dca595708b48ae62f9482a9",
+  "results_branch": "sandbox-results/run-47790345107-attempt-1",
+  "published_at_utc": "2026-12-07T09:29:41.615541+00:00",
+  "persisted_file_count": 7,
+  "persisted_bytes": 133440,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 513,
+      "sha256": "03095a8e731b0bee777050edacc4c11bf2094ac3da09c2675c1a2ef20fb81ac8"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1419,
+      "sha256": "2f05b55a5c23ba29271ac417bddba478e173751661ecd11ca7584b3b0526f52a"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 796,
+      "sha256": "ca4ef6b1d6f04eac849751ebc27e976ff8d80e34422d56c5f0ccd6436fa57c87"
+    },
+    {
+      "path": "tasks/deploy-site-expansion-20261207-r2/result.json",
+      "size_bytes": 926,
+      "sha256": "0d7ff5bb062ac95e26d50004a124cc02de9a1c581ee03e786ca39d7574f37fb7"
+    },
+    {
+      "path": "tasks/deploy-site-expansion-20261207-r2/stderr.log",
+      "size_bytes": 435,
+      "sha256": "e5690629a4b91177af6a32e357433e6874b5b86ea11ec477bd0199daf0c9670a"
+    },
+    {
+      "path": "tasks/deploy-site-expansion-20261207-r2/stdout.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/deploy-site-expansion-20261207-r2/workspace/_cloud_task.py",
+      "size_bytes": 129351,
+      "sha256": "c3fd96b0ee9fa970993b7ae1dd645bd959fa19e116c982125f56266e61a324aa"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47790345107"
+}

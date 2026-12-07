@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "D:\a\prom-skupka\prom-skupka\cloud-sandbox-output\tasks\deploy-site-expansion-20261207-r2\workspace\_cloud_task.py", line 233, in <module>
+    local.write_bytes(raw)
+  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\pathlib.py", line 1035, in write_bytes
+    view = memoryview(data)
+           ^^^^^^^^^^^^^^^^
+TypeError: memoryview: a bytes-like object is required, not 'str'

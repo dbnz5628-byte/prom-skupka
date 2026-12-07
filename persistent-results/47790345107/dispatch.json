@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "e925a7d709f3cfa97dca595708b48ae62f9482a9",
+  "run_id": "47790345107",
+  "manifests": [
+    {
+      "path": "inbox/site-expansion-retry-20261207.json",
+      "name": "Retry site expansion after removing unsupported stat checks for new paths",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 900,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
