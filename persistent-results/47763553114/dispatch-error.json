@@ -1,0 +1,7 @@
+{
+  "status": "failed",
+  "error_type": "ValueError",
+  "error": "Task homepage-integration-preview-20261207 contains invalid inline Python: unexpected character after line continuation character (<task:homepage-integration-preview-20261207>, line 205)",
+  "source_commit": "894ec880a45f623d2bb7567b44616d247d4097e9",
+  "run_id": "47763553114"
+}
