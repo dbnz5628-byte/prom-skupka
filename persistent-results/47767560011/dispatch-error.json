@@ -1,0 +1,7 @@
+{
+  "status": "failed",
+  "error_type": "ValueError",
+  "error": "Task city-pages-shared-area-page-hero-deploy-20261207 contains invalid inline Python: unexpected character after line continuation character (<task:city-pages-shared-area-page-hero-deploy-20261207>, line 365)",
+  "source_commit": "e21366f0305df8354e5ebe7f8553275263e69b42",
+  "run_id": "47767560011"
+}
