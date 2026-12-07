@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "d4b47d2718ade85da4251ee3157c1151b387dcc6",
+  "run_id": "47790617248",
+  "manifests": [
+    {
+      "path": "inbox/site-expansion-retry-r3-20261207.json",
+      "name": "Retry site expansion with PHP lint input bytes fixed",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 900,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}

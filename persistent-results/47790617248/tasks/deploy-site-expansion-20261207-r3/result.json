@@ -1,0 +1,22 @@
+{
+  "id": "deploy-site-expansion-20261207-r3",
+  "name": "Deploy website expansion after correcting local PHP lint input encoding",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 840,
+  "duration_seconds": 122.493,
+  "started_at_utc": "2026-12-07T09:30:45.011170+00:00",
+  "finished_at_utc": "2026-12-07T09:32:47.505045+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\deploy-site-expansion-20261207-r3\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/deploy-site-expansion-20261207-r3/workspace",
+  "stdout": "tasks/deploy-site-expansion-20261207-r3/stdout.log",
+  "stderr": "tasks/deploy-site-expansion-20261207-r3/stderr.log",
+  "artifacts": [],
+  "error": "Task process exited with code 1."
+}

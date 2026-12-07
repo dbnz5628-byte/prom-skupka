@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "D:\a\prom-skupka\prom-skupka\cloud-sandbox-output\tasks\deploy-site-expansion-20261207-r3\workspace\_cloud_task.py", line 346, in <module>
+    raise RuntimeError("Gallery images failed to load: " + json.dumps(bad_images))
+RuntimeError: Gallery images failed to load: ["https://prom-skupka.ru/assets/equipment-gallery/equipment-16-preview.jpg", "https://prom-skupka.ru/assets/equipment-gallery/equipment-17-preview.jpg", "https://prom-skupka.ru/assets/equipment-gallery/equipment-18-preview.jpg"]
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\a\prom-skupka\prom-skupka\cloud-sandbox-output\tasks\deploy-site-expansion-20261207-r3\workspace\_cloud_task.py", line 461, in <module>
+    raise RuntimeError("Site expansion failed and rollback was attempted: " + json.dumps(rollback,ensure_ascii=False) + "; cause=" + type(exc).__name__ + ": " + str(exc)) from exc
+RuntimeError: Site expansion failed and rollback was attempted: {"app/views/content-page.php": true, "app/config/pages.php": true, "app/views/footer.php": true, "app/views/homepage-legacy-content.php": true, "index.html": true, "sitemap.xml": true, "app/views/header.php": true, "app/views/partials/equipment-request-form.php": true, "app/views/partials/gallery-content.php": true, "app/views/partials/prices-content.php": true, "app/views/partials/services-content.php": true, "app/views/partials/equipment-index-content.php": true, "app/views/partials/equipment-detail.php": true, "assets/js/phone-mask.js": true, "assets/js/gallery-lightbox.js": true, "assets/css/site-expansion.css": true, "equipment/chillers/index.php": true, "equipment/refrigeration-units/index.php": true, "equipment/compressor-units/index.php": true, "equipment/refrigeration-aggregates/index.php": true}; cause=RuntimeError: Gallery images failed to load: ["https://prom-skupka.ru/assets/equipment-gallery/equipment-16-preview.jpg", "https://prom-skupka.ru/assets/equipment-gallery/equipment-17-preview.jpg", "https://prom-skupka.ru/assets/equipment-gallery/equipment-18-preview.jpg"]
