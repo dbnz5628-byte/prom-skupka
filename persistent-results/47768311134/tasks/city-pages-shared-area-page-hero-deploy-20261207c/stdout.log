@@ -1,0 +1,18 @@
+CITY_PAGES_AND_SHARED_SERVICE_AREA=FAILED
+{
+  "status": "deployment_failed_rolled_back",
+  "error_type": "RuntimeError",
+  "error": "Could not safely add optional canonical URL support to the shared header.",
+  "rollback": {
+    "attempted": true,
+    "restored_existing_files": [],
+    "deleted_new_files": [],
+    "removed_directories": [],
+    "errors": [],
+    "reason": "RuntimeError: Could not safely add optional canonical URL support to the shared header."
+  },
+  "backup_files": {},
+  "database_modified": false,
+  "config_directory_modified": false,
+  "credentials_emitted": false
+}

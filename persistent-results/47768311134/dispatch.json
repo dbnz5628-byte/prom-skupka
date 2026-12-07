@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "95dfb42bed8f37024a0cc9128166fe274f46266f",
+  "run_id": "47768311134",
+  "manifests": [
+    {
+      "path": "inbox/city-pages-shared-area-page-hero-deploy-20261207-03.json",
+      "name": "Deploy city pages using latest shared stylesheet baseline and mbstring-free PHP template",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1800,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
