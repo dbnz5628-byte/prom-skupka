@@ -1,0 +1,45 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-07T12:35:02.290573+00:00",
+  "finished_at_utc": "2026-12-07T12:35:23.876014+00:00",
+  "total_duration_seconds": 21.584,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "seo-site-inventory-http-20261207-01",
+      "name": "Read-only recursive file inventory, SEO asset contents and public endpoint checks",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 540,
+      "duration_seconds": 21.575,
+      "started_at_utc": "2026-12-07T12:35:02.298617+00:00",
+      "finished_at_utc": "2026-12-07T12:35:23.874005+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\seo-site-inventory-http-20261207-01\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/seo-site-inventory-http-20261207-01/workspace",
+      "stdout": "tasks/seo-site-inventory-http-20261207-01/stdout.log",
+      "stderr": "tasks/seo-site-inventory-http-20261207-01/stderr.log",
+      "artifacts": [
+        "tasks/seo-site-inventory-http-20261207-01/artifacts/public-seo-endpoints.json",
+        "tasks/seo-site-inventory-http-20261207-01/artifacts/seo-file-contents.json",
+        "tasks/seo-site-inventory-http-20261207-01/artifacts/seo-inventory-summary.json",
+        "tasks/seo-site-inventory-http-20261207-01/artifacts/site-file-inventory.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

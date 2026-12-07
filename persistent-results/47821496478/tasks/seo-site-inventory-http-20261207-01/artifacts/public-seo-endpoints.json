@@ -1,0 +1,182 @@
+{
+  "/": {
+    "status": 200,
+    "final_url": "https://prom-skupka.ru/",
+    "content_type": "text/html; charset=UTF-8",
+    "cache_control": null,
+    "bytes": 83524,
+    "body_excerpt": "<!doctype html>\n<html lang=\"ru\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <meta name=\"robots\" content=\"index,follow\">\n  <meta name=\"description\" content=\"Купим дорого промышленное холодильное оборудование. Выкуп, оценка, демонтаж, погрузка и вывоз по всей России.\">\n    <title>Выкуп промышленного холодильного оборудования — prom-skupka</title>\n  <link rel=\"stylesheet\" href=\"/assets/css/site.css\">\n  <link rel=\"stylesheet\" href=\"/assets/css/components.css\">\n  <link rel=\"stylesheet\" href=\"/assets/css/responsive.css\">\n  <link rel=\"stylesheet\" href=\"/assets/css/site-expansion.css\">\n  <link rel=\"stylesheet\" href=\"/assets/css/homepage-legacy.css\">\n  <!-- Yandex.Metrika counter -->\n<script type=\"text/javascript\">\n    (function(m,e,t,r,i,k,a){\n        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};\n        m[i].l=1*new Date();\n        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}\n        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)\n    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=114928292', 'ym');\n\n    ym(114928292, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:\"dataLayer\", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});\n</script>\n<!-- /Yandex.Metrika counter -->\n</head>\n<body>\n<noscript><div><img src=\"https://mc.yandex.ru/watch/114928292\" style=\"position:absolute; left:-9999px;\" alt=\"\" /></div></noscript>\n<a class=\"skip-link\" href=\"#main\">Перейти к содержимому</a>\n<header class=\"site-header\">\n  <div class=\"container header-row\">\n    <a class=\"brand\" href=\"/\" aria-label=\"PROM-SKUPKA — главная\">\n              <img src=\"/assets/prom-skupka-logo-47706179164-47707262061.png\" alt=\"\" width=\"44\" height=\"44\">\n            <span class=\"brand-copy\"><strong>PROM-SKUPKA</strong><small>ПРОМЫШЛЕННЫЙ ХОЛОД</small></span>\n    </a>\n    <nav class=\"desktop-nav\" aria-label=\"Основная навигация\">\n              <a class=\"is-active\" href=\"/\">Главная</a>\n              <a class=\"\" href=\"/equipment/\">Оборудование</a>\n              <a class=\"\" href=\"/services/\">Услуги</a>\n              <a class=\"\" href=\"/prices/\">Оценка и цены</a>\n              <a class=\"\" href=\"/gallery/\">Галерея</a>\n              <a class=\"\" href=\"/geography/\">География</a>\n              <a class=\"\" href=\"/contacts/\">Контакты</a>\n          </nav>\n    <div class=\"header-actions\">\n      <a class=\"header-phone\" href=\"tel:+79152925564\">+7 (915) 292-55-64</a>\n      <button class=\"button button-primary header-contact\" type=\"button\" data-open-contact>Связаться</button>\n      <button class=\"menu-toggle\" type=\"button\" aria-expanded=\"false\" aria-controls=\"mobile-nav\" data-menu-toggle>\n        <span class=\"sr-only\">Открыть меню</span><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 6h16M4 12h16M4 18h16\"/></svg>\n      </button>\n    </div>\n  </div>\n  <nav class=\"mobile-nav container\" id=\"mobile-nav\" aria-label=\"Мобильная навигация\" hidden>\n          <a class=\"is-active\" href=\"/\">Главная</a>\n          <a class=\"\" href=\"/equipment/\">Оборудование</a>\n          <a class=\"\" href=\"/services/\">Услуги</a>\n          <a class=\"\" href=\"/prices/\">Оценка и цены</a>\n          <a class=\"\" href=\"/gallery/\">Галерея</a>\n          <a class=\"\" href=\"/geography/\">География</a>\n          <a class=\"\" href=\"/contacts/\">Контакты</a>\n        <button class=\"button button-primary\" type=\"button\" data-open-contact>Связаться с нами</button>\n  </nav>\n</header>\n<main id=\"main\">\n<div id=\"legacy-home-content\"><div id=\"legacy-home-main\">\n\n\n<section class=\"hero\"><div class=\"wrap hero-grid\"><div><p class=\"kicker\">Промышленное оборудование · Выкуп по России</p><h1>Купим <em>дорого</em> промышленное холодильное оборудование</h1><p class=\"lead\">Покупаем новое, бывшее в употреблении и неисправное оборудование. Организуем оценку, демонтаж, погрузку и вывоз.</p><ul class=\"checks\"><li><span class=\"tick\">✓</span> Новое, б/у и неисправное оборудование</li><li><span class=\"tick\">✓</span> Работаем по всей России</li><li><span class=\"tick\">✓</span> Согласуем стоимость заранее</li><li><span class=\"tick\">✓</span> Помогаем с демонтажем и вывозом</li></ul><div class=\"actions\"><a class=\"btn primary\" href=\"#site-quote-modal\" data-open-quote>Оценить оборудование →</a><a class=\"btn blue\" href=\"tel:+79152925564\">☎ Позвонить нам</a></div><p class=\"note\">Для предварительной оценки отправьте фотографии и краткое описание оборудования.</p></div></div></section>\n\n<section class=\"benefits\" aria-label=\"Преимущества покупки и вывоза\"><div class=\"wrap benefit-grid\">\n\n<div class=\"benefit\"><span class=\"bi\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" focusable=\"false\"><rect x=\"3.25\" y=\"5.25\" width=\"17.5\" height=\"13.5\" rx=\"2.5\"></rect><path d=\"M7 9h.01M17 15h.01M12 8.2v7.6m2.1-5.8c0-1.1-.9-1.8-2.1-1.8s-2.1.7-2.1 1.8.9 1.5 2.1 1.5 2.1.4 2.1 1.5-.9 1.8-2.1 1.8-2.1-.7-2.1-1.8\"></path></svg></span><span><b>Выгодная цена</b><small>Оценка по состоянию</small></span></div>\n\n<div class=\"benefit\"><span class=\"bi\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" focusable=\"false\"><path d=\"M14.7 6.3a5 5 0 0 0-6.5 6.5L3.5 17.5a2 2 0 1 0 2.8 2.8l4.7-4.7a5 5 0 0 0 6.5-6.5l-3 3-2.5-2.5z\"></path></svg></span><span><b>Демонтаж</b><small>Помощь с разборкой</small></span></div>\n\n<div class=\"benefit\"><span class=\"bi\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" focusable=\"false\"><path d=\"M3 7.5h11.5v9H3z\"></path><path d=\"M14.5 10h3.2l3.3 3.2v3.3h-6.5z\"></path><circle cx=\"7\" cy=\"18\" r=\"1.7\"></circle><circle cx=\"17.5\" cy=\"18\" r=\"1.7\"></circle></svg></span><span><b>Самовывоз</b><small>По всей России</small></span></div>\n\n<div class=\"benefit\"><span class=\"bi\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" focusable=\"false\"><circle cx=\"12\" cy=\"12\" r=\"9\"></circle><path d=\"m8 12.2 2.5 2.5 5.5-5.5\"></path></svg></span><span><b>Оплата</b><small>После согласования</small></span></div>\n\n</div></section>\n\n<section class=\"section white\" id=\"equipment\"><div class=\"wrap\"><div class=\"heading\"><p class=\"kicker\">Выкуп промышленного оборудования по России</p><h2>Готовы дорого купить промышленное холодильное оборудование</h2><p>Выкупаем холодильные машины, установки и агрегаты в рабочем и неисправном состоянии. Осмотр в день обращения, демонтаж и самовывоз за наш счёт — работаем в любом городе России.</p></div><div class=\"equipment-grid\"><article class=\"equipment-card\"><div class=\"equipment-photo\"><img src=\"/assets/equipment-01.jpg\" alt=\"Промышленная холодильная машина — фотография со старого сайта\" width=\"500\" height=\"400\" loading=\"lazy\" decoding=\"async\"><span class=\"equipment-number\">01</span></div><div class=\"equipment-card-body\"><h3>Холодильная машина</h3><p>Промышленные холодильные машины в рабочем и неисправном состоянии.</p><ul class=\"equipment-points\"><li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M2.5 12s3.4-6 9.5-6 9.5 6 9.5 6-3.4 6-9.5 6-9.5-6-9.5-6z\"></path><circle cx=\"12\" cy=\"12\" r=\"2.6\"></circle></svg>Осмотр в день обращения</li><li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M3 7h11v10H3z\"></path><path d=\"M14 10h3.2l3.3 3.2V17H14z\"></path><circle cx=\"7\" cy=\"18\" r=\"1.6\"></circle><circle cx=\"17.5\" cy=\"18\" r=\"1.6\"></circle></svg>Демонтаж и самовывоз за наш счёт</li></ul><div class=\"equipment-actions\"><a class=\"equipment-more\" href=\"/equipment/chillers/\"><span>Подробнее</span><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M4 5h16M4 12h10M4 19h7\"></path></svg></a><a class=\"equipment-offer\" href=\"#site-quote-modal\" data-open-quote><span>Получить предложение</span><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 12h14\"></path><path d=\"m13 6 6 6-6 6\"></path></svg></a></div></div></article><article class=\"equipment-card\"><div class=\"equipment-photo\"><img src=\"/assets/equipment-02.jpg\" alt=\"Промышленная холодильная установка — фотография со старого сайта\" width=\"500\" height=\"400\" loading=\"lazy\" decoding=\"async\"><span class=\"equipment-number\">02</span></div><div class=\"equipment-card-body\"><h3>Холодильные установки</h3><p>Комплектные холодильные установки и системы промышленного охлаждения.</p><ul class=\"equipment-points\"><li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M2.5 12s3.4-6 9.5-6 9.5 6 9.5 6-3.4 6-9.5 6-9.5-6-9.5-6z\"></path><circle cx=\"12\" cy=\"12\" r=\"2.6\"></circle></svg>Осмотр в день обращения</li><li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M3 7h11v10H3z\"></path><path d=\"M14 10h3.2l3.3 3.2V17H14z\"></path><circle cx=\"7\" cy=\"18\" r=\"1.6\"></circle><circle cx=\"17.5\" cy=\"18\" r=\"1.6\"></circle></svg>Демонтаж и самовывоз за наш счёт</li></ul><div class=\"equipment-actions\"><a class=\"equipment-more\" href=\"/equipment/refrigeration-units/\"><span>Подробнее</span><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M4 5h16M4 12h10M4 19h7\"></path></svg></a><a class=\"equipment-offer\" href=\"#site-quote-modal\" data-open-quote><span>Получить предложение</span><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 12h14\"></path><path d=\"m13 6 6 6-6 6\"></path></svg></a></div></div></article><article class=\"equipment-card\"><div class=\"equipment-photo\"><img src=\"/assets/equipment-03.jpg\" alt=\"Компрессорная холодильная установка — фотография со старого сайта\" width=\"500\" height=\"400\" loading=\"lazy\" decoding=\"async\"><span class=\"equipment-number\">03</span></div><div class=\"equipment-card-body\"><h3>Компрессорные установки</h3><p>Компрессорные станции, блоки и оборудование холодильных контуров.</p><ul class=\"equipment-points\"><li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M2.5 12s3.4-6 9.5-6 9.5 6 9.5 6-3.4 6-9.5 6-9.5-6-9.5-6z\"></path><circle cx=\"12\" cy=\"12\" r=\"2.6\"></circle></svg>Осмотр в день обращения</li><li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M3 7h11v10H3z\"></path><path d=\"M14 10h3.2l3.3 3.2V17H14z\"></path><circle cx=\"7\" cy=\"18\" r=\"1.6\"></circle><circle cx=\"17.5\" cy=\"18\" r=\"1.6\"></circle></svg>Демонтаж и самовывоз за наш счёт</li></ul><div class=\"equipment-actions\"><a class=\"equipment-more\" href=\"/equipment/compressor-units/\"><span>Подробнее</span><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M4 5h16M4 12h10M4 19h7\"></path></svg></a><a class=\"equipment-offer\" href=\"#site-quote-modal\" data-open-quote><span>Получить предложение</span><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 12h14\"></path><path d=\"m13 6 6 6-6 6\"></path></svg></a></div></div></article><article class=\"equipment-card\"><div class=\"equipment-photo\"><img src=\"/assets/equipment-04.jpg\" alt=\"Холодильный агрегат — фотография со старого сайта\" width=\"500\" height=\"400\" loading=\"lazy\" decoding=\"async\"><span class=\"equipment-number\">04</span></div><div class=\"equipment-card-body\"><h3>Холодильные агрегаты</h3><p>Холодильные агрегаты различной мощности и комплектации.</p><ul class=\"equipment-points\"><li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M2.5 12s3.4-6 9.5-6 9.5 6 9.5 6-3.4 6-9.5 6-9.5-6-9.5-6z\"></path><circle cx=\"12\" cy=\"12\" r=\"2.6\"></circle></svg>Осмотр в день обращения</li><li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M3 7h11v10H3z\"></path><path d=\"M14 10h3.2l3.3 3.2V17H14z\"></path><circle cx=\"7\" cy=\"18\" r=\"1.6\"></circle><circle cx=\"17.5\" cy=\"18\" r=\"1.6\"></circle></svg>Демонтаж и самовывоз за наш счёт</li></ul><div class=\"equipment-actions\"><a class=\"equipment-more\" href=\"/equipment/refrigeration-aggregates/\"><span>Подробнее</span><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M4 5h16M4 12h10M4 19h7\"></path></svg></a><a class=\"equipment-offer\" href=\"#site-quote-modal\" data-open-quote><span>Получить предложение</span><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 12h14\"></path><path d=\"m13 6 6 6-6 6\"></path></svg></a></div></div></article><article class=\"equipment-card\"><div class=\"equipment-photo\"><img src=\"/assets/equipment-05.jpg\" alt=\"Промышленный холодильный испаритель — фотография со старого сайта\" width=\"500\" height=\"400\" loading=\"lazy\" decoding=\"async\"><span class=\"equipment-number\">05</span></div><div class=\"equipment-card-body\"><h3>Холодильные испарители</h3><p>Промышленные испарители и теплообменное оборудование.</p><ul class=\"equipment-points\"><li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M2.5 12s3.4-6 9.5-6 9.5 6 9.5 6-3.4 6-9.5 6-9.5-6-9.5-6z\"></path><circle cx=\"12\" cy=\"12\" r=\"2.6\"></circle></svg>Осмотр в день обращения</li><li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M3 7h11v10H3z\"></path><path d=\"M14 10h3.2l3.3 3.2V17H14z\"></path><circle cx=\"7\" cy=\"18\" r=\"1.6\"></circle><circle cx=\"17.5\" cy=\"18\" r=\"1.6\"></circle></svg>Демонтаж и самовывоз за наш счёт</li></ul><div class=\"equipment-actions\"><a class=\"equipment-more\" href=\"/equipment/evaporators/\"><span>Подробнее</span><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M4 5h16M4 12h10M4 19h7\"></path></svg></a><a class=\"equipment-offer\" href=\"#site-quote-modal\" data-open-quote><span>Получить предложение</span><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 12h14\"></path><path d=\"m13 6 6 6-6 6\"></path></svg></a></div></div></article><article class=\"equipment-card\"><div class=\"equipment-photo\"><img src=\"/assets/equipment-06.jpg\" alt=\"Промышленный компрессор — фотография со старого сайта\" width=\"500\" height=\"400\" loading=\"lazy\" decoding=\"async\"><span class=\"equipment-number\">06</span></div><div class=\"equipment-card-body\"><h3>Промышленные компрессоры</h3><p>Промышленные компрессоры для холодильных систем и установок.</p><ul class=\"equipment-points\"><li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M2.5 12s3.4-6 9.5-6 9.5 6 9.5 6-3.4 6-9.5 6-9.5-6-9.5-6z\"></path><circle cx=\"12\" cy=\"12\" r=\"2.6\"></circle></svg>Осмотр в день обращения</li><li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M3 7h11v10H3z\"></path><path d=\"M14 10h3.2l3.3 3.2V17H14z\"></path><circle cx=\"7\" cy=\"18\" r=\"1.6\"></circle><circle cx=\"17.5\" cy=\"18\" r=\"1.6\"></circle></svg>Демонтаж и самовывоз за наш счёт</li></ul><div class=\"equipment-actions\"><a class=\"equipment-more\" href=\"/equipment/compressors/\"><span>Подробнее</span><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M4 5h16M4 12h10M4 19h7\"></path></svg></a><a class=\"equipment-offer\" href=\"#site-quote-modal\" data-open-quote><span>Получить предложение</span><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 12h14\"></path><path d=\"m13 6 6 6-6 6\"></path></svg></a></div></div></article></div></div></section>\n\n<section class=\"banner\" aria-label=\"Предложение о выкупе промышленного оборудования\">\n\n<div class=\"wrap banner-inner\">\n\n  <div class=\"banner-copy\">\n\n    <p class=\"banner-kicker\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 2.8v18.4M4 7.4l16 9.2M4 16.6l16-9.2M7.4 4l9.2 16M16.6 4l-9.2 16\"></path></svg>Выкуп промышленного оборудования по всей России</p>\n\n    <h2>Продайте холодильное оборудование <span>выгодно — без хлопот с демонтажем и вывозом</span></h2>\n\n    <p class=\"banner-lead\">Оценим вашу технику, согласуем стоимость и организуем весь процесс: от демонтажа и погрузки до самов"
+  },
+  "/robots.txt": {
+    "status": 200,
+    "final_url": "https://prom-skupka.ru/robots.txt",
+    "content_type": "text/plain; charset=utf-8",
+    "cache_control": "max-age=31536000",
+    "bytes": 68,
+    "body_excerpt": "User-agent: *\nAllow: /\n\nSitemap: https://prom-skupka.ru/sitemap.xml\n"
+  },
+  "/sitemap.xml": {
+    "status": 200,
+    "final_url": "https://prom-skupka.ru/sitemap.xml",
+    "content_type": "application/xml",
+    "cache_control": null,
+    "bytes": 9746,
+    "xml_root": "{http://www.sitemaps.org/schemas/sitemap/0.9}urlset",
+    "loc_count": 95,
+    "first_locs": [
+      "https://prom-skupka.ru/",
+      "https://prom-skupka.ru/about/",
+      "https://prom-skupka.ru/equipment/",
+      "https://prom-skupka.ru/equipment/compressors/",
+      "https://prom-skupka.ru/equipment/evaporators/",
+      "https://prom-skupka.ru/equipment/condensers/",
+      "https://prom-skupka.ru/equipment/refrigeration/",
+      "https://prom-skupka.ru/services/",
+      "https://prom-skupka.ru/prices/",
+      "https://prom-skupka.ru/gallery/",
+      "https://prom-skupka.ru/geography/",
+      "https://prom-skupka.ru/contacts/"
+    ]
+  },
+  "/sitemap_index.xml": {
+    "status": 404,
+    "final_url": "https://prom-skupka.ru/sitemap_index.xml",
+    "content_type": "text/html; charset=iso-8859-1",
+    "bytes": 196,
+    "error_body": "<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">\n<html><head>\n<title>404 Not Found</title>\n</head><body>\n<h1>Not Found</h1>\n<p>The requested URL was not found on this server.</p>\n</body></html>\n",
+    "xml_parse_error": "ParseError: syntax error: line 1, column 49"
+  },
+  "/sitemap-index.xml": {
+    "status": 404,
+    "final_url": "https://prom-skupka.ru/sitemap-index.xml",
+    "content_type": "text/html; charset=iso-8859-1",
+    "bytes": 196,
+    "error_body": "<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">\n<html><head>\n<title>404 Not Found</title>\n</head><body>\n<h1>Not Found</h1>\n<p>The requested URL was not found on this server.</p>\n</body></html>\n",
+    "xml_parse_error": "ParseError: syntax error: line 1, column 49"
+  },
+  "/sitemap.html": {
+    "status": 404,
+    "final_url": "https://prom-skupka.ru/sitemap.html",
+    "content_type": "text/html; charset=iso-8859-1",
+    "bytes": 196,
+    "error_body": "<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">\n<html><head>\n<title>404 Not Found</title>\n</head><body>\n<h1>Not Found</h1>\n<p>The requested URL was not found on this server.</p>\n</body></html>\n",
+    "xml_parse_error": "ParseError: syntax error: line 1, column 49",
+    "body_excerpt": "<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">\n<html><head>\n<title>404 Not Found</title>\n</head><body>\n<h1>Not Found</h1>\n<p>The requested URL was not found on this server.</p>\n</body></html>\n"
+  },
+  "/sitemap.htm": {
+    "status": 404,
+    "final_url": "https://prom-skupka.ru/sitemap.htm",
+    "content_type": "text/html; charset=iso-8859-1",
+    "bytes": 196,
+    "error_body": "<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">\n<html><head>\n<title>404 Not Found</title>\n</head><body>\n<h1>Not Found</h1>\n<p>The requested URL was not found on this server.</p>\n</body></html>\n",
+    "xml_parse_error": "ParseError: syntax error: line 1, column 49"
+  },
+  "/sitemap.php": {
+    "status": 404,
+    "final_url": "https://prom-skupka.ru/sitemap.php",
+    "content_type": "text/html; charset=iso-8859-1",
+    "bytes": 196,
+    "error_body": "<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">\n<html><head>\n<title>404 Not Found</title>\n</head><body>\n<h1>Not Found</h1>\n<p>The requested URL was not found on this server.</p>\n</body></html>\n",
+    "xml_parse_error": "ParseError: syntax error: line 1, column 49"
+  },
+  "/sitemap.xml.gz": {
+    "status": 404,
+    "final_url": "https://prom-skupka.ru/sitemap.xml.gz",
+    "content_type": "text/html; charset=iso-8859-1",
+    "bytes": 196,
+    "error_body": "<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">\n<html><head>\n<title>404 Not Found</title>\n</head><body>\n<h1>Not Found</h1>\n<p>The requested URL was not found on this server.</p>\n</body></html>\n",
+    "xml_parse_error": "ParseError: syntax error: line 1, column 49"
+  },
+  "/favicon.ico": {
+    "status": 200,
+    "final_url": "https://prom-skupka.ru/favicon.ico",
+    "content_type": "image/x-icon",
+    "cache_control": null,
+    "bytes": 63909
+  },
+  "/favicon.svg": {
+    "status": 404,
+    "final_url": "https://prom-skupka.ru/favicon.svg",
+    "content_type": "text/html; charset=iso-8859-1",
+    "bytes": 196,
+    "error_body": "<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">\n<html><head>\n<title>404 Not Found</title>\n</head><body>\n<h1>Not Found</h1>\n<p>The requested URL was not found on this server.</p>\n</body></html>\n"
+  },
+  "/site.webmanifest": {
+    "status": 404,
+    "final_url": "https://prom-skupka.ru/site.webmanifest",
+    "content_type": "text/html; charset=iso-8859-1",
+    "bytes": 196,
+    "error_body": "<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">\n<html><head>\n<title>404 Not Found</title>\n</head><body>\n<h1>Not Found</h1>\n<p>The requested URL was not found on this server.</p>\n</body></html>\n"
+  },
+  "/manifest.json": {
+    "status": 404,
+    "final_url": "https://prom-skupka.ru/manifest.json",
+    "content_type": "text/html; charset=iso-8859-1",
+    "bytes": 196,
+    "error_body": "<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">\n<html><head>\n<title>404 Not Found</title>\n</head><body>\n<h1>Not Found</h1>\n<p>The requested URL was not found on this server.</p>\n</body></html>\n"
+  },
+  "/browserconfig.xml": {
+    "status": 404,
+    "final_url": "https://prom-skupka.ru/browserconfig.xml",
+    "content_type": "text/html; charset=iso-8859-1",
+    "bytes": 196,
+    "error_body": "<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">\n<html><head>\n<title>404 Not Found</title>\n</head><body>\n<h1>Not Found</h1>\n<p>The requested URL was not found on this server.</p>\n</body></html>\n",
+    "xml_parse_error": "ParseError: syntax error: line 1, column 49"
+  },
+  "/humans.txt": {
+    "status": 404,
+    "final_url": "https://prom-skupka.ru/humans.txt",
+    "content_type": "text/html; charset=iso-8859-1",
+    "bytes": 196,
+    "error_body": "<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">\n<html><head>\n<title>404 Not Found</title>\n</head><body>\n<h1>Not Found</h1>\n<p>The requested URL was not found on this server.</p>\n</body></html>\n"
+  },
+  "/.well-known/security.txt": {
+    "status": 404,
+    "final_url": "https://prom-skupka.ru/.well-known/security.txt",
+    "content_type": "text/html; charset=iso-8859-1",
+    "bytes": 196,
+    "error_body": "<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">\n<html><head>\n<title>404 Not Found</title>\n</head><body>\n<h1>Not Found</h1>\n<p>The requested URL was not found on this server.</p>\n</body></html>\n"
+  },
+  "/ads.txt": {
+    "status": 404,
+    "final_url": "https://prom-skupka.ru/ads.txt",
+    "content_type": "text/html; charset=iso-8859-1",
+    "bytes": 196,
+    "error_body": "<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">\n<html><head>\n<title>404 Not Found</title>\n</head><body>\n<h1>Not Found</h1>\n<p>The requested URL was not found on this server.</p>\n</body></html>\n"
+  },
+  "/elektrostal/": {
+    "status": 200,
+    "final_url": "https://prom-skupka.ru/elektrostal/",
+    "content_type": "text/html; charset=UTF-8",
+    "cache_control": null,
+    "bytes": 80031
+  },
+  "/balashiha/": {
+    "status": 200,
+    "final_url": "https://prom-skupka.ru/balashiha/",
+    "content_type": "text/html; charset=UTF-8",
+    "cache_control": null,
+    "bytes": 76621
+  },
+  "/equipment/": {
+    "status": 200,
+    "final_url": "https://prom-skupka.ru/equipment/",
+    "content_type": "text/html; charset=UTF-8",
+    "cache_control": null,
+    "bytes": 51269
+  },
+  "/services/": {
+    "status": 200,
+    "final_url": "https://prom-skupka.ru/services/",
+    "content_type": "text/html; charset=UTF-8",
+    "cache_control": null,
+    "bytes": 50800
+  },
+  "/contacts/": {
+    "status": 200,
+    "final_url": "https://prom-skupka.ru/contacts/",
+    "content_type": "text/html; charset=UTF-8",
+    "cache_control": null,
+    "bytes": 39131
+  }
+}
