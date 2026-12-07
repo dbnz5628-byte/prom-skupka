@@ -1,0 +1,42 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-07T08:19:43.820138+00:00",
+  "finished_at_utc": "2026-12-07T08:19:59.506541+00:00",
+  "total_duration_seconds": 15.686,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "central-mailer-and-forms-20261207c",
+      "name": "Deploy global PHP mail endpoint, contacts form, thank-you page and modal CTAs while preserving direct email links and legacy modal controls",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 1800,
+      "duration_seconds": 15.678,
+      "started_at_utc": "2026-12-07T08:19:43.826681+00:00",
+      "finished_at_utc": "2026-12-07T08:19:59.504785+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\central-mailer-and-forms-20261207c\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/central-mailer-and-forms-20261207c/workspace",
+      "stdout": "tasks/central-mailer-and-forms-20261207c/stdout.log",
+      "stderr": "tasks/central-mailer-and-forms-20261207c/stderr.log",
+      "artifacts": [
+        "tasks/central-mailer-and-forms-20261207c/artifacts/central-mail-forms-deployment-report.json"
+      ],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
