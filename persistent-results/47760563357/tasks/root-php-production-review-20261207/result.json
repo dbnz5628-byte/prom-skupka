@@ -1,0 +1,24 @@
+{
+  "id": "root-php-production-review-20261207",
+  "name": "Inspect robots/canonical metadata and production page content before migration",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 120,
+  "duration_seconds": 2.931,
+  "started_at_utc": "2026-12-07T06:01:46.400495+00:00",
+  "finished_at_utc": "2026-12-07T06:01:49.331257+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\root-php-production-review-20261207\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/root-php-production-review-20261207/workspace",
+  "stdout": "tasks/root-php-production-review-20261207/stdout.log",
+  "stderr": "tasks/root-php-production-review-20261207/stderr.log",
+  "artifacts": [
+    "tasks/root-php-production-review-20261207/artifacts/preview-production-review.json"
+  ],
+  "error": null
+}
