@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "e5fac80decebb5118e714f711dd4c36faffa7aa1",
+  "run_id": "47763953511",
+  "manifests": [
+    {
+      "path": "inbox/homepage-integration-preview-20261207-02.json",
+      "name": "Stage full original homepage content inside existing PHP shared layout",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 900,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
