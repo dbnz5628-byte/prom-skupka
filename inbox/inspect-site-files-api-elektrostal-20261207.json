@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Inspect available read/write methods of Site Files API",
+  "workers": 1,
+  "timeout_seconds": 120,
+  "tasks": [
+    {
+      "id": "inspect-site-files-api",
+      "name": "Inspect Site Files API public methods without accessing secrets",
+      "code": "from __future__ import annotations\nimport inspect, json, os, sys\nfrom pathlib import Path\nsys.path.insert(0, os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient\napi = SiteFilesApiClient.from_environment()\nitems = []\nfor name in dir(api):\n    if name.startswith(\"_\"):\n        continue\n    value = getattr(api, name)\n    if callable(value):\n        try:\n            signature = str(inspect.signature(value))\n        except Exception:\n            signature = \"(signature unavailable)\"\n        items.append({\"name\": name, \"signature\": signature})\nresult = {\"methods\": items}\nout = Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"])\nout.mkdir(parents=True, exist_ok=True)\n(out / \"site-files-api-methods.json\").write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding=\"utf-8\")\nprint(json.dumps(result, ensure_ascii=False, indent=2))\nprint(\"TASK_FINISHED\")\n",
+      "timeout_seconds": 90
+    }
+  ]
+}
