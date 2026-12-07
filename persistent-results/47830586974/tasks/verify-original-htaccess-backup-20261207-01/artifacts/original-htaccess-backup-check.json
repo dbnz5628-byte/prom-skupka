@@ -1,0 +1,13 @@
+{
+  "backup_path": "storage/backups/seo-technical-files-20261207/root-htaccess-before-canonical-redirects.bak",
+  "backup_exists": true,
+  "renamed_file_exists": true,
+  "backup_size": 42,
+  "backup_sha256": "83182e2c69d8e9c8cb6fad08be5890461d894a4b16fd25c597f5f4adde38a8c1",
+  "backup_content_utf8": "Options -Indexes\nDirectoryIndex index.php\n",
+  "renamed_size": 660,
+  "renamed_sha256": "186de9632900ebce9b3bcf5915849ecdd91f97f5250001b417c38044d1cc1e07",
+  "renamed_matches_backup": false,
+  "database_modified": false,
+  "site_files_modified": false
+}

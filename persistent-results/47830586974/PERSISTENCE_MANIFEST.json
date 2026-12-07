@@ -1,0 +1,60 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnz5628-byte/prom-skupka",
+  "run_id": "47830586974",
+  "run_attempt": 1,
+  "source_commit": "5fc0ca53067b9d84eda0dc17f237395ed3da04c1",
+  "results_branch": "sandbox-results/run-47830586974-attempt-1",
+  "published_at_utc": "2026-12-07T13:27:02.097010+00:00",
+  "persisted_file_count": 8,
+  "persisted_bytes": 6408,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 512,
+      "sha256": "8109a77296639224a8255c826c9982687ae894a8e61b8e987f0b762a27595609"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1539,
+      "sha256": "43a032cf5343e1eeaf8611560b5571d0328b8ba3caa70d25ed0ca67ce52cba58"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 887,
+      "sha256": "d6b0e2056a0cca8dc9c5d74b7083385a6aa715552dba7c7fa2f830cfd8721fa5"
+    },
+    {
+      "path": "tasks/verify-original-htaccess-backup-20261207-01/artifacts/original-htaccess-backup-check.json",
+      "size_bytes": 569,
+      "sha256": "4bb52cf9114cd1c2db5c36be5a62586f238a38f445898d1e412050f8f78e609e"
+    },
+    {
+      "path": "tasks/verify-original-htaccess-backup-20261207-01/result.json",
+      "size_bytes": 1036,
+      "sha256": "d085f24a71fbd4c8bd2a68b18cceeee650cb1eb0b26100726ab7c1097beb101b"
+    },
+    {
+      "path": "tasks/verify-original-htaccess-backup-20261207-01/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/verify-original-htaccess-backup-20261207-01/stdout.log",
+      "size_bytes": 571,
+      "sha256": "06116e5f4c229e6dcd33e83f8936f5725eff581fb211107c8fdaa9d57870f141"
+    },
+    {
+      "path": "tasks/verify-original-htaccess-backup-20261207-01/workspace/_cloud_task.py",
+      "size_bytes": 1294,
+      "sha256": "1f1bf2bf06ded9e371db8d45b9966ce6868205b2b6e7c8a1729c65171ab7d73f"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47830586974"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "verify-original-htaccess-backup-20261207-01",
+  "name": "Verify backup created before canonical redirect change and compare renamed .htaccess0",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 120,
+  "duration_seconds": 2.687,
+  "started_at_utc": "2026-12-07T13:26:58.043463+00:00",
+  "finished_at_utc": "2026-12-07T13:27:00.731020+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\verify-original-htaccess-backup-20261207-01\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/verify-original-htaccess-backup-20261207-01/workspace",
+  "stdout": "tasks/verify-original-htaccess-backup-20261207-01/stdout.log",
+  "stderr": "tasks/verify-original-htaccess-backup-20261207-01/stderr.log",
+  "artifacts": [
+    "tasks/verify-original-htaccess-backup-20261207-01/artifacts/original-htaccess-backup-check.json"
+  ],
+  "error": null
+}
