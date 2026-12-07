@@ -1,0 +1,55 @@
+{
+  "status": "published",
+  "execution_status": "failed",
+  "execute_step_outcome": "failure",
+  "repository": "dbnz5628-byte/prom-skupka",
+  "run_id": "47817389617",
+  "run_attempt": 1,
+  "source_commit": "12d81fab0dae3eb63a830ab9a8af3788b0953138",
+  "results_branch": "sandbox-results/run-47817389617-attempt-1",
+  "published_at_utc": "2026-12-07T12:11:18.358867+00:00",
+  "persisted_file_count": 7,
+  "persisted_bytes": 8203,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 526,
+      "sha256": "95366626591de5a9258ff597ceb6d88de12a3ecc7055171b185d32014b6c363c"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1335,
+      "sha256": "d087b7977162f0f9a803b65f9831c240a65b8ca644cb6d4ec33999e278ea4718"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 723,
+      "sha256": "d9ff2da97511564fc783b5ecc6cb2570b8cd6a235db30f0b198bb1ec422b98b1"
+    },
+    {
+      "path": "tasks/install-metrika-header/result.json",
+      "size_bytes": 841,
+      "sha256": "367258cea31f88acd5199537f7bef4de49bb041a1c6e6dc460886859c6030065"
+    },
+    {
+      "path": "tasks/install-metrika-header/stderr.log",
+      "size_bytes": 384,
+      "sha256": "3be8b4f2d520d97a8a41230d895ec1bd02f2a8b73cfc6da28a1882ed79f54d71"
+    },
+    {
+      "path": "tasks/install-metrika-header/stdout.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/install-metrika-header/workspace/_cloud_task.py",
+      "size_bytes": 4394,
+      "sha256": "05aadb95b5ed61f94da7823f9861934b1594da8d95530649dac3a6b0478af713"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47817389617"
+}

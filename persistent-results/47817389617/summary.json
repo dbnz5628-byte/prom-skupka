@@ -1,0 +1,40 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-07T12:11:14.610452+00:00",
+  "finished_at_utc": "2026-12-07T12:11:17.157368+00:00",
+  "total_duration_seconds": 2.546,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "install-metrika-header",
+      "name": "Back up and install Yandex Metrika script in head and noscript after body",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 150,
+      "duration_seconds": 2.538,
+      "started_at_utc": "2026-12-07T12:11:14.618495+00:00",
+      "finished_at_utc": "2026-12-07T12:11:17.156591+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\install-metrika-header\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/install-metrika-header/workspace",
+      "stdout": "tasks/install-metrika-header/stdout.log",
+      "stderr": "tasks/install-metrika-header/stderr.log",
+      "artifacts": [],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

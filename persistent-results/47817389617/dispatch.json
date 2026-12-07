@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "12d81fab0dae3eb63a830ab9a8af3788b0953138",
+  "run_id": "47817389617",
+  "manifests": [
+    {
+      "path": "inbox/install-yandex-metrika-114928292-global-header-20261207.json",
+      "name": "Install Yandex Metrika 114928292 in the global shared header",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 180,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
