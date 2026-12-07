@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Read current city template and config before isolated page implementation",
+  "workers": 1,
+  "timeout_seconds": 150,
+  "tasks": [
+    {
+      "id": "read-city-template",
+      "name": "Read relevant city template, city config and shared form structure",
+      "code": "from __future__ import annotations\nimport json, os, re, sys\nfrom pathlib import Path\nsys.path.insert(0, os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient\napi = SiteFilesApiClient.from_environment()\nresult={}\nfor path in [\"app/views/city-page.php\",\"app/config/cities.php\",\"app/views/header.php\",\"app/views/footer.php\",\"app/views/partials/equipment-request-form.php\"]:\n    raw=api.read_bytes(path).decode(\"utf-8-sig\",errors=\"replace\")\n    if path==\"app/config/cities.php\":\n        lines=raw.splitlines()\n        hits=[i for i,line in enumerate(lines) if \"elektrostal\" in line.lower() or \"электросталь\" in line.lower()]\n        keep=set()\n        for i in hits:\n            keep.update(range(max(0,i-5),min(len(lines),i+14)))\n        raw=\"\\n\".join(f\"{i+1}: {lines[i]}\" for i in sorted(keep))\n    result[path]=raw\nout=Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"]); out.mkdir(parents=True,exist_ok=True)\n(out/\"city-template-and-config.json\").write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding=\"utf-8\")\nfor k,v in result.items():\n print(\"\\\\n### \"+k+\"\\\\n\"+v[:18000])\nprint(\"TASK_FINISHED\")\n",
+      "timeout_seconds": 120
+    }
+  ]
+}
