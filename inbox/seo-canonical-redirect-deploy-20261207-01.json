@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Normalize canonical domain and default-document URLs with 301 redirects",
+  "workers": 1,
+  "timeout_seconds": 300,
+  "tasks": [
+    {
+      "id": "seo-canonical-redirect-deploy-20261207-01",
+      "name": "Backup root .htaccess and set HTTPS non-www plus index file redirects",
+      "code": "from __future__ import annotations\nimport json, os, sys\nfrom pathlib import Path\nfrom hashlib import sha256\nsys.path.insert(0, os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient\n\napi=SiteFilesApiClient.from_environment()\npath=\".htaccess\"\nold=api.read_bytes(path)\nexpected=b\"Options -Indexes\\nDirectoryIndex index.php\\n\"\nif old != expected:\n    raise RuntimeError(\"Root .htaccess differs from the audited version; refusing an unreviewed rewrite.\")\nnew_text=\"\"\"Options -Indexes\nDirectoryIndex index.php\n\n<IfModule mod_rewrite.c>\n    RewriteEngine On\n\n    # One canonical origin: HTTPS without www.\n    RewriteCond %{HTTPS} !=on [OR]\n    RewriteCond %{HTTP_HOST} ^www\\\\.prom-skupka\\\\.ru$ [NC]\n    RewriteRule ^ https://prom-skupka.ru%{REQUEST_URI} [R=301,L,NE]\n\n    # Collapse direct requests for default documents to their directory URL.\n    RewriteCond %{THE_REQUEST} \\\\s/+index\\\\.html(?:[?\\\\s]|$) [NC]\n    RewriteRule ^index\\\\.html$ https://prom-skupka.ru/ [R=301,L,NE]\n\n    RewriteCond %{THE_REQUEST} \\\\s/+(.*/)?index\\\\.php(?:[?\\\\s]|$) [NC]\n    RewriteRule ^(.*/)?index\\\\.php$ https://prom-skupka.ru/$1 [R=301,L,NE]\n</IfModule>\n\"\"\"\nnew=new_text.encode(\"utf-8\")\nbackup=\"storage/backups/seo-technical-files-20261207/root-htaccess-before-canonical-redirects.bak\"\napi.copy(path,backup,create_parents=True)\nbackup_bytes=api.read_bytes(backup)\nif sha256(backup_bytes).hexdigest()!=sha256(old).hexdigest():\n    raise RuntimeError(\"Backup integrity check failed; no write performed.\")\nresult=api.write_bytes(path,new,create_parents=False)\nreadback=api.read_bytes(path)\nif readback!=new: raise RuntimeError(\"Root .htaccess readback mismatch.\")\nif b\"RewriteEngine On\" not in readback or readback.count(b\"R=301\")!=3:\n    raise RuntimeError(\"Canonical redirect rules not present exactly as expected.\")\nreport={\n \"status\":\"success\",\"path\":path,\"backup_path\":backup,\n \"sha256_before\":sha256(old).hexdigest(),\"sha256_backup\":sha256(backup_bytes).hexdigest(),\n \"sha256_after\":sha256(readback).hexdigest(),\"size_after\":len(readback),\n \"redirect_rules\":3,\"database_modified\":False,\"write_result\":result\n}\nart=Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"]); art.mkdir(parents=True,exist_ok=True)\n(art/\"seo-canonical-redirect-deployment.json\").write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding=\"utf-8\")\nprint(json.dumps(report,ensure_ascii=False,indent=2))\n",
+      "timeout_seconds": 250
+    }
+  ]
+}
