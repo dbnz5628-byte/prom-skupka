@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Read current PHP content-page renderer before adding shared city service-area",
+  "workers": 1,
+  "timeout_seconds": 300,
+  "tasks": [
+    {
+      "id": "content-page-renderer-read-20261207",
+      "name": "Read exact shared content-page template and current integration points; no writes",
+      "code": "from __future__ import annotations\nimport hashlib,json,os\nfrom pathlib import Path\nimport sys\nsys.path.insert(0,os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient\n\napi=SiteFilesApiClient.from_environment()\nout=Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"])\nout.mkdir(parents=True,exist_ok=True)\npaths=[\"app/views/content-page.php\",\"app/views/header.php\",\"app/views/footer.php\",\"app/bootstrap.php\",\"app/config/pages.php\",\"app/views/homepage-legacy-content.php\",\"app/views/homepage-legacy-scripts.php\"]\nmeta={}\nfor path in paths:\n data=api.read_bytes(path)\n name=path.replace(\"/\",\"__\")+\".txt\"\n (out/name).write_bytes(data)\n text=data.decode(\"utf-8-sig\",\"replace\")\n meta[path]={\"bytes\":len(data),\"sha256\":hashlib.sha256(data).hexdigest(),\"artifact\":name,\"source\":text}\nreport={\"status\":\"success\",\"files\":meta,\"site_files_modified\":False,\"database_modified\":False,\"credentials_emitted\":False}\n(out/\"content-page-renderer-readonly.json\").write_text(json.dumps({k:{kk:vv for kk,vv in v.items() if kk!=\"source\"} for k,v in meta.items()},ensure_ascii=False,indent=2),encoding=\"utf-8\")\nfor path,item in meta.items():\n print(\"\\\\n===== \"+path+\" =====\")\n print(item[\"source\"][:22000])\nprint(\"\\\\nCONTENT_PAGE_RENDERER_AUDIT=SUCCESS\")\n",
+      "timeout_seconds": 300
+    }
+  ]
+}
