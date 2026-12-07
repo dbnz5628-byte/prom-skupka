@@ -1,0 +1,835 @@
+{
+  "status": "success",
+  "root_listing_keys": [
+    "count",
+    "cursor",
+    "has_more",
+    "items",
+    "limit",
+    "next_cursor",
+    "path",
+    "total"
+  ],
+  "root_listing_sample": [
+    {
+      "name": ".htaccess",
+      "path": ".htaccess",
+      "type": "file",
+      "size": 42,
+      "modified": 1796625398
+    },
+    {
+      "name": "about",
+      "path": "about",
+      "type": "directory",
+      "size": null,
+      "modified": 1796623428
+    },
+    {
+      "name": "app",
+      "path": "app",
+      "type": "directory",
+      "size": null,
+      "modified": 1796623433
+    },
+    {
+      "name": "aprelevka",
+      "path": "aprelevka",
+      "type": "directory",
+      "size": null,
+      "modified": 1796628847
+    },
+    {
+      "name": "assets",
+      "path": "assets",
+      "type": "directory",
+      "size": null,
+      "modified": 1796623419
+    },
+    {
+      "name": "balashiha",
+      "path": "balashiha",
+      "type": "directory",
+      "size": null,
+      "modified": 1796628640
+    },
+    {
+      "name": "bronnitsy",
+      "path": "bronnitsy",
+      "type": "directory",
+      "size": null,
+      "modified": 1796628832
+    },
+    {
+      "name": "chehov",
+      "path": "chehov",
+      "type": "directory",
+      "size": null,
+      "modified": 1796628735
+    },
+    {
+      "name": "chernogolovka",
+      "path": "chernogolovka",
+      "type": "directory",
+      "size": null,
+      "modified": 1796628835
+    },
+    {
+      "name": "cloud-agent",
+      "path": "cloud-agent",
+      "type": "directory",
+      "size": null,
+      "modified": 1796504849
+    },
+    {
+      "name": "config",
+      "path": "config",
+      "type": "directory",
+      "size": null,
+      "modified": 1796551831
+    },
+    {
+      "name": "contacts",
+      "path": "contacts",
+      "type": "directory",
+      "size": null,
+      "modified": 1796623462
+    },
+    {
+      "name": "dedovsk",
+      "path": "dedovsk",
+      "type": "directory",
+      "size": null,
+      "modified": 1796628798
+    },
+    {
+      "name": "dmitrov",
+      "path": "dmitrov",
+      "type": "directory",
+      "size": null,
+      "modified": 1796628732
+    },
+    {
+      "name": "dolgoprudnyy",
+      "path": "dolgoprudnyy",
+      "type": "directory",
+      "size": null,
+      "modified": 1796628701
+    },
+    {
+      "name": "domodedovo",
+      "path": "domodedovo",
+      "type": "directory",
+      "size": null,
+      "modified": 1796628695
+    },
+    {
+      "name": "dubna",
+      "path": "dubna",
+      "type": "directory",
+      "size": null,
+      "modified": 1796628716
+    },
+    {
+      "name": "dzerzhinskiy",
+      "path": "dzerzhinskiy",
+      "type": "directory",
+      "size": null,
+      "modified": 1796628757
+    },
+    {
+      "name": "egorevsk",
+      "path": "egorevsk",
+      "type": "directory",
+      "size": null,
+      "modified": 1796628719
+    },
+    {
+      "name": "elektrogorsk",
+      "path": "elektrogorsk",
+      "type": "directory",
+      "size": null,
+      "modified": 1796628816
+    },
+    {
+      "name": "elektrostal",
+      "path": "elektrostal",
+      "type": "directory",
+      "size": null,
+      "modified": 1796628658
+    },
+    {
+      "name": "elektrougli",
+      "path": "elektrougli",
+      "type": "directory",
+      "size": null,
+      "modified": 1796628844
+    },
+    {
+      "name": "equipment",
+      "path": "equipment",
+      "type": "directory",
+      "size": null,
+      "modified": 1796623472
+    },
+    {
+      "name": "favicon-47706996485.ico",
+      "path": "favicon-47706996485.ico",
+      "type": "file",
+      "size": 63909,
+      "modified": 1796594241
+    },
+    {
+      "name": "favicon-47707029716.ico",
+      "path": "favicon-47707029716.ico",
+      "type": "file",
+      "size": 63909,
+      "modified": 1796594263
+    },
+    {
+      "name": "favicon-47707130167.ico",
+      "path": "favicon-47707130167.ico",
+      "type": "file",
+      "size": 63909,
+      "modified": 1796594320
+    },
+    {
+      "name": "favicon-47707262061.ico",
+      "path": "favicon-47707262061.ico",
+      "type": "file",
+      "size": 63909,
+      "modified": 1796594411
+    },
+    {
+      "name": "favicon.ico",
+      "path": "favicon.ico",
+      "type": "file",
+      "size": 63909,
+      "modified": 1796623801
+    },
+    {
+      "name": "fryazino",
+      "path": "fryazino",
+      "type": "directory",
+      "size": null,
+      "modified": 1796628748
+    },
+    {
+      "name": "gallery",
+      "path": "gallery",
+      "type": "directory",
+      "size": null,
+      "modified": 1796623477
+    },
+    {
+      "name": "geography",
+      "path": "geography",
+      "type": "directory",
+      "size": null,
+      "modified": 1796623479
+    },
+    {
+      "name": "golitsyno",
+      "path": "golitsyno",
+      "type": "directory",
+      "size": null,
+      "modified": 1796628853
+    },
+    {
+      "name": "himki",
+      "path": "himki",
+      "type": "directory",
+      "size": null,
+      "modified": 1796628643
+    },
+    {
+      "name": "hotkovo",
+      "path": "hotkovo",
+      "type": "directory",
+      "size": null,
+      "modified": 1796628829
+    },
+    {
+      "name": "index.html",
+      "path": "index.html",
+      "type": "file",
+      "size": 179274,
+      "modified": 1796632026
+    },
+    {
+      "name": "index.php",
+      "path": "index.php",
+      "type": "file",
+      "size": 771,
+      "modified": 1796625396
+    },
+    {
+      "name": "istra",
+      "path": "istra",
+      "type": "directory",
+      "size": null,
+      "modified": 1796628776
+    },
+    {
+      "name": "ivanteevka",
+      "path": "ivanteevka",
+      "type": "directory",
+      "size": null,
+      "modified": 1796628738
+    },
+    {
+      "name": "kashira",
+      "path": "kashira",
+      "type": "directory",
+      "size": null,
+      "modified": 1796628763
+    },
+    {
+      "name": "klimovsk",
+      "path": "klimovsk",
+      "type": "directory",
+      "size": null,
+      "modified": 1796628745
+    },
+    {
+      "name": "klin",
+      "path": "klin",
+      "type": "directory",
+      "size": null,
+      "modified": 1796628710
+    },
+    {
+      "name": "kolomna",
+      "path": "kolomna",
+      "type": "directory",
+      "size": null,
+      "modified": 1796628661
+    },
+    {
+      "name": "korolev",
+      "path": "korolev",
+      "type": "directory",
+      "size": null,
+      "modified": 1796628649
+    },
+    {
+      "name": "kotelniki",
+      "path": "kotelniki",
+      "type": "directory",
+      "size": null,
+      "modified": 1796628773
+    },
+    {
+      "name": "krasnoarmeysk",
+      "path": "krasnoarmeysk",
+      "type": "directory",
+      "size": null,
+      "modified": 1796628801
+    },
+    {
+      "name": "krasnogorsk",
+      "path": "krasnogorsk",
+      "type": "directory",
+      "size": null,
+      "modified": 1796628674
+    },
+    {
+      "name": "krasnozavodsk",
+      "path": "krasnozavodsk",
+      "type": "directory",
+      "size": null,
+      "modified": 1796628869
+    },
+    {
+      "name": "krasnoznamensk",
+      "path": "krasnoznamensk",
+      "type": "directory",
+      "size": null,
+      "modified": 1796628769
+    },
+    {
+      "name": "kubinka",
+      "path": "kubinka",
+      "type": "directory",
+      "size": null,
+      "modified": 1796628820
+    },
+    {
+      "name": "kurovskoe",
+      "path": "kurovskoe",
+      "type": "directory",
+      "size": null,
+      "modified": 1796628826
+    },
+    {
+      "name": "likino-dulevo",
+      "path": "likino-dulevo",
+      "type": "directory",
+      "size": null,
+      "modified": 1796628792
+    },
+    {
+      "name": "lobnya",
+      "path": "lobnya",
+      "type": "directory",
+      "size": null,
+      "modified": 1796628713
+    },
+    {
+      "name": "losino-petrovskiy",
+      "path": "losino-petrovskiy",
+      "type": "directory",
+      "size": null,
+      "modified": 1796628810
+    },
+    {
+      "name": "luhovitsy",
+      "path": "luhovitsy",
+      "type": "directory",
+      "size": null,
+      "modified": 1796628795
+    },
+    {
+      "name": "lytkarino",
+      "path": "lytkarino",
+      "type": "directory",
+      "size": null,
+      "modified": 1796628751
+    },
+    {
+      "name": "lyubertsy",
+      "path": "lyubertsy",
+      "type": "directory",
+      "size": null,
+      "modified": 1796628652
+    },
+    {
+      "name": "moskovskiy",
+      "path": "moskovskiy",
+      "type": "directory",
+      "size": null,
+      "modified": 1796628850
+    },
+    {
+      "name": "mozhaysk",
+      "path": "mozhaysk",
+      "type": "directory",
+      "size": null,
+      "modified": 1796628789
+    },
+    {
+      "name": "mytishchi",
+      "path": "mytishchi",
+      "type": "directory",
+      "size": null,
+      "modified": 1796628655
+    },
+    {
+      "name": "naro-fominsk",
+      "path": "naro-fominsk",
+      "type": "directory",
+      "size": null,
+      "modified": 1796628729
+    },
+    {
+      "name": "noginsk",
+      "path": "noginsk",
+      "type": "directory",
+      "size": null,
+      "modified": 1796628692
+    },
+    {
+      "name": "odintsovo",
+      "path": "odintsovo",
+      "type": "directory",
+      "size": null,
+      "modified": 1796628664
+    },
+    {
+      "name": "orehovo-zuevo",
+      "path": "orehovo-zuevo",
+      "type": "directory",
+      "size": null,
+      "modified": 1796628677
+    },
+    {
+      "name": "ozery",
+      "path": "ozery",
+      "type": "directory",
+      "size": null,
+      "modified": 1796628804
+    },
+    {
+      "name": "pavlovskiy-posad",
+      "path": "pavlovskiy-posad",
+      "type": "directory",
+      "size": null,
+      "modified": 1796628726
+    },
+    {
+      "name": "peresvet",
+      "path": "peresvet",
+      "type": "directory",
+      "size": null,
+      "modified": 1796628860
+    },
+    {
+      "name": "personal-data-consent",
+      "path": "personal-data-consent",
+      "type": "directory",
+      "size": null,
+      "modified": 1796623482
+    },
+    {
+      "name": "php-site-preview",
+      "path": "php-site-preview",
+      "type": "directory",
+      "size": null,
+      "modified": 1796625576
+    },
+    {
+      "name": "podolsk",
+      "path": "podolsk",
+      "type": "directory",
+      "size": null,
+      "modified": 1796628646
+    },
+    {
+      "name": "prices",
+      "path": "prices",
+      "type": "directory",
+      "size": null,
+      "modified": 1796623484
+    },
+    {
+      "name": "privacy-policy",
+      "path": "privacy-policy",
+      "type": "directory",
+      "size": null,
+      "modified": 1796623487
+    },
+    {
+      "name": "protvino",
+      "path": "protvino",
+      "type": "directory",
+      "size": null,
+      "modified": 1796628766
+    },
+    {
+      "name": "pushchino",
+      "path": "pushchino",
+      "type": "directory",
+      "size": null,
+      "modified": 1796628841
+    },
+    {
+      "name": "pushkino",
+      "path": "pushkino",
+      "type": "directory",
+      "size": null,
+      "modified": 1796628689
+    },
+    {
+      "name": "ramenskoe",
+      "path": "ramenskoe",
+      "type": "directory",
+      "size": null,
+      "modified": 1796628698
+    },
+    {
+      "name": "reutov",
+      "path": "reutov",
+      "type": "directory",
+      "size": null,
+      "modified": 1796628707
+    },
+    {
+      "name": "roshal",
+      "path": "roshal",
+      "type": "directory",
+      "size": null,
+      "modified": 1796628838
+    },
+    {
+      "name": "ruza",
+      "path": "ruza",
+      "type": "directory",
+      "size": null,
+      "modified": 1796628863
+    },
+    {
+      "name": "send-mail.php",
+      "path": "send-mail.php",
+      "type": "file",
+      "size": 13223,
+      "modified": 1796632032
+    },
+    {
+      "name": "sergiev-posad",
+      "path": "sergiev-posad",
+      "type": "directory",
+      "size": null,
+      "modified": 1796628683
+    }
+  ],
+  "top_directories": [
+    "about",
+    "app",
+    "app/config",
+    "app/views",
+    "aprelevka",
+    "assets",
+    "assets/brand",
+    "assets/contact-ui",
+    "assets/css",
+    "assets/equipment-gallery",
+    "assets/images",
+    "assets/js",
+    "balashiha",
+    "bronnitsy",
+    "chehov",
+    "chernogolovka",
+    "cloud-agent",
+    "config",
+    "contacts",
+    "dedovsk",
+    "dmitrov",
+    "dolgoprudnyy",
+    "domodedovo",
+    "dubna",
+    "dzerzhinskiy",
+    "egorevsk",
+    "elektrogorsk",
+    "elektrostal",
+    "elektrougli",
+    "equipment",
+    "equipment/compressors",
+    "equipment/condensers",
+    "equipment/evaporators",
+    "equipment/refrigeration",
+    "fryazino",
+    "gallery",
+    "geography",
+    "golitsyno",
+    "himki",
+    "hotkovo",
+    "istra",
+    "ivanteevka",
+    "kashira",
+    "klimovsk",
+    "klin",
+    "kolomna",
+    "korolev",
+    "kotelniki",
+    "krasnoarmeysk",
+    "krasnogorsk",
+    "krasnozavodsk",
+    "krasnoznamensk",
+    "kubinka",
+    "kurovskoe",
+    "likino-dulevo",
+    "lobnya",
+    "losino-petrovskiy",
+    "luhovitsy",
+    "lytkarino",
+    "lyubertsy",
+    "moskovskiy",
+    "mozhaysk",
+    "mytishchi",
+    "naro-fominsk",
+    "noginsk",
+    "odintsovo",
+    "orehovo-zuevo",
+    "ozery",
+    "pavlovskiy-posad",
+    "peresvet",
+    "personal-data-consent",
+    "php-site-preview",
+    "php-site-preview/about",
+    "php-site-preview/app",
+    "php-site-preview/assets",
+    "php-site-preview/contacts",
+    "php-site-preview/equipment",
+    "php-site-preview/gallery",
+    "php-site-preview/geography",
+    "php-site-preview/personal-data-consent",
+    "php-site-preview/prices",
+    "php-site-preview/privacy-policy",
+    "php-site-preview/services",
+    "php-site-preview/site-owner-info",
+    "php-site-preview/storage",
+    "php-site-preview/uploads",
+    "podolsk",
+    "prices",
+    "privacy-policy",
+    "protvino",
+    "pushchino",
+    "pushkino",
+    "ramenskoe",
+    "reutov",
+    "roshal",
+    "ruza",
+    "sergiev-posad",
+    "serpuhov",
+    "services",
+    "shatura",
+    "shchelkovo",
+    "shcherbinka",
+    "site-owner-info",
+    "solnechnogorsk",
+    "staraya-kupavna",
+    "storage",
+    "storage/backups",
+    "storage/private",
+    "stupino",
+    "taldom",
+    "thank-you",
+    "troitsk",
+    "uploads",
+    "uploads/certificates",
+    "uploads/documents",
+    "uploads/equipment",
+    "uploads/gallery",
+    "vidnoe",
+    "volokolamsk",
+    "voskresensk",
+    "yahroma",
+    "yubileynyy",
+    "zaraysk",
+    "zheleznodorozhnyy",
+    "zhukovskiy",
+    "zvenigorod"
+  ],
+  "relevant_files": [
+    "about/index.php",
+    "app/config/pages.php",
+    "app/views/city-page.php",
+    "app/views/content-page.php",
+    "app/views/footer.php",
+    "app/views/header.php",
+    "app/views/homepage-legacy-content.php",
+    "app/views/homepage-legacy-scripts.php",
+    "app/views/partials/service-area.php",
+    "aprelevka/index.php",
+    "assets/css/homepage-legacy.css",
+    "balashiha/index.php",
+    "bronnitsy/index.php",
+    "chehov/index.php",
+    "chernogolovka/index.php",
+    "contacts/index.php",
+    "dedovsk/index.php",
+    "dmitrov/index.php",
+    "dolgoprudnyy/index.php",
+    "domodedovo/index.php",
+    "dubna/index.php",
+    "dzerzhinskiy/index.php",
+    "egorevsk/index.php",
+    "elektrogorsk/index.php",
+    "elektrostal/index.php",
+    "elektrougli/index.php",
+    "equipment/compressors/index.php",
+    "equipment/condensers/index.php",
+    "equipment/evaporators/index.php",
+    "equipment/index.php",
+    "equipment/refrigeration/index.php",
+    "fryazino/index.php",
+    "gallery/index.php",
+    "geography/index.php",
+    "golitsyno/index.php",
+    "himki/index.php",
+    "hotkovo/index.php",
+    "index.php",
+    "istra/index.php",
+    "ivanteevka/index.php",
+    "kashira/index.php",
+    "klimovsk/index.php",
+    "klin/index.php",
+    "kolomna/index.php",
+    "korolev/index.php",
+    "kotelniki/index.php",
+    "krasnoarmeysk/index.php",
+    "krasnogorsk/index.php",
+    "krasnozavodsk/index.php",
+    "krasnoznamensk/index.php",
+    "kubinka/index.php",
+    "kurovskoe/index.php",
+    "likino-dulevo/index.php",
+    "lobnya/index.php",
+    "losino-petrovskiy/index.php",
+    "luhovitsy/index.php",
+    "lytkarino/index.php",
+    "lyubertsy/index.php",
+    "moskovskiy/index.php",
+    "mozhaysk/index.php",
+    "mytishchi/index.php",
+    "naro-fominsk/index.php",
+    "noginsk/index.php",
+    "odintsovo/index.php",
+    "orehovo-zuevo/index.php",
+    "ozery/index.php",
+    "pavlovskiy-posad/index.php",
+    "peresvet/index.php",
+    "personal-data-consent/index.php",
+    "php-site-preview/about/index.php",
+    "php-site-preview/app/config/pages.php",
+    "php-site-preview/app/views/content-page.php",
+    "php-site-preview/app/views/footer.php",
+    "php-site-preview/app/views/header.php",
+    "php-site-preview/contacts/index.php",
+    "php-site-preview/equipment/compressors/index.php",
+    "php-site-preview/equipment/condensers/index.php",
+    "php-site-preview/equipment/evaporators/index.php",
+    "php-site-preview/equipment/index.php",
+    "php-site-preview/equipment/refrigeration/index.php",
+    "php-site-preview/gallery/index.php",
+    "php-site-preview/geography/index.php",
+    "php-site-preview/index.php",
+    "php-site-preview/personal-data-consent/index.php",
+    "php-site-preview/prices/index.php",
+    "php-site-preview/privacy-policy/index.php",
+    "php-site-preview/services/index.php",
+    "php-site-preview/site-owner-info/index.php",
+    "php-site-preview/storage/backups/root-header-before-home-integration-20261207.php",
+    "podolsk/index.php",
+    "prices/index.php",
+    "privacy-policy/index.php",
+    "protvino/index.php",
+    "pushchino/index.php",
+    "pushkino/index.php",
+    "ramenskoe/index.php",
+    "reutov/index.php",
+    "roshal/index.php",
+    "ruza/index.php",
+    "sergiev-posad/index.php",
+    "serpuhov/index.php",
+    "services/index.php",
+    "shatura/index.php",
+    "shchelkovo/index.php",
+    "shcherbinka/index.php",
+    "site-owner-info/index.php",
+    "solnechnogorsk/index.php",
+    "staraya-kupavna/index.php",
+    "storage/backups/city-pages-shared-area-20261207/content-page-before-all-pages.php",
+    "storage/backups/city-pages-shared-area-20261207/content-page.php",
+    "storage/backups/city-pages-shared-area-20261207/header.php",
+    "storage/backups/city-pages-shared-area-20261207/homepage-legacy-content.php",
+    "storage/backups/city-pages-shared-area-20261207/homepage-legacy-scripts.php",
+    "storage/backups/city-pages-shared-area-20261207/site.css",
+    "stupino/index.php",
+    "taldom/index.php",
+    "thank-you/index.php",
+    "troitsk/index.php",
+    "vidnoe/index.php",
+    "volokolamsk/index.php",
+    "voskresensk/index.php",
+    "yahroma/index.php",
+    "yubileynyy/index.php",
+    "zaraysk/index.php",
+    "zheleznodorozhnyy/index.php",
+    "zhukovskiy/index.php",
+    "zvenigorod/index.php"
+  ],
+  "walk_count": 379,
+  "directory_count": 152,
+  "file_count": 227
+}

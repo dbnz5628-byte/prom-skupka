@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-07T08:51:05.228309+00:00",
+  "finished_at_utc": "2026-12-07T08:51:08.380143+00:00",
+  "total_duration_seconds": 3.151,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "site-tree-read-20261207-r2",
+      "name": "Inventory relevant site files without modifying them",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 240,
+      "duration_seconds": 3.14,
+      "started_at_utc": "2026-12-07T08:51:05.238133+00:00",
+      "finished_at_utc": "2026-12-07T08:51:08.378119+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\site-tree-read-20261207-r2\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/site-tree-read-20261207-r2/workspace",
+      "stdout": "tasks/site-tree-read-20261207-r2/stdout.log",
+      "stderr": "tasks/site-tree-read-20261207-r2/stderr.log",
+      "artifacts": [
+        "tasks/site-tree-read-20261207-r2/artifacts/site-tree-summary.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
