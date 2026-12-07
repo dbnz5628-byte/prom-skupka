@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "b4cff74336e7d86d868b707be8342a3332f80f9d",
+  "run_id": "47797592166",
+  "manifests": [
+    {
+      "path": "inbox/upgrade-elektrostal-city-landing-20261207.json",
+      "name": "Create isolated Elektrostal city landing page as first city SEO template",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 600,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}

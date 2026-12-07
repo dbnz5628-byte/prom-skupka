@@ -1,0 +1,22 @@
+{
+  "id": "deploy-elektrostal-city-page",
+  "name": "Back up current route, add unique Elektrostal template and local SEO content, publish and verify",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 540,
+  "duration_seconds": 18.546,
+  "started_at_utc": "2026-12-07T10:11:45.764163+00:00",
+  "finished_at_utc": "2026-12-07T10:12:04.310319+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\deploy-elektrostal-city-page\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/deploy-elektrostal-city-page/workspace",
+  "stdout": "tasks/deploy-elektrostal-city-page/stdout.log",
+  "stderr": "tasks/deploy-elektrostal-city-page/stderr.log",
+  "artifacts": [],
+  "error": "Task process exited with code 1."
+}
