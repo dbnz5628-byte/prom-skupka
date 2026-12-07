@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "746a4a03f6b55f258c0adc45ac3951688d7260a8",
+  "run_id": "47805841568",
+  "manifests": [
+    {
+      "path": "inbox/preflight-city-pages-expansion-20261207.json",
+      "name": "Read-only Site Handler preflight before rebuilding remaining city landing pages",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 180,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}
