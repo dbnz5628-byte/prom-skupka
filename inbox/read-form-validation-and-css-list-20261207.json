@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Read form validation and target CSS directories before the isolated city page edit",
+  "workers": 1,
+  "timeout_seconds": 150,
+  "tasks": [
+    {
+      "id": "read-form-css",
+      "name": "Read form handler fields, list CSS and recheck Elektrostal entry SHA",
+      "code": "from __future__ import annotations\nimport json, os, sys\nfrom pathlib import Path\nsys.path.insert(0, os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient\napi=SiteFilesApiClient.from_environment()\nresult={}\nraw=api.read_bytes(\"send-mail.php\").decode(\"utf-8-sig\",errors=\"replace\")\nlines=raw.splitlines()\nhits=[i for i,line in enumerate(lines) if any(s in line.lower() for s in [\"form_type\",\"equipment_quote\",\"consent\",\"attachments\",\"company_website\",\"source_page\",\"city\",\"model\",\"condition\"])]\nkeep=set()\nfor i in hits:\n keep.update(range(max(0,i-3),min(len(lines),i+5)))\nresult[\"send_mail_excerpt\"]=\"\\n\".join(f\"{i+1}: {lines[i]}\" for i in sorted(keep))\nresult[\"css_files\"]=api.list_dir(\"assets/css\",limit=200,cursor=0)\nresult[\"views_entries\"]=api.list_dir(\"app/views\",limit=100,cursor=0)\nresult[\"old_index_sha256\"]=api.hash(\"elektrostal/index.php\")\nresult[\"old_index_text\"]=api.read_bytes(\"elektrostal/index.php\").decode(\"utf-8-sig\",errors=\"replace\")\nout=Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"]); out.mkdir(parents=True,exist_ok=True)\n(out/\"form-and-css-inspection.json\").write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding=\"utf-8\")\nprint(json.dumps(result,ensure_ascii=False,indent=2)[:25000])\nprint(\"TASK_FINISHED\")\n",
+      "timeout_seconds": 120
+    }
+  ]
+}
