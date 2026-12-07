@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "8f8a73104b3b14e68327ec2502a51f28ea16a66f",
+  "run_id": "47830250317",
+  "manifests": [
+    {
+      "path": "inbox/seo-canonical-alias-investigation-20261207-01.json",
+      "name": "Read-only inspection of renamed .htaccess, site root and canonical aliases",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 300,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}

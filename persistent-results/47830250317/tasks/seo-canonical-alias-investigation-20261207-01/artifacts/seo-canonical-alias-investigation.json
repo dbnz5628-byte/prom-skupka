@@ -1,0 +1,627 @@
+{
+  "root_listing": [
+    {
+      "name": ".htaccess0",
+      "path": ".htaccess0",
+      "type": "file",
+      "size": 660
+    },
+    {
+      "name": "about",
+      "path": "about",
+      "type": "directory"
+    },
+    {
+      "name": "app",
+      "path": "app",
+      "type": "directory"
+    },
+    {
+      "name": "aprelevka",
+      "path": "aprelevka",
+      "type": "directory"
+    },
+    {
+      "name": "assets",
+      "path": "assets",
+      "type": "directory"
+    },
+    {
+      "name": "balashiha",
+      "path": "balashiha",
+      "type": "directory"
+    },
+    {
+      "name": "bronnitsy",
+      "path": "bronnitsy",
+      "type": "directory"
+    },
+    {
+      "name": "chehov",
+      "path": "chehov",
+      "type": "directory"
+    },
+    {
+      "name": "chernogolovka",
+      "path": "chernogolovka",
+      "type": "directory"
+    },
+    {
+      "name": "cloud-agent",
+      "path": "cloud-agent",
+      "type": "directory"
+    },
+    {
+      "name": "config",
+      "path": "config",
+      "type": "directory"
+    },
+    {
+      "name": "contacts",
+      "path": "contacts",
+      "type": "directory"
+    },
+    {
+      "name": "dedovsk",
+      "path": "dedovsk",
+      "type": "directory"
+    },
+    {
+      "name": "dmitrov",
+      "path": "dmitrov",
+      "type": "directory"
+    },
+    {
+      "name": "dolgoprudnyy",
+      "path": "dolgoprudnyy",
+      "type": "directory"
+    },
+    {
+      "name": "domodedovo",
+      "path": "domodedovo",
+      "type": "directory"
+    },
+    {
+      "name": "dubna",
+      "path": "dubna",
+      "type": "directory"
+    },
+    {
+      "name": "dzerzhinskiy",
+      "path": "dzerzhinskiy",
+      "type": "directory"
+    },
+    {
+      "name": "egorevsk",
+      "path": "egorevsk",
+      "type": "directory"
+    },
+    {
+      "name": "elektrogorsk",
+      "path": "elektrogorsk",
+      "type": "directory"
+    },
+    {
+      "name": "elektrostal",
+      "path": "elektrostal",
+      "type": "directory"
+    },
+    {
+      "name": "elektrougli",
+      "path": "elektrougli",
+      "type": "directory"
+    },
+    {
+      "name": "equipment",
+      "path": "equipment",
+      "type": "directory"
+    },
+    {
+      "name": "favicon-47706996485.ico",
+      "path": "favicon-47706996485.ico",
+      "type": "file",
+      "size": 63909
+    },
+    {
+      "name": "favicon-47707029716.ico",
+      "path": "favicon-47707029716.ico",
+      "type": "file",
+      "size": 63909
+    },
+    {
+      "name": "favicon-47707130167.ico",
+      "path": "favicon-47707130167.ico",
+      "type": "file",
+      "size": 63909
+    },
+    {
+      "name": "favicon-47707262061.ico",
+      "path": "favicon-47707262061.ico",
+      "type": "file",
+      "size": 63909
+    },
+    {
+      "name": "favicon.ico",
+      "path": "favicon.ico",
+      "type": "file",
+      "size": 63909
+    },
+    {
+      "name": "fryazino",
+      "path": "fryazino",
+      "type": "directory"
+    },
+    {
+      "name": "gallery",
+      "path": "gallery",
+      "type": "directory"
+    },
+    {
+      "name": "geography",
+      "path": "geography",
+      "type": "directory"
+    },
+    {
+      "name": "golitsyno",
+      "path": "golitsyno",
+      "type": "directory"
+    },
+    {
+      "name": "himki",
+      "path": "himki",
+      "type": "directory"
+    },
+    {
+      "name": "hotkovo",
+      "path": "hotkovo",
+      "type": "directory"
+    },
+    {
+      "name": "index.html",
+      "path": "index.html",
+      "type": "file",
+      "size": 179436
+    },
+    {
+      "name": "index.php",
+      "path": "index.php",
+      "type": "file",
+      "size": 3094
+    },
+    {
+      "name": "istra",
+      "path": "istra",
+      "type": "directory"
+    },
+    {
+      "name": "ivanteevka",
+      "path": "ivanteevka",
+      "type": "directory"
+    },
+    {
+      "name": "kashira",
+      "path": "kashira",
+      "type": "directory"
+    },
+    {
+      "name": "klimovsk",
+      "path": "klimovsk",
+      "type": "directory"
+    },
+    {
+      "name": "klin",
+      "path": "klin",
+      "type": "directory"
+    },
+    {
+      "name": "kolomna",
+      "path": "kolomna",
+      "type": "directory"
+    },
+    {
+      "name": "korolev",
+      "path": "korolev",
+      "type": "directory"
+    },
+    {
+      "name": "kotelniki",
+      "path": "kotelniki",
+      "type": "directory"
+    },
+    {
+      "name": "krasnoarmeysk",
+      "path": "krasnoarmeysk",
+      "type": "directory"
+    },
+    {
+      "name": "krasnogorsk",
+      "path": "krasnogorsk",
+      "type": "directory"
+    },
+    {
+      "name": "krasnozavodsk",
+      "path": "krasnozavodsk",
+      "type": "directory"
+    },
+    {
+      "name": "krasnoznamensk",
+      "path": "krasnoznamensk",
+      "type": "directory"
+    },
+    {
+      "name": "kubinka",
+      "path": "kubinka",
+      "type": "directory"
+    },
+    {
+      "name": "kurovskoe",
+      "path": "kurovskoe",
+      "type": "directory"
+    },
+    {
+      "name": "likino-dulevo",
+      "path": "likino-dulevo",
+      "type": "directory"
+    },
+    {
+      "name": "lobnya",
+      "path": "lobnya",
+      "type": "directory"
+    },
+    {
+      "name": "losino-petrovskiy",
+      "path": "losino-petrovskiy",
+      "type": "directory"
+    },
+    {
+      "name": "luhovitsy",
+      "path": "luhovitsy",
+      "type": "directory"
+    },
+    {
+      "name": "lytkarino",
+      "path": "lytkarino",
+      "type": "directory"
+    },
+    {
+      "name": "lyubertsy",
+      "path": "lyubertsy",
+      "type": "directory"
+    },
+    {
+      "name": "moskovskiy",
+      "path": "moskovskiy",
+      "type": "directory"
+    },
+    {
+      "name": "mozhaysk",
+      "path": "mozhaysk",
+      "type": "directory"
+    },
+    {
+      "name": "mytishchi",
+      "path": "mytishchi",
+      "type": "directory"
+    },
+    {
+      "name": "naro-fominsk",
+      "path": "naro-fominsk",
+      "type": "directory"
+    },
+    {
+      "name": "noginsk",
+      "path": "noginsk",
+      "type": "directory"
+    },
+    {
+      "name": "odintsovo",
+      "path": "odintsovo",
+      "type": "directory"
+    },
+    {
+      "name": "orehovo-zuevo",
+      "path": "orehovo-zuevo",
+      "type": "directory"
+    },
+    {
+      "name": "ozery",
+      "path": "ozery",
+      "type": "directory"
+    },
+    {
+      "name": "pavlovskiy-posad",
+      "path": "pavlovskiy-posad",
+      "type": "directory"
+    },
+    {
+      "name": "peresvet",
+      "path": "peresvet",
+      "type": "directory"
+    },
+    {
+      "name": "personal-data-consent",
+      "path": "personal-data-consent",
+      "type": "directory"
+    },
+    {
+      "name": "php-site-preview",
+      "path": "php-site-preview",
+      "type": "directory"
+    },
+    {
+      "name": "podolsk",
+      "path": "podolsk",
+      "type": "directory"
+    },
+    {
+      "name": "prices",
+      "path": "prices",
+      "type": "directory"
+    },
+    {
+      "name": "privacy-policy",
+      "path": "privacy-policy",
+      "type": "directory"
+    },
+    {
+      "name": "protvino",
+      "path": "protvino",
+      "type": "directory"
+    },
+    {
+      "name": "pushchino",
+      "path": "pushchino",
+      "type": "directory"
+    },
+    {
+      "name": "pushkino",
+      "path": "pushkino",
+      "type": "directory"
+    },
+    {
+      "name": "ramenskoe",
+      "path": "ramenskoe",
+      "type": "directory"
+    },
+    {
+      "name": "reutov",
+      "path": "reutov",
+      "type": "directory"
+    },
+    {
+      "name": "robots.txt",
+      "path": "robots.txt",
+      "type": "file",
+      "size": 68
+    },
+    {
+      "name": "roshal",
+      "path": "roshal",
+      "type": "directory"
+    },
+    {
+      "name": "ruza",
+      "path": "ruza",
+      "type": "directory"
+    },
+    {
+      "name": "send-mail.php",
+      "path": "send-mail.php",
+      "type": "file",
+      "size": 13223
+    },
+    {
+      "name": "sergiev-posad",
+      "path": "sergiev-posad",
+      "type": "directory"
+    },
+    {
+      "name": "serpuhov",
+      "path": "serpuhov",
+      "type": "directory"
+    },
+    {
+      "name": "services",
+      "path": "services",
+      "type": "directory"
+    },
+    {
+      "name": "shatura",
+      "path": "shatura",
+      "type": "directory"
+    },
+    {
+      "name": "shchelkovo",
+      "path": "shchelkovo",
+      "type": "directory"
+    },
+    {
+      "name": "shcherbinka",
+      "path": "shcherbinka",
+      "type": "directory"
+    },
+    {
+      "name": "site-owner-info",
+      "path": "site-owner-info",
+      "type": "directory"
+    },
+    {
+      "name": "sitemap.html",
+      "path": "sitemap.html",
+      "type": "file",
+      "size": 21020
+    },
+    {
+      "name": "sitemap.xml",
+      "path": "sitemap.xml",
+      "type": "file",
+      "size": 9746
+    },
+    {
+      "name": "solnechnogorsk",
+      "path": "solnechnogorsk",
+      "type": "directory"
+    },
+    {
+      "name": "staraya-kupavna",
+      "path": "staraya-kupavna",
+      "type": "directory"
+    },
+    {
+      "name": "storage",
+      "path": "storage",
+      "type": "directory"
+    },
+    {
+      "name": "stupino",
+      "path": "stupino",
+      "type": "directory"
+    },
+    {
+      "name": "taldom",
+      "path": "taldom",
+      "type": "directory"
+    },
+    {
+      "name": "thank-you",
+      "path": "thank-you",
+      "type": "directory"
+    },
+    {
+      "name": "troitsk",
+      "path": "troitsk",
+      "type": "directory"
+    },
+    {
+      "name": "uploads",
+      "path": "uploads",
+      "type": "directory"
+    },
+    {
+      "name": "vidnoe",
+      "path": "vidnoe",
+      "type": "directory"
+    },
+    {
+      "name": "volokolamsk",
+      "path": "volokolamsk",
+      "type": "directory"
+    },
+    {
+      "name": "voskresensk",
+      "path": "voskresensk",
+      "type": "directory"
+    },
+    {
+      "name": "yahroma",
+      "path": "yahroma",
+      "type": "directory"
+    },
+    {
+      "name": "yubileynyy",
+      "path": "yubileynyy",
+      "type": "directory"
+    },
+    {
+      "name": "zaraysk",
+      "path": "zaraysk",
+      "type": "directory"
+    },
+    {
+      "name": "zheleznodorozhnyy",
+      "path": "zheleznodorozhnyy",
+      "type": "directory"
+    },
+    {
+      "name": "zhukovskiy",
+      "path": "zhukovskiy",
+      "type": "directory"
+    },
+    {
+      "name": "zvenigorod",
+      "path": "zvenigorod",
+      "type": "directory"
+    }
+  ],
+  "htaccess_candidates": {
+    ".htaccess": {
+      "exists": false
+    },
+    ".htaccess0": {
+      "exists": true,
+      "stat": {
+        "type": "file",
+        "size": 660
+      },
+      "content_utf8": "Options -Indexes\nDirectoryIndex index.php\n\n<IfModule mod_rewrite.c>\n    RewriteEngine On\n\n    # One canonical origin: HTTPS without www.\n    RewriteCond %{HTTPS} !=on [OR]\n    RewriteCond %{HTTP_HOST} ^www\\.prom-skupka\\.ru$ [NC]\n    RewriteRule ^ https://prom-skupka.ru%{REQUEST_URI} [R=301,L,NE]\n\n    # Collapse direct requests for default documents to their directory URL.\n    RewriteCond %{THE_REQUEST} \\s/+index\\.html(?:[?\\s]|$) [NC]\n    RewriteRule ^index\\.html$ https://prom-skupka.ru/ [R=301,L,NE]\n\n    RewriteCond %{THE_REQUEST} \\s/+(.*/)?index\\.php(?:[?\\s]|$) [NC]\n    RewriteRule ^(.*/)?index\\.php$ https://prom-skupka.ru/$1 [R=301,L,NE]\n</IfModule>\n"
+    },
+    ".ht.access0": {
+      "exists": false
+    },
+    "htaccess0": {
+      "exists": false
+    },
+    "ht.access0": {
+      "exists": false
+    }
+  },
+  "alias_canonical_metadata": {
+    "https://prom-skupka.ru/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/",
+      "canonical": [
+        "https://prom-skupka.ru/"
+      ],
+      "robots": "index,follow",
+      "title": "Выкуп промышленного холодильного оборудования — prom-skupka"
+    },
+    "http://prom-skupka.ru/": {
+      "status": 200,
+      "final_url": "http://prom-skupka.ru/",
+      "canonical": [
+        "https://prom-skupka.ru/"
+      ],
+      "robots": "index,follow",
+      "title": "Выкуп промышленного холодильного оборудования — prom-skupka"
+    },
+    "https://www.prom-skupka.ru/": {
+      "status": 200,
+      "final_url": "https://www.prom-skupka.ru/",
+      "canonical": [
+        "https://prom-skupka.ru/"
+      ],
+      "robots": "index,follow",
+      "title": "Выкуп промышленного холодильного оборудования — prom-skupka"
+    },
+    "http://www.prom-skupka.ru/": {
+      "status": 200,
+      "final_url": "http://www.prom-skupka.ru/",
+      "canonical": [
+        "https://prom-skupka.ru/"
+      ],
+      "robots": "index,follow",
+      "title": "Выкуп промышленного холодильного оборудования — prom-skupka"
+    },
+    "https://prom-skupka.ru/index.html": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/index.html",
+      "canonical": [
+        "https://prom-skupka.ru/"
+      ],
+      "robots": "",
+      "title": "Выкуп промышленного холодильного оборудования — prom-skupka"
+    },
+    "https://prom-skupka.ru/index.php": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/index.php",
+      "canonical": [
+        "https://prom-skupka.ru/"
+      ],
+      "robots": "index,follow",
+      "title": "Выкуп промышленного холодильного оборудования — prom-skupka"
+    }
+  },
+  "robots_txt": "User-agent: *\nAllow: /\n\nSitemap: https://prom-skupka.ru/sitemap.xml\n",
+  "database_modified": false,
+  "site_files_modified": false
+}
