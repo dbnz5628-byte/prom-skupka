@@ -1,0 +1,60 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnz5628-byte/prom-skupka",
+  "run_id": "47824359155",
+  "run_attempt": 1,
+  "source_commit": "3bf3f94e744fdedb051a46f0bda58c00f7942f6b",
+  "results_branch": "sandbox-results/run-47824359155-attempt-1",
+  "published_at_utc": "2026-12-07T12:52:11.459289+00:00",
+  "persisted_file_count": 8,
+  "persisted_bytes": 38560,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 533,
+      "sha256": "89af2f1e35999a2dc11ad2a0ba1338de5a572846ebf8c93f8b3715e0671970f5"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1598,
+      "sha256": "753fdc3d1ced501a4394387cb06e17eb98b4c60ec925767f210f7af08e90c86c"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 936,
+      "sha256": "fc358b47a8a5898f8cf502afb897d4f47efbdbaa90f0df2d883688c5fb4ec82d"
+    },
+    {
+      "path": "tasks/seo-core-metadata-html-sitemap-deploy-20261207-retry2/artifacts/seo-deployment-report.json",
+      "size_bytes": 4590,
+      "sha256": "fa9a060019de7cecb48b596e84dcc7b4e0dfc345014a5178dbf5b29ffd169009"
+    },
+    {
+      "path": "tasks/seo-core-metadata-html-sitemap-deploy-20261207-retry2/result.json",
+      "size_bytes": 1094,
+      "sha256": "fe46d8a76de3150d9ccf0adb48ed2139115d9426ad4efaf93ba3e1c9c694c954"
+    },
+    {
+      "path": "tasks/seo-core-metadata-html-sitemap-deploy-20261207-retry2/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/seo-core-metadata-html-sitemap-deploy-20261207-retry2/stdout.log",
+      "size_bytes": 4592,
+      "sha256": "45f474d7d9b481c9d5170402ad836c4885c954d978330f03f682dfb091c8de27"
+    },
+    {
+      "path": "tasks/seo-core-metadata-html-sitemap-deploy-20261207-retry2/workspace/_cloud_task.py",
+      "size_bytes": 25217,
+      "sha256": "4691f2c6f6c7974439860a3f0837dd93f7b10a6b014839519d19a02e619e67c1"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47824359155"
+}

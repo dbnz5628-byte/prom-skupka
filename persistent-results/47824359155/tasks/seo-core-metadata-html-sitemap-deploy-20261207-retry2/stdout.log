@@ -1,0 +1,112 @@
+{
+  "status": "success",
+  "site": "https://prom-skupka.ru",
+  "database_modified": false,
+  "files_modified": [
+    "app/views/header.php",
+    "app/views/content-page.php",
+    "app/views/footer.php",
+    "index.php",
+    "sitemap.html"
+  ],
+  "files_backed_up": {
+    "app/views/header.php": {
+      "backup_path": "storage/backups/seo-technical-files-20261207/app__views__header.php.bak",
+      "sha256_before": "32bed5b4224ebba15f097da260d4ccc6e14978613d5b02892e708bff225d74c4",
+      "sha256_backup": "32bed5b4224ebba15f097da260d4ccc6e14978613d5b02892e708bff225d74c4"
+    },
+    "app/views/content-page.php": {
+      "backup_path": "storage/backups/seo-technical-files-20261207/app__views__content-page.php.bak",
+      "sha256_before": "569f34479f0198fa75e938e387f049e2e33ac14a522a4ecdc903ae808de63b63",
+      "sha256_backup": "569f34479f0198fa75e938e387f049e2e33ac14a522a4ecdc903ae808de63b63"
+    },
+    "app/views/footer.php": {
+      "backup_path": "storage/backups/seo-technical-files-20261207/app__views__footer.php.bak",
+      "sha256_before": "e612f9599183f651d5b696f4488c527f570a4b6ce4679cad00b5c262feffcb8b",
+      "sha256_backup": "e612f9599183f651d5b696f4488c527f570a4b6ce4679cad00b5c262feffcb8b"
+    },
+    "index.php": {
+      "backup_path": "storage/backups/seo-technical-files-20261207/index.php.bak",
+      "sha256_before": "54fa20d0c803995e6e9bb7d930d3be5c0be88b8416b9a7e1f76b8bffbef4f276",
+      "sha256_backup": "54fa20d0c803995e6e9bb7d930d3be5c0be88b8416b9a7e1f76b8bffbef4f276"
+    }
+  },
+  "write_results": {
+    "app/views/header.php": {
+      "size_bytes": 6155,
+      "sha256": "fe981206db5805705a559d3032f55226d352bb0ea67cd1db35ef402889b165f7",
+      "write_result": {
+        "path": "app/views/header.php",
+        "operation": "write",
+        "bytes": 6155,
+        "sha256": "fe981206db5805705a559d3032f55226d352bb0ea67cd1db35ef402889b165f7",
+        "backup": "private-backups/app/views/header.20261207_155203.5d864faf.php.bak"
+      },
+      "readback_verified": true
+    },
+    "app/views/content-page.php": {
+      "size_bytes": 12220,
+      "sha256": "451c93ba6a46a855ff2ba3860711fe5853375575ff5aa99b2ee8779a44482dbc",
+      "write_result": {
+        "path": "app/views/content-page.php",
+        "operation": "write",
+        "bytes": 12220,
+        "sha256": "451c93ba6a46a855ff2ba3860711fe5853375575ff5aa99b2ee8779a44482dbc",
+        "backup": "private-backups/app/views/content-page.20261207_155204.377f330b.php.bak"
+      },
+      "readback_verified": true
+    },
+    "app/views/footer.php": {
+      "size_bytes": 4271,
+      "sha256": "8b64668dcba1ab37f983ca0bf318a0d25d0d401a0ac9ff3fc85845190e3ecd2d",
+      "write_result": {
+        "path": "app/views/footer.php",
+        "operation": "write",
+        "bytes": 4271,
+        "sha256": "8b64668dcba1ab37f983ca0bf318a0d25d0d401a0ac9ff3fc85845190e3ecd2d",
+        "backup": "private-backups/app/views/footer.20261207_155205.c54f6f09.php.bak"
+      },
+      "readback_verified": true
+    },
+    "index.php": {
+      "size_bytes": 3094,
+      "sha256": "2ecff40e01b0b8ff79c698f306286a391f2158f9d0035c774f70deb95a5fe714",
+      "write_result": {
+        "path": "index.php",
+        "operation": "write",
+        "bytes": 3094,
+        "sha256": "2ecff40e01b0b8ff79c698f306286a391f2158f9d0035c774f70deb95a5fe714",
+        "backup": "private-backups/index.20261207_155206.e55b9fc8.php.bak"
+      },
+      "readback_verified": true
+    },
+    "sitemap.html": {
+      "size_bytes": 21020,
+      "sha256": "6e2cdbcdcc55769527dc0ab6ff22424055e0c9d008de1a62b972815b37ba9b01",
+      "write_result": {
+        "path": "sitemap.html",
+        "operation": "write",
+        "bytes": 21020,
+        "sha256": "6e2cdbcdcc55769527dc0ab6ff22424055e0c9d008de1a62b972815b37ba9b01",
+        "backup": null
+      },
+      "readback_verified": true
+    }
+  },
+  "html_sitemap": {
+    "url": "https://prom-skupka.ru/sitemap.html",
+    "url_count": 95,
+    "groups": {
+      "Основные разделы": 8,
+      "Оборудование": 8,
+      "Города обслуживания": 76,
+      "Документы": 3,
+      "Другие страницы": 0
+    },
+    "source_xml_url_count": 95,
+    "source_xml_sha256_before_after_equal": true
+  },
+  "robots_txt_sha256": "00ee1aaaaaca52fec76bb93f00f7943307270afbda59d3170b2122310d26c9d2",
+  "xml_sitemap_sha256": "d306691d18103bb1ce3f309319320eaa0ad6621b3ec83b0542e641192e95f619",
+  "yandex_metrika_init_occurrences_in_shared_header": 1
+}
