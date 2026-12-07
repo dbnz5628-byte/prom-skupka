@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "4182628e1caf967c2db4409d007cc5cf2dc254bf",
+  "run_id": "47783715316",
+  "manifests": [
+    {
+      "path": "inbox/site-preflight-20261207-geography.json",
+      "name": "Read-only Cloud Sandbox and Site Handler preflight before contacts/geography redesign",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 300,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}
