@@ -1,0 +1,7 @@
+{
+  "status": "failed",
+  "error_type": "ValueError",
+  "error": "Task inspect-elektrostal-seo contains invalid inline Python: invalid syntax (<task:inspect-elektrostal-seo>, line 98)",
+  "source_commit": "71c585b44c12697d44ec86c3b9dd4e9d6675b625",
+  "run_id": "47803065898"
+}
