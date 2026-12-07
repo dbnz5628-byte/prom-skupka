@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-07T12:57:51.679297+00:00",
+  "finished_at_utc": "2026-12-07T12:58:08.499223+00:00",
+  "total_duration_seconds": 16.82,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "seo-final-host-and-private-path-check-20261207-01",
+      "name": "Verify host redirects, index aliases, protected paths and attempt responsive browser test when installed",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 250,
+      "duration_seconds": 16.812,
+      "started_at_utc": "2026-12-07T12:57:51.685321+00:00",
+      "finished_at_utc": "2026-12-07T12:58:08.498421+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\seo-final-host-and-private-path-check-20261207-01\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/seo-final-host-and-private-path-check-20261207-01/workspace",
+      "stdout": "tasks/seo-final-host-and-private-path-check-20261207-01/stdout.log",
+      "stderr": "tasks/seo-final-host-and-private-path-check-20261207-01/stderr.log",
+      "artifacts": [
+        "tasks/seo-final-host-and-private-path-check-20261207-01/artifacts/seo-canonical-and-security-check.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

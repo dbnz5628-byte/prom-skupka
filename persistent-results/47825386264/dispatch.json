@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "efd1d2f80c594f24ae7e38d27647c46baf40d583",
+  "run_id": "47825386264",
+  "manifests": [
+    {
+      "path": "inbox/seo-final-host-and-private-path-check-20261207-01.json",
+      "name": "Final canonical host, private path and available browser checks",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 300,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}

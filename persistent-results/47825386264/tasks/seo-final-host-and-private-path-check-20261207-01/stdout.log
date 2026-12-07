@@ -1,0 +1,103 @@
+{
+  "domain_variants_and_private_paths": {
+    "http://prom-skupka.ru/": {
+      "status": 200,
+      "final_url": "http://prom-skupka.ru/",
+      "content_type": "text/html; charset=UTF-8",
+      "x_robots_tag": null,
+      "meta_noindex": false
+    },
+    "https://www.prom-skupka.ru/": {
+      "status": 200,
+      "final_url": "https://www.prom-skupka.ru/",
+      "content_type": "text/html; charset=UTF-8",
+      "x_robots_tag": null,
+      "meta_noindex": false
+    },
+    "http://www.prom-skupka.ru/": {
+      "status": 200,
+      "final_url": "http://www.prom-skupka.ru/",
+      "content_type": "text/html; charset=UTF-8",
+      "x_robots_tag": null,
+      "meta_noindex": false
+    },
+    "https://prom-skupka.ru/index.html": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/index.html",
+      "content_type": "text/html; charset=utf-8",
+      "x_robots_tag": null,
+      "meta_noindex": false
+    },
+    "https://prom-skupka.ru/index.php": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/index.php",
+      "content_type": "text/html; charset=UTF-8",
+      "x_robots_tag": null,
+      "meta_noindex": false
+    },
+    "https://prom-skupka.ru/services/index.php": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/services/index.php",
+      "content_type": "text/html; charset=UTF-8",
+      "x_robots_tag": null,
+      "meta_noindex": false
+    },
+    "https://prom-skupka.ru/php-site-preview/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/php-site-preview/",
+      "content_type": "text/html; charset=UTF-8",
+      "x_robots_tag": null,
+      "meta_noindex": true
+    },
+    "https://prom-skupka.ru/app/bootstrap.php": {
+      "status": 403,
+      "final_url": "https://prom-skupka.ru/app/bootstrap.php",
+      "content_type": "text/html; charset=iso-8859-1"
+    },
+    "https://prom-skupka.ru/app/config/pages.php": {
+      "status": 403,
+      "final_url": "https://prom-skupka.ru/app/config/pages.php",
+      "content_type": "text/html; charset=iso-8859-1"
+    },
+    "https://prom-skupka.ru/config/site.php": {
+      "status": 403,
+      "final_url": "https://prom-skupka.ru/config/site.php",
+      "content_type": "text/html; charset=iso-8859-1"
+    },
+    "https://prom-skupka.ru/storage/backups/seo-technical-files-20261207/app__views__header.php.bak": {
+      "status": 403,
+      "final_url": "https://prom-skupka.ru/storage/backups/seo-technical-files-20261207/app__views__header.php.bak",
+      "content_type": "text/html; charset=iso-8859-1"
+    }
+  },
+  "browser_responsive_check": {
+    "status": "success",
+    "executable": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+    "checks": {
+      "/sitemap.html": {
+        "status": 200,
+        "mobile": {
+          "w": 390,
+          "sw": 390
+        },
+        "desktop": {
+          "w": 1440,
+          "sw": 1440
+        },
+        "no_horizontal_overflow": true
+      },
+      "/": {
+        "status": 200,
+        "mobile": {
+          "w": 390,
+          "sw": 390
+        },
+        "desktop": {
+          "w": 1440,
+          "sw": 1440
+        },
+        "no_horizontal_overflow": true
+      }
+    }
+  }
+}
