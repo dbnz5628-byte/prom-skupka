@@ -1,0 +1,35 @@
+{
+  "status": "restored_original_homepage",
+  "preflight": {
+    "handler_version": "2.5.0",
+    "site_files_api_reachable": true,
+    "database_feature": false,
+    "homepage_before_restore": {
+      "http_status": 200,
+      "title_before_restore": "Главная — PROM-SKUPKA"
+    }
+  },
+  "removed_only": [
+    ".htaccess",
+    "index.php"
+  ],
+  "original_index_html_preserved": true,
+  "original_index_html_sha256": "95fdf1f984e6a83fc219ea65fabd4833a4d97da837d6cd2a1511000ef78802e1",
+  "live_homepage_response_sha256": "95fdf1f984e6a83fc219ea65fabd4833a4d97da837d6cd2a1511000ef78802e1",
+  "live_response_matches_original_byte_for_byte": true,
+  "homepage_http_status": 200,
+  "homepage_title": "Выкуп промышленного холодильного оборудования — prom-skupka",
+  "homepage_h1": [
+    "Купим дорого промышленное холодильное оборудование"
+  ],
+  "homepage_body_text_characters": 8935,
+  "mobile_http_status": 200,
+  "mobile_has_horizontal_overflow": false,
+  "server_backup_path": "php-site-preview/storage/backups/root-index-before-migration-20261207.html",
+  "server_backup_sha256": "95fdf1f984e6a83fc219ea65fabd4833a4d97da837d6cd2a1511000ef78802e1",
+  "site_handler_updater_sha256": "d1243b87786200a5650504352db85b53a7480fcca4033d8f1a7a73a87a8b929b",
+  "cloud_agent_modified": false,
+  "config_directory_modified": false,
+  "database_modified": false,
+  "php_page_files_preserved": true
+}

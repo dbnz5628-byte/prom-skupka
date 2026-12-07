@@ -1,0 +1,43 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-07T06:14:54.886303+00:00",
+  "finished_at_utc": "2026-12-07T06:15:16.229912+00:00",
+  "total_duration_seconds": 21.343,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "restore-original-homepage-20261207",
+      "name": "Verify saved original, remove only migration root entry files, and verify exact byte-for-byte original homepage",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 540,
+      "duration_seconds": 21.333,
+      "started_at_utc": "2026-12-07T06:14:54.894078+00:00",
+      "finished_at_utc": "2026-12-07T06:15:16.228661+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\restore-original-homepage-20261207\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/restore-original-homepage-20261207/workspace",
+      "stdout": "tasks/restore-original-homepage-20261207/stdout.log",
+      "stderr": "tasks/restore-original-homepage-20261207/stderr.log",
+      "artifacts": [
+        "tasks/restore-original-homepage-20261207/artifacts/homepage-restoration-report.json",
+        "tasks/restore-original-homepage-20261207/artifacts/restored-original-index.html"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
