@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Review production metadata in verified PHP preview",
+  "workers": 1,
+  "timeout_seconds": 180,
+  "tasks": [
+    {
+      "id": "root-php-production-review-20261207",
+      "name": "Inspect robots/canonical metadata and production page content before migration",
+      "code": "import json, os, sys\nfrom pathlib import Path\nsys.path.insert(0, os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient\napi=SiteFilesApiClient.from_environment()\nart=Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"]); art.mkdir(parents=True,exist_ok=True)\npaths=[\"php-site-preview/app/views/header.php\",\"php-site-preview/app/views/footer.php\",\"php-site-preview/app/config/pages.php\",\"php-site-preview/app/views/content-page.php\"]\nout={p:api.read_bytes(p).decode(\"utf-8\") for p in paths}\n(art/\"preview-production-review.json\").write_text(json.dumps(out,ensure_ascii=False,indent=2),encoding=\"utf-8\")\nfor p,s in out.items():\n print(\"\\n--- \"+p+\" ---\\n\"+s[:12000])\n",
+      "timeout_seconds": 120
+    }
+  ]
+}
