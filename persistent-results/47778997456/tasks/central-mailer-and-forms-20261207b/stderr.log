@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "D:\a\prom-skupka\prom-skupka\cloud-sandbox-output\tasks\central-mailer-and-forms-20261207b\workspace\_cloud_task.py", line 818, in <module>
+    raise RuntimeError("The old mailto modal remains in homepage source.")
+RuntimeError: The old mailto modal remains in homepage source.

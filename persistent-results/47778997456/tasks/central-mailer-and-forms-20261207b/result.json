@@ -1,0 +1,24 @@
+{
+  "id": "central-mailer-and-forms-20261207b",
+  "name": "Deploy central PHP mail endpoint, all forms, contacts page, thank-you page and shared quote modal after correcting the homepage CTA preflight",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 13.637,
+  "started_at_utc": "2026-12-07T08:17:56.403977+00:00",
+  "finished_at_utc": "2026-12-07T08:18:10.041294+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\central-mailer-and-forms-20261207b\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/central-mailer-and-forms-20261207b/workspace",
+  "stdout": "tasks/central-mailer-and-forms-20261207b/stdout.log",
+  "stderr": "tasks/central-mailer-and-forms-20261207b/stderr.log",
+  "artifacts": [
+    "tasks/central-mailer-and-forms-20261207b/artifacts/central-mail-forms-deployment-report.json"
+  ],
+  "error": "Task process exited with code 1."
+}
