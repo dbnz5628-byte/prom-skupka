@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "fcb05df17ba1ab3e4e263fb3093ed244b49f8802",
+  "run_id": "47809747034",
+  "manifests": [
+    {
+      "path": "inbox/final-audit-all-city-pages-75-20261207-r5.json",
+      "name": "Final city SEO audit after related-link regex correction",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 480,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
