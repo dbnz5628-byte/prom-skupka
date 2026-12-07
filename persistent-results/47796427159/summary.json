@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-07T10:05:01.462739+00:00",
+  "finished_at_utc": "2026-12-07T10:05:06.938306+00:00",
+  "total_duration_seconds": 5.477,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "read-gallery-styles",
+      "name": "Read gallery data, lightbox behavior and site design tokens",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 120,
+      "duration_seconds": 5.468,
+      "started_at_utc": "2026-12-07T10:05:01.470309+00:00",
+      "finished_at_utc": "2026-12-07T10:05:06.938306+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\read-gallery-styles\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/read-gallery-styles/workspace",
+      "stdout": "tasks/read-gallery-styles/stdout.log",
+      "stderr": "tasks/read-gallery-styles/stderr.log",
+      "artifacts": [
+        "tasks/read-gallery-styles/artifacts/gallery-and-style-reference.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

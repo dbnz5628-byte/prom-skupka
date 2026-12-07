@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "c6a26f9614b39b6c5df9a5cb497417b0780652e5",
+  "run_id": "47796427159",
+  "manifests": [
+    {
+      "path": "inbox/read-gallery-and-css-structure-20261207.json",
+      "name": "Read existing gallery components and styles for city page",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 180,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}
