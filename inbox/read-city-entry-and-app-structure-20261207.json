@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Inspect actual Elektrostal route, app structure and live response",
+  "workers": 1,
+  "timeout_seconds": 150,
+  "tasks": [
+    {
+      "id": "inspect-city-route",
+      "name": "Read existing route entry and check live page response",
+      "code": "from __future__ import annotations\nimport json, os, sys, urllib.request, urllib.error\nfrom pathlib import Path\nsys.path.insert(0, os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient\napi = SiteFilesApiClient.from_environment()\nresult = {}\nfor path in [\"elektrostal/index.php\",\"aprelevka/index.php\",\"index.php\"]:\n    raw = api.read_bytes(path)\n    result[path] = raw.decode(\"utf-8-sig\", errors=\"replace\")\nresult[\"app_tree\"] = api.walk(\"app\", limit=300, max_depth=4, max_entries=1500, include_hidden=False)\ntry:\n    req = urllib.request.Request(\"https://prom-skupka.ru/elektrostal/\", headers={\"User-Agent\":\"Mozilla/5.0 (compatible; CloudSandboxCheck/1.0)\"})\n    with urllib.request.urlopen(req, timeout=20) as resp:\n        body=resp.read(1_000_000).decode(\"utf-8\", errors=\"replace\")\n        result[\"live_http\"]={\"status\":resp.status,\"final_url\":resp.geturl(),\"content_type\":resp.headers.get(\"Content-Type\"),\"html_sample\":body[:12000]}\nexcept Exception as exc:\n    result[\"live_http\"]={\"error\":type(exc).__name__,\"detail\":str(exc)[:300]}\nout=Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"]); out.mkdir(parents=True,exist_ok=True)\n(out/\"city-entry-and-app-structure.json\").write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding=\"utf-8\")\nprint(json.dumps(result,ensure_ascii=False,indent=2)[:25000])\nprint(\"TASK_FINISHED\")\n",
+      "timeout_seconds": 120
+    }
+  ]
+}
