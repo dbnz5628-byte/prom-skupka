@@ -1,0 +1,943 @@
+--- contacts/index.php (132 chars) ---
+<?php
+require_once dirname(__DIR__, 1) . '/app/bootstrap.php';
+$pageKey = 'contacts';
+require APP_ROOT . '/views/content-page.php';
+
+--- geography/index.php (133 chars) ---
+<?php
+require_once dirname(__DIR__, 1) . '/app/bootstrap.php';
+$pageKey = 'geography';
+require APP_ROOT . '/views/content-page.php';
+
+--- app/config/pages.php (12527 chars) ---
+<?php
+declare(strict_types=1);
+
+return [
+    'about' => [
+        'active' => 'about',
+        'eyebrow' => 'О КОМПАНИИ',
+        'title' => 'О компании PROM-SKUPKA',
+        'description' => 'Информация о направлении работы и подходе к выкупу промышленного холодильного оборудования.',
+        'lead' => 'PROM-SKUPKA занимается выкупом промышленного холодильного оборудования и помогает организовать связанные с этим работы.',
+        'intro' => 'Мы рассматриваем оборудование разных типов и состояний. Для предварительного обсуждения достаточно сообщить, что именно вы хотите продать, где оно находится и в каком состоянии.',
+        'cards' => [
+            ['title' => 'Выкуп оборудования', 'text' => 'Рассматриваем компрессорные агрегаты, испарители, конденсаторы и другие промышленные холодильные системы.', 'href' => 'equipment/'],
+            ['title' => 'Оценка по информации', 'text' => 'Изучаем описание, фотографии, модель, комплектность и состояние оборудования.', 'href' => 'prices/'],
+            ['title' => 'Работы на объекте', 'text' => 'При согласовании условий обсуждаем демонтаж, погрузку и вывоз.', 'href' => 'services/'],
+        ],
+        'notice' => '',
+    ],
+    'equipment' => [
+        'active' => 'equipment',
+        'eyebrow' => 'НАПРАВЛЕНИЯ ВЫКУПА',
+        'title' => 'Какое оборудование мы рассматриваем',
+        'description' => 'Каталог промышленного холодильного оборудования для предварительной оценки и выкупа.',
+        'lead' => 'На сайте будут отдельные страницы по основным категориям оборудования, его типам и характеристикам.',
+        'intro' => 'Отправьте фотографии и доступную информацию. Даже если вы не знаете точную модель, можно начать с общего описания и снимков шильдика.',
+        'cards' => [
+            ['title' => 'Компрессоры и агрегаты', 'text' => 'Компрессоры, компрессорные станции и агрегатные решения.', 'href' => 'equipment/compressors/'],
+            ['title' => 'Испарители', 'text' => 'Промышленные испарители и теплообменное оборудование.', 'href' => 'equipment/evaporators/'],
+            ['title' => 'Конденсаторы', 'text' => 'Воздушные и водяные конденсаторы.', 'href' => 'equipment/condensers/'],
+            ['title' => 'Холодильные системы', 'text' => 'Установки, узлы и комплектующие промышленного холода.', 'href' => 'equipment/refrigeration/'],
+        ],
+        'notice' => '',
+    ],
+    'compressors' => [
+        'active' => 'equipment',
+        'eyebrow' => 'ОБОРУДОВАНИЕ',
+        'title' => 'Выкуп компрессоров и компрессорных агрегатов',
+        'description' => 'Информация для владельцев промышленных компрессоров и холодильных агрегатов.',
+        'lead' => 'Рассматриваем промышленные компрессоры и компрессорные агрегаты различных производителей и конфигураций.',
+        'intro' => 'Для предварительной оценки полезно прислать фотографии компрессора, шильдика, комплектации и сообщить город, состояние и наличие документации.',
+        'cards' => [
+            ['title' => 'Что приложить', 'text' => 'Фотографии общего вида, маркировки, двигателя, автоматики и комплектации.', 'href' => 'contacts/'],
+            ['title' => 'Как проходит оценка', 'text' => 'Уточняем модель, комплектность, состояние и возможность осмотра.', 'href' => 'prices/'],
+        ],
+        'notice' => '',
+    ],
+    'evaporators' => [
+        'active' => 'equipment',
+        'eyebrow' => 'ОБОРУДОВАНИЕ',
+        'title' => 'Выкуп промышленных испарителей',
+        'description' => 'Информация о предварительной оценке промышленных испарителей.',
+        'lead' => 'Рассматриваем испарительное оборудование, используемое в промышленных холодильных системах.',
+        'intro' => 'При обращении укажите тип и модель, размеры, состояние, комплектность и местонахождение. Фотографии помогут быстрее разобраться в оборудовании.',
+        'cards' => [
+            ['title' => 'Фотографии', 'text' => 'Общий вид, маркировка и состояние теплообменной поверхности.', 'href' => 'contacts/'],
+            ['title' => 'Оценка', 'text' => 'Условия обсуждаются после уточнения характеристик и состояния.', 'href' => 'prices/'],
+        ],
+        'notice' => '',
+    ],
+    'condensers' => [
+        'active' => 'equipment',
+        'eyebrow' => 'ОБОРУДОВАНИЕ',
+        'title' => 'Выкуп промышленных конденсаторов',
+        'description' => 'Информация для владельцев промышленных холодильных конденсаторов.',
+        'lead' => 'Рассматриваем конденсаторы и теплообменное оборудование для промышленного холода.',
+        'intro' => 'Для обсуждения выкупа сообщите тип конденсатора, модель, габариты, состояние и город. Желательно приложить фотографии маркировки и оборудования целиком.',
+        'cards' => [
+            ['title' => 'Тип и характеристики', 'text' => 'Укажите исполнение, мощность и основные параметры, если они известны.', 'href' => 'contacts/'],
+            ['title' => 'Состояние', 'text' => 'Опишите, находится ли оборудование в эксплуатации и есть ли дефекты.', 'href' => 'contacts/'],
+        ],
+        'notice' => '',
+    ],
+    'refrigeration' => [
+        'active' => 'equipment',
+        'eyebrow' => 'ОБОРУДОВАНИЕ',
+        'title' => 'Выкуп промышленного холодильного оборудования',
+        'description' => 'Выкуп промышленных холодильных установок, узлов и комплектующих.',
+        'lead' => 'Рассматриваем отдельные узлы и комплексное промышленное холодильное оборудование.',
+        'intro' => 'Можно направить перечень оборудования, фотографии, маркировки и краткое описание объекта. Состав и условия работ обсуждаются индивидуально.',
+        'cards' => [
+            ['title' => 'Комплектные установки', 'text' => 'Опишите состав оборудования и его текущее состояние.', 'href' => 'contacts/'],
+            ['title' => 'Отдельные узлы', 'text' => 'Укажите, какие агрегаты и комплектующие доступны к продаже.', 'href' => 'contacts/'],
+        ],
+        'notice' => '',
+    ],
+    'services' => [
+        'active' => 'services',
+        'eyebrow' => 'НАШИ УСЛУГИ',
+        'title' => 'Работы с промышленным оборудованием',
+        'description' => 'Обсуждение демонтажа, погрузки и вывоза промышленного холодильного оборудования.',
+        'lead' => 'Помимо выкупа оборудования, обсуждаем организацию демонтажа, погрузки и вывоза.',
+        'intro' => 'Состав работ зависит от расположения оборудования, условий доступа, его массы и габаритов. Все детали согласовываются до начала работ.',
+        'cards' => [
+            ['title' => 'Демонтаж', 'text' => 'Обсуждение объёма и условий демонтажных работ на объекте.', 'href' => 'contacts/'],
+            ['title' => 'Погрузка', 'text' => 'Уточнение доступа, габаритов, массы и необходимых средств погрузки.', 'href' => 'contacts/'],
+            ['title' => 'Вывоз', 'text' => 'Согласование адреса, логистики и порядка вывоза оборудования.', 'href' => 'contacts/'],
+        ],
+        'notice' => '',
+    ],
+    'prices' => [
+        'active' => 'prices',
+        'eyebrow' => 'ОЦЕНКА ОБОРУДОВАНИЯ',
+        'title' => 'Как формируется оценка',
+        'description' => 'Какие данные нужны для предварительной оценки промышленного холодильного оборудования.',
+        'lead' => 'Стоимость зависит от типа оборудования, модели, состояния, комплектности, местонахождения и условий демонтажа и вывоза.',
+        'intro' => 'Чтобы начать обсуждение, отправьте фотографии, маркировку, описание состояния и город. После уточнения данных можно согласовать следующий шаг.',
+        'cards' => [
+            ['title' => 'Модель и маркировка', 'text' => 'Название производителя, модель и фотографии шильдика, если они доступны.', 'href' => 'contacts/'],
+            ['title' => 'Состояние и комплектность', 'text' => 'Работоспособность, наличие узлов, повреждений и документации.', 'href' => 'contacts/'],
+            ['title' => 'Местонахождение', 'text' => 'Город, адрес объекта и условия доступа к оборудованию.', 'href' => 'contacts/'],
+        ],
+        'notice' => '',
+    ],
+    'gallery' => [
+        'active' => 'gallery',
+        'eyebrow' => 'ФОТОГАЛЕРЕЯ',
+        'title' => 'Фотографии оборудования и работ',
+        'description' => 'Галерея фотографий оборудования и выполненных работ PROM-SKUPKA.',
+        'lead' => 'В этом разделе будут размещаться фотографии оборудования, объектов и выполненных работ.',
+        'intro' => 'Каталог фотографий подготовлен в структуре проекта. Сами изображения будут добавляться отдельно, с описаниями и понятной группировкой.',
+        'cards' => [
+            ['title' => 'Оборудование', 'text' => 'Фотографии компрессоров, испарителей, конденсаторов и холодильных систем.', 'href' => 'equipment/'],
+            ['title' => 'Объекты и работы', 'text' => 'Фотографии процесса демонтажа, погрузки и вывоза после согласования публикации.', 'href' => 'services/'],
+        ],
+        'notice' => 'Фотографии будут добавлены после отбора и проверки материалов. Пустые демонстрационные изображения не используются.',
+    ],
+    'geography' => [
+        'active' => 'geography',
+        'eyebrow' => 'ГЕОГРАФИЯ РАБОТЫ',
+        'title' => 'Работаем по всей России',
+        'description' => 'География рассмотрения заявок на выкуп промышленного холодильного оборудования.',
+        'lead' => 'Рассматриваем обращения из разных регионов России. Возможность выезда и логистику согласовываем по конкретному объекту.',
+        'intro' => 'В заявке укажите город, адрес или регион, а также тип и количество оборудования. Это поможет оценить возможные условия работы.',
+        'cards' => [
+            ['title' => 'Город и адрес', 'text' => 'Укажите местонахождение оборудования и контактное лицо на объекте.', 'href' => 'contacts/'],
+            ['title' => 'Условия доступа', 'text' => 'Сообщите о подъезде, этаже, проёмах и возможных ограничениях.', 'href' => 'contacts/'],
+        ],
+        'notice' => '',
+    ],
+    'contacts' => [
+        'active' => 'contacts',
+        'eyebrow' => 'СВЯЖИТЕСЬ С НАМИ',
+        'title' => 'Контакты и заявка на оценку',
+        'description' => 'Свяжитесь с PROM-SKUPKA по телефону, электронной почте или через мессенджеры.',
+        'lead' => 'Расскажите, какое оборудование хотите продать. Для начала обсуждения можно отправить фотографии и краткое описание.',
+        'intro' => 'Укажите тип оборудования, модель (если известна), состояние, город и удобный способ обратной связи.',
+        'cards' => [
+            ['title' => 'Телефон', 'text' => '+7 (915) 292-55-64', 'href' => 'contacts/'],
+            ['title' => 'Электронная почта', 'text' => 'alex_stroy2015@mail.ru', 'href' => 'contacts/'],
+            ['title' => 'Мессенджеры', 'text' => 'Связаться можно через WhatsApp или MAX.', 'href' => 'contacts/'],
+        ],
+        'notice' => '',
+    ],
+    'privacy-policy' => [
+        'active' => 'legal',
+        'eyebrow' => 'ДОКУМЕНТЫ',
+        'title' => 'Политика обработки персональных данных',
+        'description' => 'Документ о порядке обработки персональных данных на сайте.',
+        'lead' => 'На этой странице будет опубликована утверждённая политика обработки персональных данных.',
+        'intro' => 'Текст документа необходимо подготовить с учётом фактических процессов обработки данных и реквизитов оператора.',
+        'cards' => [],
+        'notice' => 'Юридический текст пока не размещён. Эта страница является структурной заготовкой и не заменяет действующую политику.',
+    ],
+    'personal-data-consent' => [
+        'active' => 'legal',
+        'eyebrow' => 'ДОКУМЕНТЫ',
+        'title' => 'Согласие на обработку персональных данных',
+        'description' => 'Документ согласия на обработку персональных данных.',
+        'lead' => 'На этой странице будет опубликован текст согласия на обработку персональных данных.',
+        'intro' => 'Перед публикацией нужно согласовать формулировки, цели, перечень данных и порядок отзыва согласия.',
+        'cards' => [],
+        'notice' => 'Юридический текст пока не размещён. Не используйте эту заготовку как опубликованную форму согласия.',
+    ],
+    'site-owner-info' => [
+        'active' => 'legal',
+        'eyebrow' => 'ДОКУМЕНТЫ',
+        'title' => 'Сведения о владельце сайта',
+        'description' => 'Информация о владельце и операторе сайта.',
+        'lead' => 'На этой странице будут указаны подтверждённые сведения о владельце сайта.',
+        'intro' => 'Перед публикацией необходимо внести точные юридические реквизиты и контактную информацию.',
+        'cards' => [],
+        'notice' => 'Реквизиты владельца сайта не добавлены, поскольку их нельзя достоверно определить по текущей разметке.',
+    ],
+];
+
+--- app/views/content-page.php (6421 chars) ---
+<?php
+if (!defined('PROM_PREVIEW_BOOTSTRAPPED')) {
+    http_response_code(404);
+    exit;
+}
+$pageCatalog = require APP_ROOT . '/config/pages.php';
+if (!isset($pageKey, $pageCatalog[$pageKey])) {
+    http_response_code(404);
+    require APP_ROOT . '/views/404.php';
+    exit;
+}
+$page = $pageCatalog[$pageKey];
+$pageTitle = $page['title'];
+$pageDescription = $page['description'];
+$activePage = $page['active'];
+$extraStylesheet = 'assets/css/homepage-legacy.css';
+require APP_ROOT . '/views/header.php';
+?>
+<section class="page-hero">
+  <div class="container">
+    <div class="breadcrumbs"><a href="<?= h(preview_url()) ?>">Главная</a><span aria-hidden="true">/</span><span><?= h($page['title']) ?></span></div>
+    <span class="eyebrow"><?= h($page['eyebrow']) ?></span>
+    <h1><?= h($page['title']) ?></h1>
+    <p class="hero-lead"><?= h($page['lead']) ?></p>
+  </div>
+</section>
+<section class="section">
+  <div class="container content-narrow">
+    <p class="content-intro"><?= h($page['intro']) ?></p>
+    <?php if (!empty($page['notice'])): ?>
+      <div class="notice-panel"><strong>Информация</strong><p><?= h($page['notice']) ?></p></div>
+    <?php endif; ?>
+    <?php if (!empty($page['cards'])): ?>
+      <div class="card-grid content-card-grid">
+        <?php foreach ($page['cards'] as $index => $card): ?>
+          <a class="info-card" href="<?= h(preview_url($card['href'])) ?>">
+            <span class="card-number"><?= h(str_pad((string) ($index + 1), 2, '0', STR_PAD_LEFT)) ?></span>
+            <h2><?= h($card['title']) ?></h2>
+            <p><?= h($card['text']) ?></p>
+            <span class="card-link">Подробнее →</span>
+          </a>
+        <?php endforeach; ?>
+      </div>
+    <?php endif; ?>
+    <?php if ($pageKey === 'contacts'): ?>
+      <div class="contact-details">
+        <a href="tel:<?= h($siteConfig['phone_link']) ?>"><span>Телефон</span><strong><?= h($siteConfig['phone_display']) ?></strong></a>
+        <a href="mailto:<?= h($siteConfig['email']) ?>"><span>Электронная почта</span><strong><?= h($siteConfig['email']) ?></strong></a>
+        <a href="<?= h($siteConfig['whatsapp_url']) ?>" target="_blank" rel="noopener noreferrer"><span>Мессенджер</span><strong>WhatsApp</strong></a>
+      </div>
+      <section class="site-contact-form-panel" id="contact-form" aria-labelledby="contact-form-title">
+        <h2 id="contact-form-title">Отправить заявку</h2>
+        <p>Заполните форму и приложите фотографии. Заявка поступит менеджерам PROM-SKUPKA.</p>
+        <?php if (!empty($_GET['form_error'])): ?>
+          <p class="site-form-error" role="alert">Не удалось отправить заявку. Проверьте заполнение полей и попробуйте ещё раз. Также можно связаться с нами по телефону.</p>
+        <?php endif; ?>
+        <form class="site-contact-form" action="<?= h(preview_url('send-mail.php')) ?>" method="post" enctype="multipart/form-data">
+          <input type="hidden" name="form_type" value="contact">
+          <input type="hidden" name="source_page" value="/contacts/">
+          <div class="site-honeypot" aria-hidden="true">
+            <label>Не заполняйте это поле<input type="text" name="company_website" value="" tabindex="-1" autocomplete="off"></label>
+          </div>
+          <div class="site-quote-grid">
+            <label class="site-quote-field">Ваше имя
+              <input type="text" name="name" autocomplete="name" minlength="2" maxlength="80" placeholder="Как к вам обращаться" required>
+            </label>
+            <label class="site-quote-field">Номер телефона
+              <input type="tel" name="phone" autocomplete="tel" inputmode="tel" minlength="7" maxlength="24" placeholder="+7 (___) ___-__-__" required>
+            </label>
+            <label class="site-quote-field">Электронная почта
+              <input type="email" name="email" autocomplete="email" maxlength="180" placeholder="name@example.com">
+            </label>
+            <label class="site-quote-field">Город
+              <input type="text" name="city" maxlength="120" placeholder="Где находится оборудование">
+            </label>
+            <label class="site-quote-field">Оборудование и модель
+              <input type="text" name="model" maxlength="180" placeholder="Производитель, тип и модель">
+            </label>
+            <label class="site-quote-field">Состояние
+              <select name="condition">
+                <option value="">Выберите состояние</option>
+                <option value="Рабочее">Рабочее</option>
+                <option value="Неисправное">Неисправное</option>
+                <option value="Не подключено / неизвестно">Не подключено / неизвестно</option>
+                <option value="Новое">Новое</option>
+              </select>
+            </label>
+          </div>
+          <label class="site-quote-field">Дополнительная информация
+            <textarea name="message" rows="4" maxlength="5000" placeholder="Опишите оборудование, количество, комплектность и условия на объекте"></textarea>
+          </label>
+          <label class="site-quote-field site-quote-upload">Фотографии и документы
+            <input type="file" name="attachments[]" accept=".jpg,.jpeg,.png,.webp,.pdf,image/jpeg,image/png,image/webp,application/pdf" multiple>
+            <small>До 5 файлов JPG, PNG, WEBP или PDF. Общий размер — до 8 МБ.</small>
+          </label>
+          <label class="site-quote-consent">
+            <input type="checkbox" name="consent" value="yes" required>
+            <span>Соглашаюсь на обработку персональных данных в соответствии с <a href="<?= h(preview_url('privacy-policy/')) ?>" target="_blank" rel="noopener noreferrer">политикой обработки персональных данных</a>.</span>
+          </label>
+          <button class="site-quote-submit" type="submit"><span>Отправить заявку</span><span aria-hidden="true">→</span></button>
+        </form>
+      </section>
+    <?php endif; ?>
+  </div>
+</section>
+<section class="section section-muted">
+  <div class="container cta-panel">
+    <div><span class="eyebrow">PROM-SKUPKA</span><h2>Обсудим ваше оборудование</h2><p>Отправьте описание и фотографии или свяжитесь с нами удобным способом.</p></div>
+    <button class="button button-primary" type="button" data-open-contact>Связаться с нами</button>
+  </div>
+</section>
+<div id="legacy-home-content">
+  <?php require APP_ROOT . '/views/partials/service-area.php'; ?>
+</div>
+<?php require APP_ROOT . '/views/footer.php'; ?>
+
+--- app/views/partials/service-area.php (25254 chars) ---
+
+<section class="service-area" id="geography" aria-labelledby="area-title">
+
+  <div class="area-background-grid" aria-hidden="true"></div>
+
+  <div class="wrap area-wrap">
+
+    <div class="area-top">
+
+      <div class="area-intro">
+
+        <p class="area-kicker"><span class="area-kicker-dot"></span> География выездов · Московская область</p>
+
+        <h2 id="area-title">Работаем в городах Московской области</h2>
+
+        <p class="area-lead">Выезжаем для осмотра и оценки промышленного холодильного оборудования. Принимаем заявки по всем городам ниже — предварительную оценку можно начать по фотографиям и маркировке.</p>
+
+        <div class="area-facts">
+
+          <div class="area-fact area-fact-main"><strong>76</strong><span>городов в перечне</span></div>
+
+          <div class="area-fact"><span class="area-fact-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"></path><circle cx="12" cy="10" r="2.5"></circle></svg></span><span>Выезд<br>на объект</span></div>
+
+          <div class="area-fact"><span class="area-fact-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4z"></path><path d="m7 15 3-3 2 2 3-4 2 2"></path><circle cx="9" cy="9" r="1"></circle></svg></span><span>Оценка<br>по фото</span></div>
+
+        </div>
+
+      </div>
+
+      <div class="area-map-visual" aria-label="Схематичная карта маршрутов выезда по Московской области">
+
+        <div class="area-map-topline"><span>СХЕМА ВЫЕЗДОВ</span><span class="area-map-region"><i></i> МОСКОВСКАЯ ОБЛАСТЬ</span></div>
+
+        <svg class="area-map-svg" viewBox="0 0 560 310" role="img" aria-hidden="true">
+
+          <defs>
+
+            <pattern id="area-map-dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1" fill="#9bd8f5" opacity=".27"></circle></pattern>
+
+            <linearGradient id="area-route" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#60d5f4"></stop><stop offset="1" stop-color="#ffb448"></stop></linearGradient>
+
+            <filter id="area-glow"><feGaussianBlur stdDeviation="4" result="blur"></feGaussianBlur><feMerge><feMergeNode in="blur"></feMergeNode><feMergeNode in="SourceGraphic"></feMergeNode></feMerge></filter>
+
+          </defs>
+
+          <rect x="0" y="0" width="560" height="310" rx="18" fill="url(#area-map-dots)"></rect>
+
+          <g fill="none" stroke="#75b9de" stroke-width="1.2" opacity=".22">
+
+            <path d="M-20 92C63 28 126 36 183 74s98 39 150 7 110-49 247-12"></path>
+
+            <path d="M-12 139c67-36 128-34 180 2s96 53 157 27 131-61 248-24"></path>
+
+            <path d="M-18 205c71-54 140-53 207-7s101 57 164 30 125-40 224-8"></path>
+
+            <path d="M45 328c44-76 91-107 149-97s103 61 164 36 93-71 167-83"></path>
+
+            <path d="M100-20c-5 72 24 112 83 145s85 77 82 206"></path>
+
+            <path d="M320-16c-29 69-16 121 34 157s66 87 57 191"></path>
+
+          </g>
+
+          <g fill="none" stroke="url(#area-route)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" filter="url(#area-glow)" opacity=".92">
+
+            <path d="M64 226C102 199 119 165 166 157s73 31 117 11 67-70 118-63 66 40 104 8"></path>
+
+            <path d="M91 68c36 36 56 52 102 53s72 47 110 75 82 19 113 48 65 23 98 7"></path>
+
+            <path d="M170 273c35-45 67-55 106-39s65 6 90-26 52-45 105-43"></path>
+
+          </g>
+
+          <g fill="#0c4770" stroke="#79d8f2" stroke-width="2">
+
+            <circle cx="64" cy="226" r="7"></circle><circle cx="166" cy="157" r="6"></circle>
+
+            <circle cx="283" cy="168" r="7"></circle><circle cx="401" cy="105" r="7"></circle>
+
+            <circle cx="505" cy="113" r="6"></circle><circle cx="91" cy="68" r="6"></circle>
+
+            <circle cx="303" cy="196" r="6"></circle><circle cx="416" cy="244" r="7"></circle>
+
+            <circle cx="170" cy="273" r="5"></circle><circle cx="471" cy="165" r="5"></circle>
+
+          </g>
+
+          <g fill="#fff" opacity=".9">
+
+            <circle cx="64" cy="226" r="2.2"></circle><circle cx="166" cy="157" r="2"></circle>
+
+            <circle cx="283" cy="168" r="2.2"></circle><circle cx="401" cy="105" r="2.2"></circle>
+
+            <circle cx="505" cy="113" r="2"></circle><circle cx="91" cy="68" r="2"></circle>
+
+            <circle cx="303" cy="196" r="2"></circle><circle cx="416" cy="244" r="2.2"></circle>
+
+            <circle cx="170" cy="273" r="1.8"></circle><circle cx="471" cy="165" r="1.8"></circle>
+
+          </g>
+
+          <g fill="none" stroke="#ffb448" stroke-width="1.5" opacity=".82">
+
+            <circle cx="283" cy="168" r="17"></circle><circle cx="401" cy="105" r="17"></circle><circle cx="64" cy="226" r="15"></circle>
+
+          </g>
+
+        </svg>
+
+        <div class="area-map-legend"><span><i class="area-legend-route"></i> Маршруты выезда</span><span><i class="area-legend-point"></i> Города региона</span></div>
+
+      </div>
+
+    </div>
+
+
+
+    <div class="area-service-grid" aria-label="Услуги при работе в городах Московской области">
+
+      <article class="area-service-card">
+
+        <span class="area-service-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"></path><circle cx="12" cy="10" r="2.5"></circle></svg></span>
+
+        <span><strong>Выезд и осмотр</strong><small>Согласуем выезд на объект и осмотр оборудования.</small></span>
+
+      </article>
+
+      <article class="area-service-card">
+
+        <span class="area-service-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4z"></path><path d="m7 15 3-3 2 2 3-4 2 2"></path><circle cx="9" cy="9" r="1"></circle></svg></span>
+
+        <span><strong>Предварительная оценка</strong><small>Уточним модель и состояние по фото и заводской табличке.</small></span>
+
+      </article>
+
+      <article class="area-service-card">
+
+        <span class="area-service-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h11v10H3z"></path><path d="M14 10h3.5l3.5 3.5V17h-7z"></path><circle cx="7" cy="18" r="1.6"></circle><circle cx="18" cy="18" r="1.6"></circle></svg></span>
+
+        <span><strong>Демонтаж и вывоз</strong><small>Обсудим порядок работ, погрузку и логистику заранее.</small></span>
+
+      </article>
+
+    </div>
+
+
+
+    <div class="area-cities-panel">
+
+      <div class="area-cities-heading">
+
+        <div><p class="area-cities-kicker">ОХВАТ РЕГИОНА</p><h3>Города, в которых мы работаем</h3></div>
+
+        <p>Найдите свой город в списке и отправьте заявку на оценку оборудования.</p>
+
+      </div>
+
+      <div class="area-city-groups">
+
+        <article class="area-city-group"><div class="area-city-group-head"><div><span class="area-group-number">01</span><h4>Крупные города</h4></div><span class="area-city-count">19 городов</span></div><ul class="area-city-list"><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Балашиха" href="/balashiha/" <?= (($activeCity['slug'] ?? '') === 'balashiha') ? 'aria-current="page"' : '' ?>>Балашиха</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Химки" href="/himki/" <?= (($activeCity['slug'] ?? '') === 'himki') ? 'aria-current="page"' : '' ?>>Химки</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Подольск" href="/podolsk/" <?= (($activeCity['slug'] ?? '') === 'podolsk') ? 'aria-current="page"' : '' ?>>Подольск</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Королёв" href="/korolev/" <?= (($activeCity['slug'] ?? '') === 'korolev') ? 'aria-current="page"' : '' ?>>Королёв</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Люберцы" href="/lyubertsy/" <?= (($activeCity['slug'] ?? '') === 'lyubertsy') ? 'aria-current="page"' : '' ?>>Люберцы</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Мытищи" href="/mytishchi/" <?= (($activeCity['slug'] ?? '') === 'mytishchi') ? 'aria-current="page"' : '' ?>>Мытищи</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Электросталь" href="/elektrostal/" <?= (($activeCity['slug'] ?? '') === 'elektrostal') ? 'aria-current="page"' : '' ?>>Электросталь</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Коломна" href="/kolomna/" <?= (($activeCity['slug'] ?? '') === 'kolomna') ? 'aria-current="page"' : '' ?>>Коломна</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Одинцово" href="/odintsovo/" <?= (($activeCity['slug'] ?? '') === 'odintsovo') ? 'aria-current="page"' : '' ?>>Одинцово</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Железнодорожный" href="/zheleznodorozhnyy/" <?= (($activeCity['slug'] ?? '') === 'zheleznodorozhnyy') ? 'aria-current="page"' : '' ?>>Железнодорожный</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Серпухов" href="/serpuhov/" <?= (($activeCity['slug'] ?? '') === 'serpuhov') ? 'aria-current="page"' : '' ?>>Серпухов</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Красногорск" href="/krasnogorsk/" <?= (($activeCity['slug'] ?? '') === 'krasnogorsk') ? 'aria-current="page"' : '' ?>>Красногорск</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Орехово-Зуево" href="/orehovo-zuevo/" <?= (($activeCity['slug'] ?? '') === 'orehovo-zuevo') ? 'aria-current="page"' : '' ?>>Орехово-Зуево</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Щёлково" href="/shchelkovo/" <?= (($activeCity['slug'] ?? '') === 'shchelkovo') ? 'aria-current="page"' : '' ?>>Щёлково</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Сергиев Посад" href="/sergiev-posad/" <?= (($activeCity['slug'] ?? '') === 'sergiev-posad') ? 'aria-current="page"' : '' ?>>Сергиев Посад</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Жуковский" href="/zhukovskiy/" <?= (($activeCity['slug'] ?? '') === 'zhukovskiy') ? 'aria-current="page"' : '' ?>>Жуковский</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Пушкино" href="/pushkino/" <?= (($activeCity['slug'] ?? '') === 'pushkino') ? 'aria-current="page"' : '' ?>>Пушкино</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Ногинск" href="/noginsk/" <?= (($activeCity['slug'] ?? '') === 'noginsk') ? 'aria-current="page"' : '' ?>>Ногинск</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Домодедово" href="/domodedovo/" <?= (($activeCity['slug'] ?? '') === 'domodedovo') ? 'aria-current="page"' : '' ?>>Домодедово</a></li></ul></article><article class="area-city-group"><div class="area-city-group-head"><div><span class="area-group-number">02</span><h4>Средние города</h4></div><span class="area-city-count">19 городов</span></div><ul class="area-city-list"><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Раменское" href="/ramenskoe/" <?= (($activeCity['slug'] ?? '') === 'ramenskoe') ? 'aria-current="page"' : '' ?>>Раменское</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Долгопрудный" href="/dolgoprudnyy/" <?= (($activeCity['slug'] ?? '') === 'dolgoprudnyy') ? 'aria-current="page"' : '' ?>>Долгопрудный</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Воскресенск" href="/voskresensk/" <?= (($activeCity['slug'] ?? '') === 'voskresensk') ? 'aria-current="page"' : '' ?>>Воскресенск</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Реутов" href="/reutov/" <?= (($activeCity['slug'] ?? '') === 'reutov') ? 'aria-current="page"' : '' ?>>Реутов</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Клин" href="/klin/" <?= (($activeCity['slug'] ?? '') === 'klin') ? 'aria-current="page"' : '' ?>>Клин</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Лобня" href="/lobnya/" <?= (($activeCity['slug'] ?? '') === 'lobnya') ? 'aria-current="page"' : '' ?>>Лобня</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Дубна" href="/dubna/" <?= (($activeCity['slug'] ?? '') === 'dubna') ? 'aria-current="page"' : '' ?>>Дубна</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Егорьевск" href="/egorevsk/" <?= (($activeCity['slug'] ?? '') === 'egorevsk') ? 'aria-current="page"' : '' ?>>Егорьевск</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Ступино" href="/stupino/" <?= (($activeCity['slug'] ?? '') === 'stupino') ? 'aria-current="page"' : '' ?>>Ступино</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Павловский Посад" href="/pavlovskiy-posad/" <?= (($activeCity['slug'] ?? '') === 'pavlovskiy-posad') ? 'aria-current="page"' : '' ?>>Павловский Посад</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Наро-Фоминск" href="/naro-fominsk/" <?= (($activeCity['slug'] ?? '') === 'naro-fominsk') ? 'aria-current="page"' : '' ?>>Наро-Фоминск</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Дмитров" href="/dmitrov/" <?= (($activeCity['slug'] ?? '') === 'dmitrov') ? 'aria-current="page"' : '' ?>>Дмитров</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Чехов" href="/chehov/" <?= (($activeCity['slug'] ?? '') === 'chehov') ? 'aria-current="page"' : '' ?>>Чехов</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Ивантеевка" href="/ivanteevka/" <?= (($activeCity['slug'] ?? '') === 'ivanteevka') ? 'aria-current="page"' : '' ?>>Ивантеевка</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Видное" href="/vidnoe/" <?= (($activeCity['slug'] ?? '') === 'vidnoe') ? 'aria-current="page"' : '' ?>>Видное</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Климовск" href="/klimovsk/" <?= (($activeCity['slug'] ?? '') === 'klimovsk') ? 'aria-current="page"' : '' ?>>Климовск</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Фрязино" href="/fryazino/" <?= (($activeCity['slug'] ?? '') === 'fryazino') ? 'aria-current="page"' : '' ?>>Фрязино</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Лыткарино" href="/lytkarino/" <?= (($activeCity['slug'] ?? '') === 'lytkarino') ? 'aria-current="page"' : '' ?>>Лыткарино</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Солнечногорск" href="/solnechnogorsk/" <?= (($activeCity['slug'] ?? '') === 'solnechnogorsk') ? 'aria-current="page"' : '' ?>>Солнечногорск</a></li></ul></article><article class="area-city-group area-city-group-wide"><div class="area-city-group-head"><div><span class="area-group-number">03</span><h4>Малые города</h4></div><span class="area-city-count">38 городов</span></div><ul class="area-city-list area-city-list-wide"><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Дзержинский" href="/dzerzhinskiy/" <?= (($activeCity['slug'] ?? '') === 'dzerzhinskiy') ? 'aria-current="page"' : '' ?>>Дзержинский</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Троицк" href="/troitsk/" <?= (($activeCity['slug'] ?? '') === 'troitsk') ? 'aria-current="page"' : '' ?>>Троицк</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Кашира" href="/kashira/" <?= (($activeCity['slug'] ?? '') === 'kashira') ? 'aria-current="page"' : '' ?>>Кашира</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Протвино" href="/protvino/" <?= (($activeCity['slug'] ?? '') === 'protvino') ? 'aria-current="page"' : '' ?>>Протвино</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Краснознаменск" href="/krasnoznamensk/" <?= (($activeCity['slug'] ?? '') === 'krasnoznamensk') ? 'aria-current="page"' : '' ?>>Краснознаменск</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Котельники" href="/kotelniki/" <?= (($activeCity['slug'] ?? '') === 'kotelniki') ? 'aria-current="page"' : '' ?>>Котельники</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Истра" href="/istra/" <?= (($activeCity['slug'] ?? '') === 'istra') ? 'aria-current="page"' : '' ?>>Истра</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Щербинка" href="/shcherbinka/" <?= (($activeCity['slug'] ?? '') === 'shcherbinka') ? 'aria-current="page"' : '' ?>>Щербинка</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Юбилейный" href="/yubileynyy/" <?= (($activeCity['slug'] ?? '') === 'yubileynyy') ? 'aria-current="page"' : '' ?>>Юбилейный</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Шатура" href="/shatura/" <?= (($activeCity['slug'] ?? '') === 'shatura') ? 'aria-current="page"' : '' ?>>Шатура</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Можайск" href="/mozhaysk/" <?= (($activeCity['slug'] ?? '') === 'mozhaysk') ? 'aria-current="page"' : '' ?>>Можайск</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Ликино-Дулёво" href="/likino-dulevo/" <?= (($activeCity['slug'] ?? '') === 'likino-dulevo') ? 'aria-current="page"' : '' ?>>Ликино-Дулёво</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Луховицы" href="/luhovitsy/" <?= (($activeCity['slug'] ?? '') === 'luhovitsy') ? 'aria-current="page"' : '' ?>>Луховицы</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Дедовск" href="/dedovsk/" <?= (($activeCity['slug'] ?? '') === 'dedovsk') ? 'aria-current="page"' : '' ?>>Дедовск</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Красноармейск" href="/krasnoarmeysk/" <?= (($activeCity['slug'] ?? '') === 'krasnoarmeysk') ? 'aria-current="page"' : '' ?>>Красноармейск</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Озёры" href="/ozery/" <?= (($activeCity['slug'] ?? '') === 'ozery') ? 'aria-current="page"' : '' ?>>Озёры</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Зарайск" href="/zaraysk/" <?= (($activeCity['slug'] ?? '') === 'zaraysk') ? 'aria-current="page"' : '' ?>>Зарайск</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Лосино-Петровский" href="/losino-petrovskiy/" <?= (($activeCity['slug'] ?? '') === 'losino-petrovskiy') ? 'aria-current="page"' : '' ?>>Лосино-Петровский</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Волоколамск" href="/volokolamsk/" <?= (($activeCity['slug'] ?? '') === 'volokolamsk') ? 'aria-current="page"' : '' ?>>Волоколамск</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Электрогорск" href="/elektrogorsk/" <?= (($activeCity['slug'] ?? '') === 'elektrogorsk') ? 'aria-current="page"' : '' ?>>Электрогорск</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Кубинка" href="/kubinka/" <?= (($activeCity['slug'] ?? '') === 'kubinka') ? 'aria-current="page"' : '' ?>>Кубинка</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Старая Купавна" href="/staraya-kupavna/" <?= (($activeCity['slug'] ?? '') === 'staraya-kupavna') ? 'aria-current="page"' : '' ?>>Старая Купавна</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Куровское" href="/kurovskoe/" <?= (($activeCity['slug'] ?? '') === 'kurovskoe') ? 'aria-current="page"' : '' ?>>Куровское</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Хотьково" href="/hotkovo/" <?= (($activeCity['slug'] ?? '') === 'hotkovo') ? 'aria-current="page"' : '' ?>>Хотьково</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Бронницы" href="/bronnitsy/" <?= (($activeCity['slug'] ?? '') === 'bronnitsy') ? 'aria-current="page"' : '' ?>>Бронницы</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Черноголовка" href="/chernogolovka/" <?= (($activeCity['slug'] ?? '') === 'chernogolovka') ? 'aria-current="page"' : '' ?>>Черноголовка</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Рошаль" href="/roshal/" <?= (($activeCity['slug'] ?? '') === 'roshal') ? 'aria-current="page"' : '' ?>>Рошаль</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Пущино" href="/pushchino/" <?= (($activeCity['slug'] ?? '') === 'pushchino') ? 'aria-current="page"' : '' ?>>Пущино</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Электроугли" href="/elektrougli/" <?= (($activeCity['slug'] ?? '') === 'elektrougli') ? 'aria-current="page"' : '' ?>>Электроугли</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Апрелевка" href="/aprelevka/" <?= (($activeCity['slug'] ?? '') === 'aprelevka') ? 'aria-current="page"' : '' ?>>Апрелевка</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Московский" href="/moskovskiy/" <?= (($activeCity['slug'] ?? '') === 'moskovskiy') ? 'aria-current="page"' : '' ?>>Московский</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Голицыно" href="/golitsyno/" <?= (($activeCity['slug'] ?? '') === 'golitsyno') ? 'aria-current="page"' : '' ?>>Голицыно</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Звенигород" href="/zvenigorod/" <?= (($activeCity['slug'] ?? '') === 'zvenigorod') ? 'aria-current="page"' : '' ?>>Звенигород</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Пересвет" href="/peresvet/" <?= (($activeCity['slug'] ?? '') === 'peresvet') ? 'aria-current="page"' : '' ?>>Пересвет</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Руза" href="/ruza/" <?= (($activeCity['slug'] ?? '') === 'ruza') ? 'aria-current="page"' : '' ?>>Руза</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Талдом" href="/taldom/" <?= (($activeCity['slug'] ?? '') === 'taldom') ? 'aria-current="page"' : '' ?>>Талдом</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Краснозаводск" href="/krasnozavodsk/" <?= (($activeCity['slug'] ?? '') === 'krasnozavodsk') ? 'aria-current="page"' : '' ?>>Краснозаводск</a></li><li><span class="area-city-dot" aria-hidden="true"></span><a class="area-city-link" data-city="Яхрома" href="/yahroma/" <?= (($activeCity['slug'] ?? '') === 'yahroma') ? 'aria-current="page"' : '' ?>>Яхрома</a></li></ul></article>
+
+      </div>
+
+      <div class="area-bottom-cta">
+
+        <div class="area-bottom-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4z"></path><path d="m4 7 8 6 8-6"></path></svg></div>
+
+        <div class="area-bottom-copy"><span>ЕСТЬ ОБОРУДОВАНИЕ В ОДНОМ ИЗ ЭТИХ ГОРОДОВ?</span><h4>Отправьте город и фотографии — начнём с оценки</h4><p>Уточним модель, состояние и согласуем дальнейшие действия и выезд.</p></div>
+
+        <a class="area-bottom-button" href="#site-quote-modal" data-open-quote>Оценить оборудование<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15"></path><path d="m13 6 6 6-6 6"></path></svg></a>
+
+      </div>
+
+      <p class="area-footnote">Выезд, осмотр, условия демонтажа и вывоза согласуем индивидуально до начала работ.</p>
+
+    </div>
+
+  </div>
+
+</section>
+--- app/views/partials/quote-modal.php (4095 chars) ---
+<?php
+$quoteSourcePath = parse_url((string) ($_SERVER['REQUEST_URI'] ?? '/'), PHP_URL_PATH);
+if (!is_string($quoteSourcePath) || $quoteSourcePath === '') {
+    $quoteSourcePath = '/';
+}
+?>
+<div class="site-quote-overlay" id="site-quote-modal" hidden>
+  <section class="site-quote-dialog" role="dialog" aria-modal="true" aria-labelledby="site-quote-title" aria-describedby="site-quote-description">
+    <button class="site-quote-close" type="button" data-close-quote aria-label="Закрыть форму">×</button>
+    <div class="site-quote-brand">
+      <span class="site-quote-monogram" aria-hidden="true">PS</span>
+      <span><strong>PROM-SKUPKA</strong><small>ПРОМЫШЛЕННОЕ ХОЛОДИЛЬНОЕ ОБОРУДОВАНИЕ</small></span>
+    </div>
+    <span class="site-quote-kicker">ЗАЯВКА НА ОЦЕНКУ</span>
+    <h2 id="site-quote-title">Оценить оборудование</h2>
+    <p class="site-quote-intro" id="site-quote-description">Опишите оборудование и оставьте контакты. Фотографии помогут быстрее подготовить предварительную оценку.</p>
+    <form class="site-quote-form" action="<?= h(preview_url('send-mail.php')) ?>" method="post" enctype="multipart/form-data">
+      <input type="hidden" name="form_type" value="equipment_quote">
+      <input type="hidden" name="source_page" value="<?= h($quoteSourcePath) ?>">
+      <div class="site-honeypot" aria-hidden="true">
+        <label>Не заполняйте это поле<input type="text" name="company_website" value="" tabindex="-1" autocomplete="off"></label>
+      </div>
+      <div class="site-quote-grid">
+        <label class="site-quote-field">Ваше имя
+          <input type="text" name="name" autocomplete="name" minlength="2" maxlength="80" placeholder="Как к вам обращаться" required>
+        </label>
+        <label class="site-quote-field">Номер телефона
+          <input type="tel" name="phone" autocomplete="tel" inputmode="tel" minlength="7" maxlength="24" placeholder="+7 (___) ___-__-__" required>
+        </label>
+        <label class="site-quote-field">Электронная почта
+          <input type="email" name="email" autocomplete="email" maxlength="180" placeholder="name@example.com">
+        </label>
+        <label class="site-quote-field">Город
+          <input type="text" name="city" maxlength="120" placeholder="Где находится оборудование">
+        </label>
+        <label class="site-quote-field">Модель оборудования
+          <input type="text" name="model" maxlength="180" placeholder="Производитель и модель">
+        </label>
+        <label class="site-quote-field">Состояние
+          <select name="condition">
+            <option value="">Выберите состояние</option>
+            <option value="Рабочее">Рабочее</option>
+            <option value="Неисправное">Неисправное</option>
+            <option value="Не подключено / неизвестно">Не подключено / неизвестно</option>
+            <option value="Новое">Новое</option>
+          </select>
+        </label>
+      </div>
+      <label class="site-quote-field">Дополнительная информация
+        <textarea name="message" rows="3" maxlength="5000" placeholder="Тип оборудования, количество, комплектность, условия демонтажа и вывоза"></textarea>
+      </label>
+      <label class="site-quote-field site-quote-upload">Фотографии и документы
+        <input type="file" name="attachments[]" accept=".jpg,.jpeg,.png,.webp,.pdf,image/jpeg,image/png,image/webp,application/pdf" multiple>
+        <small>До 5 файлов JPG, PNG, WEBP или PDF. Общий размер — до 8 МБ.</small>
+      </label>
+      <label class="site-quote-consent">
+        <input type="checkbox" name="consent" value="yes" required>
+        <span>Соглашаюсь на обработку персональных данных в соответствии с <a href="<?= h(preview_url('privacy-policy/')) ?>" target="_blank" rel="noopener noreferrer">политикой обработки персональных данных</a>.</span>
+      </label>
+      <button class="site-quote-submit" type="submit"><span>Отправить заявку</span><span aria-hidden="true">→</span></button>
+      <p class="site-quote-note">Заявка будет отправлена менеджерам PROM-SKUPKA. После отправки откроется страница подтверждения.</p>
+    </form>
+  </section>
+</div>
+
+--- app/views/footer.php (3523 chars) ---
+<?php
+if (!defined('PROM_PREVIEW_BOOTSTRAPPED')) {
+    http_response_code(404);
+    exit;
+}
+global $siteConfig;
+?>
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand-block">
+      <a class="brand brand-footer" href="<?= h(preview_url()) ?>"><span class="brand-monogram" aria-hidden="true">PS</span><span class="brand-copy"><strong>PROM-SKUPKA</strong><small>ПРОМЫШЛЕННЫЙ ХОЛОД</small></span></a>
+      <p>Выкуп промышленного холодильного оборудования, компрессорных агрегатов, испарителей и конденсаторов.</p>
+      <span class="footer-region"><?= h($siteConfig['region']) ?></span>
+    </div>
+    <div>
+      <h2 class="footer-heading">Навигация</h2>
+      <nav class="footer-nav" aria-label="Навигация в подвале">
+        <?php foreach (preview_navigation() as $item): ?>
+          <a href="<?= h(preview_url($item['path'])) ?>"><?= h($item['label']) ?></a>
+        <?php endforeach; ?>
+      </nav>
+    </div>
+    <div>
+      <h2 class="footer-heading">Контакты</h2>
+      <div class="footer-contact-list">
+        <a href="tel:<?= h($siteConfig['phone_link']) ?>"><?= h($siteConfig['phone_display']) ?></a>
+        <a href="mailto:<?= h($siteConfig['email']) ?>"><?= h($siteConfig['email']) ?></a>
+        <a href="<?= h($siteConfig['whatsapp_url']) ?>" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        <a href="<?= h($siteConfig['max_url']) ?>" target="_blank" rel="noopener noreferrer">MAX</a>
+      </div>
+    </div>
+    <div>
+      <h2 class="footer-heading">Документы</h2>
+      <nav class="footer-nav" aria-label="Юридическая информация">
+        <a href="<?= h(preview_url('privacy-policy/')) ?>">Политика обработки персональных данных</a>
+        <a href="<?= h(preview_url('personal-data-consent/')) ?>">Согласие на обработку персональных данных</a>
+        <a href="<?= h(preview_url('site-owner-info/')) ?>">Сведения о владельце сайта</a>
+      </nav>
+    </div>
+  </div>
+  <div class="container footer-bottom"><span>© <?= date('Y') ?> PROM-SKUPKA</span><a href="#main">Наверх ↑</a></div>
+</footer>
+
+<div class="contact-overlay" data-contact-overlay hidden></div>
+<aside class="contact-drawer" id="contact-drawer" aria-label="Контактная информация" aria-hidden="true" hidden>
+  <div class="drawer-header"><div><span class="eyebrow">PROM-SKUPKA</span><h2>Свяжитесь с нами</h2></div><button class="drawer-close" type="button" aria-label="Закрыть" data-close-contact>×</button></div>
+  <p>Расскажите, какое оборудование хотите продать, и укажите его местонахождение.</p>
+  <a class="drawer-contact" href="tel:<?= h($siteConfig['phone_link']) ?>"><span>Телефон</span><strong><?= h($siteConfig['phone_display']) ?></strong></a>
+  <a class="drawer-contact" href="mailto:<?= h($siteConfig['email']) ?>"><span>Электронная почта</span><strong><?= h($siteConfig['email']) ?></strong></a>
+  <button class="button button-primary drawer-button" type="button" data-open-quote>Оценить оборудование</button>
+  <a class="button button-primary drawer-button" href="<?= h($siteConfig['whatsapp_url']) ?>" target="_blank" rel="noopener noreferrer">Написать в WhatsApp</a>
+  <a class="button button-secondary drawer-button" href="<?= h($siteConfig['max_url']) ?>" target="_blank" rel="noopener noreferrer">Открыть MAX</a>
+</aside>
+<?php require APP_ROOT . '/views/partials/quote-modal.php'; ?>
+<script src="<?= h(preview_url('assets/js/site.js')) ?>" defer></script>
+<script src="<?= h(preview_url('assets/js/mail-forms.js')) ?>" defer></script>
+</body>
+</html>
+
+--- app/views/header.php (3155 chars) ---
+<?php
+if (!defined('PROM_PREVIEW_BOOTSTRAPPED')) {
+    http_response_code(404);
+    exit;
+}
+global $siteConfig;
+$pageTitle = isset($pageTitle) ? (string) $pageTitle : $siteConfig['site_name'];
+$pageDescription = isset($pageDescription) ? (string) $pageDescription : $siteConfig['tagline'];
+$activePage = isset($activePage) ? (string) $activePage : '';
+?>
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index,follow">
+  <meta name="description" content="<?= h($pageDescription) ?>">
+  <?php $documentTitle = isset($fullPageTitle) ? (string) $fullPageTitle : ($pageTitle . ' — ' . $siteConfig['site_name']); ?>
+  <title><?= h($documentTitle) ?></title>
+<?php if (!empty($canonicalUrl)): ?>
+  <link rel="canonical" href="<?= h($canonicalUrl) ?>">
+<?php endif; ?>
+  <link rel="stylesheet" href="<?= h(preview_url('assets/css/site.css')) ?>">
+  <link rel="stylesheet" href="<?= h(preview_url('assets/css/components.css')) ?>">
+  <link rel="stylesheet" href="<?= h(preview_url('assets/css/responsive.css')) ?>">
+<?php if (!empty($extraStylesheet)): ?>
+  <link rel="stylesheet" href="<?= h(preview_url((string) $extraStylesheet)) ?>">
+  <?php endif; ?>
+</head>
+<body>
+<a class="skip-link" href="#main">Перейти к содержимому</a>
+<header class="site-header">
+  <div class="container header-row">
+    <a class="brand" href="<?= h(preview_url()) ?>" aria-label="PROM-SKUPKA — главная">
+      <?php if (!empty($siteConfig['logo_url'])): ?>
+        <img src="<?= h($siteConfig['logo_url']) ?>" alt="" width="44" height="44">
+      <?php else: ?>
+        <span class="brand-monogram" aria-hidden="true">PS</span>
+      <?php endif; ?>
+      <span class="brand-copy"><strong>PROM-SKUPKA</strong><small>ПРОМЫШЛЕННЫЙ ХОЛОД</small></span>
+    </a>
+    <nav class="desktop-nav" aria-label="Основная навигация">
+      <?php foreach (preview_navigation() as $item): ?>
+        <a class="<?= $activePage === $item['key'] ? 'is-active' : '' ?>" href="<?= h(preview_url($item['path'])) ?>"><?= h($item['label']) ?></a>
+      <?php endforeach; ?>
+    </nav>
+    <div class="header-actions">
+      <a class="header-phone" href="tel:<?= h($siteConfig['phone_link']) ?>"><?= h($siteConfig['phone_display']) ?></a>
+      <button class="button button-primary header-contact" type="button" data-open-contact>Связаться</button>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" data-menu-toggle>
+        <span class="sr-only">Открыть меню</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav class="mobile-nav container" id="mobile-nav" aria-label="Мобильная навигация" hidden>
+    <?php foreach (preview_navigation() as $item): ?>
+      <a class="<?= $activePage === $item['key'] ? 'is-active' : '' ?>" href="<?= h(preview_url($item['path'])) ?>"><?= h($item['label']) ?></a>
+    <?php endforeach; ?>
+    <button class="button button-primary" type="button" data-open-contact>Связаться с нами</button>
+  </nav>
+</header>
+<main id="main">
+
+--- assets/css/site.css (14778 chars) ---
+:root{--navy:#073b70;--blue:#087fc3;--orange:#e78308;--ink:#16344d;--muted:#60778a;--pale:#f1f6fa;--line:#dce7ef;--white:#fff;--radius:18px;--shadow:0 12px 32px rgba(7,59,112,.09);--container:1160px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);background:#fff;font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.6}
+a{color:inherit}
+button,a{-webkit-tap-highlight-color:transparent}
+img{max-width:100%;height:auto}
+.container{width:min(var(--container),calc(100% - 40px));margin-inline:auto}
+.skip-link{position:absolute;left:-9999px;top:8px;z-index:1000;padding:10px 14px;background:#fff;color:var(--navy)}
+.skip-link:focus{left:10px}
+.site-header{position:relative;z-index:20;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 4px 20px rgba(7,59,112,.04)}
+.header-row{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:84px}
+.brand{display:inline-flex;align-items:center;gap:11px;text-decoration:none;min-width:190px}
+.brand img{width:44px;height:44px;object-fit:contain}
+.brand-monogram{display:grid;place-items:center;flex:none;width:44px;height:44px;border-radius:13px;background:linear-gradient(145deg,var(--blue),var(--navy));color:#fff;font-weight:900;letter-spacing:-1px}
+.brand-copy{display:grid;line-height:1.15}
+.brand-copy strong{font-size:17px;font-weight:900;letter-spacing:.5px;color:var(--navy)}
+.brand-copy small{margin-top:5px;font-size:9px;font-weight:800;letter-spacing:1.35px;color:var(--muted)}
+.desktop-nav{display:flex;align-items:center;justify-content:center;gap:clamp(10px,1.35vw,22px)}
+.desktop-nav a,.mobile-nav a{font-size:13px;font-weight:750;text-decoration:none;color:#31516b;transition:color .18s ease}
+.desktop-nav a:hover,.desktop-nav a.is-active,.mobile-nav a.is-active{color:var(--blue)}
+.header-actions{display:flex;align-items:center;gap:12px}
+.header-phone{white-space:nowrap;color:var(--navy);font-size:14px;font-weight:900;text-decoration:none}
+.hero{position:relative;overflow:hidden;padding:76px 0 82px;background:radial-gradient(circle at 85% 12%,rgba(8,127,195,.13),transparent 30%),linear-gradient(125deg,#f5faff,#eaf5fb 62%,#f8fbfd)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(280px,.75fr);gap:56px;align-items:center}
+.eyebrow{display:inline-block;color:var(--blue);font-size:11px;font-weight:900;letter-spacing:1.35px;text-transform:uppercase}
+.hero h1,.page-hero h1{max-width:760px;margin:14px 0 18px;color:var(--navy);font-size:clamp(36px,5vw,58px);line-height:1.08;letter-spacing:-1.6px}
+.hero-lead{max-width:700px;margin:0;color:#47637a;font-size:19px;line-height:1.55}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.button{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 20px;border:1px solid transparent;border-radius:12px;font:inherit;font-size:14px;font-weight:850;text-decoration:none;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease}
+.button:hover{transform:translateY(-2px)}
+.button-primary{background:linear-gradient(120deg,var(--blue),var(--navy));color:#fff;box-shadow:0 8px 18px rgba(8,127,195,.18)}
+.button-secondary{background:#fff;border-color:#cddfea;color:var(--navy)}
+.hero-points{display:grid;gap:8px;margin:28px 0 0;padding:0;list-style:none;color:#47637a;font-size:14px}
+.hero-points li:before{content:"✓";display:inline-grid;place-items:center;width:20px;height:20px;margin-right:9px;border-radius:50%;background:#d9eef9;color:var(--blue);font-weight:900}
+.hero-panel{padding:28px;border:1px solid #d5e7f2;border-radius:24px;background:rgba(255,255,255,.82);box-shadow:var(--shadow)}
+.panel-kicker{display:block;margin-bottom:18px;color:var(--muted);font-size:10px;font-weight:900;letter-spacing:1.3px}
+.panel-stat{display:flex;align-items:center;gap:18px;padding:17px 0;border-bottom:1px solid var(--line)}
+.panel-stat strong{color:var(--orange);font-size:26px;letter-spacing:-1px}
+.panel-stat span{color:var(--navy);font-size:16px;font-weight:800}
+.panel-note{padding-top:18px;color:var(--muted);font-size:13px}
+.section{padding:76px 0}
+.section-muted{background:var(--pale)}
+.section-heading{max-width:720px;margin-bottom:32px}
+.section-heading h2,.split-section h2,.cta-panel h2{margin:10px 0 12px;color:var(--navy);font-size:clamp(28px,3.8vw,40px);line-height:1.15;letter-spacing:-.7px}
+.section-heading p,.split-section>div>p,.cta-panel p{margin:0;color:var(--muted)}
+.card-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.info-card{display:flex;flex-direction:column;min-height:220px;padding:23px;border:1px solid var(--line);border-radius:var(--radius);background:#fff;text-decoration:none;box-shadow:0 5px 16px rgba(7,59,112,.035);transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}
+.info-card:hover{transform:translateY(-4px);border-color:#b9d8eb;box-shadow:var(--shadow)}
+.card-number{color:var(--orange);font-size:12px;font-weight:900;letter-spacing:1px}
+.info-card h2,.info-card h3{margin:17px 0 8px;color:var(--navy);font-size:19px;line-height:1.25}
+.info-card p{margin:0 0 20px;color:var(--muted);font-size:14px}
+.card-link{margin-top:auto;color:var(--blue);font-size:13px;font-weight:900}
+.split-section{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:start}
+.steps{display:grid;gap:10px}
+.step{display:grid;grid-template-columns:48px 1fr;gap:17px;padding:17px 0;border-bottom:1px solid var(--line)}
+.step>b{display:grid;place-items:center;width:42px;height:42px;border-radius:13px;background:#fff;color:var(--orange);font-size:15px}
+.step h3{margin:0 0 4px;color:var(--navy);font-size:17px}
+.step p{margin:0;color:var(--muted);font-size:14px}
+.cta-panel{display:flex;align-items:center;justify-content:space-between;gap:28px;padding:34px;border:1px solid #d7e8f2;border-radius:24px;background:linear-gradient(125deg,#f3faff,#fff)}
+.page-hero{position:relative;isolation:isolate;overflow:hidden;padding:54px 0 58px;background-color:#edf7fd;background-image:linear-gradient(90deg,#edf7fd 0%,rgba(237,247,253,.98) 24%,rgba(237,247,253,.91) 39%,rgba(237,247,253,.72) 54%,rgba(237,247,253,.36) 70%,rgba(237,247,253,.1) 86%,rgba(237,247,253,0) 100%),url("/assets/event-6-hero-4k.png");background-size:cover,cover;background-position:center center,right center;background-repeat:no-repeat}
+.page-hero h1{font-size:clamp(34px,4.6vw,50px)}
+.breadcrumbs{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:24px;color:var(--muted);font-size:12px}
+.breadcrumbs a{color:var(--blue);text-decoration:none}
+.content-narrow{max-width:980px}
+.content-intro{max-width:850px;margin:0 0 28px;color:#47637a;font-size:18px;line-height:1.7}
+.content-card-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.notice-panel{margin:24px 0;padding:20px 22px;border:1px solid #f0d7b4;border-left:4px solid var(--orange);border-radius:12px;background:#fffaf3}
+.notice-panel strong{color:var(--navy)}
+.notice-panel p{margin:6px 0 0;color:#6b5b48;font-size:14px}
+.contact-details{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:30px}
+.contact-details a{display:grid;gap:6px;padding:20px;border:1px solid var(--line);border-radius:14px;text-decoration:none;background:#fff}
+.contact-details span{color:var(--muted);font-size:12px}
+.contact-details strong{color:var(--navy);font-size:16px}
+.site-footer{padding:56px 0 18px;background:#062f58;color:#eaf4fb}
+.footer-grid{display:grid;grid-template-columns:1.3fr .8fr 1fr 1.2fr;gap:34px}
+.brand-footer .brand-copy strong{color:#fff}
+.brand-footer .brand-copy small{color:#b7d0e3}
+.footer-brand-block p{max-width:300px;color:#c2d7e7;font-size:13px}
+.footer-region{display:inline-block;color:#83c9ed;font-size:11px;font-weight:900;letter-spacing:.8px}
+.footer-heading{margin:5px 0 16px;color:#fff;font-size:12px;font-weight:900;letter-spacing:.9px;text-transform:uppercase}
+.footer-nav,.footer-contact-list{display:grid;gap:9px}
+.footer-nav a,.footer-contact-list a{color:#c8ddeb;font-size:13px;text-decoration:none}
+.footer-nav a:hover,.footer-contact-list a:hover{color:#fff}
+.footer-bottom{display:flex;justify-content:space-between;gap:20px;margin-top:42px;padding-top:16px;border-top:1px solid rgba(255,255,255,.16);color:#aac4d7;font-size:12px}
+.footer-bottom a{color:#fff;text-decoration:none}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+
+/* City landing pages */
+.city-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:24px 0}
+.city-facts span{display:flex;align-items:center;min-height:54px;padding:12px 16px;border:1px solid var(--line);border-radius:13px;background:#fff;color:var(--navy);font-size:13px;font-weight:800;box-shadow:0 5px 16px rgba(7,59,112,.035)}
+.city-equipment-grid .info-card{min-height:190px}
+.city-page-steps{max-width:900px;margin-inline:auto}
+.city-page-cta{margin-top:12px}
+@media(max-width:780px){.city-facts{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.city-facts{grid-template-columns:1fr}.city-equipment-grid{grid-template-columns:1fr}}
+
+/* Central mail forms and equipment quote modal */
+.site-quote-overlay[hidden]{display:none!important}
+.site-quote-overlay{position:fixed;inset:0;z-index:2600;display:grid;place-items:center;padding:18px;background:rgba(3,25,46,.76);backdrop-filter:blur(10px);opacity:0;visibility:hidden;pointer-events:none;transition:opacity .2s ease,visibility .2s ease}
+.site-quote-overlay.is-open{opacity:1;visibility:visible;pointer-events:auto}
+.site-quote-dialog{position:relative;width:min(100%,720px);max-height:min(94vh,900px);overflow:auto;padding:34px 38px 30px;border:1px solid #cfe5f3;border-radius:25px;background:radial-gradient(circle at 100% 0,rgba(85,196,232,.15),transparent 35%),linear-gradient(150deg,#fff 0%,#f7fbfe 60%,#edf7fd 100%);box-shadow:0 32px 100px rgba(0,18,37,.38);transform:translateY(14px) scale(.99);transition:transform .22s ease}
+.site-quote-overlay.is-open .site-quote-dialog{transform:translateY(0) scale(1)}
+.site-quote-dialog:before{content:"";position:absolute;left:34px;right:34px;top:0;height:4px;border-radius:0 0 8px 8px;background:linear-gradient(90deg,#087fc3 0%,#55c4e8 55%,#f28a0a 100%)}
+.site-quote-close{position:absolute;top:15px;right:15px;width:40px;height:40px;border:1px solid #d5e7f2;border-radius:12px;background:#fff;color:#315a79;font-size:26px;line-height:1;cursor:pointer}
+.site-quote-close:hover{color:#b85f00;border-color:#f6c37c;background:#fff5e8}
+.site-quote-brand{display:flex;align-items:center;gap:12px;margin:0 54px 15px 0}
+.site-quote-monogram{display:grid;place-items:center;width:44px;height:44px;border-radius:13px;color:#fff;background:linear-gradient(140deg,#087fc3,#073b70);font-weight:950}
+.site-quote-brand strong{display:block;color:#073b70;font-size:15px;font-weight:950;letter-spacing:.3px}
+.site-quote-brand small{display:block;margin-top:3px;color:#7290a5;font-size:9px;font-weight:750;letter-spacing:.45px}
+.site-quote-kicker{display:block;margin:5px 0 7px;color:#087fc3;font-size:10px;font-weight:950;letter-spacing:1.3px}
+.site-quote-dialog h2{margin:0;color:#052d56;font-size:clamp(25px,4vw,34px);line-height:1.12;letter-spacing:-.7px}
+.site-quote-intro{margin:10px 0 20px;color:#58738a;font-size:13px;line-height:1.6}
+.site-quote-form{display:grid;gap:13px}
+.site-quote-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.site-quote-field{display:grid;gap:6px;color:#244b6b;font-size:12px;font-weight:850}
+.site-quote-field input,.site-quote-field select,.site-quote-field textarea{width:100%;min-width:0;min-height:45px;padding:11px 13px;border:1px solid #cfe2ef;border-radius:11px;outline:none;background:#fff;color:#123b60;font:inherit;font-size:14px;font-weight:550;box-shadow:inset 0 1px 2px rgba(7,59,112,.035)}
+.site-quote-field textarea{min-height:82px;resize:vertical}
+.site-quote-field input:focus,.site-quote-field select:focus,.site-quote-field textarea:focus{border-color:#168cc8;box-shadow:0 0 0 3px rgba(8,127,195,.12)}
+.site-quote-field input::placeholder,.site-quote-field textarea::placeholder{color:#9aafbf;font-weight:450}
+.site-quote-upload input{padding:9px;background:#f8fcff}
+.site-quote-upload small{color:#7290a5;font-size:10px;font-weight:550}
+.site-quote-consent{display:flex;align-items:flex-start;gap:9px;color:#5a7488;font-size:11px;font-weight:600;line-height:1.5}
+.site-quote-consent input{width:17px;height:17px;flex:0 0 auto;margin:1px 0 0;accent-color:#087fc3}
+.site-quote-consent a{color:#087fc3}
+.site-quote-submit{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;min-height:52px;padding:13px 20px;border:0;border-radius:13px;color:#fff;background:linear-gradient(115deg,#ffad27 0%,#f28a0a 50%,#e96e00 100%);box-shadow:0 11px 26px rgba(242,138,10,.26);font:inherit;font-size:14px;font-weight:900;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease}
+.site-quote-submit:hover{transform:translateY(-2px);box-shadow:0 15px 30px rgba(242,138,10,.36)}
+.site-quote-note{margin:0;color:#7890a3;font-size:10px;line-height:1.5;text-align:center}
+.site-honeypot{position:absolute!important;left:-10000px!important;width:1px!important;height:1px!important;overflow:hidden!important}
+.site-contact-form-panel{margin-top:30px;padding:28px;border:1px solid #cfe5f3;border-radius:20px;background:linear-gradient(145deg,#fff,#f2f9fd);box-shadow:0 12px 30px rgba(7,59,112,.07)}
+.site-contact-form-panel h2{margin:0 0 8px;color:#073b70;font-size:25px;line-height:1.2}
+.site-contact-form-panel>p{margin:0 0 20px;color:#58738a;font-size:13px}
+.site-contact-form{display:grid;gap:14px}
+.site-contact-form .site-quote-grid{gap:12px}
+.site-contact-form .site-quote-field input,.site-contact-form .site-quote-field select,.site-contact-form .site-quote-field textarea{min-height:48px}
+.site-contact-form .site-quote-field textarea{min-height:112px}
+.site-form-error{margin:0 0 16px;padding:12px 14px;border:1px solid #f3c7b9;border-radius:10px;background:#fff5f1;color:#9a3e26;font-size:13px}
+body.site-quote-open{overflow:hidden}
+@media(max-width:620px){
+ .site-quote-overlay{align-items:center;padding:9px}
+ .site-quote-dialog{width:100%;max-height:96vh;padding:27px 17px 20px;border-radius:19px}
+ .site-quote-dialog:before{left:18px;right:18px}
+ .site-quote-close{top:11px;right:11px;width:36px;height:36px}
+ .site-quote-brand{margin-right:43px;gap:9px}
+ .site-quote-monogram{width:39px;height:39px}
+ .site-quote-brand small{font-size:8px}
+ .site-quote-grid{grid-template-columns:1fr}
+ .site-contact-form-panel{padding:20px 16px}
+}
+@media(prefers-reduced-motion:reduce){.site-quote-overlay,.site-quote-dialog,.site-quote-close,.site-quote-submit{transition:none!important}}
+
+--- assets/js/mail-forms.js (3457 chars) ---
+(function () {
+  'use strict';
+  var overlay = document.getElementById('site-quote-modal');
+  if (!overlay) return;
+
+  var dialog = overlay.querySelector('.site-quote-dialog');
+  var closeButton = overlay.querySelector('[data-close-quote]');
+  var previousFocus = null;
+  var previousOverflow = '';
+
+  function closeContactDrawer() {
+    var drawer = document.getElementById('contact-drawer');
+    var drawerOverlay = document.querySelector('[data-contact-overlay]');
+    if (drawer) {
+      drawer.hidden = true;
+      drawer.setAttribute('aria-hidden', 'true');
+    }
+    if (drawerOverlay) drawerOverlay.hidden = true;
+    document.body.classList.remove('drawer-open');
+  }
+
+  function openQuote(trigger) {
+    if (!overlay.hidden) return;
+    closeContactDrawer();
+    var mobileNav = document.getElementById('mobile-nav');
+    var menuButton = document.querySelector('[data-menu-toggle]');
+    if (mobileNav) mobileNav.hidden = true;
+    if (menuButton) menuButton.setAttribute('aria-expanded', 'false');
+
+    previousFocus = trigger || document.activeElement;
+    previousOverflow = document.body.style.overflow;
+    overlay.hidden = false;
+    document.body.classList.add('site-quote-open');
+    document.body.style.overflow = 'hidden';
+    window.requestAnimationFrame(function () {
+      overlay.classList.add('is-open');
+      closeButton.focus();
+    });
+  }
+
+  function closeQuote() {
+    if (overlay.hidden) return;
+    overlay.classList.remove('is-open');
+    document.body.classList.remove('site-quote-open');
+    document.body.style.overflow = previousOverflow;
+    window.setTimeout(function () {
+      overlay.hidden = true;
+      if (previousFocus && previousFocus.isConnected && typeof previousFocus.focus === 'function') {
+        previousFocus.focus();
+      }
+    }, 220);
+  }
+
+  document.addEventListener('click', function (event) {
+    var trigger = event.target && event.target.closest
+      ? event.target.closest('[data-open-quote]')
+      : null;
+    if (!trigger) return;
+    event.preventDefault();
+    openQuote(trigger);
+  });
+
+  closeButton.addEventListener('click', closeQuote);
+  overlay.addEventListener('click', function (event) {
+    if (event.target === overlay) closeQuote();
+  });
+
+  document.addEventListener('keydown', function (event) {
+    if (overlay.hidden) return;
+    if (event.key === 'Escape') {
+      event.preventDefault();
+      closeQuote();
+      return;
+    }
+    if (event.key === 'Tab') {
+      var nodes = Array.prototype.slice.call(dialog.querySelectorAll(
+        'a[href],button:not([disabled]),input:not([disabled]),select:not([disabled]),textarea:not([disabled]),[tabindex]:not([tabindex="-1"])'
+      )).filter(function (node) {
+        return !node.hidden && (node.offsetWidth || node.offsetHeight || node.getClientRects().length);
+      });
+      if (!nodes.length) return;
+      var first = nodes[0];
+      var last = nodes[nodes.length - 1];
+      if (event.shiftKey && document.activeElement === first) {
+        event.preventDefault();
+        last.focus();
+      } else if (!event.shiftKey && document.activeElement === last) {
+        event.preventDefault();
+        first.focus();
+      }
+    }
+  });
+
+  // Reopen the quote dialog after server-side validation/rate-limit errors.
+  if (new URLSearchParams(window.location.search).has('form_error') &&
+      window.location.pathname !== '/contacts/') {
+    window.setTimeout(function () { openQuote(document.body); }, 80);
+  }
+})();
+
+MISSING: []
+DIRECTORIES: {"app/views/partials": [{"name": "quote-modal.php", "path": "app/views/partials/quote-modal.php", "type": "file", "size": 4836, "modified": 1796632035}, {"name": "service-area.php", "path": "app/views/partials/service-area.php", "type": "file", "size": 27530, "modified": 1796632020}], "assets/css": [{"name": "components.css", "path": "assets/css/components.css", "type": "file", "size": 1434, "modified": 1796623452}, {"name": "homepage-legacy.css", "path": "assets/css/homepage-legacy.css", "type": "file", "size": 104075, "modified": 1796625390}, {"name": "responsive.css", "path": "assets/css/responsive.css", "type": "file", "size": 1899, "modified": 1796623454}, {"name": "site.css", "path": "assets/css/site.css", "type": "file", "size": 14780, "modified": 1796632023}], "assets/js": [{"name": "mail-forms.js", "path": "assets/js/mail-forms.js", "type": "file", "size": 3457, "modified": 1796632037}, {"name": "site.js", "path": "assets/js/site.js", "type": "file", "size": 1821, "modified": 1796623460}]}

@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-07T08:52:26.384293+00:00",
+  "finished_at_utc": "2026-12-07T08:52:35.523329+00:00",
+  "total_duration_seconds": 9.139,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "page-source-read-20261207",
+      "name": "Read target pages, PHP templates and styles without changing site",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 240,
+      "duration_seconds": 9.116,
+      "started_at_utc": "2026-12-07T08:52:26.404816+00:00",
+      "finished_at_utc": "2026-12-07T08:52:35.521936+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\page-source-read-20261207\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/page-source-read-20261207/workspace",
+      "stdout": "tasks/page-source-read-20261207/stdout.log",
+      "stderr": "tasks/page-source-read-20261207/stderr.log",
+      "artifacts": [
+        "tasks/page-source-read-20261207/artifacts/page-source-bundle.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
