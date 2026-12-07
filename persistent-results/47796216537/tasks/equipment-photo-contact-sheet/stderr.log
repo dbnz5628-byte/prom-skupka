@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "D:\a\prom-skupka\prom-skupka\cloud-sandbox-output\tasks\equipment-photo-contact-sheet\workspace\_cloud_task.py", line 4, in <module>
+    from PIL import Image, ImageOps, ImageDraw, ImageFont
+ModuleNotFoundError: No module named 'PIL'

@@ -1,0 +1,22 @@
+{
+  "id": "equipment-photo-contact-sheet",
+  "name": "Read existing equipment thumbnails and create contact sheet for selection",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 120,
+  "duration_seconds": 0.04,
+  "started_at_utc": "2026-12-07T10:03:43.335640+00:00",
+  "finished_at_utc": "2026-12-07T10:03:43.375357+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\equipment-photo-contact-sheet\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/equipment-photo-contact-sheet/workspace",
+  "stdout": "tasks/equipment-photo-contact-sheet/stdout.log",
+  "stderr": "tasks/equipment-photo-contact-sheet/stderr.log",
+  "artifacts": [],
+  "error": "Task process exited with code 1."
+}

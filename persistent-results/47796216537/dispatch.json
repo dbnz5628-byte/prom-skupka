@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "a02902093a4ae88db810ebf9ad979beef9f7db38",
+  "run_id": "47796216537",
+  "manifests": [
+    {
+      "path": "inbox/contact-sheet-electrostal-equipment-photos-20261207.json",
+      "name": "Create private review contact sheet of existing equipment photos",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 180,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
