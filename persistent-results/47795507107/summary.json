@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-07T09:59:34.682466+00:00",
+  "finished_at_utc": "2026-12-07T09:59:37.765523+00:00",
+  "total_duration_seconds": 3.083,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "inspect-elektrostal-files",
+      "name": "Read-only inspection of city page and candidate equipment photos",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 120,
+      "duration_seconds": 3.075,
+      "started_at_utc": "2026-12-07T09:59:34.688498+00:00",
+      "finished_at_utc": "2026-12-07T09:59:37.764015+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\inspect-elektrostal-files\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/inspect-elektrostal-files/workspace",
+      "stdout": "tasks/inspect-elektrostal-files/stdout.log",
+      "stderr": "tasks/inspect-elektrostal-files/stderr.log",
+      "artifacts": [
+        "tasks/inspect-elektrostal-files/artifacts/city-and-gallery-inventory.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
