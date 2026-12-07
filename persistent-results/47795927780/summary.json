@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-07T10:02:00.869863+00:00",
+  "finished_at_utc": "2026-12-07T10:02:04.001107+00:00",
+  "total_duration_seconds": 3.132,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "read-city-template",
+      "name": "Read relevant city template, city config and shared form structure",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 120,
+      "duration_seconds": 3.122,
+      "started_at_utc": "2026-12-07T10:02:00.877437+00:00",
+      "finished_at_utc": "2026-12-07T10:02:04.001107+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\read-city-template\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/read-city-template/workspace",
+      "stdout": "tasks/read-city-template/stdout.log",
+      "stderr": "tasks/read-city-template/stderr.log",
+      "artifacts": [
+        "tasks/read-city-template/artifacts/city-template-and-config.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

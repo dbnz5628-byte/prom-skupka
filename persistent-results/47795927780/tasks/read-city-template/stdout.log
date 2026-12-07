@@ -1,0 +1,356 @@
+\n### app/views/city-page.php\n<?php
+if (!defined('PROM_PREVIEW_BOOTSTRAPPED')) {
+    http_response_code(404);
+    exit;
+}
+$cityCatalog = require APP_ROOT . '/config/cities.php';
+if (!isset($citySlug, $cityCatalog[$citySlug])) {
+    http_response_code(404);
+    require APP_ROOT . '/views/404.php';
+    exit;
+}
+$activeCity = $cityCatalog[$citySlug];
+$cityName = (string) $activeCity['name'];
+$pageTitle = 'Выкуп промышленного холодильного оборудования в ' . $cityName;
+$fullPageTitle = $pageTitle . ' — PROM-SKUPKA';
+$pageDescription = 'Выкуп промышленного холодильного оборудования в ' . $cityName . ': холодильные машины, компрессоры, испарители и конденсаторы. Предварительная оценка по фото.';
+$canonicalUrl = 'https://prom-skupka.ru' . preview_url($activeCity['slug'] . '/');
+$activePage = 'geography';
+$extraStylesheet = 'assets/css/homepage-legacy.css';
+require APP_ROOT . '/views/header.php';
+?>
+<section class="page-hero city-page-hero">
+  <div class="container">
+    <nav class="breadcrumbs" aria-label="Хлебные крошки">
+      <a href="<?= h(preview_url()) ?>">Главная</a>
+      <span aria-hidden="true">/</span>
+      <a href="<?= h(preview_url('geography/')) ?>">География работы</a>
+      <span aria-hidden="true">/</span>
+      <span><?= h($cityName) ?></span>
+    </nav>
+    <span class="eyebrow">ВЫКУП ОБОРУДОВАНИЯ · <?= h($activeCity['group']) ?></span>
+    <h1>Выкуп промышленного холодильного оборудования в <?= h($cityName) ?></h1>
+    <p class="hero-lead">Рассматриваем предложения по выкупу промышленного холодильного оборудования в <?= h($cityName) ?> и по Московской области. Для начала обсуждения можно отправить фотографии, маркировку и краткое описание оборудования.</p>
+    <div class="hero-actions">
+      <a class="button button-primary" href="#site-quote-modal" data-open-quote>Отправить оборудование на оценку</a>
+      <a class="button button-secondary" href="tel:<?= h($siteConfig['phone_link']) ?>">Позвонить <?= h($siteConfig['phone_display']) ?></a>
+    </div>
+  </div>
+</section>
+
+<section class="section city-page-content">
+  <div class="container content-narrow">
+    <span class="eyebrow">РАБОТАЕМ В <?= h($cityName) ?></span>
+    <h2>Какое оборудование можно предложить в <?= h($cityName) ?></h2>
+    <p class="content-intro">В <?= h($cityName) ?> рассматриваем как отдельные агрегаты, так и комплектные системы промышленного холода. Можно обратиться с новым, бывшим в эксплуатации или неисправным оборудованием. Возможность осмотра, демонтажа, погрузки и вывоза обсуждается индивидуально после уточнения характеристик и условий на объекте.</p>
+    <div class="city-facts" aria-label="Основная информация">
+      <span>Новое, бывшее в эксплуатации и неисправное оборудование</span>
+      <span>Предварительное обсуждение по фотографиям и маркировке</span>
+      <span>Условия демонтажа и вывоза согласуются заранее</span>
+    </div>
+
+    <div class="section-heading">
+      <h2>Основные категории выкупа</h2>
+      <p>Для первичной оценки укажите модель, состояние, комплектность и местонахождение оборудования в <?= h($cityName) ?>.</p>
+    </div>
+    <div class="card-grid city-equipment-grid">
+      <article class="info-card">
+        <span class="card-number">01</span>
+        <h3>Холодильные машины и установки</h3>
+        <p>Промышленные холодильные машины, установки и системы охлаждения в различном состоянии.</p>
+      </article>
+      <article class="info-card">
+        <span class="card-number">02</span>
+        <h3>Компрессоры и агрегаты</h3>
+        <p>Компрессоры, компрессорные станции, блоки и отдельные агрегатные узлы.</p>
+      </article>
+      <article class="info-card">
+        <span class="card-number">03</span>
+        <h3>Испарители</h3>
+        <p>Промышленные испарители и теплообменное оборудование холодильных систем.</p>
+      </article>
+      <article class="info-card">
+        <span class="card-number">04</span>
+        <h3>Конденсаторы</h3>
+        <p>Воздушные и водяные конденсаторы, а также другое холодильное оборудование.</p>
+      </article>
+      <article class="info-card">
+        <span class="card-number">05</span>
+        <h3>Отдельные узлы и комплектующие</h3>
+        <p>Оборудование и компоненты, снятые с объекта или доступные отдельно от системы.</p>
+      </article>
+      <article class="info-card">
+        <span class="card-number">06</span>
+        <h3>Оборудование под демонтаж</h3>
+        <p>Рассматриваем предложения с объекта; состав и условия работ уточняются заранее.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section-muted city-page-steps">
+  <div class="container split-section">
+    <div>
+      <span class="eyebrow">ПОРЯДОК РАБОТЫ</span>
+      <h2>Как проходит обсуждение выкупа в <?= h($cityName) ?></h2>
+      <p>Сначала знакомимся с оборудованием и условиями на объекте, затем обсуждаем возможную оценку и дальнейшие действия.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><b>01</b><div><h3>Отправьте информацию</h3><p>Фотографии общего вида, маркировки, модель и город <?= h($cityName) ?>.</p></div></div>
+      <div class="step"><b>02</b><div><h3>Уточним характеристики</h3><p>Обсудим состояние, комплектность, доступ к оборудованию и его местонахождение.</p></div></div>
+      <div class="step"><b>03</b><div><h3>Согласуем условия</h3><p>Обсудим оценку, возможность осмотра, демонтажа, погрузки и вывоза.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section city-page-cta">
+  <div class="container cta-panel">
+    <div>
+      <span class="eyebrow">PROM-SKUPKA · <?= h($cityName) ?></span>
+      <h2>Есть промышленное холодильное оборудование в <?= h($cityName) ?>?</h2>
+      <p>Отправьте фотографии и доступную информацию. Укажите модель, состояние и местонахождение — обсудим возможность выкупа и дальнейшие действия.</p>
+    </div>
+    <a class="button button-primary" href="#site-quote-modal" data-open-quote>Отправить заявку</a>
+  </div>
+</section>
+
+<div id="legacy-home-content">
+  <?php require APP_ROOT . '/views/partials/service-area.php'; ?>
+</div>
+<?php require APP_ROOT . '/views/footer.php'; ?>
+
+\n### app/config/cities.php\n30:     "mytishchi" => [
+31:         'slug' => "mytishchi",
+32:         'name' => "Мытищи",
+33:         'group' => "Крупные города",
+34:     ],
+35:     "elektrostal" => [
+36:         'slug' => "elektrostal",
+37:         'name' => "Электросталь",
+38:         'group' => "Крупные города",
+39:     ],
+40:     "kolomna" => [
+41:         'slug' => "kolomna",
+42:         'name' => "Коломна",
+43:         'group' => "Крупные города",
+44:     ],
+45:     "odintsovo" => [
+46:         'slug' => "odintsovo",
+47:         'name' => "Одинцово",
+48:         'group' => "Крупные города",
+49:     ],
+50:     "zheleznodorozhnyy" => [
+\n### app/views/header.php\n<?php
+if (!defined('PROM_PREVIEW_BOOTSTRAPPED')) {
+    http_response_code(404);
+    exit;
+}
+global $siteConfig;
+$pageTitle = isset($pageTitle) ? (string) $pageTitle : $siteConfig['site_name'];
+$pageDescription = isset($pageDescription) ? (string) $pageDescription : $siteConfig['tagline'];
+$activePage = isset($activePage) ? (string) $activePage : '';
+?>
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index,follow">
+  <meta name="description" content="<?= h($pageDescription) ?>">
+  <?php $documentTitle = isset($fullPageTitle) ? (string) $fullPageTitle : ($pageTitle . ' — ' . $siteConfig['site_name']); ?>
+  <title><?= h($documentTitle) ?></title>
+<?php if (!empty($canonicalUrl)): ?>
+  <link rel="canonical" href="<?= h($canonicalUrl) ?>">
+<?php endif; ?>
+  <link rel="stylesheet" href="<?= h(preview_url('assets/css/site.css')) ?>">
+  <link rel="stylesheet" href="<?= h(preview_url('assets/css/components.css')) ?>">
+  <link rel="stylesheet" href="<?= h(preview_url('assets/css/responsive.css')) ?>">
+  <link rel="stylesheet" href="<?= h(preview_url('assets/css/site-expansion.css')) ?>">
+<?php if (!empty($extraStylesheet)): ?>
+  <link rel="stylesheet" href="<?= h(preview_url((string) $extraStylesheet)) ?>">
+  <?php endif; ?>
+</head>
+<body>
+<a class="skip-link" href="#main">Перейти к содержимому</a>
+<header class="site-header">
+  <div class="container header-row">
+    <a class="brand" href="<?= h(preview_url()) ?>" aria-label="PROM-SKUPKA — главная">
+      <?php if (!empty($siteConfig['logo_url'])): ?>
+        <img src="<?= h($siteConfig['logo_url']) ?>" alt="" width="44" height="44">
+      <?php else: ?>
+        <span class="brand-monogram" aria-hidden="true">PS</span>
+      <?php endif; ?>
+      <span class="brand-copy"><strong>PROM-SKUPKA</strong><small>ПРОМЫШЛЕННЫЙ ХОЛОД</small></span>
+    </a>
+    <nav class="desktop-nav" aria-label="Основная навигация">
+      <?php foreach (preview_navigation() as $item): ?>
+        <a class="<?= $activePage === $item['key'] ? 'is-active' : '' ?>" href="<?= h(preview_url($item['path'])) ?>"><?= h($item['label']) ?></a>
+      <?php endforeach; ?>
+    </nav>
+    <div class="header-actions">
+      <a class="header-phone" href="tel:<?= h($siteConfig['phone_link']) ?>"><?= h($siteConfig['phone_display']) ?></a>
+      <button class="button button-primary header-contact" type="button" data-open-contact>Связаться</button>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" data-menu-toggle>
+        <span class="sr-only">Открыть меню</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav class="mobile-nav container" id="mobile-nav" aria-label="Мобильная навигация" hidden>
+    <?php foreach (preview_navigation() as $item): ?>
+      <a class="<?= $activePage === $item['key'] ? 'is-active' : '' ?>" href="<?= h(preview_url($item['path'])) ?>"><?= h($item['label']) ?></a>
+    <?php endforeach; ?>
+    <button class="button button-primary" type="button" data-open-contact>Связаться с нами</button>
+  </nav>
+</header>
+<main id="main">
+
+\n### app/views/footer.php\n<?php
+if (!defined('PROM_PREVIEW_BOOTSTRAPPED')) {
+    http_response_code(404);
+    exit;
+}
+global $siteConfig;
+?>
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand-block">
+      <a class="brand brand-footer" href="<?= h(preview_url()) ?>"><span class="brand-monogram" aria-hidden="true">PS</span><span class="brand-copy"><strong>PROM-SKUPKA</strong><small>ПРОМЫШЛЕННЫЙ ХОЛОД</small></span></a>
+      <p>Выкуп промышленного холодильного оборудования, компрессорных агрегатов, испарителей и конденсаторов.</p>
+      <span class="footer-region"><?= h($siteConfig['region']) ?></span>
+    </div>
+    <div>
+      <h2 class="footer-heading">Навигация</h2>
+      <nav class="footer-nav" aria-label="Навигация в подвале">
+        <?php foreach (preview_navigation() as $item): ?>
+          <a href="<?= h(preview_url($item['path'])) ?>"><?= h($item['label']) ?></a>
+        <?php endforeach; ?>
+      </nav>
+    </div>
+    <div>
+      <h2 class="footer-heading">Контакты</h2>
+      <div class="footer-contact-list">
+        <a href="tel:<?= h($siteConfig['phone_link']) ?>"><?= h($siteConfig['phone_display']) ?></a>
+        <a href="mailto:<?= h($siteConfig['email']) ?>"><?= h($siteConfig['email']) ?></a>
+        <a href="<?= h($siteConfig['whatsapp_url']) ?>" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        <a href="<?= h($siteConfig['max_url']) ?>" target="_blank" rel="noopener noreferrer">MAX</a>
+      </div>
+    </div>
+    <div>
+      <h2 class="footer-heading">Документы</h2>
+      <nav class="footer-nav" aria-label="Юридическая информация">
+        <a href="<?= h(preview_url('privacy-policy/')) ?>">Политика обработки персональных данных</a>
+        <a href="<?= h(preview_url('personal-data-consent/')) ?>">Согласие на обработку персональных данных</a>
+        <a href="<?= h(preview_url('site-owner-info/')) ?>">Сведения о владельце сайта</a>
+      </nav>
+    </div>
+  </div>
+  <div class="container footer-bottom"><span>© <?= date('Y') ?> PROM-SKUPKA</span><a href="#main">Наверх ↑</a></div>
+</footer>
+
+<div class="contact-overlay" data-contact-overlay hidden></div>
+<aside class="contact-drawer" id="contact-drawer" aria-label="Контактная информация" aria-hidden="true" hidden>
+  <div class="drawer-header"><div><span class="eyebrow">PROM-SKUPKA</span><h2>Свяжитесь с нами</h2></div><button class="drawer-close" type="button" aria-label="Закрыть" data-close-contact>×</button></div>
+  <p>Расскажите, какое оборудование хотите продать, и укажите его местонахождение.</p>
+  <a class="drawer-contact" href="tel:<?= h($siteConfig['phone_link']) ?>"><span>Телефон</span><strong><?= h($siteConfig['phone_display']) ?></strong></a>
+  <a class="drawer-contact" href="mailto:<?= h($siteConfig['email']) ?>"><span>Электронная почта</span><strong><?= h($siteConfig['email']) ?></strong></a>
+  <button class="button button-primary drawer-button" type="button" data-open-quote>Оценить оборудование</button>
+  <a class="button button-primary drawer-button" href="<?= h($siteConfig['whatsapp_url']) ?>" target="_blank" rel="noopener noreferrer">Написать в WhatsApp</a>
+  <a class="button button-secondary drawer-button" href="<?= h($siteConfig['max_url']) ?>" target="_blank" rel="noopener noreferrer">Открыть MAX</a>
+</aside>
+<?php require APP_ROOT . '/views/partials/quote-modal.php'; ?>
+<script src="<?= h(preview_url('assets/js/site.js')) ?>" defer></script>
+<script src="<?= h(preview_url('assets/js/mail-forms.js')) ?>" defer></script>
+<script src="<?= h(preview_url('assets/js/phone-mask.js')) ?>" defer></script>
+<?php if (($pageKey ?? '') === 'gallery'): ?>
+<script src="<?= h(preview_url('assets/js/gallery-lightbox.js')) ?>" defer></script>
+<?php endif; ?>
+</body>
+</html>
+
+\n### app/views/partials/equipment-request-form.php\n<?php
+$requestSourcePath = parse_url((string) ($_SERVER['REQUEST_URI'] ?? '/'), PHP_URL_PATH);
+if (!is_string($requestSourcePath) || $requestSourcePath === '') {
+    $requestSourcePath = '/';
+}
+?>
+<section class="equipment-request-section" id="equipment-request" aria-labelledby="equipment-request-title">
+  <div class="equipment-request-shell">
+    <div class="equipment-request-intro">
+      <span class="equipment-section-kicker">ЗАЯВКА НА ОЦЕНКУ</span>
+      <h2 id="equipment-request-title">Предложите оборудование к выкупу</h2>
+      <p>Оставьте контакты и краткое описание. Можно приложить фотографии или документы — мы уточним детали и обсудим возможные условия.</p>
+      <ul class="equipment-request-promises">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>Рассмотрим рабочее, б/у и неисправное оборудование</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>Предварительно оценим по описанию и фотографиям</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>Обсудим осмотр, демонтаж, погрузку и вывоз</li>
+      </ul>
+      <div class="equipment-request-contact">
+        <span class="equipment-request-phone-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h3l2 5-2 2a15 15 0 0 0 4 4l2-2 5 2v3c0 1.1-.9 2-2 2C10 19 5 14 5 6c0-1.7.7-3 2-3Z"/></svg></span>
+        <span><small>Удобнее по телефону?</small><a href="tel:+79152925564">+7 (915) 292-55-64</a></span>
+      </div>
+    </div>
+
+    <div class="equipment-request-form-card">
+      <div class="equipment-request-form-heading">
+        <span class="equipment-form-mark" aria-hidden="true">PS</span>
+        <span><strong>Форма оценки оборудования</strong><small>Поля со звёздочкой обязательны</small></span>
+      </div>
+      <?php if (!empty($_GET['form_error'])): ?>
+        <p class="site-form-error" role="alert">Не удалось отправить заявку. Проверьте заполнение полей и попробуйте ещё раз.</p>
+      <?php endif; ?>
+      <form class="site-contact-form equipment-request-form" action="<?= h(preview_url('send-mail.php')) ?>" method="post" enctype="multipart/form-data">
+        <input type="hidden" name="form_type" value="equipment_quote">
+        <input type="hidden" name="source_page" value="<?= h($requestSourcePath) ?>">
+        <div class="site-honeypot" aria-hidden="true">
+          <label>Не заполняйте это поле<input type="text" name="company_website" value="" tabindex="-1" autocomplete="off"></label>
+        </div>
+        <div class="site-quote-grid">
+          <label class="site-quote-field">Ваше имя *
+            <input type="text" name="name" autocomplete="name" minlength="2" maxlength="80" placeholder="Как к вам обращаться" required>
+          </label>
+          <label class="site-quote-field">Телефон *
+            <input type="tel" name="phone" autocomplete="tel" inputmode="tel" minlength="7" maxlength="24" placeholder="+7 (___) ___-__-__" required>
+          </label>
+          <label class="site-quote-field">Город или регион *
+            <input type="text" name="city" maxlength="120" placeholder="Где находится оборудование" required>
+          </label>
+          <label class="site-quote-field">Электронная почта
+            <input type="email" name="email" autocomplete="email" maxlength="180" placeholder="name@example.com">
+          </label>
+          <label class="site-quote-field">Тип и модель
+            <input type="text" name="model" maxlength="180" placeholder="Производитель, тип, модель">
+          </label>
+          <label class="site-quote-field">Состояние
+            <select name="condition">
+              <option value="">Выберите состояние</option>
+              <option value="Рабочее">Рабочее</option>
+              <option value="Неисправное">Неисправное</option>
+              <option value="Не подключено / неизвестно">Не подключено / неизвестно</option>
+              <option value="Новое">Новое</option>
+              <option value="На запчасти">На запчасти</option>
+            </select>
+          </label>
+        </div>
+        <label class="site-quote-field">Количество и описание
+          <textarea name="message" rows="4" maxlength="5000" placeholder="Количество единиц, комплектность, габариты, условия доступа, демонтаж и вывоз"></textarea>
+        </label>
+        <label class="site-quote-field site-quote-upload">Фотографии и документы
+          <input type="file" name="attachments[]" accept=".jpg,.jpeg,.png,.webp,.pdf,image/jpeg,image/png,image/webp,application/pdf" multiple>
+          <small>До 5 файлов JPG, PNG, WEBP или PDF. Общий размер — до 8 МБ.</small>
+        </label>
+        <label class="site-quote-consent">
+          <input type="checkbox" name="consent" value="yes" required>
+          <span>Соглашаюсь на обработку персональных данных в соответствии с <a href="<?= h(preview_url('privacy-policy/')) ?>" target="_blank" rel="noopener noreferrer">политикой обработки персональных данных</a>.</span>
+        </label>
+        <button class="site-quote-submit" type="submit">
+          <span>Отправить заявку на оценку</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg>
+        </button>
+        <p class="site-quote-note">После отправки заявки откроется страница подтверждения.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+TASK_FINISHED
