@@ -1,0 +1,122 @@
+{
+  "send_mail_excerpt": "10: const PROM_MAIL_TO = 'alex_stroy2015@mail.ru';\n11: const PROM_MAIL_BCC = '5954399@mail.ru';\n12: const PROM_CANONICAL_DOMAIN = 'prom-skupka.ru';\n13: const PROM_MAX_ATTACHMENTS = 5;\n14: const PROM_MAX_TOTAL_UPLOAD = 8388608;\n15: \n16: function prom_redirect(string $path, string $error = ''): never\n17: {\n91:     }\n92: }\n93: \n94: $returnPath = prom_clean_text($_POST['source_page'] ?? '/contacts/', 260);\n95: if (!preg_match('#^/[A-Za-z0-9/_-]*$#', $returnPath) || str_contains($returnPath, '..')) {\n96:     $returnPath = '/contacts/';\n97: }\n98: \n99: // Silent honeypot response: avoid notifying automated form fillers.\n100: if (trim((string) ($_POST['company_website'] ?? '')) !== '') {\n101:     prom_redirect('/thank-you/');\n102: }\n103: \n104: if (!function_exists('mail')) {\n108: $name = prom_clean_text($_POST['name'] ?? '', 80);\n109: $phone = prom_clean_text($_POST['phone'] ?? '', 24);\n110: $email = trim((string) ($_POST['email'] ?? ''));\n111: $city = prom_clean_text($_POST['city'] ?? '', 120);\n112: $model = prom_clean_text($_POST['model'] ?? '', 180);\n113: $condition = prom_clean_text($_POST['condition'] ?? '', 100);\n114: $message = prom_clean_text($_POST['message'] ?? '', 5000);\n115: $formType = prom_clean_text($_POST['form_type'] ?? 'equipment_quote', 40);\n116: $consent = (string) ($_POST['consent'] ?? '');\n117: \n118: if (!in_array($formType, ['contact', 'equipment_quote', 'callback'], true)) {\n119:     $formType = 'equipment_quote';\n120: }\n121: $phoneDigits = preg_replace('/\\D+/', '', $phone) ?? '';\n122: if (prom_text_length($name) < 2 || prom_text_length($name) > 80 ||\n123:     strlen($phoneDigits) < 7 || strlen($phoneDigits) > 15 || $consent !== 'yes') {\n124:     prom_redirect($returnPath, 'validation');\n125: }\n126: if ($email !== '' && (strlen($email) > 180 || filter_var($email, FILTER_VALIDATE_EMAIL) === false)) {\n127:     prom_redirect($returnPath, 'validation');\n128: }\n129: \n130: $attachments = [];\n131: $totalUploadBytes = 0;\n132: if (isset($_FILES['attachments']) && is_array($_FILES['attachments']['name'] ?? null)) {\n133:     $fileCount = count($_FILES['attachments']['name']);\n134:     if ($fileCount > PROM_MAX_ATTACHMENTS) {\n135:         prom_redirect($returnPath, 'attachment');\n136:     }\n137:     $allowedTypes = [\n138:         'jpg' => 'image/jpeg',\n146:         prom_redirect($returnPath, 'attachment');\n147:     }\n148:     for ($i = 0; $i < $fileCount; $i++) {\n149:         $error = (int) ($_FILES['attachments']['error'][$i] ?? UPLOAD_ERR_NO_FILE);\n150:         if ($error === UPLOAD_ERR_NO_FILE) {\n151:             continue;\n152:         }\n153:         if ($error !== UPLOAD_ERR_OK) {\n154:             prom_redirect($returnPath, 'attachment');\n155:         }\n156:         $tmp = (string) ($_FILES['attachments']['tmp_name'][$i] ?? '');\n157:         $originalName = basename((string) ($_FILES['attachments']['name'][$i] ?? 'file'));\n158:         $size = (int) ($_FILES['attachments']['size'][$i] ?? 0);\n159:         $extension = strtolower(pathinfo($originalName, PATHINFO_EXTENSION));\n160:         if ($tmp === '' || !is_uploaded_file($tmp) || $size < 1 ||\n161:             !isset($allowedTypes[$extension]) || $size > PROM_MAX_TOTAL_UPLOAD) {\n162:             prom_redirect($returnPath, 'attachment');\n174:             prom_redirect($returnPath, 'attachment');\n175:         }\n176:         $safeName = preg_replace('/[^A-Za-z0-9._-]+/', '_', $originalName) ?: ('attachment.' . $extension);\n177:         $attachments[] = ['name' => $safeName, 'mime' => $mime, 'content' => $contents];\n178:     }\n179: }\n180: \n181: $subjectText = $formType === 'contact'\n188:     'Имя' => $name,\n189:     'Телефон' => $phone,\n190:     'Электронная почта' => $email !== '' ? $email : 'Не указана',\n191:     'Город' => $city !== '' ? $city : 'Не указан',\n192:     'Модель / оборудование' => $model !== '' ? $model : 'Не указано',\n193:     'Состояние' => $condition !== '' ? $condition : 'Не указано',\n194:     'Дополнительная информация' => $message !== '' ? $message : 'Не указана',\n195:     'Страница отправки' => $returnPath,\n196:     'Согласие на обработку персональных данных' => 'Получено',\n197: ];\n200: foreach ($fields as $label => $value) {\n201:     $plain .= $label . \":\\r\\n\" . $value . \"\\r\\n\\r\\n\";\n202: }\n203: if ($attachments) {\n204:     $plain .= \"Вложения:\\r\\n\";\n205:     foreach ($attachments as $file) {\n206:         $plain .= \"- \" . $file['name'] . \"\\r\\n\";\n207:     }\n208: }\n209: \n215:         . '</tr>';\n216: }\n217: $fileList = '';\n218: if ($attachments) {\n219:     $fileNames = array_map(static fn(array $f): string => prom_html($f['name']), $attachments);\n220:     $fileList = '<p style=\"margin:18px 0 0;color:#58738a;font-size:12px;\">Прикреплённые файлы: ' . implode(', ', $fileNames) . '</p>';\n221: }\n222: $html = '<!doctype html><html lang=\"ru\"><head><meta charset=\"UTF-8\"></head>'\n223:     . '<body style=\"margin:0;padding:24px;background:#edf7fd;font-family:Arial,Helvetica,sans-serif;color:#123b60;\">'\n254: $mimeBody .= \"Content-Transfer-Encoding: base64\\r\\n\\r\\n\";\n255: $mimeBody .= chunk_split(base64_encode($html)) . \"\\r\\n\";\n256: $mimeBody .= '--' . $boundaryAlt . \"--\\r\\n\";\n257: foreach ($attachments as $file) {\n258:     $mimeBody .= '--' . $boundaryMixed . \"\\r\\n\";\n259:     $mimeBody .= 'Content-Type: ' . $file['mime'] . '; name=\"' . $file['name'] . '\"' . \"\\r\\n\";\n260:     $mimeBody .= \"Content-Transfer-Encoding: base64\\r\\n\";\n261:     $mimeBody .= 'Content-Disposition: attachment; filename=\"' . $file['name'] . '\"' . \"\\r\\n\\r\\n\";",
+  "css_files": {
+    "path": "assets/css",
+    "items": [
+      {
+        "name": "components.css",
+        "path": "assets/css/components.css",
+        "type": "file",
+        "size": 1434,
+        "modified": 1796623452
+      },
+      {
+        "name": "homepage-legacy.css",
+        "path": "assets/css/homepage-legacy.css",
+        "type": "file",
+        "size": 104075,
+        "modified": 1796625390
+      },
+      {
+        "name": "responsive.css",
+        "path": "assets/css/responsive.css",
+        "type": "file",
+        "size": 1899,
+        "modified": 1796623454
+      },
+      {
+        "name": "site-expansion.css",
+        "path": "assets/css/site-expansion.css",
+        "type": "file",
+        "size": 28179,
+        "modified": 1796636619
+      },
+      {
+        "name": "site.css",
+        "path": "assets/css/site.css",
+        "type": "file",
+        "size": 24688,
+        "modified": 1796634069
+      }
+    ],
+    "count": 5,
+    "total": 5,
+    "limit": 200,
+    "cursor": 0,
+    "next_cursor": null,
+    "has_more": false
+  },
+  "views_entries": {
+    "path": "app/views",
+    "items": [
+      {
+        "name": "404.php",
+        "path": "app/views/404.php",
+        "type": "file",
+        "size": 329,
+        "modified": 1796623441
+      },
+      {
+        "name": "city-page.php",
+        "path": "app/views/city-page.php",
+        "type": "file",
+        "size": 8150,
+        "modified": 1796632017
+      },
+      {
+        "name": "content-page.php",
+        "path": "app/views/content-page.php",
+        "type": "file",
+        "size": 7967,
+        "modified": 1796636610
+      },
+      {
+        "name": "footer.php",
+        "path": "app/views/footer.php",
+        "type": "file",
+        "size": 4189,
+        "modified": 1796636611
+      },
+      {
+        "name": "header.php",
+        "path": "app/views/header.php",
+        "type": "file",
+        "size": 3359,
+        "modified": 1796636613
+      },
+      {
+        "name": "homepage-legacy-content.php",
+        "path": "app/views/homepage-legacy-content.php",
+        "type": "file",
+        "size": 42227,
+        "modified": 1796636612
+      },
+      {
+        "name": "homepage-legacy-scripts.php",
+        "path": "app/views/homepage-legacy-scripts.php",
+        "type": "file",
+        "size": 7680,
+        "modified": 1796632014
+      },
+      {
+        "name": "partials",
+        "path": "app/views/partials",
+        "type": "directory",
+        "size": null,
+        "modified": 1796636617
+      }
+    ],
+    "count": 8,
+    "total": 8,
+    "limit": 100,
+    "cursor": 0,
+    "next_cursor": null,
+    "has_more": false
+  },
+  "old_index_sha256": {
+    "path": "elektrostal/index.php",
+    "size": 155,
+    "sha256": "dbfeabab2c7f77bae31542abcb8f7bd304ab2ab24665d7e1e2e22a4865c3dc2a"
+  },
+  "old_index_text": "<?php\ndeclare(strict_types=1);\n$citySlug = \"elektrostal\";\nrequire_once dirname(__DIR__) . '/app/bootstrap.php';\nrequire APP_ROOT . '/views/city-page.php';\n"
+}

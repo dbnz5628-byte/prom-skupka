@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-07T10:08:12.146731+00:00",
+  "finished_at_utc": "2026-12-07T10:08:15.165144+00:00",
+  "total_duration_seconds": 3.02,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "read-form-css",
+      "name": "Read form handler fields, list CSS and recheck Elektrostal entry SHA",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 120,
+      "duration_seconds": 2.997,
+      "started_at_utc": "2026-12-07T10:08:12.166603+00:00",
+      "finished_at_utc": "2026-12-07T10:08:15.165144+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\read-form-css\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/read-form-css/workspace",
+      "stdout": "tasks/read-form-css/stdout.log",
+      "stderr": "tasks/read-form-css/stderr.log",
+      "artifacts": [
+        "tasks/read-form-css/artifacts/form-and-css-inspection.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
