@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "SEO audit — read-only Site Handler preflight",
+  "workers": 1,
+  "timeout_seconds": 180,
+  "tasks": [
+    {
+      "id": "seo-handler-preflight-20261207-01",
+      "name": "Read-only Site Handler preflight before SEO audit",
+      "script": "sandbox/tasks/site_handler_preflight.py",
+      "timeout_seconds": 150
+    }
+  ]
+}
