@@ -1,0 +1,22 @@
+{
+  "id": "deploy-site-expansion-20261207-r5",
+  "name": "Deploy global phone mask, gallery, prices/services content and six equipment detail pages; safe rollback excludes existing renderer",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 840,
+  "duration_seconds": 124.652,
+  "started_at_utc": "2026-12-07T09:36:25.974680+00:00",
+  "finished_at_utc": "2026-12-07T09:38:30.629894+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\deploy-site-expansion-20261207-r5\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/deploy-site-expansion-20261207-r5/workspace",
+  "stdout": "tasks/deploy-site-expansion-20261207-r5/stdout.log",
+  "stderr": "tasks/deploy-site-expansion-20261207-r5/stderr.log",
+  "artifacts": [],
+  "error": "Task process exited with code 1."
+}
