@@ -1,0 +1,48 @@
+{
+  "paths": {
+    "/.htaccess0": {
+      "status": 403,
+      "content_type": "text/html; charset=iso-8859-1",
+      "body_bytes_sampled": 199,
+      "location": null
+    },
+    "/.htaccess": {
+      "status": 403,
+      "content_type": "text/html; charset=iso-8859-1",
+      "body_bytes_sampled": 199,
+      "location": null
+    },
+    "/storage/backups/": {
+      "status": 403,
+      "content_type": "text/html; charset=iso-8859-1",
+      "body_bytes_sampled": 199,
+      "location": null
+    },
+    "/storage/backups/seo-technical-files-20261207/root-htaccess-before-canonical-redirects.bak": {
+      "status": 403,
+      "content_type": "text/html; charset=iso-8859-1",
+      "body_bytes_sampled": 199,
+      "location": null
+    },
+    "/config/": {
+      "status": 403,
+      "content_type": "text/html; charset=iso-8859-1",
+      "body_bytes_sampled": 199,
+      "location": null
+    },
+    "/app/config/": {
+      "status": 403,
+      "content_type": "text/html; charset=iso-8859-1",
+      "body_bytes_sampled": 199,
+      "location": null
+    },
+    "/php-site-preview/": {
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "body_bytes_sampled": 1200,
+      "location": null
+    }
+  },
+  "database_modified": false,
+  "site_files_modified": false
+}

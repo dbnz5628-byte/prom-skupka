@@ -1,0 +1,24 @@
+{
+  "id": "seo-check-hidden-config-exposure-20261207-01",
+  "name": "Verify .htaccess0 and backup/config paths are denied from public HTTP",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 120,
+  "duration_seconds": 3.168,
+  "started_at_utc": "2026-12-07T13:28:56.593518+00:00",
+  "finished_at_utc": "2026-12-07T13:28:59.760404+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\seo-check-hidden-config-exposure-20261207-01\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/seo-check-hidden-config-exposure-20261207-01/workspace",
+  "stdout": "tasks/seo-check-hidden-config-exposure-20261207-01/stdout.log",
+  "stderr": "tasks/seo-check-hidden-config-exposure-20261207-01/stderr.log",
+  "artifacts": [
+    "tasks/seo-check-hidden-config-exposure-20261207-01/artifacts/private-config-public-access-check.json"
+  ],
+  "error": null
+}
