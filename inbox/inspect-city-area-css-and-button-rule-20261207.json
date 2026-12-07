@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Inspect precise CSS rules for oversized submit button and shared city area",
+  "workers": 1,
+  "timeout_seconds": 150,
+  "tasks": [
+    {
+      "id": "inspect-city-css-rules",
+      "name": "Extract relevant submit-button and service-area CSS rules and city link counts",
+      "code": "from __future__ import annotations\nimport json, os, re, sys\nfrom pathlib import Path\nsys.path.insert(0, os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient\napi=SiteFilesApiClient.from_environment()\nresult={}\ndef css_rules(path, tokens):\n text=api.read_bytes(path).decode(\"utf-8-sig\",errors=\"replace\")\n found=[]\n for m in re.finditer(r\"([^{}]+)\\{([^{}]*)\\}\",text):\n  sel=m.group(1).strip()\n  if any(t in sel for t in tokens):\n   found.append(sel+\" {\"+m.group(2)+\"}\")\n return found\nresult[\"button_rules\"]={}\nfor path in [\"assets/css/site-expansion.css\",\"assets/css/site.css\",\"assets/css/responsive.css\",\"assets/css/elektrostal-city.css\",\"assets/css/homepage-legacy.css\"]:\n result[\"button_rules\"][path]=css_rules(path,[\".site-quote-submit\",\".site-contact-form\",\".electro-city-form\"])\nresult[\"area_rule_counts\"]={}\nfor path in [\"assets/css/site-expansion.css\",\"assets/css/site.css\",\"assets/css/responsive.css\",\"assets/css/homepage-legacy.css\"]:\n rules=css_rules(path,[\".service-area\",\".area-\"])\n result[\"area_rule_counts\"][path]={\"count\":len(rules),\"rules\":rules[:80]}\npartial=api.read_bytes(\"app/views/partials/service-area.php\").decode(\"utf-8-sig\",errors=\"replace\")\nresult[\"service_area\"]={\n \"href_count\":len(re.findall(r'href=\\\\?[\"\\\\\\']/',partial)),\n \"static_city_urls\":len(re.findall(r'href=\\\\?[\"\\\\\\']/[a-z0-9-]+/\\\\?[\"\\\\\\']',partial)),\n \"uses_active_city\":\"$activeCity['slug']\" in partial,\n \"city_link_names\":re.findall(r'data-city=\\\\?[\"\\\\\\']([^\"\\\\\\']+)',partial),\n}\nout=Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"]); out.mkdir(parents=True,exist_ok=True)\n(out/\"city-area-css-rules.json\").write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding=\"utf-8\")\nprint(json.dumps(result,ensure_ascii=False,indent=2)[:25000])\nprint(\"TASK_FINISHED\")\n",
+      "timeout_seconds": 120
+    }
+  ]
+}
