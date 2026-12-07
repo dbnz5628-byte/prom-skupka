@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-07T05:58:11.575790+00:00",
+  "finished_at_utc": "2026-12-07T05:58:13.909918+00:00",
+  "total_duration_seconds": 2.333,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "root-php-rollout-preflight-20261207",
+      "name": "Verify Site Handler connectivity, capabilities and protected file hashes before root migration",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 180,
+      "duration_seconds": 2.324,
+      "started_at_utc": "2026-12-07T05:58:11.583975+00:00",
+      "finished_at_utc": "2026-12-07T05:58:13.907906+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\prom-skupka\\prom-skupka\\sandbox\\tasks\\site_handler_preflight.py"
+      ],
+      "workspace": "tasks/root-php-rollout-preflight-20261207/workspace",
+      "stdout": "tasks/root-php-rollout-preflight-20261207/stdout.log",
+      "stderr": "tasks/root-php-rollout-preflight-20261207/stderr.log",
+      "artifacts": [
+        "tasks/root-php-rollout-preflight-20261207/artifacts/site-handler-preflight.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
