@@ -1,0 +1,16 @@
+CENTRAL_PHP_MAILER_AND_FORMS=FAILED
+{
+  "status": "failed_rolled_back",
+  "error_type": "TypeError",
+  "error": "slice indices must be integers or None or have an __index__ method",
+  "backup_paths": {},
+  "rollback": {
+    "attempted": false,
+    "restored_existing_files": [],
+    "deleted_new_files": [],
+    "removed_directories": [],
+    "errors": []
+  },
+  "database_modified": false,
+  "credentials_emitted": false
+}

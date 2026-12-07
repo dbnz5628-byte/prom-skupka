@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "D:\a\prom-skupka\prom-skupka\cloud-sandbox-output\tasks\central-mailer-and-forms-20261207d\workspace\_cloud_task.py", line 928, in <module>
+    static_listener_end = static_new.find("\n  });", static_mailto_marker)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: slice indices must be integers or None or have an __index__ method

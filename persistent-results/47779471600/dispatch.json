@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "f501414b498a953a91db3c9f385902bb443f5be3",
+  "run_id": "47779471600",
+  "manifests": [
+    {
+      "path": "inbox/central-mailer-and-forms-20261207-04.json",
+      "name": "Retry global PHP mailer deployment after correcting shifted modal removal offsets",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1800,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
