@@ -1,0 +1,72 @@
+{
+  "backup_template": {
+    "path": "storage/backups/elektrostal-city-followup-20261207/elektrostal.php",
+    "size": 33628,
+    "sha256": "ee42f1c350ef726c44ddd2222db2dbc94a05ce32e604c7ee674abfcef0d04889"
+  },
+  "backup_css": {
+    "path": "storage/backups/elektrostal-city-followup-20261207/elektrostal-city.css",
+    "size": 14641,
+    "sha256": "35e59223a56c6de9683a0f361332f8d9c74c493f9381f85878152f6cf4bbd33f"
+  },
+  "live_template": {
+    "path": "app/views/city-pages/elektrostal.php",
+    "size": 33733,
+    "sha256": "b29fdc7e8fec27267001a67680cf30339a8f469d0b13b69ed7bcaa092bebc78d"
+  },
+  "live_css": {
+    "path": "assets/css/elektrostal-city.css",
+    "size": 15184,
+    "sha256": "0b72fc374854c6b1fc7113186a0e3adfa27f4e83be2f77ad8aa3af9f2b4eb3e6"
+  },
+  "browser_390": {
+    "viewport": 390,
+    "documentWidth": 390,
+    "horizontalOverflow": false,
+    "buttonHeight": 46,
+    "buttonWidth": 326,
+    "buttonSvgWidth": "18px",
+    "buttonSvgHeight": "18px",
+    "cityBlockPresent": true,
+    "cityLinkCount": 76,
+    "cityAnchorCount": 77,
+    "currentCityMarked": true,
+    "blockAfterCta": true,
+    "blockBeforeFooter": true,
+    "blockPaddingTop": "52px",
+    "blockBackground": "radial-gradient(at 82% 8%, rgba(28, 145, 194, 0.24), rgba(0, 0, 0, 0) 34%), radial-gradient(at 8% 92%, rgba(11, 94, 151, 0.27), rgba(0, 0, 0, 0) 38%), linear-gradient(132deg, rgb(4, 29, 53) 0%, rgb(7, 59, 112) 54%, rgb(6, 76, 115) 100%)",
+    "cssImports": [
+      "/assets/css/homepage-legacy.css"
+    ],
+    "equipmentCards": 6,
+    "galleryCards": 8,
+    "httpStatus": 200
+  },
+  "browser_1440": {
+    "viewport": 1440,
+    "documentWidth": 1440,
+    "horizontalOverflow": false,
+    "buttonHeight": 46,
+    "buttonWidth": 576,
+    "buttonSvgWidth": "18px",
+    "buttonSvgHeight": "18px",
+    "cityBlockPresent": true,
+    "cityLinkCount": 76,
+    "cityAnchorCount": 77,
+    "currentCityMarked": true,
+    "blockAfterCta": true,
+    "blockBeforeFooter": true,
+    "blockPaddingTop": "82px",
+    "blockBackground": "radial-gradient(at 82% 8%, rgba(28, 145, 194, 0.24), rgba(0, 0, 0, 0) 34%), radial-gradient(at 8% 92%, rgba(11, 94, 151, 0.27), rgba(0, 0, 0, 0) 38%), linear-gradient(132deg, rgb(4, 29, 53) 0%, rgb(7, 59, 112) 54%, rgb(6, 76, 115) 100%)",
+    "cssImports": [
+      "/assets/css/homepage-legacy.css"
+    ],
+    "equipmentCards": 6,
+    "galleryCards": 8,
+    "httpStatus": 200
+  },
+  "checks_passed": true,
+  "database_modified": false,
+  "mail_sent": false
+}
+TASK_FINISHED

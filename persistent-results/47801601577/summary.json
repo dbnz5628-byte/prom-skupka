@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-07T10:35:31.646703+00:00",
+  "finished_at_utc": "2026-12-07T10:35:42.946700+00:00",
+  "total_duration_seconds": 11.301,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "final-verify-city-directory",
+      "name": "Verify compact button and all 76 shared city links at mobile and desktop widths",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 270,
+      "duration_seconds": 11.291,
+      "started_at_utc": "2026-12-07T10:35:31.655883+00:00",
+      "finished_at_utc": "2026-12-07T10:35:42.946700+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\final-verify-city-directory\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/final-verify-city-directory/workspace",
+      "stdout": "tasks/final-verify-city-directory/stdout.log",
+      "stderr": "tasks/final-verify-city-directory/stderr.log",
+      "artifacts": [
+        "tasks/final-verify-city-directory/artifacts/elektrostal-button-city-directory-final-verification.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
