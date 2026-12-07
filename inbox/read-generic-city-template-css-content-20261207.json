@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Read current shared city template and design system without changes",
+  "workers": 1,
+  "timeout_seconds": 300,
+  "tasks": [
+    {
+      "id": "read-city-template",
+      "name": "Read generic city template, city config and CSS",
+      "code": "import os,sys,json\nfrom pathlib import Path\nsys.path.insert(0,os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient\napi=SiteFilesApiClient.from_environment()\nout=Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"]); out.mkdir(parents=True,exist_ok=True)\npaths=[\n \"app/views/city-page.php\",\"app/config/cities.php\",\"app/config/site.php\",\n \"app/views/partials/service-area.php\",\"app/views/partials/quote-form.php\",\n \"assets/css/elektrostal-city.css\",\"assets/css/site-expansion.css\",\n \"assets/css/site.css\",\"assets/css/responsive.css\",\".htaccess\",\n \"app/bootstrap.php\"\n]\nreport={}\nfor path in paths:\n try:\n  b=api.read_bytes(path); text=b.decode(\"utf-8-sig\")\n  name=path.replace(\"/\",\"__\")+\".txt\"\n  (out/name).write_text(text,encoding=\"utf-8\")\n  report[path]={\"bytes\":len(b),\"artifact\":name,\"text\":text}\n except Exception as e:\n  report[path]={\"error\":type(e).__name__+\": \"+str(e)}\n(out/\"generic-city-source.json\").write_text(json.dumps({k:{kk:vv for kk,vv in v.items() if kk!=\"text\"} for k,v in report.items()},ensure_ascii=False,indent=2),encoding=\"utf-8\")\nfor path,data in report.items():\n print(\"\\n###\",path,\"###\")\n if \"text\" in data: print(data[\"text\"][:45000])\n else: print(data[\"error\"])\n",
+      "timeout_seconds": 270
+    }
+  ]
+}
