@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "7697ef1962e26996046dc603f3d427294da8ab46",
+  "run_id": "47809101347",
+  "manifests": [
+    {
+      "path": "inbox/final-audit-all-city-pages-75-20261207.json",
+      "name": "Final verification of all 75 city landing pages with correct inflected city names",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 480,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
