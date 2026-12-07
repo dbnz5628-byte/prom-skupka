@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Read central PHP mail handler contract before creating geography assessment form",
+  "workers": 1,
+  "timeout_seconds": 180,
+  "tasks": [
+    {
+      "id": "read-mailer-source-20261207",
+      "name": "Read existing shared send-mail.php without changing it",
+      "code": "import os,sys,json\nfrom pathlib import Path\nsys.path.insert(0,os.environ[\"CLOUD_SANDBOX_HELPERS\"])\nfrom site_handler import SiteFilesApiClient\napi=SiteFilesApiClient.from_environment()\nraw=api.read_bytes(\"send-mail.php\")\nsource=raw.decode(\"utf-8-sig\")\nout=Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"])\nout.mkdir(parents=True,exist_ok=True)\n(out/\"send-mail-source.txt\").write_text(source,encoding=\"utf-8\")\nprint(source)\n",
+      "timeout_seconds": 120
+    }
+  ]
+}
