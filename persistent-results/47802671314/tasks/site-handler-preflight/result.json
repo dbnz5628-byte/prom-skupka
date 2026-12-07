@@ -1,0 +1,24 @@
+{
+  "id": "site-handler-preflight",
+  "name": "Site Handler preflight (read-only)",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 150,
+  "duration_seconds": 2.058,
+  "started_at_utc": "2026-12-07T10:42:09.742358+00:00",
+  "finished_at_utc": "2026-12-07T10:42:11.801950+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\prom-skupka\\prom-skupka\\sandbox\\tasks\\site_handler_preflight.py"
+  ],
+  "workspace": "tasks/site-handler-preflight/workspace",
+  "stdout": "tasks/site-handler-preflight/stdout.log",
+  "stderr": "tasks/site-handler-preflight/stderr.log",
+  "artifacts": [
+    "tasks/site-handler-preflight/artifacts/site-handler-preflight.json"
+  ],
+  "error": null
+}
