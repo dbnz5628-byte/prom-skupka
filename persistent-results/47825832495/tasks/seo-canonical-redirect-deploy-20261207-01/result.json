@@ -1,0 +1,22 @@
+{
+  "id": "seo-canonical-redirect-deploy-20261207-01",
+  "name": "Backup root .htaccess and set HTTPS non-www plus index file redirects",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 250,
+  "duration_seconds": 8.173,
+  "started_at_utc": "2026-12-07T13:00:37.623958+00:00",
+  "finished_at_utc": "2026-12-07T13:00:45.797861+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\seo-canonical-redirect-deploy-20261207-01\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/seo-canonical-redirect-deploy-20261207-01/workspace",
+  "stdout": "tasks/seo-canonical-redirect-deploy-20261207-01/stdout.log",
+  "stderr": "tasks/seo-canonical-redirect-deploy-20261207-01/stderr.log",
+  "artifacts": [],
+  "error": "Task process exited with code 1."
+}
