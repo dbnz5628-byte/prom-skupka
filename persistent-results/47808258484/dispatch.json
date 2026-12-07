@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "ae15a11938c0ac3ba640bc7abfb1c357cfe3382c",
+  "run_id": "47808258484",
+  "manifests": [
+    {
+      "path": "inbox/fix-related-city-links-in-generic-template-20261207.json",
+      "name": "Complete city template initialization for related page links",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 180,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}

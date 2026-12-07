@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-07T11:15:53.765376+00:00",
+  "finished_at_utc": "2026-12-07T11:16:00.579092+00:00",
+  "total_duration_seconds": 6.813,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "fix-city-related-links",
+      "name": "Initialize related city data and validate the 75-city profile JSON",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 150,
+      "duration_seconds": 6.804,
+      "started_at_utc": "2026-12-07T11:15:53.773428+00:00",
+      "finished_at_utc": "2026-12-07T11:16:00.578725+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\fix-city-related-links\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/fix-city-related-links/workspace",
+      "stdout": "tasks/fix-city-related-links/stdout.log",
+      "stderr": "tasks/fix-city-related-links/stderr.log",
+      "artifacts": [
+        "tasks/fix-city-related-links/artifacts/city-template-related-link-fix.json"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

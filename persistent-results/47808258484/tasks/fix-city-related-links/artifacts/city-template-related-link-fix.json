@@ -1,0 +1,8 @@
+{
+  "status": "success",
+  "city_records": 75,
+  "related_cities_initialized": true,
+  "backup": "storage/backups/city-pages-expansion-20261207/city-page-after-initial-build.php",
+  "template_sha256": "3c8bc497082eaf161ffde4d692d8ee0e8083879dcef3503d3c47c1d98daeffe8",
+  "content_sha256": "ef17c723b535a40a78788f79ee627beb4c3c55a412554a2d4935cd4b298fff3a"
+}
