@@ -1,0 +1,403 @@
+{
+  "status": "success",
+  "handler_version": "2.5.0",
+  "site_files_api_reachable": true,
+  "features": {
+    "pagination": true,
+    "recursive_inventory": true,
+    "inventory_snapshots": true,
+    "sha256": true,
+    "resumable_upload": true,
+    "backup_list_restore": true,
+    "zip_create": true,
+    "zip_list_test_extract": true,
+    "database": false,
+    "database_initialize": false,
+    "database_export": false,
+    "database_table_backups": false,
+    "database_write": false,
+    "database_group_restore": false,
+    "database_idempotency": false
+  },
+  "database": {
+    "configured": false,
+    "checked": false,
+    "connected": null
+  },
+  "root_entries": [
+    "about",
+    "app",
+    "assets",
+    "cloud-agent",
+    "config",
+    "contacts",
+    "equipment",
+    "favicon-47706996485.ico",
+    "favicon-47707029716.ico",
+    "favicon-47707130167.ico",
+    "favicon-47707262061.ico",
+    "favicon.ico",
+    "gallery",
+    "geography",
+    "index.html",
+    "personal-data-consent",
+    "php-site-preview",
+    "prices",
+    "privacy-policy",
+    "services",
+    "site-owner-info",
+    "storage",
+    "uploads"
+  ],
+  "files": [
+    {
+      "path": "index.html",
+      "bytes": 182418,
+      "sha256": "95fdf1f984e6a83fc219ea65fabd4833a4d97da837d6cd2a1511000ef78802e1",
+      "artifact": "index.html",
+      "title": "Выкуп промышленного холодильного оборудования — prom-skupka",
+      "h1": [
+        "Купим  дорого  промышленное холодильное оборудование"
+      ],
+      "headings": [
+        "Купим  дорого  промышленное холодильное оборудование",
+        "Готовы дорого купить промышленное холодильное оборудование",
+        "Холодильная машина",
+        "Холодильные установки",
+        "Компрессорные установки",
+        "Холодильные агрегаты",
+        "Холодильные испарители",
+        "Промышленные компрессоры",
+        "Продайте холодильное оборудование  выгодно — без хлопот с демонтажем и вывозом",
+        "Примеры выкупаемого оборудования",
+        "Номенклатуры и серии",
+        "Серии ФУУ и ФУ",
+        "ХМ, ХМВ, МВТ и ФМВ",
+        "Серии ТХМВ и ТКФ",
+        "ХТМФ, ШХТМ и ТХТМ",
+        "Серия МКТ",
+        "Серии ФМ, ФМВ и ФК",
+        "Как разобраться в обозначении?",
+        "Это не повод отказываться от оценки",
+        "Работаем в городах Московской области",
+        "Города, в которых мы работаем",
+        "Как мы работаем",
+        "Заявка",
+        "Оценка",
+        "Согласование цены",
+        "Демонтаж и погрузка",
+        "Оплата и вывоз",
+        "Покупаем оборудование в разном состоянии",
+        "От первого обращения до вывоза оборудования",
+        "Обсудим выкуп вашего оборудования",
+        "Принимаем предложения по всей России",
+        "Свяжитесь с нами",
+        "Узнайте стоимость вашего оборудования"
+      ],
+      "section_open_tags": [
+        "<section class=\"hero\">",
+        "<section class=\"benefits\" aria-label=\"Преимущества покупки и вывоза\">",
+        "<section class=\"section white\" id=\"equipment\">",
+        "<section class=\"banner\" aria-label=\"Предложение о выкупе промышленного оборудования\">",
+        "<section class=\"equipment-gallery-section\" id=\"equipment-gallery\" aria-labelledby=\"gallery-title\">",
+        "<section class=\"nomenclature-section\" id=\"nomenclature\">",
+        "<section class=\"service-area\" id=\"geography\" aria-labelledby=\"area-title\">",
+        "<section class=\"section process\" id=\"process\">",
+        "<section class=\"section white\" id=\"advantages\">",
+        "<section class=\"section contacts\" id=\"contacts\">",
+        "<section class=\"lead-modal-dialog\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"lead-modal-title\" aria-describedby=\"lead-modal-description\">"
+      ],
+      "nav_open_tags": [
+        "<nav class=\"nav\" aria-label=\"Основная навигация\">",
+        "<nav class=\"mobile-links\" id=\"mobile-navigation-list\" aria-label=\"Мобильная навигация\">",
+        "<nav class=\"footer-nav\" aria-label=\"Навигация в подвале\">",
+        "<nav class=\"footer-legal-links\" aria-label=\"Юридическая информация\">"
+      ],
+      "has_php": false,
+      "has_header_include": false,
+      "has_footer_include": false
+    },
+    {
+      "path": "index.php",
+      "missing_or_error": "SiteFileNotFoundError: Запрошенный файл или путь не найден."
+    },
+    {
+      "path": ".htaccess",
+      "missing_or_error": "SiteFileNotFoundError: Запрошенный файл или путь не найден."
+    },
+    {
+      "path": "app/bootstrap.php",
+      "bytes": 1633,
+      "sha256": "61e52b107a7a67894a43b030cae54482ea02f9f302390e77e446361888f03401",
+      "artifact": "app__bootstrap.php",
+      "source": "<?php\ndeclare(strict_types=1);\n\n/*\n * PHP preview bootstrap.\n * Direct requests are blocked; pages include this file from within the preview.\n */\n$requestedScript = $_SERVER['SCRIPT_FILENAME'] ?? '';\nif ($requestedScript !== '' && realpath($requestedScript) === realpath(__FILE__)) {\n    http_response_code(404);\n    exit;\n}\n\nif (!defined('PROM_PREVIEW_BOOTSTRAPPED')) {\n    define('PROM_PREVIEW_BOOTSTRAPPED', true);\n}\nif (!defined('APP_ROOT')) {\n    define('APP_ROOT', __DIR__);\n}\nif (!defined('SITE_ROOT')) {\n    define('SITE_ROOT', dirname(__DIR__));\n}\n\n$siteConfig = require APP_ROOT . '/config/site.php';\nif (!defined('SITE_BASE_PATH')) {\n    define('SITE_BASE_PATH', (string) $siteConfig['base_path']);\n}\n\nfunction h(?string $value): string\n{\n    return htmlspecialchars($value ?? '', ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');\n}\n\nfunction preview_url(string $path = ''): string\n{\n    $path = ltrim($path, '/');\n    return SITE_BASE_PATH . ($path === '' ? '/' : '/' . $path);\n}\n\nfunction preview_navigation(): array\n{\n    return [\n        ['key' => 'home', 'label' => 'Главная', 'path' => ''],\n        ['key' => 'equipment', 'label' => 'Оборудование', 'path' => 'equipment/'],\n        ['key' => 'services', 'label' => 'Услуги', 'path' => 'services/'],\n        ['key' => 'prices', 'label' => 'Оценка и цены', 'path' => 'prices/'],\n        ['key' => 'gallery', 'label' => 'Галерея', 'path' => 'gallery/'],\n        ['key' => 'geography', 'label' => 'География', 'path' => 'geography/'],\n        ['key' => 'contacts', 'label' => 'Контакты', 'path' => 'contacts/'],\n    ];\n}\n"
+    },
+    {
+      "path": "app/config/site.php",
+      "bytes": 552,
+      "sha256": "7c058d336fd0b5390aa078293723a0ec1622a01cc30d8c80d549906ae652c75f",
+      "artifact": "app__config__site.php",
+      "source": "<?php\ndeclare(strict_types=1);\n\nreturn [\n    'site_name' => 'PROM-SKUPKA',\n    'tagline' => 'Выкуп промышленного холодильного оборудования',\n    'base_path' => '',\n    'logo_url' => '/assets/prom-skupka-logo-47706179164-47707262061.png',\n    'phone_display' => '+7 (915) 292-55-64',\n    'phone_link' => '+79152925564',\n    'email' => 'zakaz@promskupka.ru',\n    'whatsapp_url' => 'https://wa.me/79152925564',\n    'max_url' => 'https://max.ru/',\n    'region' => 'Работаем по всей России',\n];\n"
+    },
+    {
+      "path": "app/views/header.php",
+      "bytes": 2928,
+      "sha256": "d84b0f8c47f2a58b3e0cd4a340cbe26fd62d09a0fbb997ac109b32f8439c9924",
+      "artifact": "app__views__header.php",
+      "source": "<?php\nif (!defined('PROM_PREVIEW_BOOTSTRAPPED')) {\n    http_response_code(404);\n    exit;\n}\nglobal $siteConfig;\n$pageTitle = isset($pageTitle) ? (string) $pageTitle : $siteConfig['site_name'];\n$pageDescription = isset($pageDescription) ? (string) $pageDescription : $siteConfig['tagline'];\n$activePage = isset($activePage) ? (string) $activePage : '';\n?>\n<!doctype html>\n<html lang=\"ru\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <meta name=\"robots\" content=\"index,follow\">\n  <meta name=\"description\" content=\"<?= h($pageDescription) ?>\">\n  <title><?= h($pageTitle) ?> — <?= h($siteConfig['site_name']) ?></title>\n  <link rel=\"stylesheet\" href=\"<?= h(preview_url('assets/css/site.css')) ?>\">\n  <link rel=\"stylesheet\" href=\"<?= h(preview_url('assets/css/components.css')) ?>\">\n  <link rel=\"stylesheet\" href=\"<?= h(preview_url('assets/css/responsive.css')) ?>\">\n</head>\n<body>\n<a class=\"skip-link\" href=\"#main\">Перейти к содержимому</a>\n<header class=\"site-header\">\n  <div class=\"container header-row\">\n    <a class=\"brand\" href=\"<?= h(preview_url()) ?>\" aria-label=\"PROM-SKUPKA — главная\">\n      <?php if (!empty($siteConfig['logo_url'])): ?>\n        <img src=\"<?= h($siteConfig['logo_url']) ?>\" alt=\"\" width=\"44\" height=\"44\">\n      <?php else: ?>\n        <span class=\"brand-monogram\" aria-hidden=\"true\">PS</span>\n      <?php endif; ?>\n      <span class=\"brand-copy\"><strong>PROM-SKUPKA</strong><small>ПРОМЫШЛЕННЫЙ ХОЛОД</small></span>\n    </a>\n    <nav class=\"desktop-nav\" aria-label=\"Основная навигация\">\n      <?php foreach (preview_navigation() as $item): ?>\n        <a class=\"<?= $activePage === $item['key'] ? 'is-active' : '' ?>\" href=\"<?= h(preview_url($item['path'])) ?>\"><?= h($item['label']) ?></a>\n      <?php endforeach; ?>\n    </nav>\n    <div class=\"header-actions\">\n      <a class=\"header-phone\" href=\"tel:<?= h($siteConfig['phone_link']) ?>\"><?= h($siteConfig['phone_display']) ?></a>\n      <button class=\"button button-primary header-contact\" type=\"button\" data-open-contact>Связаться</button>\n      <button class=\"menu-toggle\" type=\"button\" aria-expanded=\"false\" aria-controls=\"mobile-nav\" data-menu-toggle>\n        <span class=\"sr-only\">Открыть меню</span><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 6h16M4 12h16M4 18h16\"/></svg>\n      </button>\n    </div>\n  </div>\n  <nav class=\"mobile-nav container\" id=\"mobile-nav\" aria-label=\"Мобильная навигация\" hidden>\n    <?php foreach (preview_navigation() as $item): ?>\n      <a class=\"<?= $activePage === $item['key'] ? 'is-active' : '' ?>\" href=\"<?= h(preview_url($item['path'])) ?>\"><?= h($item['label']) ?></a>\n    <?php endforeach; ?>\n    <button class=\"button button-primary\" type=\"button\" data-open-contact>Связаться с нами</button>\n  </nav>\n</header>\n<main id=\"main\">\n"
+    },
+    {
+      "path": "app/views/footer.php",
+      "bytes": 3688,
+      "sha256": "bcd02707e19e5afac8278596d004b19de36efc8b738f309c558072514e21e271",
+      "artifact": "app__views__footer.php",
+      "source": "<?php\nif (!defined('PROM_PREVIEW_BOOTSTRAPPED')) {\n    http_response_code(404);\n    exit;\n}\nglobal $siteConfig;\n?>\n</main>\n<footer class=\"site-footer\">\n  <div class=\"container footer-grid\">\n    <div class=\"footer-brand-block\">\n      <a class=\"brand brand-footer\" href=\"<?= h(preview_url()) ?>\"><span class=\"brand-monogram\" aria-hidden=\"true\">PS</span><span class=\"brand-copy\"><strong>PROM-SKUPKA</strong><small>ПРОМЫШЛЕННЫЙ ХОЛОД</small></span></a>\n      <p>Выкуп промышленного холодильного оборудования, компрессорных агрегатов, испарителей и конденсаторов.</p>\n      <span class=\"footer-region\"><?= h($siteConfig['region']) ?></span>\n    </div>\n    <div>\n      <h2 class=\"footer-heading\">Навигация</h2>\n      <nav class=\"footer-nav\" aria-label=\"Навигация в подвале\">\n        <?php foreach (preview_navigation() as $item): ?>\n          <a href=\"<?= h(preview_url($item['path'])) ?>\"><?= h($item['label']) ?></a>\n        <?php endforeach; ?>\n      </nav>\n    </div>\n    <div>\n      <h2 class=\"footer-heading\">Контакты</h2>\n      <div class=\"footer-contact-list\">\n        <a href=\"tel:<?= h($siteConfig['phone_link']) ?>\"><?= h($siteConfig['phone_display']) ?></a>\n        <a href=\"mailto:<?= h($siteConfig['email']) ?>\"><?= h($siteConfig['email']) ?></a>\n        <a href=\"<?= h($siteConfig['whatsapp_url']) ?>\" target=\"_blank\" rel=\"noopener noreferrer\">WhatsApp</a>\n        <a href=\"<?= h($siteConfig['max_url']) ?>\" target=\"_blank\" rel=\"noopener noreferrer\">MAX</a>\n      </div>\n    </div>\n    <div>\n      <h2 class=\"footer-heading\">Документы</h2>\n      <nav class=\"footer-nav\" aria-label=\"Юридическая информация\">\n        <a href=\"<?= h(preview_url('privacy-policy/')) ?>\">Политика обработки персональных данных</a>\n        <a href=\"<?= h(preview_url('personal-data-consent/')) ?>\">Согласие на обработку персональных данных</a>\n        <a href=\"<?= h(preview_url('site-owner-info/')) ?>\">Сведения о владельце сайта</a>\n      </nav>\n    </div>\n  </div>\n  <div class=\"container footer-bottom\"><span>© <?= date('Y') ?> PROM-SKUPKA</span><a href=\"#main\">Наверх ↑</a></div>\n</footer>\n\n<div class=\"contact-overlay\" data-contact-overlay hidden></div>\n<aside class=\"contact-drawer\" id=\"contact-drawer\" aria-label=\"Контактная информация\" aria-hidden=\"true\" hidden>\n  <div class=\"drawer-header\"><div><span class=\"eyebrow\">PROM-SKUPKA</span><h2>Свяжитесь с нами</h2></div><button class=\"drawer-close\" type=\"button\" aria-label=\"Закрыть\" data-close-contact>×</button></div>\n  <p>Расскажите, какое оборудование хотите продать, и укажите его местонахождение.</p>\n  <a class=\"drawer-contact\" href=\"tel:<?= h($siteConfig['phone_link']) ?>\"><span>Телефон</span><strong><?= h($siteConfig['phone_display']) ?></strong></a>\n  <a class=\"drawer-contact\" href=\"mailto:<?= h($siteConfig['email']) ?>\"><span>Электронная почта</span><strong><?= h($siteConfig['email']) ?></strong></a>\n  <a class=\"button button-primary drawer-button\" href=\"<?= h($siteConfig['whatsapp_url']) ?>\" target=\"_blank\" rel=\"noopener noreferrer\">Написать в WhatsApp</a>\n  <a class=\"button button-secondary drawer-button\" href=\"<?= h($siteConfig['max_url']) ?>\" target=\"_blank\" rel=\"noopener noreferrer\">Открыть MAX</a>\n</aside>\n<script src=\"<?= h(preview_url('assets/js/site.js')) ?>\" defer></script>\n</body>\n</html>\n"
+    },
+    {
+      "path": "app/views/home.php",
+      "missing_or_error": "SiteFileNotFoundError: Запрошенный файл или путь не найден."
+    },
+    {
+      "path": "app/config/pages.php",
+      "bytes": 19094,
+      "sha256": "df15fd8c42079615ac163c654b4c81339742e79ce75a3d3373cfa51fc6fb05d3",
+      "artifact": "app__config__pages.php",
+      "source": "<?php\ndeclare(strict_types=1);\n\nreturn [\n    'about' => [\n        'active' => 'about',\n        'eyebrow' => 'О КОМПАНИИ',\n        'title' => 'О компании PROM-SKUPKA',\n        'description' => 'Информация о направлении работы и подходе к выкупу промышленного холодильного оборудования.',\n        'lead' => 'PROM-SKUPKA занимается выкупом промышленного холодильного оборудования и помогает организовать связанные с этим работы.',\n        'intro' => 'Мы рассматриваем оборудование разных типов и состояний. Для предварительного обсуждения достаточно сообщить, что именно вы хотите продать, где оно находится и в каком состоянии.',\n        'cards' => [\n            ['title' => 'Выкуп оборудования', 'text' => 'Рассматриваем компрессорные агрегаты, испарители, конденсаторы и другие промышленные холодильные системы.', 'href' => 'equipment/'],\n            ['title' => 'Оценка по информации', 'text' => 'Изучаем описание, фотографии, модель, комплектность и состояние оборудования.', 'href' => 'prices/'],\n            ['title' => 'Работы на объекте', 'text' => 'При согласовании условий обсуждаем демонтаж, погрузку и вывоз.', 'href' => 'services/'],\n        ],\n        'notice' => '',\n    ],\n    'equipment' => [\n        'active' => 'equipment',\n        'eyebrow' => 'НАПРАВЛЕНИЯ ВЫКУПА',\n        'title' => 'Какое оборудование мы рассматриваем',\n        'description' => 'Каталог промышленного холодильного оборудования для предварительной оценки и выкупа.',\n        'lead' => 'На сайте будут отдельные страницы по основным категориям оборудования, его типам и характеристикам.',\n        'intro' => 'Отправьте фотографии и доступную информацию. Даже если вы не знаете точную модель, можно начать с общего описания и снимков шильдика.',\n        'cards' => [\n            ['title' => 'Компрессоры и агрегаты', 'text' => 'Компрессоры, компрессорные станции и агрегатные решения.', 'href' => 'equipment/compressors/'],\n            ['title' => 'Испарители', 'text' => 'Промышленные испарители и теплообменное оборудование.', 'href' => 'equipment/evaporators/'],\n            ['title' => 'Конденсаторы', 'text' => 'Воздушные и водяные конденсаторы.', 'href' => 'equipment/condensers/'],\n            ['title' => 'Холодильные системы', 'text' => 'Установки, узлы и комплектующие промышленного холода.', 'href' => 'equipment/refrigeration/'],\n        ],\n        'notice' => '',\n    ],\n    'compressors' => [\n        'active' => 'equipment',\n        'eyebrow' => 'ОБОРУДОВАНИЕ',\n        'title' => 'Выкуп компрессоров и компрессорных агрегатов',\n        'description' => 'Информация для владельцев промышленных компрессоров и холодильных агрегатов.',\n        'lead' => 'Рассматриваем промышленные компрессоры и компрессорные агрегаты различных производителей и конфигураций.',\n        'intro' => 'Для предварительной оценки полезно прислать фотографии компрессора, шильдика, комплектации и сообщить город, состояние и наличие документации.',\n        'cards' => [\n            ['title' => 'Что приложить', 'text' => 'Фотографии общего вида, маркировки, двигателя, автоматики и комплектации.', 'href' => 'contacts/'],\n            ['title' => 'Как проходит оценка', 'text' => 'Уточняем модель, комплектность, состояние и возможность осмотра.', 'href' => 'prices/'],\n        ],\n        'notice' => '',\n    ],\n    'evaporators' => [\n        'active' => 'equipment',\n        'eyebrow' => 'ОБОРУДОВАНИЕ',\n        'title' => 'Выкуп промышленных испарителей',\n        'description' => 'Информация о предварительной оценке промышленных испарителей.',\n        'lead' => 'Рассматриваем испарительное оборудование, используемое в промышленных холодильных системах.',\n        'intro' => 'При обращении укажите тип и модель, размеры, состояние, комплектность и местонахождение. Фотографии помогут быстрее разобраться в оборудовании.',\n        'cards' => [\n            ['title' => 'Фотографии', 'text' => 'Общий вид, маркировка и состояние теплообменной поверхности.', 'href' => 'contacts/'],\n            ['title' => 'Оценка', 'text' => 'Условия обсуждаются после уточнения характеристик и состояния.', 'href' => 'prices/'],\n        ],\n        'notice' => '',\n    ],\n    'condensers' => [\n        'active' => 'equipment',\n        'eyebrow' => 'ОБОРУДОВАНИЕ',\n        'title' => 'Выкуп промышленных конденсаторов',\n        'description' => 'Информация для владельцев промышленных холодильных конденсаторов.',\n        'lead' => 'Рассматриваем конденсаторы и теплообменное оборудование для промышленного холода.',\n        'intro' => 'Для обсуждения выкупа сообщите тип конденсатора, модель, габариты, состояние и город. Желательно приложить фотографии маркировки и оборудования целиком.',\n        'cards' => [\n            ['title' => 'Тип и характеристики', 'text' => 'Укажите исполнение, мощность и основные параметры, если они известны.', 'href' => 'contacts/'],\n            ['title' => 'Состояние', 'text' => 'Опишите, находится ли оборудование в эксплуатации и есть ли дефекты.', 'href' => 'contacts/'],\n        ],\n        'notice' => '',\n    ],\n    'refrigeration' => [\n        'active' => 'equipment',\n        'eyebrow' => 'ОБОРУДОВАНИЕ',\n        'title' => 'Выкуп промышленного холодильного оборудования',\n        'description' => 'Выкуп промышленных холодильных установок, узлов и комплектующих.',\n        'lead' => 'Рассматриваем отдельные узлы и комплексное промышленное холодильное оборудование.',\n        'intro' => 'Можно направить перечень оборудования, фотографии, маркировки и краткое описание объекта. Состав и условия работ обсуждаются индивидуально.',\n        'cards' => [\n            ['title' => 'Комплектные установки', 'text' => 'Опишите состав оборудования и его текущее состояние.', 'href' => 'contacts/'],\n            ['title' => 'Отдельные узлы', 'text' => 'Укажите, какие агрегаты и комплектующие доступны к продаже.', 'href' => 'contacts/'],\n        ],\n        'notice' => '',\n    ],\n    'services' => [\n        'active' => 'services',\n        'eyebrow' => 'НАШИ УСЛУГИ',\n        'title' => 'Работы с промышленным оборудованием',\n        'description' => 'Обсуждение демонтажа, погрузки и вывоза промышленного холодильного оборудования.',\n        'lead' => 'Помимо выкупа оборудования, обсуждаем организацию демонтажа, погрузки и вывоза.',\n        'intro' => 'Состав работ зависит от расположения оборудования, условий доступа, его массы и габаритов. Все детали согласовываются до начала работ.',\n        'cards' => [\n            ['title' => 'Демонтаж', 'text' => 'Обсуждение объёма и условий демонтажных работ на объекте.', 'href' => 'contacts/'],\n            ['title' => 'Погрузка', 'text' => 'Уточнение доступа, габаритов, массы и необходимых средств погрузки.', 'href' => 'contacts/'],\n            ['title' => 'Вывоз', 'text' => 'Согласование адреса, логистики и порядка вывоза оборудования.', 'href' => 'contacts/'],\n        ],\n        'notice' => '',\n    ],\n    'prices' => [\n        'active' => 'prices',\n        'eyebrow' => 'ОЦЕНКА ОБОРУДОВАНИЯ',\n        'title' => 'Как формируется оценка',\n        'description' => 'Какие данные нужны для предварительной оценки промышленного холодильного оборудования.',\n        'lead' => 'Стоимость зависит от типа оборудования, модели, состояния, комплектности, местонахождения и условий демонтажа и вывоза.',\n        'intro' => 'Чтобы начать обсуждение, отправьте фотографии, маркировку, описание состояния и город. После уточнения данных можно согласовать следующий шаг.',\n        'cards' => [\n            ['title' => 'Модель и маркировка', 'text' => 'Название производителя, модель и фотографии шильдика, если они доступны.', 'href' => 'contacts/'],\n            ['title' => 'Состояние и комплектность', 'text' => 'Работоспособность, наличие узлов, повреждений и документации.', 'href' => 'contacts/'],\n            ['title' => 'Местонахождение', 'text' => 'Город, адрес объекта и условия доступа к оборудованию.', 'href' => 'contacts/'],\n        ],\n        'notice' => '',\n    ],\n    'gallery' => [\n        'active' => 'gallery',\n        'eyebrow' => 'ФОТОГАЛЕРЕЯ',\n        'title' => 'Фотографии оборудования и работ',\n        'description' => 'Галерея фотографий оборудования и выполненных работ PROM-SKUPKA.',\n        'lead' => 'В этом разделе будут размещаться фотографии оборудования, объектов и выполненных работ.',\n        'intro' => 'Каталог фотографий подготовлен в структуре проекта. Сами изображения будут добавляться отдельно, с описаниями и понятной группировкой.',\n        'cards' => [\n            ['title' => 'Оборудование', 'text' => 'Фотографии компрессоров, испарителей, конденсаторов и холодильных систем.', 'href' => 'equipment/'],\n            ['title' => 'Объекты и работы', 'text' => 'Фотографии процесса демонтажа, погрузки и вывоза после согласования публикации.', 'href' => 'services/'],\n        ],\n        'notice' => 'Фотографии будут добавлены после отбора и проверки материалов. Пустые демонстрационные изображения не используются.',\n    ],\n    'geography' => [\n        'active' => 'geography',\n        'eyebrow' => 'ГЕОГРАФИЯ РАБОТЫ',\n        'title' => 'Работаем по всей России',\n        'description' => 'География рассмотрения заявок на выкуп промышленного холодильного оборудования.',\n        'lead' => 'Рассматриваем обращения из разных регионов России. Возможность выезда и логистику согласовываем по конкретному объекту.',\n        'intro' => 'В заявке укажите город, адрес или регион, а также тип и количество оборудования. Это поможет оценить возможные условия работы.',\n        'cards' => [\n            ['title' => 'Город и адрес', 'text' => 'Укажите местонахождение оборудования и контактное лицо на объекте.', 'href' => 'contacts/'],\n            ['title' => 'Условия доступа', 'text' => 'Сообщите о подъезде, этаже, проёмах и возможных ограничениях.', 'href' => 'contacts/'],\n        ],\n        'notice' => '',\n    ],\n    'contacts' => [\n        'active' => 'contacts',\n        'eyebrow' => 'СВЯЖИТЕСЬ С НАМИ',\n        'title' => 'Контакты и заявка на оценку',\n        'description' => 'Свяжитесь с PROM-SKUPKA по телефону, электронной почте или через мессенджеры.',\n        'lead' => 'Расскажите, какое оборудование хотите продать. Для начала обсуждения можно отправить фотографии и краткое описание.',\n        'intro' => 'Укажите тип оборудования, модель (если известна), состояние, город и удобный способ обратной связи.',\n        'cards' => [\n            ['title' => 'Телефон', 'text' => '+7 (915) 292-55-64', 'href' => 'contacts/'],\n            ['title' => 'Электронная почта', 'text' => 'zakaz@promskupka.ru', 'href' => 'contacts/'],\n            ['title' => 'Мессенджеры', 'text' => 'Связаться можно через WhatsApp или MAX.', 'href' => 'contacts/'],\n        ],\n        'notice' => 'Интерактивная форма отправки заявок будет подключена отдельным этапом после согласования способа приёма и хранения обращений. Сейчас доступны прямые контакты.',\n    ],\n    'privacy-policy' => [\n        'active' => 'legal',\n        'eyebrow' => 'ДОКУМЕНТЫ',\n        'title' => 'Политика обработки персональных данных',\n        'description' => 'Документ о порядке обработки персональных данных на сайте.',\n        'lead' => 'На этой странице будет опубликована утверждённая политика обработки персональных данных.',\n        'intro' => 'Текст документа необходимо подготовить с учётом фактических процессов обработки данных и реквизитов оператора.',\n        'cards' => [],\n        'notice' => 'Юридический текст пока не размещён. Эта страница является структурной заготовкой и не заменяет действующую политику.',\n    ],\n    'personal-data-consent' => [\n        'active' => 'legal',\n        'eyebrow' => 'ДОКУМЕНТЫ',\n        'title' => 'Согласие на обработку персональных данных',\n        'description' => 'Документ согласия на обработку персональных данных.',\n        'lead' => 'На этой странице будет опубликован текст согласия на обработку персональных данных.',\n        'intro' => 'Перед публикацией нужно согласовать формулировки, цели, перечень данных и порядок отзыва согласия.',\n        'cards' => [],\n        'notice' => 'Юридический текст пока не размещён. Не используйте эту заготовку как опубликованную форму согласия.',\n    ],\n    'site-owner-info' => [\n        'active' => 'legal',\n        'eyebrow' => 'ДОКУМЕНТЫ',\n        'title' => 'Сведения о владельце сайта',\n        'description' => 'Информация о владельце и операторе сайта.',\n        'lead' => 'На этой странице будут указаны подтверждённые сведения о владельце сайта.',\n        'intro' => 'Перед публикацией необходимо внести точные юридические реквизиты и контактную информацию.',\n        'cards' => [],\n        'notice' => 'Реквизиты владельца сайта не добавлены, поскольку их нельзя достоверно определить по текущей разметке.',\n    ],\n];\n"
+    },
+    {
+      "path": "php-site-preview/index.php",
+      "bytes": 5605,
+      "sha256": "7f5058a36420ae226ab40abe7d12823bec3cf2d5e961b82f925e9cbeef53299a",
+      "artifact": "php-site-preview__index.php",
+      "source": "<?php\nrequire_once __DIR__ . '/app/bootstrap.php';\n$pageTitle = 'Главная';\n$pageDescription = 'Выкуп промышленного холодильного оборудования, оценка, демонтаж и вывоз по всей России.';\n$activePage = 'home';\nrequire APP_ROOT . '/views/header.php';\n?>\n<section class=\"hero\">\n  <div class=\"container hero-grid\">\n    <div class=\"hero-copy\">\n      <span class=\"eyebrow\">PROM-SKUPKA · ВЫКУП ОБОРУДОВАНИЯ</span>\n      <h1>Выкупаем промышленное холодильное оборудование</h1>\n      <p class=\"hero-lead\">Оценка, демонтаж, погрузка и вывоз оборудования. Работаем по всей России.</p>\n      <div class=\"hero-actions\">\n        <a class=\"button button-primary\" href=\"<?= h(preview_url('contacts/')) ?>\">Оценить оборудование</a>\n        <button class=\"button button-secondary\" type=\"button\" data-open-contact>Связаться с нами</button>\n      </div>\n      <ul class=\"hero-points\">\n        <li>Рассматриваем оборудование разных типов и состояний</li>\n        <li>Обсуждаем условия до начала работ</li>\n        <li>Организуем выезд по согласованию</li>\n      </ul>\n    </div>\n    <div class=\"hero-panel\" aria-label=\"Информация о направлениях выкупа\">\n      <span class=\"panel-kicker\">ОСНОВНЫЕ НАПРАВЛЕНИЯ</span>\n      <div class=\"panel-stat\"><strong>01</strong><span>Компрессорные агрегаты</span></div>\n      <div class=\"panel-stat\"><strong>02</strong><span>Испарители и конденсаторы</span></div>\n      <div class=\"panel-stat\"><strong>03</strong><span>Промышленные холодильные системы</span></div>\n      <div class=\"panel-note\">Расскажите, какое оборудование хотите продать, — обсудим оценку и дальнейшие действия.</div>\n    </div>\n  </div>\n</section>\n\n<section class=\"section\">\n  <div class=\"container\">\n    <div class=\"section-heading\">\n      <span class=\"eyebrow\">ЧТО ВЫКУПАЕМ</span>\n      <h2>Основные категории оборудования</h2>\n      <p>Для каждого направления предусмотрена отдельная страница с подробной информацией.</p>\n    </div>\n    <div class=\"card-grid\">\n      <a class=\"info-card\" href=\"<?= h(preview_url('equipment/compressors/')) ?>\"><span class=\"card-number\">01</span><h3>Компрессоры и агрегаты</h3><p>Промышленные компрессоры, компрессорные станции и агрегаты.</p><span class=\"card-link\">Подробнее →</span></a>\n      <a class=\"info-card\" href=\"<?= h(preview_url('equipment/evaporators/')) ?>\"><span class=\"card-number\">02</span><h3>Испарители</h3><p>Испарительное оборудование для холодильных систем.</p><span class=\"card-link\">Подробнее →</span></a>\n      <a class=\"info-card\" href=\"<?= h(preview_url('equipment/condensers/')) ?>\"><span class=\"card-number\">03</span><h3>Конденсаторы</h3><p>Воздушные и водяные конденсаторы различных типов.</p><span class=\"card-link\">Подробнее →</span></a>\n      <a class=\"info-card\" href=\"<?= h(preview_url('equipment/refrigeration/')) ?>\"><span class=\"card-number\">04</span><h3>Холодильное оборудование</h3><p>Промышленные холодильные установки и комплектующие.</p><span class=\"card-link\">Подробнее →</span></a>\n    </div>\n  </div>\n</section>\n\n<section class=\"section section-muted\">\n  <div class=\"container split-section\">\n    <div>\n      <span class=\"eyebrow\">КАК МЫ РАБОТАЕМ</span>\n      <h2>Понятный порядок работы</h2>\n      <p>Сначала знакомимся с оборудованием и исходными данными, затем согласовываем оценку и возможные работы.</p>\n    </div>\n    <div class=\"steps\">\n      <div class=\"step\"><b>01</b><div><h3>Заявка и информация</h3><p>Вы отправляете фотографии, описание, модель и город.</p></div></div>\n      <div class=\"step\"><b>02</b><div><h3>Обсуждение и оценка</h3><p>Уточняем состояние и согласовываем дальнейшие условия.</p></div></div>\n      <div class=\"step\"><b>03</b><div><h3>Организация работ</h3><p>При согласовании организуем демонтаж, погрузку и вывоз.</p></div></div>\n    </div>\n  </div>\n</section>\n\n<section class=\"section\">\n  <div class=\"container cta-panel\">\n    <div><span class=\"eyebrow\">ЕСТЬ ОБОРУДОВАНИЕ НА ПРОДАЖУ?</span><h2>Отправьте информацию для оценки</h2><p>Укажите тип оборудования, состояние и местонахождение. Мы свяжемся с вами для уточнения деталей.</p></div>\n    <a class=\"button button-primary\" href=\"<?= h(preview_url('contacts/')) ?>\">Оставить заявку</a>\n  </div>\n</section>\n<?php require APP_ROOT . '/views/footer.php'; ?>\n"
+    },
+    {
+      "path": "php-site-preview/.htaccess",
+      "hash": {
+        "path": "php-site-preview/.htaccess",
+        "size": 42,
+        "sha256": "83182e2c69d8e9c8cb6fad08be5890461d894a4b16fd25c597f5f4adde38a8c1"
+      }
+    },
+    {
+      "path": "php-site-preview/app/bootstrap.php",
+      "bytes": 1633,
+      "sha256": "61e52b107a7a67894a43b030cae54482ea02f9f302390e77e446361888f03401",
+      "artifact": "php-site-preview__app__bootstrap.php",
+      "source": "<?php\ndeclare(strict_types=1);\n\n/*\n * PHP preview bootstrap.\n * Direct requests are blocked; pages include this file from within the preview.\n */\n$requestedScript = $_SERVER['SCRIPT_FILENAME'] ?? '';\nif ($requestedScript !== '' && realpath($requestedScript) === realpath(__FILE__)) {\n    http_response_code(404);\n    exit;\n}\n\nif (!defined('PROM_PREVIEW_BOOTSTRAPPED')) {\n    define('PROM_PREVIEW_BOOTSTRAPPED', true);\n}\nif (!defined('APP_ROOT')) {\n    define('APP_ROOT', __DIR__);\n}\nif (!defined('SITE_ROOT')) {\n    define('SITE_ROOT', dirname(__DIR__));\n}\n\n$siteConfig = require APP_ROOT . '/config/site.php';\nif (!defined('SITE_BASE_PATH')) {\n    define('SITE_BASE_PATH', (string) $siteConfig['base_path']);\n}\n\nfunction h(?string $value): string\n{\n    return htmlspecialchars($value ?? '', ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');\n}\n\nfunction preview_url(string $path = ''): string\n{\n    $path = ltrim($path, '/');\n    return SITE_BASE_PATH . ($path === '' ? '/' : '/' . $path);\n}\n\nfunction preview_navigation(): array\n{\n    return [\n        ['key' => 'home', 'label' => 'Главная', 'path' => ''],\n        ['key' => 'equipment', 'label' => 'Оборудование', 'path' => 'equipment/'],\n        ['key' => 'services', 'label' => 'Услуги', 'path' => 'services/'],\n        ['key' => 'prices', 'label' => 'Оценка и цены', 'path' => 'prices/'],\n        ['key' => 'gallery', 'label' => 'Галерея', 'path' => 'gallery/'],\n        ['key' => 'geography', 'label' => 'География', 'path' => 'geography/'],\n        ['key' => 'contacts', 'label' => 'Контакты', 'path' => 'contacts/'],\n    ];\n}\n"
+    },
+    {
+      "path": "php-site-preview/app/config/site.php",
+      "bytes": 569,
+      "sha256": "ebb662ae531cd9053f01e99daf9c12fcab9299ddf38e4a3a2f2c6be80461c301",
+      "artifact": "php-site-preview__app__config__site.php",
+      "source": "<?php\ndeclare(strict_types=1);\n\nreturn [\n    'site_name' => 'PROM-SKUPKA',\n    'tagline' => 'Выкуп промышленного холодильного оборудования',\n    'base_path' => '/php-site-preview',\n    'logo_url' => '/assets/prom-skupka-logo-47706179164-47707262061.png',\n    'phone_display' => '+7 (915) 292-55-64',\n    'phone_link' => '+79152925564',\n    'email' => 'zakaz@promskupka.ru',\n    'whatsapp_url' => 'https://wa.me/79152925564',\n    'max_url' => 'https://max.ru/',\n    'region' => 'Работаем по всей России',\n];\n"
+    },
+    {
+      "path": "php-site-preview/app/views/header.php",
+      "bytes": 2932,
+      "sha256": "014b45de09a6e2e9dfc5210f15216dd54ea5f6d31ddd8d4c8fd1d1cd6d8f7a9b",
+      "artifact": "php-site-preview__app__views__header.php",
+      "source": "<?php\nif (!defined('PROM_PREVIEW_BOOTSTRAPPED')) {\n    http_response_code(404);\n    exit;\n}\nglobal $siteConfig;\n$pageTitle = isset($pageTitle) ? (string) $pageTitle : $siteConfig['site_name'];\n$pageDescription = isset($pageDescription) ? (string) $pageDescription : $siteConfig['tagline'];\n$activePage = isset($activePage) ? (string) $activePage : '';\n?>\n<!doctype html>\n<html lang=\"ru\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <meta name=\"robots\" content=\"noindex,nofollow\">\n  <meta name=\"description\" content=\"<?= h($pageDescription) ?>\">\n  <title><?= h($pageTitle) ?> — <?= h($siteConfig['site_name']) ?></title>\n  <link rel=\"stylesheet\" href=\"<?= h(preview_url('assets/css/site.css')) ?>\">\n  <link rel=\"stylesheet\" href=\"<?= h(preview_url('assets/css/components.css')) ?>\">\n  <link rel=\"stylesheet\" href=\"<?= h(preview_url('assets/css/responsive.css')) ?>\">\n</head>\n<body>\n<a class=\"skip-link\" href=\"#main\">Перейти к содержимому</a>\n<header class=\"site-header\">\n  <div class=\"container header-row\">\n    <a class=\"brand\" href=\"<?= h(preview_url()) ?>\" aria-label=\"PROM-SKUPKA — главная\">\n      <?php if (!empty($siteConfig['logo_url'])): ?>\n        <img src=\"<?= h($siteConfig['logo_url']) ?>\" alt=\"\" width=\"44\" height=\"44\">\n      <?php else: ?>\n        <span class=\"brand-monogram\" aria-hidden=\"true\">PS</span>\n      <?php endif; ?>\n      <span class=\"brand-copy\"><strong>PROM-SKUPKA</strong><small>ПРОМЫШЛЕННЫЙ ХОЛОД</small></span>\n    </a>\n    <nav class=\"desktop-nav\" aria-label=\"Основная навигация\">\n      <?php foreach (preview_navigation() as $item): ?>\n        <a class=\"<?= $activePage === $item['key'] ? 'is-active' : '' ?>\" href=\"<?= h(preview_url($item['path'])) ?>\"><?= h($item['label']) ?></a>\n      <?php endforeach; ?>\n    </nav>\n    <div class=\"header-actions\">\n      <a class=\"header-phone\" href=\"tel:<?= h($siteConfig['phone_link']) ?>\"><?= h($siteConfig['phone_display']) ?></a>\n      <button class=\"button button-primary header-contact\" type=\"button\" data-open-contact>Связаться</button>\n      <button class=\"menu-toggle\" type=\"button\" aria-expanded=\"false\" aria-controls=\"mobile-nav\" data-menu-toggle>\n        <span class=\"sr-only\">Открыть меню</span><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 6h16M4 12h16M4 18h16\"/></svg>\n      </button>\n    </div>\n  </div>\n  <nav class=\"mobile-nav container\" id=\"mobile-nav\" aria-label=\"Мобильная навигация\" hidden>\n    <?php foreach (preview_navigation() as $item): ?>\n      <a class=\"<?= $activePage === $item['key'] ? 'is-active' : '' ?>\" href=\"<?= h(preview_url($item['path'])) ?>\"><?= h($item['label']) ?></a>\n    <?php endforeach; ?>\n    <button class=\"button button-primary\" type=\"button\" data-open-contact>Связаться с нами</button>\n  </nav>\n</header>\n<main id=\"main\">\n"
+    },
+    {
+      "path": "php-site-preview/app/views/footer.php",
+      "bytes": 3688,
+      "sha256": "bcd02707e19e5afac8278596d004b19de36efc8b738f309c558072514e21e271",
+      "artifact": "php-site-preview__app__views__footer.php",
+      "source": "<?php\nif (!defined('PROM_PREVIEW_BOOTSTRAPPED')) {\n    http_response_code(404);\n    exit;\n}\nglobal $siteConfig;\n?>\n</main>\n<footer class=\"site-footer\">\n  <div class=\"container footer-grid\">\n    <div class=\"footer-brand-block\">\n      <a class=\"brand brand-footer\" href=\"<?= h(preview_url()) ?>\"><span class=\"brand-monogram\" aria-hidden=\"true\">PS</span><span class=\"brand-copy\"><strong>PROM-SKUPKA</strong><small>ПРОМЫШЛЕННЫЙ ХОЛОД</small></span></a>\n      <p>Выкуп промышленного холодильного оборудования, компрессорных агрегатов, испарителей и конденсаторов.</p>\n      <span class=\"footer-region\"><?= h($siteConfig['region']) ?></span>\n    </div>\n    <div>\n      <h2 class=\"footer-heading\">Навигация</h2>\n      <nav class=\"footer-nav\" aria-label=\"Навигация в подвале\">\n        <?php foreach (preview_navigation() as $item): ?>\n          <a href=\"<?= h(preview_url($item['path'])) ?>\"><?= h($item['label']) ?></a>\n        <?php endforeach; ?>\n      </nav>\n    </div>\n    <div>\n      <h2 class=\"footer-heading\">Контакты</h2>\n      <div class=\"footer-contact-list\">\n        <a href=\"tel:<?= h($siteConfig['phone_link']) ?>\"><?= h($siteConfig['phone_display']) ?></a>\n        <a href=\"mailto:<?= h($siteConfig['email']) ?>\"><?= h($siteConfig['email']) ?></a>\n        <a href=\"<?= h($siteConfig['whatsapp_url']) ?>\" target=\"_blank\" rel=\"noopener noreferrer\">WhatsApp</a>\n        <a href=\"<?= h($siteConfig['max_url']) ?>\" target=\"_blank\" rel=\"noopener noreferrer\">MAX</a>\n      </div>\n    </div>\n    <div>\n      <h2 class=\"footer-heading\">Документы</h2>\n      <nav class=\"footer-nav\" aria-label=\"Юридическая информация\">\n        <a href=\"<?= h(preview_url('privacy-policy/')) ?>\">Политика обработки персональных данных</a>\n        <a href=\"<?= h(preview_url('personal-data-consent/')) ?>\">Согласие на обработку персональных данных</a>\n        <a href=\"<?= h(preview_url('site-owner-info/')) ?>\">Сведения о владельце сайта</a>\n      </nav>\n    </div>\n  </div>\n  <div class=\"container footer-bottom\"><span>© <?= date('Y') ?> PROM-SKUPKA</span><a href=\"#main\">Наверх ↑</a></div>\n</footer>\n\n<div class=\"contact-overlay\" data-contact-overlay hidden></div>\n<aside class=\"contact-drawer\" id=\"contact-drawer\" aria-label=\"Контактная информация\" aria-hidden=\"true\" hidden>\n  <div class=\"drawer-header\"><div><span class=\"eyebrow\">PROM-SKUPKA</span><h2>Свяжитесь с нами</h2></div><button class=\"drawer-close\" type=\"button\" aria-label=\"Закрыть\" data-close-contact>×</button></div>\n  <p>Расскажите, какое оборудование хотите продать, и укажите его местонахождение.</p>\n  <a class=\"drawer-contact\" href=\"tel:<?= h($siteConfig['phone_link']) ?>\"><span>Телефон</span><strong><?= h($siteConfig['phone_display']) ?></strong></a>\n  <a class=\"drawer-contact\" href=\"mailto:<?= h($siteConfig['email']) ?>\"><span>Электронная почта</span><strong><?= h($siteConfig['email']) ?></strong></a>\n  <a class=\"button button-primary drawer-button\" href=\"<?= h($siteConfig['whatsapp_url']) ?>\" target=\"_blank\" rel=\"noopener noreferrer\">Написать в WhatsApp</a>\n  <a class=\"button button-secondary drawer-button\" href=\"<?= h($siteConfig['max_url']) ?>\" target=\"_blank\" rel=\"noopener noreferrer\">Открыть MAX</a>\n</aside>\n<script src=\"<?= h(preview_url('assets/js/site.js')) ?>\" defer></script>\n</body>\n</html>\n"
+    },
+    {
+      "path": "php-site-preview/app/views/home.php",
+      "missing_or_error": "SiteFileNotFoundError: Запрошенный файл или путь не найден."
+    },
+    {
+      "path": "php-site-preview/app/config/pages.php",
+      "bytes": 19094,
+      "sha256": "df15fd8c42079615ac163c654b4c81339742e79ce75a3d3373cfa51fc6fb05d3",
+      "artifact": "php-site-preview__app__config__pages.php",
+      "source": "<?php\ndeclare(strict_types=1);\n\nreturn [\n    'about' => [\n        'active' => 'about',\n        'eyebrow' => 'О КОМПАНИИ',\n        'title' => 'О компании PROM-SKUPKA',\n        'description' => 'Информация о направлении работы и подходе к выкупу промышленного холодильного оборудования.',\n        'lead' => 'PROM-SKUPKA занимается выкупом промышленного холодильного оборудования и помогает организовать связанные с этим работы.',\n        'intro' => 'Мы рассматриваем оборудование разных типов и состояний. Для предварительного обсуждения достаточно сообщить, что именно вы хотите продать, где оно находится и в каком состоянии.',\n        'cards' => [\n            ['title' => 'Выкуп оборудования', 'text' => 'Рассматриваем компрессорные агрегаты, испарители, конденсаторы и другие промышленные холодильные системы.', 'href' => 'equipment/'],\n            ['title' => 'Оценка по информации', 'text' => 'Изучаем описание, фотографии, модель, комплектность и состояние оборудования.', 'href' => 'prices/'],\n            ['title' => 'Работы на объекте', 'text' => 'При согласовании условий обсуждаем демонтаж, погрузку и вывоз.', 'href' => 'services/'],\n        ],\n        'notice' => '',\n    ],\n    'equipment' => [\n        'active' => 'equipment',\n        'eyebrow' => 'НАПРАВЛЕНИЯ ВЫКУПА',\n        'title' => 'Какое оборудование мы рассматриваем',\n        'description' => 'Каталог промышленного холодильного оборудования для предварительной оценки и выкупа.',\n        'lead' => 'На сайте будут отдельные страницы по основным категориям оборудования, его типам и характеристикам.',\n        'intro' => 'Отправьте фотографии и доступную информацию. Даже если вы не знаете точную модель, можно начать с общего описания и снимков шильдика.',\n        'cards' => [\n            ['title' => 'Компрессоры и агрегаты', 'text' => 'Компрессоры, компрессорные станции и агрегатные решения.', 'href' => 'equipment/compressors/'],\n            ['title' => 'Испарители', 'text' => 'Промышленные испарители и теплообменное оборудование.', 'href' => 'equipment/evaporators/'],\n            ['title' => 'Конденсаторы', 'text' => 'Воздушные и водяные конденсаторы.', 'href' => 'equipment/condensers/'],\n            ['title' => 'Холодильные системы', 'text' => 'Установки, узлы и комплектующие промышленного холода.', 'href' => 'equipment/refrigeration/'],\n        ],\n        'notice' => '',\n    ],\n    'compressors' => [\n        'active' => 'equipment',\n        'eyebrow' => 'ОБОРУДОВАНИЕ',\n        'title' => 'Выкуп компрессоров и компрессорных агрегатов',\n        'description' => 'Информация для владельцев промышленных компрессоров и холодильных агрегатов.',\n        'lead' => 'Рассматриваем промышленные компрессоры и компрессорные агрегаты различных производителей и конфигураций.',\n        'intro' => 'Для предварительной оценки полезно прислать фотографии компрессора, шильдика, комплектации и сообщить город, состояние и наличие документации.',\n        'cards' => [\n            ['title' => 'Что приложить', 'text' => 'Фотографии общего вида, маркировки, двигателя, автоматики и комплектации.', 'href' => 'contacts/'],\n            ['title' => 'Как проходит оценка', 'text' => 'Уточняем модель, комплектность, состояние и возможность осмотра.', 'href' => 'prices/'],\n        ],\n        'notice' => '',\n    ],\n    'evaporators' => [\n        'active' => 'equipment',\n        'eyebrow' => 'ОБОРУДОВАНИЕ',\n        'title' => 'Выкуп промышленных испарителей',\n        'description' => 'Информация о предварительной оценке промышленных испарителей.',\n        'lead' => 'Рассматриваем испарительное оборудование, используемое в промышленных холодильных системах.',\n        'intro' => 'При обращении укажите тип и модель, размеры, состояние, комплектность и местонахождение. Фотографии помогут быстрее разобраться в оборудовании.',\n        'cards' => [\n            ['title' => 'Фотографии', 'text' => 'Общий вид, маркировка и состояние теплообменной поверхности.', 'href' => 'contacts/'],\n            ['title' => 'Оценка', 'text' => 'Условия обсуждаются после уточнения характеристик и состояния.', 'href' => 'prices/'],\n        ],\n        'notice' => '',\n    ],\n    'condensers' => [\n        'active' => 'equipment',\n        'eyebrow' => 'ОБОРУДОВАНИЕ',\n        'title' => 'Выкуп промышленных конденсаторов',\n        'description' => 'Информация для владельцев промышленных холодильных конденсаторов.',\n        'lead' => 'Рассматриваем конденсаторы и теплообменное оборудование для промышленного холода.',\n        'intro' => 'Для обсуждения выкупа сообщите тип конденсатора, модель, габариты, состояние и город. Желательно приложить фотографии маркировки и оборудования целиком.',\n        'cards' => [\n            ['title' => 'Тип и характеристики', 'text' => 'Укажите исполнение, мощность и основные параметры, если они известны.', 'href' => 'contacts/'],\n            ['title' => 'Состояние', 'text' => 'Опишите, находится ли оборудование в эксплуатации и есть ли дефекты.', 'href' => 'contacts/'],\n        ],\n        'notice' => '',\n    ],\n    'refrigeration' => [\n        'active' => 'equipment',\n        'eyebrow' => 'ОБОРУДОВАНИЕ',\n        'title' => 'Выкуп промышленного холодильного оборудования',\n        'description' => 'Выкуп промышленных холодильных установок, узлов и комплектующих.',\n        'lead' => 'Рассматриваем отдельные узлы и комплексное промышленное холодильное оборудование.',\n        'intro' => 'Можно направить перечень оборудования, фотографии, маркировки и краткое описание объекта. Состав и условия работ обсуждаются индивидуально.',\n        'cards' => [\n            ['title' => 'Комплектные установки', 'text' => 'Опишите состав оборудования и его текущее состояние.', 'href' => 'contacts/'],\n            ['title' => 'Отдельные узлы', 'text' => 'Укажите, какие агрегаты и комплектующие доступны к продаже.', 'href' => 'contacts/'],\n        ],\n        'notice' => '',\n    ],\n    'services' => [\n        'active' => 'services',\n        'eyebrow' => 'НАШИ УСЛУГИ',\n        'title' => 'Работы с промышленным оборудованием',\n        'description' => 'Обсуждение демонтажа, погрузки и вывоза промышленного холодильного оборудования.',\n        'lead' => 'Помимо выкупа оборудования, обсуждаем организацию демонтажа, погрузки и вывоза.',\n        'intro' => 'Состав работ зависит от расположения оборудования, условий доступа, его массы и габаритов. Все детали согласовываются до начала работ.',\n        'cards' => [\n            ['title' => 'Демонтаж', 'text' => 'Обсуждение объёма и условий демонтажных работ на объекте.', 'href' => 'contacts/'],\n            ['title' => 'Погрузка', 'text' => 'Уточнение доступа, габаритов, массы и необходимых средств погрузки.', 'href' => 'contacts/'],\n            ['title' => 'Вывоз', 'text' => 'Согласование адреса, логистики и порядка вывоза оборудования.', 'href' => 'contacts/'],\n        ],\n        'notice' => '',\n    ],\n    'prices' => [\n        'active' => 'prices',\n        'eyebrow' => 'ОЦЕНКА ОБОРУДОВАНИЯ',\n        'title' => 'Как формируется оценка',\n        'description' => 'Какие данные нужны для предварительной оценки промышленного холодильного оборудования.',\n        'lead' => 'Стоимость зависит от типа оборудования, модели, состояния, комплектности, местонахождения и условий демонтажа и вывоза.',\n        'intro' => 'Чтобы начать обсуждение, отправьте фотографии, маркировку, описание состояния и город. После уточнения данных можно согласовать следующий шаг.',\n        'cards' => [\n            ['title' => 'Модель и маркировка', 'text' => 'Название производителя, модель и фотографии шильдика, если они доступны.', 'href' => 'contacts/'],\n            ['title' => 'Состояние и комплектность', 'text' => 'Работоспособность, наличие узлов, повреждений и документации.', 'href' => 'contacts/'],\n            ['title' => 'Местонахождение', 'text' => 'Город, адрес объекта и условия доступа к оборудованию.', 'href' => 'contacts/'],\n        ],\n        'notice' => '',\n    ],\n    'gallery' => [\n        'active' => 'gallery',\n        'eyebrow' => 'ФОТОГАЛЕРЕЯ',\n        'title' => 'Фотографии оборудования и работ',\n        'description' => 'Галерея фотографий оборудования и выполненных работ PROM-SKUPKA.',\n        'lead' => 'В этом разделе будут размещаться фотографии оборудования, объектов и выполненных работ.',\n        'intro' => 'Каталог фотографий подготовлен в структуре проекта. Сами изображения будут добавляться отдельно, с описаниями и понятной группировкой.',\n        'cards' => [\n            ['title' => 'Оборудование', 'text' => 'Фотографии компрессоров, испарителей, конденсаторов и холодильных систем.', 'href' => 'equipment/'],\n            ['title' => 'Объекты и работы', 'text' => 'Фотографии процесса демонтажа, погрузки и вывоза после согласования публикации.', 'href' => 'services/'],\n        ],\n        'notice' => 'Фотографии будут добавлены после отбора и проверки материалов. Пустые демонстрационные изображения не используются.',\n    ],\n    'geography' => [\n        'active' => 'geography',\n        'eyebrow' => 'ГЕОГРАФИЯ РАБОТЫ',\n        'title' => 'Работаем по всей России',\n        'description' => 'География рассмотрения заявок на выкуп промышленного холодильного оборудования.',\n        'lead' => 'Рассматриваем обращения из разных регионов России. Возможность выезда и логистику согласовываем по конкретному объекту.',\n        'intro' => 'В заявке укажите город, адрес или регион, а также тип и количество оборудования. Это поможет оценить возможные условия работы.',\n        'cards' => [\n            ['title' => 'Город и адрес', 'text' => 'Укажите местонахождение оборудования и контактное лицо на объекте.', 'href' => 'contacts/'],\n            ['title' => 'Условия доступа', 'text' => 'Сообщите о подъезде, этаже, проёмах и возможных ограничениях.', 'href' => 'contacts/'],\n        ],\n        'notice' => '',\n    ],\n    'contacts' => [\n        'active' => 'contacts',\n        'eyebrow' => 'СВЯЖИТЕСЬ С НАМИ',\n        'title' => 'Контакты и заявка на оценку',\n        'description' => 'Свяжитесь с PROM-SKUPKA по телефону, электронной почте или через мессенджеры.',\n        'lead' => 'Расскажите, какое оборудование хотите продать. Для начала обсуждения можно отправить фотографии и краткое описание.',\n        'intro' => 'Укажите тип оборудования, модель (если известна), состояние, город и удобный способ обратной связи.',\n        'cards' => [\n            ['title' => 'Телефон', 'text' => '+7 (915) 292-55-64', 'href' => 'contacts/'],\n            ['title' => 'Электронная почта', 'text' => 'zakaz@promskupka.ru', 'href' => 'contacts/'],\n            ['title' => 'Мессенджеры', 'text' => 'Связаться можно через WhatsApp или MAX.', 'href' => 'contacts/'],\n        ],\n        'notice' => 'Интерактивная форма отправки заявок будет подключена отдельным этапом после согласования способа приёма и хранения обращений. Сейчас доступны прямые контакты.',\n    ],\n    'privacy-policy' => [\n        'active' => 'legal',\n        'eyebrow' => 'ДОКУМЕНТЫ',\n        'title' => 'Политика обработки персональных данных',\n        'description' => 'Документ о порядке обработки персональных данных на сайте.',\n        'lead' => 'На этой странице будет опубликована утверждённая политика обработки персональных данных.',\n        'intro' => 'Текст документа необходимо подготовить с учётом фактических процессов обработки данных и реквизитов оператора.',\n        'cards' => [],\n        'notice' => 'Юридический текст пока не размещён. Эта страница является структурной заготовкой и не заменяет действующую политику.',\n    ],\n    'personal-data-consent' => [\n        'active' => 'legal',\n        'eyebrow' => 'ДОКУМЕНТЫ',\n        'title' => 'Согласие на обработку персональных данных',\n        'description' => 'Документ согласия на обработку персональных данных.',\n        'lead' => 'На этой странице будет опубликован текст согласия на обработку персональных данных.',\n        'intro' => 'Перед публикацией нужно согласовать формулировки, цели, перечень данных и порядок отзыва согласия.',\n        'cards' => [],\n        'notice' => 'Юридический текст пока не размещён. Не используйте эту заготовку как опубликованную форму согласия.',\n    ],\n    'site-owner-info' => [\n        'active' => 'legal',\n        'eyebrow' => 'ДОКУМЕНТЫ',\n        'title' => 'Сведения о владельце сайта',\n        'description' => 'Информация о владельце и операторе сайта.',\n        'lead' => 'На этой странице будут указаны подтверждённые сведения о владельце сайта.',\n        'intro' => 'Перед публикацией необходимо внести точные юридические реквизиты и контактную информацию.',\n        'cards' => [],\n        'notice' => 'Реквизиты владельца сайта не добавлены, поскольку их нельзя достоверно определить по текущей разметке.',\n    ],\n];\n"
+    },
+    {
+      "path": "php-site-preview/assets/css/site.css",
+      "hash": {
+        "path": "php-site-preview/assets/css/site.css",
+        "size": 8104,
+        "sha256": "78466935debdfd9b6da02e600286d867e0389616af230842dd9ce364d62c86f1"
+      }
+    },
+    {
+      "path": "php-site-preview/assets/css/components.css",
+      "hash": {
+        "path": "php-site-preview/assets/css/components.css",
+        "size": 1434,
+        "sha256": "58bd76143938508d94d26e1dcd626b5ae1c06b3e602894b1f50f646fc00fd4d7"
+      }
+    },
+    {
+      "path": "php-site-preview/assets/css/responsive.css",
+      "hash": {
+        "path": "php-site-preview/assets/css/responsive.css",
+        "size": 1899,
+        "sha256": "deb26c1db7c4c0a81c64f8e6961983aab5c4f495a254b94dfa212c1a2ff96e11"
+      }
+    },
+    {
+      "path": "php-site-preview/assets/js/site.js",
+      "hash": {
+        "path": "php-site-preview/assets/js/site.js",
+        "size": 1821,
+        "sha256": "66df36591ab5d9eda731907efbfa343e123696fe0d513b6f31f0a4c88785ea3c"
+      }
+    },
+    {
+      "path": "cloud-agent/updater.php",
+      "hash": {
+        "path": "cloud-agent/updater.php",
+        "size": 53165,
+        "sha256": "d1243b87786200a5650504352db85b53a7480fcca4033d8f1a7a73a87a8b929b"
+      }
+    }
+  ],
+  "browser": {
+    "desktop": {
+      "http": 200,
+      "url": "https://prom-skupka.ru/",
+      "state": {
+        "title": "Выкуп промышленного холодильного оборудования — prom-skupka",
+        "h1": [
+          "Купим дорого промышленное холодильное оборудование"
+        ],
+        "h2": [
+          "Готовы дорого купить промышленное холодильное оборудование",
+          "Продайте холодильное оборудование выгодно — без хлопот с демонтажем и вывозом",
+          "Примеры выкупаемого оборудования",
+          "Номенклатуры и серии",
+          "Работаем в городах Московской области",
+          "Как мы работаем",
+          "Покупаем оборудование в разном состоянии",
+          "Обсудим выкуп вашего оборудования",
+          "",
+          "Узнайте стоимость вашего оборудования"
+        ],
+        "header": true,
+        "footer": true,
+        "nav": true,
+        "bodyTextLength": 8935,
+        "bodyScrollWidth": 1440,
+        "viewportWidth": 1440,
+        "topLevelChildren": [
+          "header.header",
+          "main.",
+          "footer.footer site-footer",
+          "script.",
+          "button.contact-backdrop",
+          "aside.contact-drawer",
+          "div.floating-actions",
+          "script.",
+          "div.lead-modal-overlay",
+          "script.",
+          "script."
+        ],
+        "styles": [],
+        "scripts": []
+      },
+      "bad_responses": [],
+      "console_errors": []
+    },
+    "mobile": {
+      "http": 200,
+      "url": "https://prom-skupka.ru/",
+      "state": {
+        "title": "Выкуп промышленного холодильного оборудования — prom-skupka",
+        "h1": [
+          "Купим дорого промышленное холодильное оборудование"
+        ],
+        "h2": [
+          "Готовы дорого купить промышленное холодильное оборудование",
+          "Продайте холодильное оборудование выгодно — без хлопот с демонтажем и вывозом",
+          "Примеры выкупаемого оборудования",
+          "Номенклатуры и серии",
+          "Работаем в городах Московской области",
+          "Как мы работаем",
+          "Покупаем оборудование в разном состоянии",
+          "Обсудим выкуп вашего оборудования",
+          "",
+          "Узнайте стоимость вашего оборудования"
+        ],
+        "header": true,
+        "footer": true,
+        "nav": true,
+        "bodyTextLength": 8853,
+        "bodyScrollWidth": 390,
+        "viewportWidth": 390,
+        "topLevelChildren": [
+          "header.header",
+          "main.",
+          "footer.footer site-footer",
+          "script.",
+          "button.contact-backdrop",
+          "aside.contact-drawer",
+          "div.floating-actions",
+          "script.",
+          "div.lead-modal-overlay",
+          "script.",
+          "script."
+        ],
+        "styles": [],
+        "scripts": []
+      },
+      "bad_responses": [],
+      "console_errors": []
+    },
+    "preview": {
+      "http": 200,
+      "url": "https://prom-skupka.ru/php-site-preview/",
+      "state": {
+        "title": "Главная — PROM-SKUPKA",
+        "h1": [
+          "Выкупаем промышленное холодильное оборудование"
+        ],
+        "h2": [
+          "Основные категории оборудования",
+          "Понятный порядок работы",
+          "Отправьте информацию для оценки",
+          "НАВИГАЦИЯ",
+          "КОНТАКТЫ",
+          "ДОКУМЕНТЫ",
+          "Свяжитесь с нами"
+        ],
+        "header": true,
+        "footer": true,
+        "nav": true,
+        "bodyTextLength": 2150,
+        "bodyScrollWidth": 1440,
+        "viewportWidth": 1440,
+        "topLevelChildren": [
+          "a.skip-link",
+          "header.site-header",
+          "main.",
+          "footer.site-footer",
+          "div.contact-overlay",
+          "aside.contact-drawer",
+          "script."
+        ],
+        "styles": [
+          "/php-site-preview/assets/css/site.css",
+          "/php-site-preview/assets/css/components.css",
+          "/php-site-preview/assets/css/responsive.css"
+        ],
+        "scripts": [
+          "/php-site-preview/assets/js/site.js"
+        ]
+      },
+      "bad_responses": [],
+      "console_errors": []
+    }
+  },
+  "protected_updater_sha256": "d1243b87786200a5650504352db85b53a7480fcca4033d8f1a7a73a87a8b929b",
+  "credentials_emitted": false,
+  "database_modified": false,
+  "site_files_modified": false,
+  "scope_note": "Read-only inventory and browser checks; no website files or database were changed."
+}

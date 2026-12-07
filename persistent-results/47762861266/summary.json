@@ -1,0 +1,54 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-07T06:19:59.031174+00:00",
+  "finished_at_utc": "2026-12-07T06:20:30.078688+00:00",
+  "total_duration_seconds": 31.047,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "homepage-preservation-audit-20261207",
+      "name": "Verify original homepage content, root PHP files, reusable header/footer, connectivity and desktop/mobile behavior",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 600,
+      "duration_seconds": 31.032,
+      "started_at_utc": "2026-12-07T06:19:59.043076+00:00",
+      "finished_at_utc": "2026-12-07T06:20:30.076680+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\homepage-preservation-audit-20261207\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/homepage-preservation-audit-20261207/workspace",
+      "stdout": "tasks/homepage-preservation-audit-20261207/stdout.log",
+      "stderr": "tasks/homepage-preservation-audit-20261207/stderr.log",
+      "artifacts": [
+        "tasks/homepage-preservation-audit-20261207/artifacts/app__bootstrap.php",
+        "tasks/homepage-preservation-audit-20261207/artifacts/app__config__pages.php",
+        "tasks/homepage-preservation-audit-20261207/artifacts/app__config__site.php",
+        "tasks/homepage-preservation-audit-20261207/artifacts/app__views__footer.php",
+        "tasks/homepage-preservation-audit-20261207/artifacts/app__views__header.php",
+        "tasks/homepage-preservation-audit-20261207/artifacts/homepage-preservation-audit.json",
+        "tasks/homepage-preservation-audit-20261207/artifacts/index.html",
+        "tasks/homepage-preservation-audit-20261207/artifacts/php-site-preview__app__bootstrap.php",
+        "tasks/homepage-preservation-audit-20261207/artifacts/php-site-preview__app__config__pages.php",
+        "tasks/homepage-preservation-audit-20261207/artifacts/php-site-preview__app__config__site.php",
+        "tasks/homepage-preservation-audit-20261207/artifacts/php-site-preview__app__views__footer.php",
+        "tasks/homepage-preservation-audit-20261207/artifacts/php-site-preview__app__views__header.php",
+        "tasks/homepage-preservation-audit-20261207/artifacts/php-site-preview__index.php"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

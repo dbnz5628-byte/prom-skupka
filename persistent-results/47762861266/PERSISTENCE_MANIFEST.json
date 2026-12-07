@@ -1,0 +1,120 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnz5628-byte/prom-skupka",
+  "run_id": "47762861266",
+  "run_attempt": 1,
+  "source_commit": "cf1065ab450c6b4954df2dcffbf1af8580382aff",
+  "results_branch": "sandbox-results/run-47762861266-attempt-1",
+  "published_at_utc": "2026-12-07T06:20:30.999728+00:00",
+  "persisted_file_count": 20,
+  "persisted_bytes": 416010,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 505,
+      "sha256": "083e1cf13fb4c136948a7a1cbba4b9ab442cb52738c1b15e68bd19f0c1ff580a"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 2654,
+      "sha256": "ff17cbb36f17531f8754ae471092ba80de80bb1aaf38955272e05c742634e842"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1878,
+      "sha256": "2f05390f6929b430ad0710222830223dcbe6dc88e3a0d0b8d68f6e6cc02e523a"
+    },
+    {
+      "path": "tasks/homepage-preservation-audit-20261207/artifacts/app__bootstrap.php",
+      "size_bytes": 1633,
+      "sha256": "61e52b107a7a67894a43b030cae54482ea02f9f302390e77e446361888f03401"
+    },
+    {
+      "path": "tasks/homepage-preservation-audit-20261207/artifacts/app__config__pages.php",
+      "size_bytes": 19094,
+      "sha256": "df15fd8c42079615ac163c654b4c81339742e79ce75a3d3373cfa51fc6fb05d3"
+    },
+    {
+      "path": "tasks/homepage-preservation-audit-20261207/artifacts/app__config__site.php",
+      "size_bytes": 552,
+      "sha256": "7c058d336fd0b5390aa078293723a0ec1622a01cc30d8c80d549906ae652c75f"
+    },
+    {
+      "path": "tasks/homepage-preservation-audit-20261207/artifacts/app__views__footer.php",
+      "size_bytes": 3688,
+      "sha256": "bcd02707e19e5afac8278596d004b19de36efc8b738f309c558072514e21e271"
+    },
+    {
+      "path": "tasks/homepage-preservation-audit-20261207/artifacts/app__views__header.php",
+      "size_bytes": 2928,
+      "sha256": "d84b0f8c47f2a58b3e0cd4a340cbe26fd62d09a0fbb997ac109b32f8439c9924"
+    },
+    {
+      "path": "tasks/homepage-preservation-audit-20261207/artifacts/homepage-preservation-audit.json",
+      "size_bytes": 78430,
+      "sha256": "862b0543cc6cd45778c36d2816a6c6253cc39209dfc15711b1ff50c5ebd57f84"
+    },
+    {
+      "path": "tasks/homepage-preservation-audit-20261207/artifacts/index.html",
+      "size_bytes": 182418,
+      "sha256": "95fdf1f984e6a83fc219ea65fabd4833a4d97da837d6cd2a1511000ef78802e1"
+    },
+    {
+      "path": "tasks/homepage-preservation-audit-20261207/artifacts/php-site-preview__app__bootstrap.php",
+      "size_bytes": 1633,
+      "sha256": "61e52b107a7a67894a43b030cae54482ea02f9f302390e77e446361888f03401"
+    },
+    {
+      "path": "tasks/homepage-preservation-audit-20261207/artifacts/php-site-preview__app__config__pages.php",
+      "size_bytes": 19094,
+      "sha256": "df15fd8c42079615ac163c654b4c81339742e79ce75a3d3373cfa51fc6fb05d3"
+    },
+    {
+      "path": "tasks/homepage-preservation-audit-20261207/artifacts/php-site-preview__app__config__site.php",
+      "size_bytes": 569,
+      "sha256": "ebb662ae531cd9053f01e99daf9c12fcab9299ddf38e4a3a2f2c6be80461c301"
+    },
+    {
+      "path": "tasks/homepage-preservation-audit-20261207/artifacts/php-site-preview__app__views__footer.php",
+      "size_bytes": 3688,
+      "sha256": "bcd02707e19e5afac8278596d004b19de36efc8b738f309c558072514e21e271"
+    },
+    {
+      "path": "tasks/homepage-preservation-audit-20261207/artifacts/php-site-preview__app__views__header.php",
+      "size_bytes": 2932,
+      "sha256": "014b45de09a6e2e9dfc5210f15216dd54ea5f6d31ddd8d4c8fd1d1cd6d8f7a9b"
+    },
+    {
+      "path": "tasks/homepage-preservation-audit-20261207/artifacts/php-site-preview__index.php",
+      "size_bytes": 5605,
+      "sha256": "7f5058a36420ae226ab40abe7d12823bec3cf2d5e961b82f925e9cbeef53299a"
+    },
+    {
+      "path": "tasks/homepage-preservation-audit-20261207/result.json",
+      "size_bytes": 2102,
+      "sha256": "bf168884259cf82b7224dd21bc78c80bfeecabf47bd98fdc6206a7e045f49551"
+    },
+    {
+      "path": "tasks/homepage-preservation-audit-20261207/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/homepage-preservation-audit-20261207/stdout.log",
+      "size_bytes": 79173,
+      "sha256": "93e6812c34d23b5d22324c806b8a60d838d0e9eb624b87c0969617c80be84719"
+    },
+    {
+      "path": "tasks/homepage-preservation-audit-20261207/workspace/_cloud_task.py",
+      "size_bytes": 7434,
+      "sha256": "65a7c83cd1a5c40126fbf7f48f2014770bc4ce55122eaadffbd6c44fbe5b3337"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47762861266"
+}
