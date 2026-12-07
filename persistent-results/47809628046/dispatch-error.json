@@ -1,0 +1,7 @@
+{
+  "status": "failed",
+  "error_type": "ValueError",
+  "error": "Task final-verify-75-cities-r3 contains invalid inline Python: unexpected character after line continuation character (<task:final-verify-75-cities-r3>, line 92)",
+  "source_commit": "3a39e9046cf77e4bfc8ff02163cb3db754a244a4",
+  "run_id": "47809628046"
+}
