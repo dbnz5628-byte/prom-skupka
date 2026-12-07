@@ -1,0 +1,40 @@
+{
+  "status": "failed",
+  "started_at_utc": "2026-12-07T12:49:29.838438+00:00",
+  "finished_at_utc": "2026-12-07T12:49:41.806572+00:00",
+  "total_duration_seconds": 11.969,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 0,
+    "failed": 1,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "seo-core-metadata-html-sitemap-deploy-20261207-retry1",
+      "name": "Backup existing PHP templates and deploy canonical/social/schema metadata plus sitemap.html",
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "timed_out": false,
+      "timeout_seconds": 840,
+      "duration_seconds": 11.958,
+      "started_at_utc": "2026-12-07T12:49:29.847012+00:00",
+      "finished_at_utc": "2026-12-07T12:49:41.806572+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\seo-core-metadata-html-sitemap-deploy-20261207-retry1\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/seo-core-metadata-html-sitemap-deploy-20261207-retry1/workspace",
+      "stdout": "tasks/seo-core-metadata-html-sitemap-deploy-20261207-retry1/stdout.log",
+      "stderr": "tasks/seo-core-metadata-html-sitemap-deploy-20261207-retry1/stderr.log",
+      "artifacts": [],
+      "error": "Task process exited with code 1.",
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "813b627cdb19b0add2e3167e067491d819d3b078",
+  "run_id": "47823966772",
+  "manifests": [
+    {
+      "path": "inbox/seo-core-metadata-html-sitemap-deploy-20261207-retry1.json",
+      "name": "Deploy missing SEO metadata, favicons and human-readable HTML sitemap (corrected)",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 900,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}

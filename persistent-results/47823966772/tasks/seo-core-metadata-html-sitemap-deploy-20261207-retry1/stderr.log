@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "D:\a\prom-skupka\prom-skupka\cloud-sandbox-output\tasks\seo-core-metadata-html-sitemap-deploy-20261207-retry1\workspace\_cloud_task.py", line 460, in <module>
+    raise RuntimeError("Yandex.Metrika was not included exactly once on the new HTML sitemap.")
+RuntimeError: Yandex.Metrika was not included exactly once on the new HTML sitemap.
