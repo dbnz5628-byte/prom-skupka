@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "D:\a\prom-skupka\prom-skupka\cloud-sandbox-output\tasks\city-pages-shared-area-page-hero-deploy-20261207f\workspace\_cloud_task.py", line 849, in <module>
+    if get_hash("cloud-agent/updater.php") != UPDATER_BASE:
+                                              ^^^^^^^^^^^^
+NameError: name 'UPDATER_BASE' is not defined. Did you mean: 'UPDATER_BASELINE'?

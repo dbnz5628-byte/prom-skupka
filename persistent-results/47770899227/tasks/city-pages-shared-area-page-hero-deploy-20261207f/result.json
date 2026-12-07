@@ -1,0 +1,24 @@
+{
+  "id": "city-pages-shared-area-page-hero-deploy-20261207f",
+  "name": "Safely deploy 76 city landing pages, reusable service-area and homepage-matching page-hero background",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 1800,
+  "duration_seconds": 491.074,
+  "started_at_utc": "2026-12-07T07:19:55.815255+00:00",
+  "finished_at_utc": "2026-12-07T07:28:06.903026+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\city-pages-shared-area-page-hero-deploy-20261207f\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/city-pages-shared-area-page-hero-deploy-20261207f/workspace",
+  "stdout": "tasks/city-pages-shared-area-page-hero-deploy-20261207f/stdout.log",
+  "stderr": "tasks/city-pages-shared-area-page-hero-deploy-20261207f/stderr.log",
+  "artifacts": [
+    "tasks/city-pages-shared-area-page-hero-deploy-20261207f/artifacts/city-pages-and-shared-service-area-deployment-report.json"
+  ],
+  "error": "Task process exited with code 1."
+}

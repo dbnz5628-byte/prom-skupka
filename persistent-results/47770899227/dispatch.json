@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "e73466b50bb72105bedfa15e49ad1bc826cf1386",
+  "run_id": "47770899227",
+  "manifests": [
+    {
+      "path": "inbox/city-pages-shared-area-page-hero-deploy-20261207-06.json",
+      "name": "Retry corrected city deployment with reused verified backups and correct .ru QA URL",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 1800,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
