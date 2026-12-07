@@ -1,0 +1,75 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnz5628-byte/prom-skupka",
+  "run_id": "47803360783",
+  "run_attempt": 1,
+  "source_commit": "8440133c8a33fec76c2df40c8774bf947c7a56d8",
+  "results_branch": "sandbox-results/run-47803360783-attempt-1",
+  "published_at_utc": "2026-12-07T10:46:37.460000+00:00",
+  "persisted_file_count": 11,
+  "persisted_bytes": 204361,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 513,
+      "sha256": "9bbe439b360be79f12477bed68261504381b33e9da0cb69f4fd978013a4c26bd"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1650,
+      "sha256": "755d9c2664ff670f99b90ec6b29dd1b5fc9e27af2aee6905880df4c5e889a6ec"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 982,
+      "sha256": "8e0c7b40a3d21cbcb904d21005a4a20a7372fc8d9057be8e337073203cb4eacc"
+    },
+    {
+      "path": "tasks/inspect-elektrostal-seo-v2/artifacts/elektrostal-city.css.txt",
+      "size_bytes": 15375,
+      "sha256": "e458cf67ae821a2ccfc0310a767e2abe66f2d4776809bcdf56fa3d5db92311ae"
+    },
+    {
+      "path": "tasks/inspect-elektrostal-seo-v2/artifacts/elektrostal-live-page.html",
+      "size_bytes": 76546,
+      "sha256": "b7c449c42a43dc456bf32a6bc834218dabaeb0ac4e3a81ee1e8adc61612895d0"
+    },
+    {
+      "path": "tasks/inspect-elektrostal-seo-v2/artifacts/elektrostal-seo-audit-initial.json",
+      "size_bytes": 32876,
+      "sha256": "b1234e33c0102cbb134559fa8db8d2749d37a6b6e930e8d1ad0e8dc561d6443f"
+    },
+    {
+      "path": "tasks/inspect-elektrostal-seo-v2/artifacts/elektrostal-template.php.txt",
+      "size_bytes": 34223,
+      "sha256": "4cb90a988b89af96def8409971a782d3105782a23c661826d7e281fad4102b3d"
+    },
+    {
+      "path": "tasks/inspect-elektrostal-seo-v2/result.json",
+      "size_bytes": 1135,
+      "sha256": "4a495c77dd816c7efae28fbd77f28e527335fce00168466eeae699911c0264ce"
+    },
+    {
+      "path": "tasks/inspect-elektrostal-seo-v2/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/inspect-elektrostal-seo-v2/stdout.log",
+      "size_bytes": 32878,
+      "sha256": "36a28dfa87dfaa59248db5087848aa78d1b43b7c1ceb6d57a8156a21920512d4"
+    },
+    {
+      "path": "tasks/inspect-elektrostal-seo-v2/workspace/_cloud_task.py",
+      "size_bytes": 8183,
+      "sha256": "aca06f5c79669c2004d723750722334e600344e842418e931b04fd0d5a1c3a09"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47803360783"
+}

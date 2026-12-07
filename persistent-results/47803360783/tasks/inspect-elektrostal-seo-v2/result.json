@@ -1,0 +1,27 @@
+{
+  "id": "inspect-elektrostal-seo-v2",
+  "name": "Read Elektrostal source and inspect live SEO metadata",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 210,
+  "duration_seconds": 4.669,
+  "started_at_utc": "2026-12-07T10:46:31.728824+00:00",
+  "finished_at_utc": "2026-12-07T10:46:36.398139+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\inspect-elektrostal-seo-v2\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/inspect-elektrostal-seo-v2/workspace",
+  "stdout": "tasks/inspect-elektrostal-seo-v2/stdout.log",
+  "stderr": "tasks/inspect-elektrostal-seo-v2/stderr.log",
+  "artifacts": [
+    "tasks/inspect-elektrostal-seo-v2/artifacts/elektrostal-city.css.txt",
+    "tasks/inspect-elektrostal-seo-v2/artifacts/elektrostal-live-page.html",
+    "tasks/inspect-elektrostal-seo-v2/artifacts/elektrostal-seo-audit-initial.json",
+    "tasks/inspect-elektrostal-seo-v2/artifacts/elektrostal-template.php.txt"
+  ],
+  "error": null
+}
