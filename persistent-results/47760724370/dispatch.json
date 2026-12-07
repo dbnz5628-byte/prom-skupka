@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "source_commit": "bda0dc0164adfda8a0a04f5cc4d083bd642e8917",
+  "run_id": "47760724370",
+  "manifests": [
+    {
+      "path": "inbox/root-php-stage-20261207-01.json",
+      "name": "Backup and stage verified PHP structure in site root without switching homepage",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 900,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 0,
+  "finished": true
+}

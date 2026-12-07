@@ -1,0 +1,25 @@
+{
+  "id": "root-php-stage-20261207",
+  "name": "Create verified backup, deploy nested PHP files create-only, and test root routes before activation",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 850,
+  "duration_seconds": 122.346,
+  "started_at_utc": "2026-12-07T06:03:09.943977+00:00",
+  "finished_at_utc": "2026-12-07T06:05:12.288579+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\root-php-stage-20261207\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/root-php-stage-20261207/workspace",
+  "stdout": "tasks/root-php-stage-20261207/stdout.log",
+  "stderr": "tasks/root-php-stage-20261207/stderr.log",
+  "artifacts": [
+    "tasks/root-php-stage-20261207/artifacts/original-root-index.html",
+    "tasks/root-php-stage-20261207/artifacts/root-php-stage-report.json"
+  ],
+  "error": null
+}

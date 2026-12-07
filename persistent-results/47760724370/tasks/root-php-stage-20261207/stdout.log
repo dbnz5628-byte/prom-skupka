@@ -1,0 +1,154 @@
+{
+  "status": "staged_and_verified",
+  "backup_server_path": "php-site-preview/storage/backups/root-index-before-migration-20261207.html",
+  "backup_sha256": "95fdf1f984e6a83fc219ea65fabd4833a4d97da837d6cd2a1511000ef78802e1",
+  "backup_bytes": 182418,
+  "backup_persisted_as_artifact": "original-root-index.html",
+  "uploaded_file_count": 28,
+  "uploaded_files": [
+    "about/index.php",
+    "app/.htaccess",
+    "app/bootstrap.php",
+    "app/config/pages.php",
+    "app/config/site.php",
+    "app/views/404.php",
+    "app/views/content-page.php",
+    "app/views/footer.php",
+    "app/views/header.php",
+    "assets/css/components.css",
+    "assets/css/responsive.css",
+    "assets/css/site.css",
+    "assets/js/site.js",
+    "contacts/index.php",
+    "equipment/compressors/index.php",
+    "equipment/condensers/index.php",
+    "equipment/evaporators/index.php",
+    "equipment/index.php",
+    "equipment/refrigeration/index.php",
+    "gallery/index.php",
+    "geography/index.php",
+    "personal-data-consent/index.php",
+    "prices/index.php",
+    "privacy-policy/index.php",
+    "services/index.php",
+    "site-owner-info/index.php",
+    "storage/.htaccess",
+    "uploads/.htaccess"
+  ],
+  "file_sha256": {
+    "about/index.php": "ec7e44518a040456ba0f5a79a7448d12aed18021bfa0c271c147359fab604f8b",
+    "app/.htaccess": "8529c7d86338f2a4d0084407d6efddb538d3d12b49ffd55a79b25a409399188d",
+    "app/bootstrap.php": "61e52b107a7a67894a43b030cae54482ea02f9f302390e77e446361888f03401",
+    "app/config/pages.php": "df15fd8c42079615ac163c654b4c81339742e79ce75a3d3373cfa51fc6fb05d3",
+    "app/config/site.php": "7c058d336fd0b5390aa078293723a0ec1622a01cc30d8c80d549906ae652c75f",
+    "app/views/404.php": "ba1b767bc5e2310bd618f736658d0c8261dd89e9c9bb9d595de6dd9493f58602",
+    "app/views/content-page.php": "ad188cc95050fb3893f75bde5e2d79f6915ccbdb69df01a9df62b68a62713c27",
+    "app/views/footer.php": "bcd02707e19e5afac8278596d004b19de36efc8b738f309c558072514e21e271",
+    "app/views/header.php": "d84b0f8c47f2a58b3e0cd4a340cbe26fd62d09a0fbb997ac109b32f8439c9924",
+    "assets/css/components.css": "58bd76143938508d94d26e1dcd626b5ae1c06b3e602894b1f50f646fc00fd4d7",
+    "assets/css/responsive.css": "deb26c1db7c4c0a81c64f8e6961983aab5c4f495a254b94dfa212c1a2ff96e11",
+    "assets/css/site.css": "78466935debdfd9b6da02e600286d867e0389616af230842dd9ce364d62c86f1",
+    "assets/js/site.js": "66df36591ab5d9eda731907efbfa343e123696fe0d513b6f31f0a4c88785ea3c",
+    "contacts/index.php": "3e303bf89d0939eb10e172c6b30a4324fac93ad440ca0056e53b2aead766f37c",
+    "equipment/compressors/index.php": "a5b2d512253419b70a2916af58e5375934723a597cfd5b8341e1347b79447792",
+    "equipment/condensers/index.php": "b66a8162bbf9d3caebdee220c178b732ad63abe769d7ba51c2192fc761c755b4",
+    "equipment/evaporators/index.php": "aabfc2c8c6bc1e4dea43627054ca05a9af931c74445b44a1fe05fee6218bdec1",
+    "equipment/index.php": "08636eebb05268b690ca4f2a15fca3c62020880ce895e37db0218a311d2d9881",
+    "equipment/refrigeration/index.php": "5ffc9970e30567bd5793084fc7cd011d1f05f9fded26a985df83ea5603c822ae",
+    "gallery/index.php": "f790bff12e7779063211fb2a0a92be9411eaaa78364f2cdb607c056ecebb8021",
+    "geography/index.php": "6fda1acd7ab34cd51da05024f0dc9c28680b934ce99d872cab3d30056cbd23dc",
+    "personal-data-consent/index.php": "548f6f7d2400d8f49eec6fa34b360e68fc0b7b7baf956ff3d7c55122e73d8c20",
+    "prices/index.php": "e6fc20a0df9c2758aa0dde0f3a307bc67195a58d28c1c93aac5922a11db6c70f",
+    "privacy-policy/index.php": "a7a5d7c137d25ed797bec3d679ffc1afae84e9d6dfeddb07d37e0453f2baa3de",
+    "services/index.php": "0f3d70326fed51caf932aa21c62abe94f4ee54b786c4000ab9970296dffb42c3",
+    "site-owner-info/index.php": "bb03ee05c88eb8afdb7d0448120da405b4f6f3da87da8f1c3fde56e97708ff94",
+    "storage/.htaccess": "8529c7d86338f2a4d0084407d6efddb538d3d12b49ffd55a79b25a409399188d",
+    "uploads/.htaccess": "1d8bd172ce93de7151143029d8b1a799e8d499a742ca0992ca210e84894bffd2"
+  },
+  "tested_nested_routes": [
+    {
+      "path": "about/",
+      "status": 200,
+      "h1": "О компании PROM-SKUPKA"
+    },
+    {
+      "path": "equipment/",
+      "status": 200,
+      "h1": "Какое оборудование мы рассматриваем"
+    },
+    {
+      "path": "equipment/compressors/",
+      "status": 200,
+      "h1": "Выкуп компрессоров и компрессорных агрегатов"
+    },
+    {
+      "path": "equipment/evaporators/",
+      "status": 200,
+      "h1": "Выкуп промышленных испарителей"
+    },
+    {
+      "path": "equipment/condensers/",
+      "status": 200,
+      "h1": "Выкуп промышленных конденсаторов"
+    },
+    {
+      "path": "equipment/refrigeration/",
+      "status": 200,
+      "h1": "Выкуп промышленного холодильного оборудования"
+    },
+    {
+      "path": "services/",
+      "status": 200,
+      "h1": "Работы с промышленным оборудованием"
+    },
+    {
+      "path": "prices/",
+      "status": 200,
+      "h1": "Как формируется оценка"
+    },
+    {
+      "path": "gallery/",
+      "status": 200,
+      "h1": "Фотографии оборудования и работ"
+    },
+    {
+      "path": "geography/",
+      "status": 200,
+      "h1": "Работаем по всей России"
+    },
+    {
+      "path": "contacts/",
+      "status": 200,
+      "h1": "Контакты и заявка на оценку"
+    },
+    {
+      "path": "privacy-policy/",
+      "status": 200,
+      "h1": "Политика обработки персональных данных"
+    },
+    {
+      "path": "personal-data-consent/",
+      "status": 200,
+      "h1": "Согласие на обработку персональных данных"
+    },
+    {
+      "path": "site-owner-info/",
+      "status": 200,
+      "h1": "Сведения о владельце сайта"
+    }
+  ],
+  "mobile_menu": true,
+  "contact_drawer": true,
+  "no_horizontal_overflow": true,
+  "private_app_view_http_status": 403,
+  "original_root_homepage": {
+    "status": 200,
+    "title": "Выкуп промышленного холодильного оборудования — prom-skupka"
+  },
+  "root_index_html_sha256_unchanged": "95fdf1f984e6a83fc219ea65fabd4833a4d97da837d6cd2a1511000ef78802e1",
+  "site_handler_updater_sha256_unchanged": "d1243b87786200a5650504352db85b53a7480fcca4033d8f1a7a73a87a8b929b",
+  "root_index_php_deferred": true,
+  "root_htaccess_deferred": true,
+  "database_modified": false,
+  "cloud_agent_modified": false
+}
