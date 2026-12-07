@@ -1,0 +1,65 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnz5628-byte/prom-skupka",
+  "run_id": "47825022264",
+  "run_attempt": 1,
+  "source_commit": "e358688eb866c79983d5757507f1e65638cf148f",
+  "results_branch": "sandbox-results/run-47825022264-attempt-1",
+  "published_at_utc": "2026-12-07T12:55:51.649804+00:00",
+  "persisted_file_count": 9,
+  "persisted_bytes": 163450,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 535,
+      "sha256": "b627a0c953d4bcb2a6bd38808b7d880cdcd8a14949a94770a121658eb67f16f7"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1689,
+      "sha256": "8ed53b7a2c17347575563c64ce8d8b65d14c540d4e19d7d14f50ad1c30d9cc9f"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 1021,
+      "sha256": "50a5c90baa88455a36a590dafd15b85fd530421c9f90152fdfb86730b2106745"
+    },
+    {
+      "path": "tasks/seo-postdeployment-http-verification-20261207-01/artifacts/seo-postdeployment-summary.json",
+      "size_bytes": 2271,
+      "sha256": "df4b10cad550beabb8ec3c8c6af60b858190c3ed98022777d793d4bee486903b"
+    },
+    {
+      "path": "tasks/seo-postdeployment-http-verification-20261207-01/artifacts/seo-postdeployment-verification.json",
+      "size_bytes": 144252,
+      "sha256": "c9621725d7b1a0b782c791fca883b4e8ecc611d02a25c09bd6665352d6d84d23"
+    },
+    {
+      "path": "tasks/seo-postdeployment-http-verification-20261207-01/result.json",
+      "size_bytes": 1182,
+      "sha256": "799932bb205ca52f7d3aec1ae62e32c9ac1a71963d17e7f822ea2ed6426515b8"
+    },
+    {
+      "path": "tasks/seo-postdeployment-http-verification-20261207-01/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/seo-postdeployment-http-verification-20261207-01/stdout.log",
+      "size_bytes": 2273,
+      "sha256": "8fb78e3c07d21ba8c04ccad663c71761a04763653bd06fcfb7d2a0c8f25e177b"
+    },
+    {
+      "path": "tasks/seo-postdeployment-http-verification-20261207-01/workspace/_cloud_task.py",
+      "size_bytes": 10227,
+      "sha256": "095a521742cc9fce8186aac1fec3be3aaff4f25a9731ac0ae702cb8834eafd5e"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-47825022264"
+}

@@ -1,0 +1,86 @@
+{
+  "robots": {
+    "status": 200,
+    "content_type": "text/plain; charset=utf-8",
+    "references_xml_sitemap": true
+  },
+  "xml_sitemap": {
+    "status": 200,
+    "content_type": "application/xml",
+    "url_count": 95,
+    "unique_count": 95
+  },
+  "html_sitemap": {
+    "status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "title": "Карта сайта — PROM-SKUPKA",
+    "h1": [
+      "Карта сайта"
+    ],
+    "canonical": [
+      "https://prom-skupka.ru/sitemap.html"
+    ],
+    "robots": "index,follow",
+    "page_link_count": 95,
+    "unique_page_link_count": 95,
+    "missing_page_links": [],
+    "extra_page_links": [],
+    "xml_map_link": true,
+    "metrika_init_count": 1,
+    "metrika_noscript_count": 1,
+    "jsonld_errors": [],
+    "body_bytes": 21020
+  },
+  "pages_checked": 95,
+  "issue_counts": {
+    "non_200_pages": 0,
+    "missing_titles": 0,
+    "missing_descriptions": 0,
+    "duplicate_titles": 0,
+    "missing_canonical": 0,
+    "canonical_mismatch": 0,
+    "missing_og": 0,
+    "missing_jsonld": 0,
+    "jsonld_errors": 0,
+    "noindex_pages": 0,
+    "missing_h1": 0,
+    "multiple_h1": 0,
+    "metrika_not_once": 0,
+    "missing_favicon_links": 0,
+    "missing_sitemap_footer_link": 0,
+    "images_missing_alt_total": 0
+  },
+  "assets": {
+    "/assets/equipment-gallery/equipment-01-full.jpg": {
+      "status": 200,
+      "content_type": "image/jpeg",
+      "error": null
+    },
+    "/favicon.ico": {
+      "status": 200,
+      "content_type": "image/x-icon",
+      "error": null
+    },
+    "/assets/favicon.svg": {
+      "status": 200,
+      "content_type": "image/svg+xml",
+      "error": null
+    },
+    "/assets/apple-touch-icon-47707262061.png": {
+      "status": 200,
+      "content_type": "image/png",
+      "error": null
+    },
+    "/assets/favicon-32-47707262061.png": {
+      "status": 200,
+      "content_type": "image/png",
+      "error": null
+    }
+  },
+  "browser_checks": {
+    "status": "not_run",
+    "reason": "Playwright package is available, but this runner has no installed Chromium binary. HTTP verification continues independently."
+  },
+  "php_site_pages_footer_linked": 95,
+  "database_modified": false
+}

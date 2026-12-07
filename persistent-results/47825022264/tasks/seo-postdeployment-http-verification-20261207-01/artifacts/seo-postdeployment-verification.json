@@ -1,0 +1,3205 @@
+{
+  "summary": {
+    "robots": {
+      "status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "references_xml_sitemap": true
+    },
+    "xml_sitemap": {
+      "status": 200,
+      "content_type": "application/xml",
+      "url_count": 95,
+      "unique_count": 95
+    },
+    "html_sitemap": {
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "title": "Карта сайта — PROM-SKUPKA",
+      "h1": [
+        "Карта сайта"
+      ],
+      "canonical": [
+        "https://prom-skupka.ru/sitemap.html"
+      ],
+      "robots": "index,follow",
+      "page_link_count": 95,
+      "unique_page_link_count": 95,
+      "missing_page_links": [],
+      "extra_page_links": [],
+      "xml_map_link": true,
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "jsonld_errors": [],
+      "body_bytes": 21020
+    },
+    "pages_checked": 95,
+    "issue_counts": {
+      "non_200_pages": 0,
+      "missing_titles": 0,
+      "missing_descriptions": 0,
+      "duplicate_titles": 0,
+      "missing_canonical": 0,
+      "canonical_mismatch": 0,
+      "missing_og": 0,
+      "missing_jsonld": 0,
+      "jsonld_errors": 0,
+      "noindex_pages": 0,
+      "missing_h1": 0,
+      "multiple_h1": 0,
+      "metrika_not_once": 0,
+      "missing_favicon_links": 0,
+      "missing_sitemap_footer_link": 0,
+      "images_missing_alt_total": 0
+    },
+    "assets": {
+      "/assets/equipment-gallery/equipment-01-full.jpg": {
+        "status": 200,
+        "content_type": "image/jpeg",
+        "error": null
+      },
+      "/favicon.ico": {
+        "status": 200,
+        "content_type": "image/x-icon",
+        "error": null
+      },
+      "/assets/favicon.svg": {
+        "status": 200,
+        "content_type": "image/svg+xml",
+        "error": null
+      },
+      "/assets/apple-touch-icon-47707262061.png": {
+        "status": 200,
+        "content_type": "image/png",
+        "error": null
+      },
+      "/assets/favicon-32-47707262061.png": {
+        "status": 200,
+        "content_type": "image/png",
+        "error": null
+      }
+    },
+    "browser_checks": {
+      "status": "not_run",
+      "reason": "Playwright package is available, but this runner has no installed Chromium binary. HTTP verification continues independently."
+    },
+    "php_site_pages_footer_linked": 95,
+    "database_modified": false
+  },
+  "issues": {
+    "non_200_pages": [],
+    "missing_titles": [],
+    "missing_descriptions": [],
+    "duplicate_titles": {},
+    "missing_canonical": [],
+    "canonical_mismatch": [],
+    "missing_og": [],
+    "missing_jsonld": [],
+    "jsonld_errors": [],
+    "noindex_pages": [],
+    "missing_h1": [],
+    "multiple_h1": [],
+    "metrika_not_once": [],
+    "missing_favicon_links": [],
+    "missing_sitemap_footer_link": [],
+    "images_missing_alt_total": 0
+  },
+  "pages": {
+    "https://prom-skupka.ru/equipment/condensers/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/equipment/condensers/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп промышленных конденсаторов — PROM-SKUPKA",
+      "description": "Информация для владельцев промышленных холодильных конденсаторов.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/equipment/condensers/"
+      ],
+      "og_title": "Выкуп промышленных конденсаторов — PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленных конденсаторов"
+      ],
+      "jsonld_count": 1,
+      "jsonld_types": [],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/geography/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/geography/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Работаем по всей России — PROM-SKUPKA",
+      "description": "География рассмотрения заявок на выкуп промышленного холодильного оборудования.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/geography/"
+      ],
+      "og_title": "Работаем по всей России — PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Работаем по всей России"
+      ],
+      "jsonld_count": 1,
+      "jsonld_types": [],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/equipment/refrigeration/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/equipment/refrigeration/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп промышленного холодильного оборудования — PROM-SKUPKA",
+      "description": "Выкуп промышленных холодильных установок, узлов и комплектующих.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/equipment/refrigeration/"
+      ],
+      "og_title": "Выкуп промышленного холодильного оборудования — PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования"
+      ],
+      "jsonld_count": 1,
+      "jsonld_types": [],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/about/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/about/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "О компании PROM-SKUPKA — PROM-SKUPKA",
+      "description": "Информация о направлении работы и подходе к выкупу промышленного холодильного оборудования.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/about/"
+      ],
+      "og_title": "О компании PROM-SKUPKA — PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "О компании PROM-SKUPKA"
+      ],
+      "jsonld_count": 1,
+      "jsonld_types": [],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/prices/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/prices/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Как формируется оценка — PROM-SKUPKA",
+      "description": "Какие данные нужны для предварительной оценки промышленного холодильного оборудования.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/prices/"
+      ],
+      "og_title": "Как формируется оценка — PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Как формируется оценка"
+      ],
+      "jsonld_count": 1,
+      "jsonld_types": [],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/equipment/evaporators/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/equipment/evaporators/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп промышленных испарителей — PROM-SKUPKA",
+      "description": "Информация о предварительной оценке промышленных испарителей.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/equipment/evaporators/"
+      ],
+      "og_title": "Выкуп промышленных испарителей — PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленных испарителей"
+      ],
+      "jsonld_count": 1,
+      "jsonld_types": [],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/gallery/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/gallery/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Фотографии оборудования и работ — PROM-SKUPKA",
+      "description": "Галерея фотографий оборудования и выполненных работ PROM-SKUPKA.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/gallery/"
+      ],
+      "og_title": "Фотографии оборудования и работ — PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Фотографии оборудования и работ"
+      ],
+      "jsonld_count": 1,
+      "jsonld_types": [],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/equipment/compressors/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/equipment/compressors/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп компрессоров и компрессорных агрегатов — PROM-SKUPKA",
+      "description": "Информация для владельцев промышленных компрессоров и холодильных агрегатов.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/equipment/compressors/"
+      ],
+      "og_title": "Выкуп компрессоров и компрессорных агрегатов — PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп компрессоров и компрессорных агрегатов"
+      ],
+      "jsonld_count": 1,
+      "jsonld_types": [],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/contacts/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/contacts/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Контакты и заявка на оценку — PROM-SKUPKA",
+      "description": "Свяжитесь с PROM-SKUPKA по телефону, электронной почте или через мессенджеры.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/contacts/"
+      ],
+      "og_title": "Контакты и заявка на оценку — PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Контакты и заявка на оценку"
+      ],
+      "jsonld_count": 1,
+      "jsonld_types": [],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп промышленного холодильного оборудования — prom-skupka",
+      "description": "Купим дорого промышленное холодильное оборудование. Выкуп, оценка, демонтаж, погрузка и вывоз по всей России.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/"
+      ],
+      "og_title": "Выкуп промышленного холодильного оборудования — prom-skupka",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Купим дорого промышленное холодильное оборудование"
+      ],
+      "jsonld_count": 1,
+      "jsonld_types": [],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/equipment/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/equipment/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Какое оборудование мы рассматриваем — PROM-SKUPKA",
+      "description": "Каталог промышленного холодильного оборудования для предварительной оценки и выкупа.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/equipment/"
+      ],
+      "og_title": "Какое оборудование мы рассматриваем — PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Какое оборудование мы рассматриваем"
+      ],
+      "jsonld_count": 1,
+      "jsonld_types": [],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/services/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/services/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Работы с промышленным оборудованием — PROM-SKUPKA",
+      "description": "Обсуждение демонтажа, погрузки и вывоза промышленного холодильного оборудования.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/services/"
+      ],
+      "og_title": "Работы с промышленным оборудованием — PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Работы с промышленным оборудованием"
+      ],
+      "jsonld_count": 1,
+      "jsonld_types": [],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/personal-data-consent/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/personal-data-consent/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Согласие на обработку персональных данных — PROM-SKUPKA",
+      "description": "Документ согласия на обработку персональных данных.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/personal-data-consent/"
+      ],
+      "og_title": "Согласие на обработку персональных данных — PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Согласие на обработку персональных данных"
+      ],
+      "jsonld_count": 1,
+      "jsonld_types": [],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/privacy-policy/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/privacy-policy/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Политика обработки персональных данных — PROM-SKUPKA",
+      "description": "Документ о порядке обработки персональных данных на сайте.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/privacy-policy/"
+      ],
+      "og_title": "Политика обработки персональных данных — PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Политика обработки персональных данных"
+      ],
+      "jsonld_count": 1,
+      "jsonld_types": [],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/site-owner-info/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/site-owner-info/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Сведения о владельце сайта — PROM-SKUPKA",
+      "description": "Информация о владельце и операторе сайта.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/site-owner-info/"
+      ],
+      "og_title": "Сведения о владельце сайта — PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Сведения о владельце сайта"
+      ],
+      "jsonld_count": 1,
+      "jsonld_types": [],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/balashiha/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/balashiha/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп холодильного оборудования в Балашихе | PROM-SKUPKA",
+      "description": "Выкуп промышленного холодильного оборудования в Балашихе: чиллеры и технологические холодильные машины. Оценка по фото и маркировке; демонтаж и вывоз — после согласования.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/balashiha/"
+      ],
+      "og_title": "Выкуп холодильного оборудования в Балашихе | PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Балашихе"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/himki/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/himki/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп промышленного холода в Химках — PROM-SKUPKA",
+      "description": "Купим чиллеры, холодильные установки и компрессоры в Химках. Предварительно рассмотрим фото, модель и комплектность оборудования.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/himki/"
+      ],
+      "og_title": "Выкуп промышленного холода в Химках — PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Химках"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/mytishchi/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/mytishchi/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп холодильного оборудования в Мытищах | PROM-SKUPKA",
+      "description": "Выкуп промышленного холодильного оборудования в Мытищах: конденсаторы и другое оборудование холодильного контура. Оценка по фото и маркировке; демонтаж и вывоз — после согласования.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/mytishchi/"
+      ],
+      "og_title": "Выкуп холодильного оборудования в Мытищах | PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Мытищах"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/podolsk/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/podolsk/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп чиллеров и агрегатов в Подольске | PROM-SKUPKA",
+      "description": "Выкуп холодильных машин и агрегатов в Подольске: можно предложить рабочую или остановленную технику. Условия осмотра и вывоза обсуждаются отдельно.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/podolsk/"
+      ],
+      "og_title": "Выкуп чиллеров и агрегатов в Подольске | PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Подольске"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/elektrostal/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/elektrostal/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп промышленного холодильного оборудования в Электростали | PROM-SKUPKA",
+      "description": "Выкуп промышленного холодильного оборудования в Электростали: чиллеры, установки и компрессоры. Оценка по фото, демонтаж и вывоз по согласованию.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/elektrostal/"
+      ],
+      "og_title": "Выкуп промышленного холодильного оборудования в Электростали | PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Электростали"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/lyubertsy/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/lyubertsy/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп промышленных холодильных машин в Люберцах | PROM-SKUPKA",
+      "description": "Рассмотрим выкуп чиллеров, компрессорных станций и испарителей в Люберцах. Начните с фотографий и доступной маркировки оборудования.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/lyubertsy/"
+      ],
+      "og_title": "Выкуп промышленных холодильных машин в Люберцах | PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Люберцах"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/korolev/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/korolev/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Купим холодильное оборудование в Королёве — PROM-SKUPKA",
+      "description": "Промышленный холод на продажу в Королёве? Пришлите сведения о модели, состоянии и составе системы для предварительного рассмотрения.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/korolev/"
+      ],
+      "og_title": "Купим холодильное оборудование в Королёве — PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Королёве"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/kolomna/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/kolomna/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп промышленного холода в Коломне — PROM-SKUPKA",
+      "description": "Купим чиллеры, холодильные установки и компрессоры в Коломне. Предварительно рассмотрим фото, модель и комплектность оборудования.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/kolomna/"
+      ],
+      "og_title": "Выкуп промышленного холода в Коломне — PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Коломне"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/odintsovo/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/odintsovo/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп чиллеров и агрегатов в Одинцове | PROM-SKUPKA",
+      "description": "Выкуп холодильных машин и агрегатов в Одинцове: можно предложить рабочую или остановленную технику. Условия осмотра и вывоза обсуждаются отдельно.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/odintsovo/"
+      ],
+      "og_title": "Выкуп чиллеров и агрегатов в Одинцове | PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Одинцове"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/zheleznodorozhnyy/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/zheleznodorozhnyy/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Купим холодильное оборудование в Железнодорожном (Балашиха) — PROM-SKUPKA",
+      "description": "Промышленный холод на продажу в микрорайоне Железнодорожный в Балашихе? Пришлите сведения о модели, состоянии и составе системы для предварительного рассмотрения.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/zheleznodorozhnyy/"
+      ],
+      "og_title": "Купим холодильное оборудование в Железнодорожном (Балашиха) — PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в микрорайоне Железнодорожный в Балашихе"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/krasnogorsk/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/krasnogorsk/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп холодильного оборудования в Красногорске | PROM-SKUPKA",
+      "description": "Выкуп промышленного холодильного оборудования в Красногорске: компрессорно-конденсаторные агрегаты и компрессоры. Оценка по фото и маркировке; демонтаж и вывоз — после согласования.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/krasnogorsk/"
+      ],
+      "og_title": "Выкуп холодильного оборудования в Красногорске | PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Красногорске"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/serpuhov/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/serpuhov/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп промышленных холодильных машин в Серпухове | PROM-SKUPKA",
+      "description": "Рассмотрим выкуп чиллеров, компрессорных станций и испарителей в Серпухове. Начните с фотографий и доступной маркировки оборудования.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/serpuhov/"
+      ],
+      "og_title": "Выкуп промышленных холодильных машин в Серпухове | PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Серпухове"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/orehovo-zuevo/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/orehovo-zuevo/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп промышленного холода в Орехово-Зуеве — PROM-SKUPKA",
+      "description": "Купим чиллеры, холодильные установки и компрессоры в Орехово-Зуеве. Предварительно рассмотрим фото, модель и комплектность оборудования.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/orehovo-zuevo/"
+      ],
+      "og_title": "Выкуп промышленного холода в Орехово-Зуеве — PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Орехово-Зуеве"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/shchelkovo/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/shchelkovo/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп чиллеров и агрегатов в Щёлкове | PROM-SKUPKA",
+      "description": "Выкуп холодильных машин и агрегатов в Щёлкове: можно предложить рабочую или остановленную технику. Условия осмотра и вывоза обсуждаются отдельно.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/shchelkovo/"
+      ],
+      "og_title": "Выкуп чиллеров и агрегатов в Щёлкове | PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Щёлкове"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/noginsk/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/noginsk/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп промышленного холода в Ногинске — PROM-SKUPKA",
+      "description": "Купим чиллеры, холодильные установки и компрессоры в Ногинске. Предварительно рассмотрим фото, модель и комплектность оборудования.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/noginsk/"
+      ],
+      "og_title": "Выкуп промышленного холода в Ногинске — PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Ногинске"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/zhukovskiy/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/zhukovskiy/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп промышленных холодильных машин в Жуковском | PROM-SKUPKA",
+      "description": "Рассмотрим выкуп чиллеров, компрессорных станций и испарителей в Жуковском. Начните с фотографий и доступной маркировки оборудования.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/zhukovskiy/"
+      ],
+      "og_title": "Выкуп промышленных холодильных машин в Жуковском | PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Жуковском"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/sergiev-posad/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/sergiev-posad/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Купим холодильное оборудование в Сергиевом Посаде — PROM-SKUPKA",
+      "description": "Промышленный холод на продажу в Сергиевом Посаде? Пришлите сведения о модели, состоянии и составе системы для предварительного рассмотрения.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/sergiev-posad/"
+      ],
+      "og_title": "Купим холодильное оборудование в Сергиевом Посаде — PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Сергиевом Посаде"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/pushkino/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/pushkino/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп холодильного оборудования в Пушкине | PROM-SKUPKA",
+      "description": "Выкуп промышленного холодильного оборудования в Пушкине: комплектные системы промышленного охлаждения. Оценка по фото и маркировке; демонтаж и вывоз — после согласования.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/pushkino/"
+      ],
+      "og_title": "Выкуп холодильного оборудования в Пушкине | PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Пушкине"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/domodedovo/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/domodedovo/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп чиллеров и агрегатов в Домодедове | PROM-SKUPKA",
+      "description": "Выкуп холодильных машин и агрегатов в Домодедове: можно предложить рабочую или остановленную технику. Условия осмотра и вывоза обсуждаются отдельно.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/domodedovo/"
+      ],
+      "og_title": "Выкуп чиллеров и агрегатов в Домодедове | PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Домодедове"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/ramenskoe/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/ramenskoe/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Купим холодильное оборудование в Раменском — PROM-SKUPKA",
+      "description": "Промышленный холод на продажу в Раменском? Пришлите сведения о модели, состоянии и составе системы для предварительного рассмотрения.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/ramenskoe/"
+      ],
+      "og_title": "Купим холодильное оборудование в Раменском — PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Раменском"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/dolgoprudnyy/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/dolgoprudnyy/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп промышленных холодильных машин в Долгопрудном | PROM-SKUPKA",
+      "description": "Рассмотрим выкуп чиллеров, компрессорных станций и испарителей в Долгопрудном. Начните с фотографий и доступной маркировки оборудования.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/dolgoprudnyy/"
+      ],
+      "og_title": "Выкуп промышленных холодильных машин в Долгопрудном | PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Долгопрудном"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/voskresensk/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/voskresensk/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп холодильного оборудования в Воскресенске | PROM-SKUPKA",
+      "description": "Выкуп промышленного холодильного оборудования в Воскресенске: холодильные установки и оборудование камер. Оценка по фото и маркировке; демонтаж и вывоз — после согласования.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/voskresensk/"
+      ],
+      "og_title": "Выкуп холодильного оборудования в Воскресенске | PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Воскресенске"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/reutov/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/reutov/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп промышленного холода в Реутове — PROM-SKUPKA",
+      "description": "Купим чиллеры, холодильные установки и компрессоры в Реутове. Предварительно рассмотрим фото, модель и комплектность оборудования.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/reutov/"
+      ],
+      "og_title": "Выкуп промышленного холода в Реутове — PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Реутове"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/klin/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/klin/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп чиллеров и агрегатов в Клину | PROM-SKUPKA",
+      "description": "Выкуп холодильных машин и агрегатов в Клину: можно предложить рабочую или остановленную технику. Условия осмотра и вывоза обсуждаются отдельно.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/klin/"
+      ],
+      "og_title": "Выкуп чиллеров и агрегатов в Клину | PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Клину"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/lobnya/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/lobnya/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Купим холодильное оборудование в Лобне — PROM-SKUPKA",
+      "description": "Промышленный холод на продажу в Лобне? Пришлите сведения о модели, состоянии и составе системы для предварительного рассмотрения.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/lobnya/"
+      ],
+      "og_title": "Купим холодильное оборудование в Лобне — PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Лобне"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/dubna/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/dubna/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп промышленных холодильных машин в Дубне | PROM-SKUPKA",
+      "description": "Рассмотрим выкуп чиллеров, компрессорных станций и испарителей в Дубне. Начните с фотографий и доступной маркировки оборудования.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/dubna/"
+      ],
+      "og_title": "Выкуп промышленных холодильных машин в Дубне | PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Дубне"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/egorevsk/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/egorevsk/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп холодильного оборудования в Егорьевске | PROM-SKUPKA",
+      "description": "Выкуп промышленного холодильного оборудования в Егорьевске: отдельные холодильные машины и агрегатные узлы. Оценка по фото и маркировке; демонтаж и вывоз — после согласования.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/egorevsk/"
+      ],
+      "og_title": "Выкуп холодильного оборудования в Егорьевске | PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Егорьевске"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/pavlovskiy-posad/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/pavlovskiy-posad/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп чиллеров и агрегатов в Павловском Посаде | PROM-SKUPKA",
+      "description": "Выкуп холодильных машин и агрегатов в Павловском Посаде: можно предложить рабочую или остановленную технику. Условия осмотра и вывоза обсуждаются отдельно.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/pavlovskiy-posad/"
+      ],
+      "og_title": "Выкуп чиллеров и агрегатов в Павловском Посаде | PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Павловском Посаде"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/naro-fominsk/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/naro-fominsk/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Купим холодильное оборудование в Наро-Фоминске — PROM-SKUPKA",
+      "description": "Промышленный холод на продажу в Наро-Фоминске? Пришлите сведения о модели, состоянии и составе системы для предварительного рассмотрения.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/naro-fominsk/"
+      ],
+      "og_title": "Купим холодильное оборудование в Наро-Фоминске — PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Наро-Фоминске"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/stupino/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/stupino/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп промышленного холода в Ступине — PROM-SKUPKA",
+      "description": "Купим чиллеры, холодильные установки и компрессоры в Ступине. Предварительно рассмотрим фото, модель и комплектность оборудования.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/stupino/"
+      ],
+      "og_title": "Выкуп промышленного холода в Ступине — PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Ступине"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/dmitrov/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/dmitrov/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп промышленных холодильных машин в Дмитрове | PROM-SKUPKA",
+      "description": "Рассмотрим выкуп чиллеров, компрессорных станций и испарителей в Дмитрове. Начните с фотографий и доступной маркировки оборудования.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/dmitrov/"
+      ],
+      "og_title": "Выкуп промышленных холодильных машин в Дмитрове | PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Дмитрове"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/ivanteevka/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/ivanteevka/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп промышленного холода в Ивантеевке — PROM-SKUPKA",
+      "description": "Купим чиллеры, холодильные установки и компрессоры в Ивантеевке. Предварительно рассмотрим фото, модель и комплектность оборудования.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/ivanteevka/"
+      ],
+      "og_title": "Выкуп промышленного холода в Ивантеевке — PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Ивантеевке"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/chehov/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/chehov/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп холодильного оборудования в Чехове | PROM-SKUPKA",
+      "description": "Выкуп промышленного холодильного оборудования в Чехове: промышленные испарители и теплообменные узлы. Оценка по фото и маркировке; демонтаж и вывоз — после согласования.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/chehov/"
+      ],
+      "og_title": "Выкуп холодильного оборудования в Чехове | PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Чехове"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/vidnoe/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/vidnoe/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп чиллеров и агрегатов в Видном | PROM-SKUPKA",
+      "description": "Выкуп холодильных машин и агрегатов в Видном: можно предложить рабочую или остановленную технику. Условия осмотра и вывоза обсуждаются отдельно.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/vidnoe/"
+      ],
+      "og_title": "Выкуп чиллеров и агрегатов в Видном | PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Видном"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/klimovsk/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/klimovsk/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Купим холодильное оборудование в Климовске (Подольск) — PROM-SKUPKA",
+      "description": "Промышленный холод на продажу в Климовске, на территории городского округа Подольск? Пришлите сведения о модели, состоянии и составе системы для предварительного рассмотрения.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/klimovsk/"
+      ],
+      "og_title": "Купим холодильное оборудование в Климовске (Подольск) — PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Климовске, на территории городского округа Подольск"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/fryazino/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/fryazino/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп промышленных холодильных машин в Фрязино | PROM-SKUPKA",
+      "description": "Рассмотрим выкуп чиллеров, компрессорных станций и испарителей в Фрязино. Начните с фотографий и доступной маркировки оборудования.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/fryazino/"
+      ],
+      "og_title": "Выкуп промышленных холодильных машин в Фрязино | PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Фрязино"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/lytkarino/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/lytkarino/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп холодильного оборудования в Лыткарино | PROM-SKUPKA",
+      "description": "Выкуп промышленного холодильного оборудования в Лыткарино: холодильные агрегаты для складских и коммерческих помещений. Оценка по фото и маркировке; демонтаж и вывоз — после согласования.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/lytkarino/"
+      ],
+      "og_title": "Выкуп холодильного оборудования в Лыткарино | PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Лыткарино"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/solnechnogorsk/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/solnechnogorsk/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп промышленного холода в Солнечногорске — PROM-SKUPKA",
+      "description": "Купим чиллеры, холодильные установки и компрессоры в Солнечногорске. Предварительно рассмотрим фото, модель и комплектность оборудования.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/solnechnogorsk/"
+      ],
+      "og_title": "Выкуп промышленного холода в Солнечногорске — PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Солнечногорске"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/dzerzhinskiy/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/dzerzhinskiy/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп чиллеров и агрегатов в Дзержинском | PROM-SKUPKA",
+      "description": "Выкуп холодильных машин и агрегатов в Дзержинском: можно предложить рабочую или остановленную технику. Условия осмотра и вывоза обсуждаются отдельно.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/dzerzhinskiy/"
+      ],
+      "og_title": "Выкуп чиллеров и агрегатов в Дзержинском | PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Дзержинском"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/troitsk/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/troitsk/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Купим холодильное оборудование в Троицке (Москва) — PROM-SKUPKA",
+      "description": "Промышленный холод на продажу в Троицке, в составе Москвы? Пришлите сведения о модели, состоянии и составе системы для предварительного рассмотрения.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/troitsk/"
+      ],
+      "og_title": "Купим холодильное оборудование в Троицке (Москва) — PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Троицке, в составе Москвы"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/protvino/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/protvino/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп холодильного оборудования в Протвино | PROM-SKUPKA",
+      "description": "Выкуп промышленного холодильного оборудования в Протвино: компрессорные станции, блоки и автоматику. Оценка по фото и маркировке; демонтаж и вывоз — после согласования.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/protvino/"
+      ],
+      "og_title": "Выкуп холодильного оборудования в Протвино | PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Протвино"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/kashira/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/kashira/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп промышленных холодильных машин в Кашире | PROM-SKUPKA",
+      "description": "Рассмотрим выкуп чиллеров, компрессорных станций и испарителей в Кашире. Начните с фотографий и доступной маркировки оборудования.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/kashira/"
+      ],
+      "og_title": "Выкуп промышленных холодильных машин в Кашире | PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Кашире"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/krasnoznamensk/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/krasnoznamensk/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп промышленного холода в Краснознаменске — PROM-SKUPKA",
+      "description": "Купим чиллеры, холодильные установки и компрессоры в Краснознаменске. Предварительно рассмотрим фото, модель и комплектность оборудования.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/krasnoznamensk/"
+      ],
+      "og_title": "Выкуп промышленного холода в Краснознаменске — PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Краснознаменске"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/istra/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/istra/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Купим холодильное оборудование в Истре — PROM-SKUPKA",
+      "description": "Промышленный холод на продажу в Истре? Пришлите сведения о модели, состоянии и составе системы для предварительного рассмотрения.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/istra/"
+      ],
+      "og_title": "Купим холодильное оборудование в Истре — PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Истре"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/kotelniki/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/kotelniki/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп чиллеров и агрегатов в Котельниках | PROM-SKUPKA",
+      "description": "Выкуп холодильных машин и агрегатов в Котельниках: можно предложить рабочую или остановленную технику. Условия осмотра и вывоза обсуждаются отдельно.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/kotelniki/"
+      ],
+      "og_title": "Выкуп чиллеров и агрегатов в Котельниках | PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Котельниках"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/shcherbinka/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/shcherbinka/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп промышленных холодильных машин в Щербинке (Москва) | PROM-SKUPKA",
+      "description": "Рассмотрим выкуп чиллеров, компрессорных станций и испарителей в Щербинке, в составе Москвы. Начните с фотографий и доступной маркировки оборудования.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/shcherbinka/"
+      ],
+      "og_title": "Выкуп промышленных холодильных машин в Щербинке (Москва) | PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Щербинке, в составе Москвы"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/yubileynyy/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/yubileynyy/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп холодильного оборудования в Юбилейном (Королёв) | PROM-SKUPKA",
+      "description": "Выкуп промышленного холодильного оборудования в микрорайоне Юбилейный в Королёве: чиллеры и технологические холодильные машины. Оценка по фото и маркировке; демонтаж и вывоз — после согласования.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/yubileynyy/"
+      ],
+      "og_title": "Выкуп холодильного оборудования в Юбилейном (Королёв) | PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в микрорайоне Юбилейный в Королёве"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/shatura/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/shatura/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп промышленного холода в Шатуре — PROM-SKUPKA",
+      "description": "Купим чиллеры, холодильные установки и компрессоры в Шатуре. Предварительно рассмотрим фото, модель и комплектность оборудования.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/shatura/"
+      ],
+      "og_title": "Выкуп промышленного холода в Шатуре — PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Шатуре"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/mozhaysk/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/mozhaysk/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп чиллеров и агрегатов в Можайске | PROM-SKUPKA",
+      "description": "Выкуп холодильных машин и агрегатов в Можайске: можно предложить рабочую или остановленную технику. Условия осмотра и вывоза обсуждаются отдельно.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/mozhaysk/"
+      ],
+      "og_title": "Выкуп чиллеров и агрегатов в Можайске | PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Можайске"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/likino-dulevo/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/likino-dulevo/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Купим холодильное оборудование в Ликино-Дулёве — PROM-SKUPKA",
+      "description": "Промышленный холод на продажу в Ликино-Дулёве? Пришлите сведения о модели, состоянии и составе системы для предварительного рассмотрения.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/likino-dulevo/"
+      ],
+      "og_title": "Купим холодильное оборудование в Ликино-Дулёве — PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Ликино-Дулёве"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/luhovitsy/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/luhovitsy/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп промышленных холодильных машин в Луховицах | PROM-SKUPKA",
+      "description": "Рассмотрим выкуп чиллеров, компрессорных станций и испарителей в Луховицах. Начните с фотографий и доступной маркировки оборудования.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/luhovitsy/"
+      ],
+      "og_title": "Выкуп промышленных холодильных машин в Луховицах | PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Луховицах"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/krasnoarmeysk/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/krasnoarmeysk/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп промышленного холода в Красноармейске — PROM-SKUPKA",
+      "description": "Купим чиллеры, холодильные установки и компрессоры в Красноармейске. Предварительно рассмотрим фото, модель и комплектность оборудования.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/krasnoarmeysk/"
+      ],
+      "og_title": "Выкуп промышленного холода в Красноармейске — PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Красноармейске"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/dedovsk/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/dedovsk/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп холодильного оборудования в Дедовске | PROM-SKUPKA",
+      "description": "Выкуп промышленного холодильного оборудования в Дедовске: конденсаторы и другое оборудование холодильного контура. Оценка по фото и маркировке; демонтаж и вывоз — после согласования.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/dedovsk/"
+      ],
+      "og_title": "Выкуп холодильного оборудования в Дедовске | PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Дедовске"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/ozery/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/ozery/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп чиллеров и агрегатов в Озёрах | PROM-SKUPKA",
+      "description": "Выкуп холодильных машин и агрегатов в Озёрах: можно предложить рабочую или остановленную технику. Условия осмотра и вывоза обсуждаются отдельно.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/ozery/"
+      ],
+      "og_title": "Выкуп чиллеров и агрегатов в Озёрах | PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Озёрах"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/zaraysk/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/zaraysk/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Купим холодильное оборудование в Зарайске — PROM-SKUPKA",
+      "description": "Промышленный холод на продажу в Зарайске? Пришлите сведения о модели, состоянии и составе системы для предварительного рассмотрения.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/zaraysk/"
+      ],
+      "og_title": "Купим холодильное оборудование в Зарайске — PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Зарайске"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/losino-petrovskiy/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/losino-petrovskiy/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп промышленных холодильных машин в Лосино-Петровском | PROM-SKUPKA",
+      "description": "Рассмотрим выкуп чиллеров, компрессорных станций и испарителей в Лосино-Петровском. Начните с фотографий и доступной маркировки оборудования.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/losino-petrovskiy/"
+      ],
+      "og_title": "Выкуп промышленных холодильных машин в Лосино-Петровском | PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Лосино-Петровском"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/volokolamsk/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/volokolamsk/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп холодильного оборудования в Волоколамске | PROM-SKUPKA",
+      "description": "Выкуп промышленного холодильного оборудования в Волоколамске: компрессорно-конденсаторные агрегаты и компрессоры. Оценка по фото и маркировке; демонтаж и вывоз — после согласования.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/volokolamsk/"
+      ],
+      "og_title": "Выкуп холодильного оборудования в Волоколамске | PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Волоколамске"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/elektrogorsk/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/elektrogorsk/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп промышленного холода в Электрогорске — PROM-SKUPKA",
+      "description": "Купим чиллеры, холодильные установки и компрессоры в Электрогорске. Предварительно рассмотрим фото, модель и комплектность оборудования.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/elektrogorsk/"
+      ],
+      "og_title": "Выкуп промышленного холода в Электрогорске — PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Электрогорске"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/staraya-kupavna/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/staraya-kupavna/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Купим холодильное оборудование в Старой Купавне — PROM-SKUPKA",
+      "description": "Промышленный холод на продажу в Старой Купавне? Пришлите сведения о модели, состоянии и составе системы для предварительного рассмотрения.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/staraya-kupavna/"
+      ],
+      "og_title": "Купим холодильное оборудование в Старой Купавне — PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Старой Купавне"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/kubinka/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/kubinka/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп чиллеров и агрегатов в Кубинке | PROM-SKUPKA",
+      "description": "Выкуп холодильных машин и агрегатов в Кубинке: можно предложить рабочую или остановленную технику. Условия осмотра и вывоза обсуждаются отдельно.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/kubinka/"
+      ],
+      "og_title": "Выкуп чиллеров и агрегатов в Кубинке | PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Кубинке"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/kurovskoe/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/kurovskoe/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп промышленных холодильных машин в Куровском | PROM-SKUPKA",
+      "description": "Рассмотрим выкуп чиллеров, компрессорных станций и испарителей в Куровском. Начните с фотографий и доступной маркировки оборудования.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/kurovskoe/"
+      ],
+      "og_title": "Выкуп промышленных холодильных машин в Куровском | PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Куровском"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/hotkovo/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/hotkovo/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп холодильного оборудования в Хотькове | PROM-SKUPKA",
+      "description": "Выкуп промышленного холодильного оборудования в Хотькове: комплектные системы промышленного охлаждения. Оценка по фото и маркировке; демонтаж и вывоз — после согласования.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/hotkovo/"
+      ],
+      "og_title": "Выкуп холодильного оборудования в Хотькове | PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Хотькове"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/bronnitsy/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/bronnitsy/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп промышленного холода в Бронницах — PROM-SKUPKA",
+      "description": "Купим чиллеры, холодильные установки и компрессоры в Бронницах. Предварительно рассмотрим фото, модель и комплектность оборудования.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/bronnitsy/"
+      ],
+      "og_title": "Выкуп промышленного холода в Бронницах — PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Бронницах"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/chernogolovka/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/chernogolovka/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп чиллеров и агрегатов в Черноголовке | PROM-SKUPKA",
+      "description": "Выкуп холодильных машин и агрегатов в Черноголовке: можно предложить рабочую или остановленную технику. Условия осмотра и вывоза обсуждаются отдельно.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/chernogolovka/"
+      ],
+      "og_title": "Выкуп чиллеров и агрегатов в Черноголовке | PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Черноголовке"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/roshal/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/roshal/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Купим холодильное оборудование в Рошале — PROM-SKUPKA",
+      "description": "Промышленный холод на продажу в Рошале? Пришлите сведения о модели, состоянии и составе системы для предварительного рассмотрения.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/roshal/"
+      ],
+      "og_title": "Купим холодильное оборудование в Рошале — PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Рошале"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/pushchino/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/pushchino/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп промышленных холодильных машин в Пущино | PROM-SKUPKA",
+      "description": "Рассмотрим выкуп чиллеров, компрессорных станций и испарителей в Пущино. Начните с фотографий и доступной маркировки оборудования.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/pushchino/"
+      ],
+      "og_title": "Выкуп промышленных холодильных машин в Пущино | PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Пущино"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/elektrougli/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/elektrougli/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп холодильного оборудования в Электроуглях | PROM-SKUPKA",
+      "description": "Выкуп промышленного холодильного оборудования в Электроуглях: холодильные установки и оборудование камер. Оценка по фото и маркировке; демонтаж и вывоз — после согласования.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/elektrougli/"
+      ],
+      "og_title": "Выкуп холодильного оборудования в Электроуглях | PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Электроуглях"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/aprelevka/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/aprelevka/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп промышленного холода в Апрелевке — PROM-SKUPKA",
+      "description": "Купим чиллеры, холодильные установки и компрессоры в Апрелевке. Предварительно рассмотрим фото, модель и комплектность оборудования.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/aprelevka/"
+      ],
+      "og_title": "Выкуп промышленного холода в Апрелевке — PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Апрелевке"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/moskovskiy/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/moskovskiy/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп чиллеров и агрегатов в Московском (Новая Москва) | PROM-SKUPKA",
+      "description": "Выкуп холодильных машин и агрегатов в Московском, в составе Москвы: можно предложить рабочую или остановленную технику. Условия осмотра и вывоза обсуждаются отдельно.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/moskovskiy/"
+      ],
+      "og_title": "Выкуп чиллеров и агрегатов в Московском (Новая Москва) | PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Московском, в составе Москвы"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/golitsyno/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/golitsyno/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Купим холодильное оборудование в Голицыно — PROM-SKUPKA",
+      "description": "Промышленный холод на продажу в Голицыно? Пришлите сведения о модели, состоянии и составе системы для предварительного рассмотрения.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/golitsyno/"
+      ],
+      "og_title": "Купим холодильное оборудование в Голицыно — PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Голицыно"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/peresvet/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/peresvet/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп холодильного оборудования в Пересвете | PROM-SKUPKA",
+      "description": "Выкуп промышленного холодильного оборудования в Пересвете: отдельные холодильные машины и агрегатные узлы. Оценка по фото и маркировке; демонтаж и вывоз — после согласования.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/peresvet/"
+      ],
+      "og_title": "Выкуп холодильного оборудования в Пересвете | PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Пересвете"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/zvenigorod/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/zvenigorod/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп промышленных холодильных машин в Звенигороде | PROM-SKUPKA",
+      "description": "Рассмотрим выкуп чиллеров, компрессорных станций и испарителей в Звенигороде. Начните с фотографий и доступной маркировки оборудования.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/zvenigorod/"
+      ],
+      "og_title": "Выкуп промышленных холодильных машин в Звенигороде | PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Звенигороде"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/ruza/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/ruza/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп промышленного холода в Рузе — PROM-SKUPKA",
+      "description": "Купим чиллеры, холодильные установки и компрессоры в Рузе. Предварительно рассмотрим фото, модель и комплектность оборудования.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/ruza/"
+      ],
+      "og_title": "Выкуп промышленного холода в Рузе — PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Рузе"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/taldom/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/taldom/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп чиллеров и агрегатов в Талдоме | PROM-SKUPKA",
+      "description": "Выкуп холодильных машин и агрегатов в Талдоме: можно предложить рабочую или остановленную технику. Условия осмотра и вывоза обсуждаются отдельно.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/taldom/"
+      ],
+      "og_title": "Выкуп чиллеров и агрегатов в Талдоме | PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Талдоме"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/krasnozavodsk/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/krasnozavodsk/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Купим холодильное оборудование в Краснозаводске — PROM-SKUPKA",
+      "description": "Промышленный холод на продажу в Краснозаводске? Пришлите сведения о модели, состоянии и составе системы для предварительного рассмотрения.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/krasnozavodsk/"
+      ],
+      "og_title": "Купим холодильное оборудование в Краснозаводске — PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Краснозаводске"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/yahroma/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/yahroma/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп промышленных холодильных машин в Яхроме | PROM-SKUPKA",
+      "description": "Рассмотрим выкуп чиллеров, компрессорных станций и испарителей в Яхроме. Начните с фотографий и доступной маркировки оборудования.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/yahroma/"
+      ],
+      "og_title": "Выкуп промышленных холодильных машин в Яхроме | PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленного холодильного оборудования в Яхроме"
+      ],
+      "jsonld_count": 2,
+      "jsonld_types": [
+        "FAQPage"
+      ],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/equipment/chillers/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/equipment/chillers/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп промышленных холодильных машин — PROM-SKUPKA",
+      "description": "Выкуп промышленных холодильных машин и чиллеров в рабочем, бывшем в эксплуатации и неисправном состоянии.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/equipment/chillers/"
+      ],
+      "og_title": "Выкуп промышленных холодильных машин — PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленных холодильных машин"
+      ],
+      "jsonld_count": 1,
+      "jsonld_types": [],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/equipment/refrigeration-units/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/equipment/refrigeration-units/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп промышленных холодильных установок — PROM-SKUPKA",
+      "description": "Выкуп комплектных промышленных холодильных установок, систем охлаждения и отдельных узлов.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/equipment/refrigeration-units/"
+      ],
+      "og_title": "Выкуп промышленных холодильных установок — PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленных холодильных установок"
+      ],
+      "jsonld_count": 1,
+      "jsonld_types": [],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/equipment/compressor-units/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/equipment/compressor-units/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп компрессорных установок и станций — PROM-SKUPKA",
+      "description": "Выкуп компрессорных станций, установок, агрегатных блоков и отдельных узлов.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/equipment/compressor-units/"
+      ],
+      "og_title": "Выкуп компрессорных установок и станций — PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп компрессорных установок и станций"
+      ],
+      "jsonld_count": 1,
+      "jsonld_types": [],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    },
+    "https://prom-skupka.ru/equipment/refrigeration-aggregates/": {
+      "status": 200,
+      "final_url": "https://prom-skupka.ru/equipment/refrigeration-aggregates/",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Выкуп промышленных холодильных агрегатов — PROM-SKUPKA",
+      "description": "Выкуп промышленных холодильных агрегатов различной мощности и комплектности.",
+      "robots": "index,follow",
+      "canonical": [
+        "https://prom-skupka.ru/equipment/refrigeration-aggregates/"
+      ],
+      "og_title": "Выкуп промышленных холодильных агрегатов — PROM-SKUPKA",
+      "og_image": "https://prom-skupka.ru/assets/equipment-gallery/equipment-01-full.jpg",
+      "twitter_card": "summary_large_image",
+      "h1": [
+        "Выкуп промышленных холодильных агрегатов"
+      ],
+      "jsonld_count": 1,
+      "jsonld_types": [],
+      "jsonld_errors": [],
+      "favicon_links": [
+        "/favicon.ico",
+        "/assets/favicon.svg"
+      ],
+      "sitemap_links": [
+        "https://prom-skupka.ru/sitemap.xml"
+      ],
+      "metrika_init_count": 1,
+      "metrika_noscript_count": 1,
+      "footer_sitemap_link": true,
+      "images_missing_alt": 0
+    }
+  }
+}
