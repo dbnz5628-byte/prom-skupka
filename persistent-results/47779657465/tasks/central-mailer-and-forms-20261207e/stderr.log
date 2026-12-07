@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "D:\a\prom-skupka\prom-skupka\cloud-sandbox-output\tasks\central-mailer-and-forms-20261207e\workspace\_cloud_task.py", line 1134, in <module>
+    raise RuntimeError("The old mailbox remains in active site configuration.")
+RuntimeError: The old mailbox remains in active site configuration.

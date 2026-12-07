@@ -1,0 +1,42 @@
+{
+  "status": "failed_rolled_back",
+  "error_type": "RuntimeError",
+  "error": "The old mailbox remains in active site configuration.",
+  "backup_paths": {
+    "app/config/pages.php": "storage/backups/mail-forms-20261207/app__config__pages.php.bak",
+    "app/views/content-page.php": "storage/backups/mail-forms-20261207/app__views__content-page.php.bak",
+    "app/views/footer.php": "storage/backups/mail-forms-20261207/app__views__footer.php.bak",
+    "app/views/homepage-legacy-content.php": "storage/backups/mail-forms-20261207/app__views__homepage-legacy-content.php.bak",
+    "app/views/homepage-legacy-scripts.php": "storage/backups/mail-forms-20261207/app__views__homepage-legacy-scripts.php.bak",
+    "app/views/city-page.php": "storage/backups/mail-forms-20261207/app__views__city-page.php.bak",
+    "app/views/partials/service-area.php": "storage/backups/mail-forms-20261207/app__views__partials__service-area.php.bak",
+    "assets/css/site.css": "storage/backups/mail-forms-20261207/assets__css__site.css.bak",
+    "index.html": "storage/backups/mail-forms-20261207/index.html.bak",
+    "app/config/site.php": "storage/backups/mail-forms-20261207/app__config__site.php.bak"
+  },
+  "rollback": {
+    "attempted": true,
+    "restored_existing_files": [
+      "app/config/site.php",
+      "index.html",
+      "assets/css/site.css",
+      "app/views/partials/service-area.php",
+      "app/views/city-page.php",
+      "app/views/homepage-legacy-scripts.php",
+      "app/views/homepage-legacy-content.php",
+      "app/views/footer.php",
+      "app/views/content-page.php",
+      "app/config/pages.php"
+    ],
+    "deleted_new_files": [
+      "thank-you/index.php",
+      "assets/js/mail-forms.js",
+      "app/views/partials/quote-modal.php",
+      "send-mail.php"
+    ],
+    "removed_directories": [],
+    "errors": []
+  },
+  "database_modified": false,
+  "credentials_emitted": false
+}
