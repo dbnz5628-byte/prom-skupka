@@ -1,0 +1,24 @@
+{
+  "id": "root-php-favicon-fix-20261207",
+  "name": "Create missing favicon.ico from verified existing icon and verify root",
+  "attempt": 1,
+  "status": "success",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 180,
+  "duration_seconds": 15.55,
+  "started_at_utc": "2026-12-07T06:09:57.586127+00:00",
+  "finished_at_utc": "2026-12-07T06:10:13.136438+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\root-php-favicon-fix-20261207\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/root-php-favicon-fix-20261207/workspace",
+  "stdout": "tasks/root-php-favicon-fix-20261207/stdout.log",
+  "stderr": "tasks/root-php-favicon-fix-20261207/stderr.log",
+  "artifacts": [
+    "tasks/root-php-favicon-fix-20261207/artifacts/root-php-favicon-fix-report.json"
+  ],
+  "error": null
+}

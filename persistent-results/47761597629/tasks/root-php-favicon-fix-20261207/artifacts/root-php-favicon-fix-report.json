@@ -1,0 +1,16 @@
+{
+  "status": "success",
+  "favicon_http_status": 200,
+  "favicon_sha256": "044a2387ce7a05156744c3b83383aa688d27ebf5ae2035dc7292588cc7564abe",
+  "source_favicon_sha256": "044a2387ce7a05156744c3b83383aa688d27ebf5ae2035dc7292588cc7564abe",
+  "homepage_status": 200,
+  "homepage_title": "Главная — PROM-SKUPKA",
+  "homepage_h1": "Выкупаем промышленное холодильное оборудование",
+  "http_errors": [],
+  "console_errors": [],
+  "index_html_unchanged": true,
+  "backup_matches_original": true,
+  "updater_unchanged": true,
+  "cloud_agent_modified": false,
+  "database_modified": false
+}
