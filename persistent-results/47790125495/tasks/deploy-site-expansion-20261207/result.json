@@ -1,0 +1,22 @@
+{
+  "id": "deploy-site-expansion-20261207",
+  "name": "Deploy shared phone mask, gallery lightbox, rich services and pricing sections, six equipment detail routes and internal links with backups and live validation",
+  "attempt": 1,
+  "status": "failed",
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_seconds": 840,
+  "duration_seconds": 2.691,
+  "started_at_utc": "2026-12-07T09:27:48.998791+00:00",
+  "finished_at_utc": "2026-12-07T09:27:51.690857+00:00",
+  "command": [
+    "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+    "-u",
+    "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\deploy-site-expansion-20261207\\workspace\\_cloud_task.py"
+  ],
+  "workspace": "tasks/deploy-site-expansion-20261207/workspace",
+  "stdout": "tasks/deploy-site-expansion-20261207/stdout.log",
+  "stderr": "tasks/deploy-site-expansion-20261207/stderr.log",
+  "artifacts": [],
+  "error": "Task process exited with code 1."
+}

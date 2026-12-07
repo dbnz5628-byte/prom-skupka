@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "source_commit": "399045c74c4be08b269a5b550c08ba0d7a3676d0",
+  "run_id": "47790125495",
+  "manifests": [
+    {
+      "path": "inbox/site-forms-gallery-services-equipment-expansion-20261207.json",
+      "name": "Global phone mask, interactive gallery, pricing and services content, equipment catalogue and six category pages",
+      "task_count": 1
+    }
+  ],
+  "task_count": 1,
+  "workers_requested": 1,
+  "workers_used": 1,
+  "default_timeout_seconds": 900,
+  "repository_input_bytes": 0,
+  "worker_exit_code": 1,
+  "finished": true
+}
