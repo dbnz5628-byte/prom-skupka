@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Desktop test folder and website connectivity check",
+  "workers": 1,
+  "timeout_seconds": 120,
+  "tasks": [
+    {
+      "id": "desktop-test",
+      "name": "Create and verify a test folder and file on Windows Desktop",
+      "code": "from pathlib import Path\nfrom datetime import datetime, timezone\nimport os, json, hashlib, platform, shutil, urllib.request, urllib.error\n\n# Check public HTTPS reachability first. This is a plain GET, with no credentials.\nsite_check = {\"url\": \"https://prom-skupka.ru/\", \"ok\": False}\ntry:\n    request = urllib.request.Request(\n        site_check[\"url\"],\n        headers={\"User-Agent\": \"CloudSandbox-readiness-test/1.0\"},\n        method=\"GET\",\n    )\n    with urllib.request.urlopen(request, timeout=20) as response:\n        site_check.update({\n            \"ok\": 200 <= response.status < 400,\n            \"http_status\": response.status,\n            \"final_url\": response.geturl(),\n        })\nexcept Exception as exc:\n    site_check[\"error\"] = f\"{type(exc).__name__}: {exc}\"\n\n# Create a test folder and file in the Windows executor user's Desktop.\ndesktop = Path.home() / \"Desktop\"\nfolder = desktop / \"CloudSandbox-Test\"\nfolder.mkdir(parents=True, exist_ok=True)\ntest_file = folder / \"TEST.txt\"\npayload = (\n    \"Cloud Sandbox desktop test\\n\"\n    f\"Created UTC: {datetime.now(timezone.utc).isoformat()}\\n\"\n)\ntest_file.write_text(payload, encoding=\"utf-8\")\n\n# Verify the exact contents and retain a copy in persistent task results.\nread_back = test_file.read_text(encoding=\"utf-8\")\nif read_back != payload or not test_file.is_file():\n    raise RuntimeError(\"Desktop test file verification failed\")\n\nartifacts = Path(os.environ[\"CLOUD_TASK_ARTIFACTS\"])\nartifact_folder = artifacts / \"DesktopTest\"\nartifact_folder.mkdir(parents=True, exist_ok=True)\nshutil.copy2(test_file, artifact_folder / \"TEST.txt\")\n\nreport = {\n    \"status\": \"success\",\n    \"executor_os\": platform.platform(),\n    \"executor_home\": str(Path.home()),\n    \"desktop_folder\": str(folder),\n    \"test_file\": str(test_file),\n    \"file_exists\": test_file.is_file(),\n    \"file_size_bytes\": test_file.stat().st_size,\n    \"sha256\": hashlib.sha256(test_file.read_bytes()).hexdigest(),\n    \"site_check\": site_check,\n}\n(artifact_folder / \"desktop_test_report.json\").write_text(\n    json.dumps(report, ensure_ascii=False, indent=2),\n    encoding=\"utf-8\",\n)\nprint(json.dumps(report, ensure_ascii=False))\nprint(\"TASK_FINISHED\")\n",
+      "timeout_seconds": 90
+    }
+  ]
+}
