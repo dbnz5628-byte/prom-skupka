@@ -1,0 +1,2 @@
+{"status": "success", "executor_os": "Windows-2025Server-10.0.26100-SP0", "executor_home": "C:\\Users\\runneradmin", "desktop_folder": "C:\\Users\\runneradmin\\Desktop\\CloudSandbox-Test", "test_file": "C:\\Users\\runneradmin\\Desktop\\CloudSandbox-Test\\TEST.txt", "file_exists": true, "file_size_bytes": 75, "sha256": "f4b91518f3bc66d191610b6215e90f2443b930382c096fe927399bc52a26155c", "site_check": {"url": "https://prom-skupka.ru/", "ok": true, "http_status": 200, "final_url": "https://prom-skupka.ru/"}}
+TASK_FINISHED

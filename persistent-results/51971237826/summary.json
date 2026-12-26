@@ -1,0 +1,43 @@
+{
+  "status": "success",
+  "started_at_utc": "2026-12-26T15:54:32.611398+00:00",
+  "finished_at_utc": "2026-12-26T15:54:33.837837+00:00",
+  "total_duration_seconds": 1.227,
+  "task_count": 1,
+  "workers_requested": 1,
+  "max_simultaneous_tasks": 1,
+  "counts": {
+    "success": 1,
+    "failed": 0,
+    "timeout": 0
+  },
+  "tasks": [
+    {
+      "id": "desktop-test",
+      "name": "Create and verify a test folder and file on Windows Desktop",
+      "attempt": 1,
+      "status": "success",
+      "exit_code": 0,
+      "timed_out": false,
+      "timeout_seconds": 90,
+      "duration_seconds": 1.215,
+      "started_at_utc": "2026-12-26T15:54:32.619614+00:00",
+      "finished_at_utc": "2026-12-26T15:54:33.836645+00:00",
+      "command": [
+        "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe",
+        "-u",
+        "D:\\a\\prom-skupka\\prom-skupka\\cloud-sandbox-output\\tasks\\desktop-test\\workspace\\_cloud_task.py"
+      ],
+      "workspace": "tasks/desktop-test/workspace",
+      "stdout": "tasks/desktop-test/stdout.log",
+      "stderr": "tasks/desktop-test/stderr.log",
+      "artifacts": [
+        "tasks/desktop-test/artifacts/DesktopTest/desktop_test_report.json",
+        "tasks/desktop-test/artifacts/DesktopTest/TEST.txt"
+      ],
+      "error": null,
+      "attempts_used": 1,
+      "max_retries": 0
+    }
+  ]
+}
